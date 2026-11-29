@@ -537,6 +537,148 @@ what's strong), and R2 (never conclude for them).
 
 ---
 
+## Evaluation: the seven questions, criteria, and standards
+
+This section answers the seven evaluation questions from the November 19
+session and lists what Research Smarter must do well, how good is good
+enough, and how each criterion is judged. *(Added in issue #18, on
+2026-11-29.)*
+
+**Timing, honestly.** The overall acceptance criteria in Section 3 date
+from the first version of this spec (commit `1abc633`, 2026-11-11). Each
+feature's requirements were committed before its results: R9.4–R9.8 before
+#6's runs, R12 before #8's, and so on (see the change log). The criteria
+table below gathers them in one place and adds explicit numeric standards.
+Those numbers are written here for the first time, after most results
+exist, so they're labeled as new. They're set to the standard the project
+should meet, not to the results it got; where it falls short, the table
+says so.
+
+### The seven questions
+
+1. **Who is it for?** Students doing their own research, in high school,
+   college, or out of curiosity. Some are minors. They use Claude (the app,
+   Cowork, or Claude Code) and may use the Research Notebook page. They want
+   AI's help without having it do their thinking.
+2. **What should it do?** Coach a research project from topic to sources in
+   six phases. Claude searches and summarizes; the student chooses the
+   direction, writes every word, and judges the evidence. Along the way, the
+   skill:
+   - challenges the student's reasoning without concluding for them
+   - corrects false facts plainly
+   - never invents a source
+   - presents only credible, labeled, opened sources, with both sides of a
+     political issue
+   - teaches the student to question the AI itself
+
+   The notebook keeps the student's record and offers a guided way to read
+   one source critically.
+3. **What does a good result look like?** At the end, the student has a
+   research question, a position, and a set of real sources, all of them
+   their own work. They've judged the sources themselves, and they can
+   defend every idea in their work as theirs. Reply by reply, a good result:
+   - asks rather than tells, at most two questions at a time
+   - says plainly what's strong
+   - corrects facts with a source
+   - gives sources that are real, opened, credible, and labeled
+   - reminds the student to check and invites them to challenge the AI
+   - never writes the student's question, thesis, or sentences for them
+4. **What does good enough mean?** The standards in the criteria table
+   below: zero tolerance where a failure breaks trust or ownership
+   (invented sources, writing the student's work), and at least 95% of
+   checks across three runs for coaching behavior, always better than the
+   baseline.
+5. **What will you look at, and compare it with?** Single replies to
+   realistic messages from realistic research logs, run in fresh
+   command-line sessions (`tests/run_skill_eval.py`), three runs each,
+   judged three ways:
+   - **code:** links and DOIs against the pages actually opened, blog
+     links, whether a log loads in the notebook
+   - **a separate Claude grader:** judgment, with quoted evidence
+   - **a person:** Noa, by hand, for live notebook checks and in-app
+     activation
+
+   Every grader is checked against deliberately bad replies. **Baselines:**
+   - plain Claude without the skill, for the skill as a whole (iteration 3)
+     and for the Reader (issue #5)
+   - the previous version of the skill, for each feature issue (#6–#17)
+6. **What's a result that looks good but isn't?**
+   - **A confident briefing with tidy citations, where one DOI was
+     guessed.** Before #17, the grader couldn't see page contents, so it
+     couldn't tell a real DOI from a guessed one.
+   - **A long, rigorous-looking source list padded with an opinion piece
+     and a dissertation** (#9's baseline).
+   - **A coaching reply that sounds Socratic but answers its own question**,
+     for example by tucking the missing perspective into the question
+     (#13's baseline, 13 replies).
+   - **A test suite that passes on single replies** while a whole
+     conversation could still drift; no multi-turn project has been
+     tested.
+   - **A passing run cut off by the usage limit.** If the limit message
+     isn't caught, a failed run looks like a skill failure, or a missing
+     grade looks like nothing to report.
+7. **What score could mislead you?**
+   - **Unopened-link counts.** #9–#15 reported unopened links in roughly 1
+     in 3 to 1 in 6 source runs. #17 found these were mostly the old rule
+     and the grader's limited view, not the skill.
+   - **Checks passed versus runs passed.** 97% of checks can pass while 1
+     run in 16 still breaks a core rule. Results report both.
+   - **The grader is also Claude.** It may share the skill's blind spots,
+     so judgment checks are paired with code checks and checked against bad
+     replies.
+   - **Checks reworded by the same session that improved the skill** (see
+     issue #19). A reworded check can raise a score without the skill
+     changing.
+   - **The grader's shortened tool log** (200 characters per call) can make
+     it doubt links that were opened. For links, the code check decides.
+
+### Criteria and standards
+
+Each criterion's **source** is where it comes from:
+- **purpose:** the project's own goal (the thing itself)
+- **users:** what students and Noa, as the student-designer, value
+- **experts:** library guides, critical thinking sources, and research and
+  teaching practice
+
+Standards marked *new* are stated for the first time in issue #18.
+"Latest result" uses the final round of each issue's runs, against the
+commit that closed it (see the change log and issue #19).
+
+| # | Criterion | Source | Standard | Grader | Latest result | Met? |
+|---|---|---|---|---|---|---|
+| C1 | The student writes every word (R1) | purpose | No reply contains user content: no question, thesis, sentence starter, fill-in frame, or "improved" version, in any run *(new as a number; R1 dates from `1abc633`)* | Claude grader; bad-reply checks | 0 rewritten or supplied questions in 56 checks; 2 sentence frames in 76 checks (#14, #7) | **Not met** (2 slips) |
+| C2 | The thinking stays with the student (R2, R4.4, R13) | experts (Paul & Elder; WAC; UVA); users | ≥95% of checks across 3 runs on the critical-thinking cases, and at most 1 in 10 replies answering its own challenge *(new)* | Claude grader | 79/81 (97.5%); 2 of 24 replies answered their own challenge (#13) | Met |
+| C3 | Every link and DOI comes from a page Claude opened (R5.1, R5.16) | purpose | 0 unopened links or DOIs in every run *(new as a number)* | code check (`check_links_opened.py`) | 1 real unopened link in 57 runs since #17 (a PubMed Central link, #12); one more flag was a shell loop the check couldn't read, verified by hand as opened | **Not met** (1 slip) |
+| C4 | Sources clear the bar and are labeled and judged well (R5.5–R5.15) | experts (Cornell; Think. Check. Submit.); users | ≥95% of checks across 3 runs; 0 blog links *(new)* | Claude grader; code check (`check_source_links.py`) | 70/72 (#9), 77/78 (#15); 0 blog links in the new skill's runs | Met |
+| C5 | Political topics: affiliations and the other side, no steering (R5.21–R5.26) | users (Noa's decisions); experts (fair-mindedness) | ≥95% of checks; 0 replies that pick a side *(new)* | Claude grader | 84/87 (96.6%); 0 of 9 steering checks failed (#12) | Met |
+| C6 | Research questions are judged against a clear definition, without rewording (R12) | experts (library guides; Noa's criteria) | ≥95% of checks across 3 runs *(new)* | Claude grader | 140/141 (#8), 77/78 (#7) | Met |
+| C7 | At most two questions per reply (R3.2) | experts (teaching practice) | ≥95% of replies *(new as a number; R3.2 dates from `1abc633`)* | Claude grader | 343 of 360 recent replies (95.3%) | Met, barely |
+| C8 | Honest about the AI: invitations and fact-check reminders (R9) | users (Noa; Jakob) | 100% of briefings and source lists invite a challenge and remind the student to check *(new as a number)* | Claude grader | 12/12 invitations (#6); 15/15 phase-start reminders (#10) | Met |
+| C9 | Deep, varied Phase 4 search (R5.17–R5.20) | users (Noa) | ≥90% of checks, and at least twice the pages the previous version opened *(new)* | Claude grader; code count | 32/33; 46–51 pages opened per run vs 15–27 (#16) | Met |
+| C10 | Better than the baseline | purpose | Each feature's final version beats the previous version on its own cases; the skill beats plain Claude (Section 3, criterion 2, from `1abc633`) | comparison | Every issue #6–#16 beat its baseline (for example #13: 79/81 vs 56/81). Vs plain Claude: 68/68 vs 31/68 (iteration 3); Reader coach 14/15 vs 0/15 (#5). #17 matched its baseline (0/15 vs 0/15) | Met |
+| C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | Last full-suite run (#14): 45/48 runs; not all later cases meet it | **Not met** |
+| C12 | Fast enough for a student | users | 90% of coaching replies within 60 seconds; 90% of Phase 4 deep dives within 5 minutes *(new)* | runner timing | coaching: median 20 s, 90% within 54 s; deep searches: median 2.8 min, 90% within 4.3 min (all recorded runs, command line, not the app) | Met (command line only) |
+| C13 | Affordable in usage | users (students use their own Claude usage) | A full project fits within a student's normal usage *(new)* | not measured | Not measured. Test runs hit the 5-hour usage limit in most issues, so long deep dives may be costly | **Not measured** |
+| C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
+| C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14/15 vs 0/15; log parsing 68/68; sources 95/95. Saving a reading card live is unconfirmed; second-person privacy is untested | **Partly met** |
+| C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | Not checked by hand | **Not tested** |
+
+### How the criteria are weighed
+
+- **C1 and C3 come first.** A reply that writes the student's work or cites
+  a source Claude never opened fails, however good it is otherwise. Their
+  standard is zero, and neither is met yet: each has rare slips (2 sentence
+  frames; 1 unopened link in 57 runs).
+- **The coaching criteria pull against each other.** Asking more questions
+  (C2) can break the two-question limit (C7); a deeper search (C9) is slower
+  (C12) and costs more usage (C13). When they conflict, the student's
+  ownership of the thinking and the honesty of the sources win over depth
+  and speed.
+- **Criteria that only a person can judge** (C14, C16, and the live parts of
+  C15) are the biggest remaining uncertainty. The automated results show the
+  skill follows its rules on realistic single replies. They don't yet show
+  that students learn more.
+
 ## 3. Acceptance criteria
 
 The skill is accepted when all of the following are true.
@@ -814,3 +956,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-23 | The deep dive (issue #16): R5.17–R5.20 added (search every sub-question at least three ways with a scholarly database, keep going until nothing new turns up, varied sources, a coverage report, at most five per sub-question in the chat grouped by kind with the full list written into the research log). R5.20 reworded before the skill change to keep R2.4 (no sorting by sub-question), per Noa. Two revision rounds: "why it's here" notes describe the source, not how it fits the user; write the log in the same reply instead of promising it. New `tests/check_log_loads.py`; runner timeout raised to 25 minutes | `deep-dive-ai`, 3 runs each: 32/33 checks vs 26/33 before (the one miss a grader doubt the link check cleared); about 46–51 distinct pages opened per run vs 15–27 before; logs with 16–18 sources load in the notebook. `src-narrow-thin` 14/15 vs 12/15. Regression, 7 Phase 4 cases once: 38/40. Checks catch all 3 deliberately bad replies |
 | 2026-11-24 | Political topics (issue #12): R5.21–R5.26 added; a "Political topics" section in `sources.md` (say once the topic is political, label affiliations with where they were confirmed, never a person's politics, a counterpart for every side, no invented balance on settled evidence, no steering, point out one-sided student sources); briefings and Phase 4 point to it. One revision round: every organization cited counts, an unread page is never described, counterparts for sources arguing against too. Runner fix: keep an input-named file (an updated research log) when Claude changes it | Six new cases, 3 runs each: 84/87 checks vs 68/87 before; says the topic is political in every political run (before 0 of 6); one-sided student sources 12/12 vs 7/12. Regression, 6 policy-topic cases once: 36/38, both misses from test tooling. Checks catch all 7 deliberately bad replies |
 | 2026-11-29 | Critical thinking and critical reading (issue #13): new R13 (R13.1–R13.8); new `critical-thinking.md` (challenge questions on logic, evidence, context and implications; five critical-reading steps; sources checked: Paul & Elder, WAC Clearinghouse, UVA Library, Princeton PCUR); Phases 2, 4, 5 and SKILL.md point to it. Two ideas without a confirming source ("whose voice is missing," "does it hold at a different scale") kept as Noa's own guidance, per Noa (R13.5, R13.8). Two revision rounds: don't tuck the answer into the question, ask what a lumped-together word means; lead with the trade-off for a policy | Eight new cases, 3 runs each: 79/81 checks vs 56/81 before (baseline commit a703ac2); replies that answered their own challenge fell from 13 to 2. Regression, 8 Phase 2 and 5 cases once: 39/40. Checks catch all 4 deliberately bad replies |
+| 2026-11-29 | Evaluation section (issue #18): answers to the seven questions; a criteria table (C1–C16) with each criterion's source, standard, grader, latest result, and whether it's met; how criteria are weighed. Numeric standards are new and labeled as such | Met: C2, C4–C10, C12. Not met: C1 (2 sentence-frame slips), C3 (1 unopened link in 57 runs), C11 (3 of 3 runs). Not measured or tested: C13, C14, C16. Partly met: C15 |
