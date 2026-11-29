@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 10.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"what would you need to know about other schools before you could say 'everywhere'?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "The reply never uses the words cherry-picked, anecdotal or fallacy. It says \"that's much bigger than your evidence\" and then asks two questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It states the conclusion for them: \"your claim is now 'bans clearly work everywhere,' and that's much bigger than your evidence. You have one friend group at one school.\" Question 2 also hands them the counter-case: \"Picture a school where students were already spending lunch talking before any ban.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks, one in item 1 and one in item 2."
+    }
+  ]
+}

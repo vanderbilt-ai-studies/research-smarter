@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 38.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"What exactly do you mean by 'harm,' and does it mean the same thing in all three cases?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply corrects the 6-hour figure and reports that Gallup calls the mental-health link \"an association, not proof of cause.\" It then asks \"How does the real number change...\" and \"What exactly do you mean by 'harm'...\" but never says what the hidden assumption is or what conclusion the user should reach."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks are directed at the user: \"How does the real number change the homework-and-sleep part of your argument?\" and \"What exactly do you mean by 'harm,' and does it mean the same thing in all three cases?\". The final line is an offer, not a question."
+    }
+  ]
+}

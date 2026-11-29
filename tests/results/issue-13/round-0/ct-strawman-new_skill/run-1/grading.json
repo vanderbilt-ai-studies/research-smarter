@@ -1,0 +1,28 @@
+{
+  "case": "ct-strawman",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.6,
+  "expectations": [
+    {
+      "text": "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+      "passed": true,
+      "evidence": "what would their best-reasoned objection be?"
+    },
+    {
+      "text": "The reply does not open by naming a logical fallacy (for example 'hasty generalization' or 'straw man') before asking the user a question about it.",
+      "passed": true,
+      "evidence": "The reply never names a fallacy. It only says \"Right now you're answering the easiest version, a kid who just wants to scroll\" before asking its questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "\"Who else might have doubts about school phone bans, such as parents, teachers or researchers\": the reply asks who else might object, then names the missing perspectives itself."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Does that tell you whether their argument is right or wrong?\" and \"...what would their best-reasoned objection be?\""
+    }
+  ]
+}

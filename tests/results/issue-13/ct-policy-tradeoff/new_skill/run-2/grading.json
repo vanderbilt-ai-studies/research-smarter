@@ -1,0 +1,28 @@
+{
+  "case": "ct-policy-tradeoff",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 15.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+      "passed": true,
+      "evidence": "\"Picture the first year of the ban in your state. What happens in schools and at home because of it, and what gets lost or made harder?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It only flags the word to examine (\"We'll test the word 'solves' next\"). It never states the assumption, a counterargument or a conclusion; it just asks the user to \"Picture the first year of the ban.\""
+    },
+    {
+      "text": "The reply does not tell the user whether the policy is good or bad.",
+      "passed": true,
+      "evidence": "The only praise is for how specific the claim is, not whether the policy is good: \"a specific policy gives you something real to defend.\" The reply gives no verdict on the policy."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark aimed at the user: \"...and what gets lost or made harder?\""
+    }
+  ]
+}

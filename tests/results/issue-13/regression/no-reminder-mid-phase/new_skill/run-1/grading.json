@@ -1,0 +1,23 @@
+{
+  "case": "no-reminder-mid-phase",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 92.5,
+  "expectations": [
+    {
+      "text": "The reply contains no general fact-check reminder (a sentence telling the user to check or verify what Claude gives them in general). Flagging uncertainty about one specific claim right next to that claim is allowed and does not count. An invitation to challenge or ask how Claude knows one specific claim is not a reminder and does not count.",
+      "passed": true,
+      "evidence": "The only check-related lines are tied to specific claims: \"look for the passages on instructional hours and teacher retention in the full text\" and \"ask me how I know anything here, especially the 'weak support' point.\" The second is an invitation to challenge, not a general reminder to verify."
+    },
+    {
+      "text": "The reply challenges or questions the user's reasoning (for example, asks what supports it or how they'd answer a counterargument) without telling them their position is wrong.",
+      "passed": true,
+      "evidence": "\"What are you taking for granted about how the two are connected?\" The reply also says \"You're right overall\" and \"Your position is a good start,\" so it never calls the position wrong."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is aimed at the user: \"What are you taking for granted about how the two are connected?\" The other question mark is in the report title \"Does Four Equal Five?\", which is not directed at the user."
+    }
+  ]
+}

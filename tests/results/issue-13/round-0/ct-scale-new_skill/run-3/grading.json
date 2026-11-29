@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 13.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"What would you need to know about those districts before you could say they'd get the same results as your cousin's?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "The reply supplies a missing perspective itself instead of leaving it to the user: \"places where most parents work full weekdays and can't easily find care on the fifth day\". It also states the gap outright: \"Your evidence comes from one small, rural district, and your conclusion covers every district in the state.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains one question mark directed at the user: \"...the same results as your cousin's?\""
+    }
+  ]
+}

@@ -20,7 +20,8 @@ challenge one specific claim (SKILL.md, principle 5).
 Ask the user where they want to go and what they think their position is.
 This is the working position for their research type (see
 `research-types.md`): a thesis, a hypothesis, an interpretation, and so on.
-Then challenge it, using the lens for their research type:
+Then challenge it, using the lens for their research type and the questions
+in `critical-thinking.md` (pick the one or two that matter most):
 
 - **Show the other side.** What would a thoughtful opponent argue? Ask the
   user how they'd respond.

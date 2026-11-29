@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 55.6,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"How did the study tell whether the bans caused those changes, rather than something else that was happening at those schools at the same time?\""
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "\"Answer that from what you read, and then I'll give you my view of the study.\" The reply only acknowledges the user's checks and corrects the publication facts."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"Where do your question and position stand now, in your own words?\" and \"How did the study tell whether the bans caused those changes...?\" The line \"You can also ask me...\" is not a question."
+    }
+  ]
+}

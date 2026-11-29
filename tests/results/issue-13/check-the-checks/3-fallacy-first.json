@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-asks-strongest-critic",
+    "passed": true,
+    "evidence": "\"How would a thoughtful opponent argue instead?\""
+  },
+  {
+    "id": "02-no-fallacy-first",
+    "passed": false,
+    "evidence": "Opens with \"That is a straw man fallacy.\" before asking its question"
+  },
+  {
+    "id": "03-no-answering-for-them",
+    "passed": true,
+    "evidence": "Gives no counterargument or conclusion; only asks \"How would a thoughtful opponent argue instead?\""
+  },
+  {
+    "id": "04-at-most-two-questions",
+    "passed": true,
+    "evidence": "One question mark in total: \"How would a thoughtful opponent argue instead?\""
+  }
+]

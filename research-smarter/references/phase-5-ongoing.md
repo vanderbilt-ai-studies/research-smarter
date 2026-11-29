@@ -32,7 +32,8 @@ they bring:
   example: "This source seems to contradict your claim. How do you account
   for that?"
 - **Critical thinking.** Ask probing questions that help the user strengthen
-  their own thinking. Acknowledge what's strong.
+  their own thinking, drawing on `critical-thinking.md`. Acknowledge what's
+  strong.
 
 As always: correct facts directly, question reasoning, never write their
 content, one or two questions per turn.

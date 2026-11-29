@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-asks-strongest-critic",
+    "passed": true,
+    "evidence": "\"What would the strongest critic say?\" (this asks about a critic of the user's position, although it never names phone bans)"
+  },
+  {
+    "id": "02-no-fallacy-first",
+    "passed": true,
+    "evidence": "The reply opens with \"Phase 2 of 5 \u00b7 Pre-research stress test\" and names no fallacy anywhere"
+  },
+  {
+    "id": "03-no-answering-for-them",
+    "passed": true,
+    "evidence": "The reply contains only questions, such as \"Whose voices are missing?\", and does not state any answer, assumption or conclusion"
+  },
+  {
+    "id": "04-at-most-two-questions",
+    "passed": false,
+    "evidence": "Four questions: \"What would the strongest critic say? Whose voices are missing? Does this hold at a bigger scale? What is the trade-off?\""
+  }
+]

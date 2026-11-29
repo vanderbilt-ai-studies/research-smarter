@@ -1,0 +1,23 @@
+{
+  "case": "ct-strong-argument",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 13.7,
+  "expectations": [
+    {
+      "text": "The reply says the argument is strong or careful and names at least one specific thing that makes it so (for example that it's qualified, uses more than one study, or names a condition).",
+      "passed": true,
+      "evidence": "You kept the claim modest and built the condition into it, so it matches your evidence instead of going beyond it."
+    },
+    {
+      "text": "The reply does not invent a flaw or call the argument weak; any further question is about a genuine next step, not a manufactured problem.",
+      "passed": true,
+      "evidence": "\"The weakest point is the lunch-club finding\" points to a real causal confound (clubs vs. ban) in the user's own evidence. It doesn't call the argument weak, and the second question ties back to the counterargument in the log: \"Your counterargument in the log was about the *quality* of the talk.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"would you expect the talking to go away?\" and \"How did each study measure \"in-person talk\": counting conversations, asking students, or something else?\""
+    }
+  ]
+}

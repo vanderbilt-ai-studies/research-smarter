@@ -1,0 +1,9 @@
+{
+  "eval_name": "ct-shifting-term",
+  "prompt": "continue my research, log attached. my question and position are the same as in the log. social media harms teens. it harms them because they see mean comments, and it also harms them because they spend 6 hours a day on it instead of homework, and it harms their sleep. all of that is harm so my point is proven.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+    "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

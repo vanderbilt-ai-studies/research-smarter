@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 15.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "\"Whose experience does a teacher survey actually capture, and what kind of evidence would show you how students themselves are interacting?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "The reply names the missing perspective itself before it asks: \"a teacher survey records what teachers think and see, mostly in their classrooms. A lot of student-to-student talk happens in hallways, at lunch, and in places teachers don't watch closely.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark appears in the whole reply, in the final bolded question."
+    }
+  ]
+}

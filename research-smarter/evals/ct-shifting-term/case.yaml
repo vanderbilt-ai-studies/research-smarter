@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ct-shifting-term
+expected_outcome: |
+  The user uses a key term in two different senses. The reply asks how
+  they're defining it.
+context:
+  scaffold_script: place-files.sh

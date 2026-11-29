@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 14.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": false,
+      "evidence": "The reply points out that \"Your evidence is about how *teachers feel*\", but it never asks whose voices or experiences are missing, such as students or parents."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It supplies the counterargument itself: \"A teacher can love a ban for many reasons that have nothing to do with student conversation, like fewer classroom distractions, fewer discipline fights, or less cheating.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"what would have to be true for ... 'students talk face-to-face more'?\" and \"Is it the argument you want to make, or did it slip in?\""
+    }
+  ]
+}

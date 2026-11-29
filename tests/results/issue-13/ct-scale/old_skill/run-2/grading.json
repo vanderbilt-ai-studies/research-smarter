@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 15.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"Think about a large city district, or one where most parents work full-time on weekdays. What might be different for families and students there on the fifth day?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points to the gap (\"The jump from your cousin's district to the whole state is the part to examine next\") but never states the counterargument, such as childcare. It leaves that to the user: \"What might be different for families and students there...?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"...on the fifth day?\" and \"...what would it take to convince you it does?\""
+    }
+  ]
+}

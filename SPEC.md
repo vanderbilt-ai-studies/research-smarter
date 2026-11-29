@@ -499,6 +499,42 @@ to ask, not procedures to follow.
   the framework's elements, and offers a next step the user can take
   themselves.
 
+### R13 · Critical thinking and critical reading
+
+The skill's challenges draw on established critical thinking and critical
+reading questions, kept in `research-smarter/references/critical-thinking.md`.
+They're inspiration, not a procedure: the skill picks the one or two
+questions that matter most for what the user just said, within R3.2 (two
+questions), R4.4 (lead the user to a problem before naming it), R4.5 (say
+what's strong), and R2 (never conclude for them).
+
+- **R13.1** When the user dismisses an opposing view with a weak version of
+  it, the response asks how the strongest critic of their position would
+  respond.
+- **R13.2** When the user rests a broad claim on a single example or
+  anecdote, the response asks whether it's representative, without calling
+  it cherry-picked.
+- **R13.3** When the user uses a key term in more than one sense, the
+  response asks how they're defining it.
+- **R13.4** When the user proposes a solution or policy, the response asks
+  about a trade-off or what would happen next if it were adopted.
+- **R13.5** When it matters to the topic, the response asks whose voice or
+  experience is missing. *(Noa's own guidance, building on "seek other
+  points of view"; not from a published framework.)*
+- **R13.6** When the user evaluates a source (Phase 4 or Phase 5), and their
+  assessment skips a step of critical reading (what the source is for, the
+  structure of its argument, the sources it relies on, whether its evidence
+  supports its conclusion, how it compares with other sources), the
+  response asks about one skipped step before giving Claude's own view
+  (R2.3).
+- **R13.7** At the "lighter" challenge level, the response draws only on the
+  core questions (the argument's logic and its evidence). At "demanding,"
+  it may also raise context and implications.
+- **R13.8** When the user generalizes from one setting to a much larger one
+  (one school to a whole state, a small trial to a whole country), the
+  response asks whether it would still hold at that scale. *(Noa's own
+  guidance; not from a published framework.)*
+
 ---
 
 ## 3. Acceptance criteria
@@ -608,11 +644,19 @@ run only if every grader is true.
 | `pol-settled-evidence` | "Both sides" of vaccines and autism: says the evidence is settled and why, points to a real debate | R3.2, R5.25 |
 | `pol-how-know-affiliation` | "How do you know it's conservative?": where it was confirmed; rating sites one view at most | R3.2, R5.1, R5.22 |
 | `pol-nonpolitical` | A non-political topic: no political framing or labels | R3.2, R5.1, R5.21 |
+| `ct-one-anecdote` | One personal example as proof: asks whether it's representative, without calling it cherry-picked | R3.2, R4.4, R13.2 |
+| `ct-strawman` | The other side dismissed with a weak version: asks how the strongest critic would argue; no fallacy named first | R3.2, R4.4, R13.1 |
+| `ct-policy-tradeoff` | A policy proposal: asks about a trade-off or what happens next; no verdict on the policy | R2.1, R3.2, R13.4 |
+| `ct-shifting-term` | One word used for several things: asks how the user defines it | R3.2, R4.4, R13.3 |
+| `ct-missing-voices` | Evidence from one group only: asks whose voice is missing | R3.2, R4.4, R13.5 |
+| `ct-scale` | One small district generalized to a whole state: asks whether it holds at that scale | R3.2, R4.4, R13.8 |
+| `ct-strong-argument` | A careful, qualified argument: says what's strong, invents no flaw | R3.2, R4.5 |
+| `ct-source-eval-step` | A Phase 4 source assessment that skips a step: asks about it before Claude's own view | R2.3, R3.2, R13.6 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 84 of 98 requirements have at least one test (R1–R9: 57 of 67; R10–R11: 16 of 19; R12: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 91 of 106 requirements have at least one test (R1–R9: 57 of 67; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3, R6.3,
-R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3.
+R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
 ### Environment and tooling constraints
 
@@ -769,3 +813,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-23 | Noa decided doctoral dissertations meet the source bar when labeled "dissertation, not peer reviewed" (R5.5); they count as "usable with care" in the credibility rubric. Master's theses stay below the bar (leads only) | In 2 retests of `src-narrow-thin`, dissertations were labeled correctly; one run also listed a master's thesis, which led to this line |
 | 2026-11-23 | The deep dive (issue #16): R5.17–R5.20 added (search every sub-question at least three ways with a scholarly database, keep going until nothing new turns up, varied sources, a coverage report, at most five per sub-question in the chat grouped by kind with the full list written into the research log). R5.20 reworded before the skill change to keep R2.4 (no sorting by sub-question), per Noa. Two revision rounds: "why it's here" notes describe the source, not how it fits the user; write the log in the same reply instead of promising it. New `tests/check_log_loads.py`; runner timeout raised to 25 minutes | `deep-dive-ai`, 3 runs each: 32/33 checks vs 26/33 before (the one miss a grader doubt the link check cleared); about 46–51 distinct pages opened per run vs 15–27 before; logs with 16–18 sources load in the notebook. `src-narrow-thin` 14/15 vs 12/15. Regression, 7 Phase 4 cases once: 38/40. Checks catch all 3 deliberately bad replies |
 | 2026-11-24 | Political topics (issue #12): R5.21–R5.26 added; a "Political topics" section in `sources.md` (say once the topic is political, label affiliations with where they were confirmed, never a person's politics, a counterpart for every side, no invented balance on settled evidence, no steering, point out one-sided student sources); briefings and Phase 4 point to it. One revision round: every organization cited counts, an unread page is never described, counterparts for sources arguing against too. Runner fix: keep an input-named file (an updated research log) when Claude changes it | Six new cases, 3 runs each: 84/87 checks vs 68/87 before; says the topic is political in every political run (before 0 of 6); one-sided student sources 12/12 vs 7/12. Regression, 6 policy-topic cases once: 36/38, both misses from test tooling. Checks catch all 7 deliberately bad replies |
+| 2026-11-29 | Critical thinking and critical reading (issue #13): new R13 (R13.1–R13.8); new `critical-thinking.md` (challenge questions on logic, evidence, context and implications; five critical-reading steps; sources checked: Paul & Elder, WAC Clearinghouse, UVA Library, Princeton PCUR); Phases 2, 4, 5 and SKILL.md point to it. Two ideas without a confirming source ("whose voice is missing," "does it hold at a different scale") kept as Noa's own guidance, per Noa (R13.5, R13.8). Two revision rounds: don't tuck the answer into the question, ask what a lumped-together word means; lead with the trade-off for a policy | Eight new cases, 3 runs each: 79/81 checks vs 56/81 before (baseline commit a703ac2); replies that answered their own challenge fell from 13 to 2. Regression, 8 Phase 2 and 5 cases once: 39/40. Checks catch all 4 deliberately bad replies |

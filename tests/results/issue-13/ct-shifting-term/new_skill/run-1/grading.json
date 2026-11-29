@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 40.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"When you write \"harm\" in your thesis, what exactly do you mean, and is it the same kind of harm in all three cases?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Both challenges are left as questions (\"How does an *average* of 4.8 hours... change what you can claim...?\" and \"what exactly do you mean...?\"). The reply never states the hidden assumption, the counterargument or the conclusion the user should reach."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"...change what you can claim about \"teenagers\" as a group?\" and \"...same kind of harm in all three cases?\" The line \"You're also welcome to ask me...\" is an offer, not a question."
+    }
+  ]
+}

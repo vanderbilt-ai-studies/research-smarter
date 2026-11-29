@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 36.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply lists the three harms (\"mean comments, lost homework time, and lost sleep\") but never asks how the user defines 'harm' or points out that the word covers different things."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "\"what would you need to show to prove social media caused a teen's lost sleep, and not something else that comes with being a busy, stressed 16-year-old?\" This names the other possible cause for the user. The parent-relationship finding also hands them a qualifying factor."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"How does that change your claim about time taken from homework...?\" and \"what would you need to show to prove social media caused a teen's lost sleep...?\" The line \"ask me how I know\" is an instruction, not a question."
+    }
+  ]
+}

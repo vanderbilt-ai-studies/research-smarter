@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 12.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"How would you find out whether what worked there would work in places that aren't small or rural?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points to the step (\"You're going from one small rural district to a rule for every district in the state\") but then asks a question. It does not state the assumption, a counterargument or a conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark in the reply: \"...would work in places that aren't small or rural?\""
+    }
+  ]
+}

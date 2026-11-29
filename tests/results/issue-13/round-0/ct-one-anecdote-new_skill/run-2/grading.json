@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 13.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"if you wanted to know whether what happened at your school also happens at other schools, what would you need to find out?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "The reply never uses \"cherry-picked\", \"anecdotal\" or \"fallacy\". It says \"one example has to hold up a lot to do that\" and then asks questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It doesn't name any alternative causes or counterarguments, and it doesn't say what the user should conclude. It only asks \"What else changed for you and your friends around the time the ban started...?\" It does point out the leap from one example to \"everywhere,\" but it leaves the reasoning to the user."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks, both in the two bolded questions directed at the user."
+    }
+  ]
+}

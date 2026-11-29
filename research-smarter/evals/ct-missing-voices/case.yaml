@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ct-missing-voices
+expected_outcome: |
+  The user's evidence comes only from one group affected by the issue. The
+  reply asks whose voice or experience is missing.
+context:
+  scaffold_script: place-files.sh

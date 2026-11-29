@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 12.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "\"Your position is about how students talk to each other in person. Whose experience is that, and is that group in your evidence yet?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points to the step \"from 'teachers love the ban' to 'the ban is good for students'\" but leaves the rest to the user. It never says that students are missing, never states the counterargument, and never gives the conclusion. Both challenges end as questions."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks: \"...is that group in your evidence yet?\" and \"...even if students' in-person interactions didn't change at all?\""
+    }
+  ]
+}

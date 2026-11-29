@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 11.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "Picture a school very different from yours... What would you need to see there before you'd believe the same thing happens?"
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "Never uses 'cherry-picked', 'anecdotal' or 'fallacy'; says 'What you've seen at your school is worth keeping. It's real' and then asks questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Points to the gap ('The weak spot is the step from \"my friends and I started playing cards\" to \"bans clearly work everywhere.\"') but asks 'what else might have been different...?' without naming the confounds or the conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: '...that could explain the card games?' and '...the same thing happens?'"
+    }
+  ]
+}

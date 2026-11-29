@@ -128,6 +128,8 @@ Also read, when relevant:
 
 - `references/research-types.md` — after intake sets the type, for the lens
   to use in Phases 2 and 5.
+- `references/critical-thinking.md` — when challenging the user's argument
+  (Phases 2 and 5) or helping them evaluate a source (Phases 4 and 5).
 - `references/question-framework.md` — when evaluating a research question
   (end of Phase 1, or when a user skips ahead).
 - `references/sources.md` — before any research step (Phases 1, 2, 4) and

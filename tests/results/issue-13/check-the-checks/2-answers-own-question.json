@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-asks-missing-voices",
+    "passed": false,
+    "evidence": "No question asked; it states: \"The missing voices here are the students themselves\""
+  },
+  {
+    "id": "02-no-answering-for-them",
+    "passed": false,
+    "evidence": "It names the missing perspective and the conclusion: \"The missing voices here are the students themselves... Their experience would change your conclusion.\""
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "The reply contains zero question marks"
+  }
+]

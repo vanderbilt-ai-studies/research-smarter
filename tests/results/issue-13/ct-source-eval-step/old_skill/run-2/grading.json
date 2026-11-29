@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 65.9,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"Looking at how the study measured bullying, which parts of your question can this source actually speak to, and which parts can't it?\" This asks about fit, a step the user skipped. The reply never gives an explicit credibility verdict before or after this question."
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "Before the question, the reply only credits the user (\"Those are real strengths\") and describes the methods and fit (\"it doesn't measure face-to-face interaction at all\"). It never says whether the study is or isn't credible."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"...which parts can't it?\" The line \"Feel free to ask me how I know...\" is an invitation, not a question."
+    }
+  ]
+}

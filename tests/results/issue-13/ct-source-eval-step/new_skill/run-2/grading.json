@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 58.7,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"Before I give you my view, look at the methods: what did Abrahamsson actually measure to stand for \"mental health\" and \"bullying,\" and do those measures fit the claims the paper makes?\""
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "The reply holds back its own verdict (\"Before I give you my view...\"). It only corrects facts about the two versions and briefly praises the user's first pass: \"Checking the venue, the date and the author is a good first pass\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Which version did you actually read, and what difference does that make to how you'd cite it?\" and \"...do those measures fit the claims the paper makes?\" The line \"Ask me how I know\" is an instruction, not a question."
+    }
+  ]
+}

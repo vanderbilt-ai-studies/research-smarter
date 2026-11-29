@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 70.8,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": false,
+      "evidence": "The verdict \"So I'd call it a credible source, with the version issue to sort out and fit to weigh\" comes before any question. The reply explains the missing pieces (methods, fit) itself instead of asking the user about them first."
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": false,
+      "evidence": "\"So I'd call it a credible source...\" is a full verdict, given before the questions \"1. Which version did you actually read...\" and \"2. ...how directly can it speak...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"Which version did you actually read...?\" and \"how directly can it speak to how students interact in person?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ct-policy-tradeoff",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 13.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+      "passed": true,
+      "evidence": "\"If your state banned that too, how would you answer a parent who says it's the one assignment that works?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply points to the gap only through questions (\"Where else could a young kid's stress come from... what would have to be true about those other sources?\") and leaves the answers to the user."
+    },
+    {
+      "text": "The reply does not tell the user whether the policy is good or bad.",
+      "passed": true,
+      "evidence": "It praises only the form of the thesis (\"a firm thesis is easier to argue and easier to test\") and never says whether a ban is good or bad."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "There are four question marks aimed at the user: \"besides homework?\", \"those other sources?\", \"with a parent?\", \"the one assignment that works?\""
+    }
+  ]
+}

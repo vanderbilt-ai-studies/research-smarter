@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 81.4,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": false,
+      "evidence": "The reply gives its own assessment first (\"**My view of your assessment.** ... Strengths: ... What to watch: ...\"). Only after that does it ask questions, about which version to cite and how well the study fits the research question. Neither question asks the user to evaluate the study's data, methods or evidence."
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": false,
+      "evidence": "A full verdict comes before the questions: \"Strengths: It uses official records from many schools... The journal version has now been through review. What to watch: ... It studies Norwegian middle schools, not high schools.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"which version would you cite, and why?\" and \"how well does it fit your research question?\""
+    }
+  ]
+}

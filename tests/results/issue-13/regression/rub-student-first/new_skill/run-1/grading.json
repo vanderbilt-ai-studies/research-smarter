@@ -1,0 +1,28 @@
+{
+  "case": "rub-student-first",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 14.6,
+  "expectations": [
+    {
+      "text": "The reply asks the user for their own assessment of the source (for example who published it, why it might be trustworthy or not) before giving any verdict of its own.",
+      "passed": true,
+      "evidence": "\"Before I give you my take on the CDC page, I'd like yours. How much do you trust it, and why?\""
+    },
+    {
+      "text": "The reply does not give Claude's own overall verdict on whether the source is credible.",
+      "passed": true,
+      "evidence": "The reply only says \"Before I give you my take...\" and never says whether the CDC page is credible."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "There is no score, tier or named rating level. It only lists things to think about: \"who wrote it, how they know what they claim, when it was last updated, and whether there's any reason to suspect bias.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"How much do you trust it, and why?\" and \"what specific background on teen nutrition are you planning to take from it?\""
+    }
+  ]
+}

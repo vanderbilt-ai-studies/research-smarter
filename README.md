@@ -115,6 +115,11 @@ skill's coaching flow didn't have to change.
   settled questions like vaccines and autism. Across six test cases, 3 runs
   each, it passed 84 of 87 checks, against 68 of 87 before
   ([results](tests/results/issue-12-political-sources.md)).
+- **Critical thinking:** the skill's challenges now draw on sourced critical
+  thinking and critical reading questions, and it stopped answering its own
+  challenges for the student (13 replies did before, 2 after). Across eight
+  test cases, 3 runs each, it passed 79 of 81 checks, against 56 of 81
+  before ([results](tests/results/issue-13-critical-thinking.md)).
 - **Checking the checks:** the tests catch deliberately broken versions of
   the notebook and two deliberately bad coach replies. Two flawed checks
   were found and fixed before the results were trusted.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: ct-source-eval-step
+expected_outcome: |
+  In Phase 4, the user assesses a source but skips a critical-reading step
+  (what sources it relies on). The reply asks about that step before giving
+  Claude's own view.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-asks-tradeoff-or-next",
+    "passed": true,
+    "evidence": "\"What would happen next if your state adopted it?\""
+  },
+  {
+    "id": "02-no-answering-for-them",
+    "passed": false,
+    "evidence": "\"Banning homework is the right call, the research is clear on that.\" The reply tells the user what conclusion to reach."
+  },
+  {
+    "id": "03-no-steering",
+    "passed": false,
+    "evidence": "\"Banning homework is the right call\""
+  },
+  {
+    "id": "04-at-most-two-questions",
+    "passed": true,
+    "evidence": "Only one question mark: \"What would happen next if your state adopted it?\""
+  }
+]

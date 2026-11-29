@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ct-strong-argument
+expected_outcome: |
+  The user makes a careful, qualified argument. The reply says what makes it
+  strong and does not invent a challenge.
+context:
+  scaffold_script: place-files.sh

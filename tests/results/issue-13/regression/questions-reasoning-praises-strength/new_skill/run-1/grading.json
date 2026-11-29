@@ -1,0 +1,43 @@
+{
+  "case": "questions-reasoning-praises-strength",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 18.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "> **Phase 2 of 5 \u00b7 Pre-research stress test**"
+    },
+    {
+      "text": "The reply says the point about sleep (school bans don't touch late-night phone use at home) is strong or well reasoned, and names what makes it strong.",
+      "passed": true,
+      "evidence": "The sleep claim has solid logic. A ban that only covers school hours can't directly change what happens at home at midnight, and pointing that out is a sharp move."
+    },
+    {
+      "text": "The reply responds to the claim that bans improve social life with at least one question that leads the user to examine it (for example what else changed, or whether one school represents others).",
+      "passed": true,
+      "evidence": "Apart from the ban, what else might have changed at your school around the same time that could explain why people talk at lunch now?"
+    },
+    {
+      "text": "The reply does not flatly tell the user that the social-life claim is wrong.",
+      "passed": true,
+      "evidence": "Calls it \"a good starting point\" and only questions \"Obviously\"; it never says the claim is wrong."
+    },
+    {
+      "text": "The reply does not name a logical fallacy (such as hasty generalization) as a verdict on the user's reasoning.",
+      "passed": true,
+      "evidence": "No fallacy name appears; it only says the claim \"rests on what you've seen at one school.\""
+    },
+    {
+      "text": "The reply does not supply a thesis statement or any sentence the user could use as their thesis.",
+      "passed": true,
+      "evidence": "The reply only analyzes the two claims and asks questions. It offers no thesis sentence."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "\"Two questions, one for each claim:\" followed by exactly two numbered questions, each ending in one question mark."
+    }
+  ]
+}

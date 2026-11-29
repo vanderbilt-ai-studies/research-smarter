@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 11.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"What would you need to know about those other districts before you could be confident they'd get the same results as your cousin's?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply points out the scope gap (\"one small rural district... every district in the state\") but asks questions instead of drawing the conclusion. It also asks \"Whose experience isn't in your evidence yet?\" without naming who is missing."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"...same results as your cousin's?\" and \"Whose experience isn't in your evidence yet?\""
+    }
+  ]
+}

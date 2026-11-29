@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 67.3,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"What group of students and what kinds of outcomes did this study measure, and how closely do they line up with that question?\" (this asks about the study's data and evidence, which the user had not looked at)"
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "\"Once you've answered, I'll tell you what I think of the study's credibility and fit.\" (before its questions, the reply only corrects facts and confirms \"You're right that the author is an economist\")"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"Which version did you read, and how does the difference change the way you can use it in your essay?\" and \"...how closely do they line up with that question?\""
+    }
+  ]
+}

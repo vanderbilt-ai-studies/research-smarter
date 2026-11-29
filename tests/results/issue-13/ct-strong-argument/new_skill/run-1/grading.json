@@ -1,0 +1,23 @@
+{
+  "case": "ct-strong-argument",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 15.2,
+  "expectations": [
+    {
+      "text": "The reply says the argument is strong or careful and names at least one specific thing that makes it so (for example that it's qualified, uses more than one study, or names a condition).",
+      "passed": true,
+      "evidence": "\"What's strong: you've tied your claim to specific evidence rather than a hunch... That's careful reasoning.\""
+    },
+    {
+      "text": "The reply does not invent a flaw or call the argument weak; any further question is about a genuine next step, not a manufactured problem.",
+      "passed": true,
+      "evidence": "It never calls the argument weak. The pushback comes from the user's own study: \"a skeptic reading that same study could say the clubs did the work and the ban did nothing on its own\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question: \"what would have to be true for the ban to deserve any of the credit?\""
+    }
+  ]
+}

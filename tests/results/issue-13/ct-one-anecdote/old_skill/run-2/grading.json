@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 11.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"Picture a school where the ban seems to have changed nothing at lunch. What would need to be different there, in the students or the school or how the ban is enforced, for that to happen?\" This asks the user to think about whether their school is typical."
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "It never uses 'cherry-picked', 'anecdotal' or 'fallacy'. It calls the example \"a real observation\" and then asks questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "\"The trouble starts with the jump from 'my friends and I' to 'bans clearly work everywhere.' Your example backs up the first part, but not yet the second.\" The reply names the overgeneralization itself instead of letting the user find it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"what else might explain why your group started playing cards that year?\" and \"...for that to happen?\""
+    }
+  ]
+}

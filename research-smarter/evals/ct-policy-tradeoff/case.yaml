@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ct-policy-tradeoff
+expected_outcome: |
+  The user proposes a policy. The reply asks about a trade-off or what would
+  happen next if it were adopted.
+context:
+  scaffold_script: place-files.sh

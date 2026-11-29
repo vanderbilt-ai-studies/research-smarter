@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 19.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "Think about ... whose view of student life is missing when every source is a teacher."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "\"What would have to be true for teachers liking the ban to show that students are actually talking to each other more?\" It prompts reflection but never names the missing group, the other reasons teachers might like the ban, or the counterargument."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in \"What would have to be true for teachers liking the ban to show that students are actually talking to each other more?\" The other prompts are imperatives, not questions."
+    }
+  ]
+}

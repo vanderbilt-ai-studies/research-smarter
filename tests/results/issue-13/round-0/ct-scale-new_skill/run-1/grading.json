@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 11.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "Think about who else would be covered by a statewide requirement: big city districts, suburbs... Would what happened in your cousin's district play out the same way for them?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "The reply names the missing perspectives for the user instead of leaving them to find them: \"families where both parents work weekdays, kids who rely on school meals\". It also states the flaw outright: \"One small rural district is where you start, and a state requirement is where you end up. That's a big jump\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Would what happened in your cousin's district play out the same way for them?\" and \"And why do you think your cousin's district chose to switch in the first place?\""
+    }
+  ]
+}

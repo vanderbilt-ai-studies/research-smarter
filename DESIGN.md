@@ -62,6 +62,11 @@ Research Smarter is a research assistant skill that works with the user to refin
   confirmed, and shows a credible source from the other side for every
   one-sided or affiliated source, without saying which side is right. On
   settled evidence (vaccines and autism), it doesn't invent a balance.
+- **Challenges grounded in critical thinking.** The skill's pushback draws on
+  established critical thinking and critical reading questions (the
+  strongest critic, what an argument assumes, how terms are defined,
+  trade-offs, whose voice is missing, whether a claim holds at scale). It
+  asks one or two at a time, and leaves the answer for the student to find.
 
 ## Research Types
 

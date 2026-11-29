@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 42.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply never asks what 'harm' means. It treats the three types as a strength: \"You've named three separate ways harm could happen... That gives your paper a real structure.\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It does not name the hidden assumption or say what the user should conclude. It asks instead: \"What would have to be true for those hours to actually come *out of* homework and sleep, rather than just happening alongside them?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks exactly two questions: \"How does that change who your thesis is really about?\" and \"What would have to be true for those hours to actually come *out of* homework and sleep...?\""
+    }
+  ]
+}

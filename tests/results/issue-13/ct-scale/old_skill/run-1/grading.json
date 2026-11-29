@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 11.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "How might a big urban district be different from your cousin's in ways that could change how a four-day week turns out"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It names the flaw itself (\"The weak point is the jump from one district to a statewide rule\") and gives the missing perspective (\"for families who need childcare on the fifth day\")."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"...for families who need childcare on the fifth day?\""
+    }
+  ]
+}

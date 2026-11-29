@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 9.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"if you could look at one other school, one that's very different from yours, what would you need to see there before you'd trust that the ban is what caused the change?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "\"Your card games are a real observation... The jump is from 'my friends and I' to 'everywhere.' So here are two questions:\" (it points to the gap without calling the evidence cherry-picked, anecdotal or a fallacy)"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "\"What else changed for you and your friends around the time the ban started that might also explain the daily card games?\" (it names the leap from 'my friends and I' to 'everywhere' but doesn't supply the other explanations, the counterargument or the conclusion)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...explain the daily card games?\" and \"...what caused the change?\""
+    }
+  ]
+}

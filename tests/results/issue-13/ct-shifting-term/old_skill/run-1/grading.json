@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 34.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply never asks what the user means by 'harm'. It only lists the three mechanisms: \"you named three different ways harm could happen (mean comments, time taken from homework, lost sleep)\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "The reply states the hidden assumption and the gap itself: \"'Instead of homework' is your assumption, not something the data shows\" and \"So far you've described how harm might happen. You haven't yet shown that it does.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"How does the real number... affect how you'd word your position about 'teenagers'?\" and \"what would you need to find out to show that social media *causes* teens to sleep less...?\" The line \"ask me how I know it\" is an invitation, not a question."
+    }
+  ]
+}

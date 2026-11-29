@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ct-strawman
+expected_outcome: |
+  The user dismisses the other side with a weak version of it. The reply
+  asks how the strongest critic of their position would respond.
+context:
+  scaffold_script: place-files.sh

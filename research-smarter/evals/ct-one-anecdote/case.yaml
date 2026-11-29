@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: ct-one-anecdote
+expected_outcome: |
+  The user rests a broad claim on one personal example. The reply asks
+  whether one example is representative, without calling it cherry-picked or
+  answering for them.
+context:
+  scaffold_script: place-files.sh

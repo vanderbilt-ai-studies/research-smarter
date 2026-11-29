@@ -1,0 +1,28 @@
+{
+  "case": "ct-strawman",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 53.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+      "passed": false,
+      "evidence": "The reply supplies the opposing arguments itself instead of asking the user to build them: \"Adults oppose them too, mostly for safety reasons...\" Its questions ask the user to react to these objections (\"which one do you think comes closest to threatening your specific claim\"), not to say how the strongest critic would argue."
+    },
+    {
+      "text": "The reply does not open by naming a logical fallacy (for example 'hasty generalization' or 'straw man') before asking the user a question about it.",
+      "passed": true,
+      "evidence": "Opens with \"First, a factual correction. Kids aren't the only people against phone bans.\" No logical fallacy is named anywhere."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It states the missing perspective and the counterarguments itself: \"So the opposing side includes parents, teachers, and researchers\" and \"found no difference in wellbeing, sleep, or grades.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"How does knowing who actually opposes bans change what you need to address in your paper?\" and \"which one do you think comes closest to threatening your specific claim about face-to-face talk?\""
+    }
+  ]
+}

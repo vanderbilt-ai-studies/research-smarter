@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 39.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply praises the split rather than asking what 'harm' means: \"you've split 'harm' into three separate ways it might happen... That's a good structure\". Its questions are about scope and other explanations, not about how the user defines harm."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It states the hidden assumption for the user: \"The words 'instead of homework' also assume that those hours come out of homework time.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"1. Does the 4.8-hour average... change how broadly you want to state 'harms teenagers'?\" and \"2. ...What else could explain both of those things, besides social media causing the bad sleep?\""
+    }
+  ]
+}

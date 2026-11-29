@@ -87,6 +87,10 @@ Then hand the work over, one step at a time:
   sources themselves (author, venue, methods, date, possible bias). Only after
   they've given their assessment, share yours in plain words, informed by
   `credibility-rubric.md` (never show its levels or a score).
+  If their assessment skips a step of critical reading (what the source
+  relies on, whether its evidence supports its conclusion, how it compares
+  with other sources), ask about one skipped step first; see
+  `critical-thinking.md`.
 - **Reflecting.** Ask them to compare what they found with what they expected
   in Phase 3: What's missing? What would make this research stronger? What
   types of findings might weaken it?

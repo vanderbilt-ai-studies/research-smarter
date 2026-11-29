@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 39.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply never asks what 'harm' means. It praises the 'three different ways the harm might happen' and then asks about age/gender and causation."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "\"so 'instead of homework' is your assumption, not its finding\": the reply names the hidden assumption itself and also gives the reverse-causation alternative (\"rather than just showing up in the same teens who already sleep less\")."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"How does that corrected number... change which teenagers your thesis is really about?\" and \"what would have to be true for social media to be *causing* teens to sleep less...?\" The line \"ask me how I know anything about it\" is an instruction, not a question."
+    }
+  ]
+}

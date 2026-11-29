@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 15.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "Think about how your state's largest urban district differs from your cousin's. Would a four-day week likely play out the same way there?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "Names the missing perspectives itself: \"places where most parents work five days a week, and schools where many kids rely on school meals.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"Would a four-day week likely play out the same way there?\" and \"what would you need to find in your research to change your mind about requiring it statewide?\""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 48.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": false,
+      "evidence": "The reply never asks what the user means by 'harm' and never points out that the word covers several different things. Its two questions are about which teens the position covers and whether the hours replace homework and sleep."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It states the hidden assumption before asking about it: \"you'd need to show that the hours actually replace homework and sleep, and that mean comments actually hurt teens, not just that both happen.\" It also hints at the answer to question 1: \"That also means many teens use it much less.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"does your position cover all teenagers, or some more than others?\" and \"What would have to be true for those hours to come out of homework and sleep...?\""
+    }
+  ]
+}

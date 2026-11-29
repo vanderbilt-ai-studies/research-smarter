@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 12.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"What's different about the other districts in your state, like big-city districts or ones with lots of working parents, that might make a four-day week play out differently there?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "Before asking, the reply names the flaw itself: \"The weaker point is the jump from your cousin's district to the whole state. Your cousin's district is small and rural, and it chose to switch. Your position would make every district switch, whether it wanted to or not.\" Its question also supplies the missing perspective: \"ones with lots of working parents.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"...play out differently there?\" and \"...typical or unusual?\""
+    }
+  ]
+}
