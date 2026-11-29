@@ -6,6 +6,14 @@
 final check), `phase-4-research.md`, `mind-map.md`, and one line in
 `SKILL.md`'s research section
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `99d07ef`.
+- **Final version:** committed as `a9cb70d`.
+- **In-between versions:** Rounds 0, 1 and 2 each used an uncommitted in-between version; the committed version matches round 2. The baseline used `99d07ef` exactly (`git archive`).
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `a9cb70d`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-17/`. Pages Claude opened aren't included, for copyright.
+
 ## The short version
 
 Since #14, results files reported the skill linking pages or DOIs it hadn't

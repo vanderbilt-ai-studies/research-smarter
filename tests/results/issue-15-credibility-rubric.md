@@ -6,6 +6,14 @@
 `sources.md`'s credibility checklist folded into a pointer to it;
 Phase 4, Phase 5 and `SKILL.md` point to it
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `8ac77d5`.
+- **Final version:** committed as `7b8eac7`.
+- **In-between versions:** Round 1 (reasons for weaker sources; name databases instead of addresses) was rerun on `rub-source-list-order`. The history row in the rubric was corrected after the regression pass and rerun twice on `src-history-primary`. The other cases' numbers come from round 0.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `7b8eac7`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-15/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **A rubric the skill uses, never shows.** It sorts sources that clear

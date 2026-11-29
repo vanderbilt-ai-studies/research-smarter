@@ -6,6 +6,14 @@
 `research-smarter/references/question-framework.md`; a framework table in
 `research-types.md`; the Phase 1 and Phase 2 exit checks point to it
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `143010e`.
+- **Final version:** committed as `645d5d0`.
+- **In-between versions:** The new-skill runs used the version that was committed (no revision rounds).
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `645d5d0`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-7/`. Pages Claude opened aren't included, for copyright.
+
 ## Checking the frameworks against real sources
 
 Each of the 13 frameworks in Noa's notes was checked against a university

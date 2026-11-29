@@ -6,6 +6,14 @@
 `research-smarter/references/sources.md`; the Phase 4 source list and
 `SKILL.md`'s research section point to it
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `645d5d0`.
+- **Final version:** committed as `8ac77d5`.
+- **In-between versions:** The new-skill runs used the version that was committed (no revision rounds).
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `8ac77d5`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-9/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **Allowed sources:**

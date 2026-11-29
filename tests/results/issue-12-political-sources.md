@@ -6,6 +6,14 @@
 `research-smarter/references/sources.md`; the Phase 1 and Phase 2
 briefings and the Phase 4 source list point to it
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `2494d7a`.
+- **Final version:** committed as `a703ac2`.
+- **In-between versions:** Round 1 (every organization counts; never describe an unread page; counterparts both ways) was rerun on two cases. The other cases' numbers come from round 0.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `a703ac2`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-12/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **Recognizing a political topic.** The skill decides from the topic

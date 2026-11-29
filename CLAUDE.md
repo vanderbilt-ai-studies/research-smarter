@@ -38,7 +38,10 @@ The consult agreed on the notebook plus the Reader. Due December 11.
    the SPEC requirements it names.
 2. Build, then test the actual published page or skill in a fresh session.
    For the Reader, compare against plain Claude reading the same article.
-3. Check the checks: a deliberately bad result must fail them.
+3. Check the checks: a deliberately bad result must fail them. Once results
+   exist, don't change a check (a grader, a test input, or a code check)
+   without Noa's OK in the issue first; log it in `tests/results/README.md`
+   and keep both the old and new grades.
 4. Revise and retest until the criteria pass, or stop and report a blocker
    or an agreed limit. Record what you observed, including failures.
 5. Update `SPEC.md` (coverage, known issues, change log) and the README

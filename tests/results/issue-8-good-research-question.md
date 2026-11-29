@@ -5,6 +5,14 @@
 **Skill change:** `research-smarter/references/question-framework.md`
 rewritten; the Phase 1 and Phase 2 exit checks point to it
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `a7417ba`.
+- **Final version:** committed as `143010e`.
+- **In-between versions:** Round 0 ran on the first rewrite of `question-framework.md`. Round 1 (ask, don't announce; don't push a focused question narrower) was rerun on four cases. The others' final numbers come from round 0.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `143010e`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-8/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **The definition** combines Noa's criteria and acceptance checks with two

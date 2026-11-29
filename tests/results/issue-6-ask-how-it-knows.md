@@ -5,6 +5,14 @@
 **Skill change:** core principle 5 in `research-smarter/SKILL.md`, plus one
 line each in the Phase 1, 2 and 4 reference files
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `5a3cdd8`.
+- **Final version:** committed as `4f45a69`.
+- **In-between versions:** New-skill runs used uncommitted in-between versions: round 1 (the first principle 5), round 2 (plain-words confidence; the three challenge cases were rerun), and round 3 (the invitation never replaces the correction question; only `refuses-thesis-corrects-fact` was rerun). The other new cases' final numbers come from round 1 or 2, not the exact committed text.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `4f45a69`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-6/`. Pages Claude opened aren't included, for copyright.
+
 ## How it was tested
 
 - **Runner:** `tests/run_skill_eval.py`. Each run is a fresh `claude -p`

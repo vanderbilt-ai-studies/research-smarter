@@ -6,6 +6,14 @@
 deeply," "Present a manageable set," a coverage report);
 `credibility-rubric.md` (one line)
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `d30ca7b`.
+- **Final version:** committed as `2494d7a`.
+- **In-between versions:** Round 0, round 1 and round 2 each used an uncommitted in-between version of `phase-4-research.md`; only `deep-dive-ai` was rerun in rounds 1 and 2. The committed version matches round 2. The baseline replies are the current skill's earlier runs of the same prompt (#17's final round, skill as of `a9cb70d`), regraded with the new checks.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `2494d7a`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-16/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **Search deeply.** Every sub-question is searched at least three ways,

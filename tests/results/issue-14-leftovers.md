@@ -4,6 +4,14 @@
 **SPEC:** R5.1 and R3.2 (unchanged), acceptance criterion 1
 **Found in:** issue #6's tests ([results](issue-6-ask-how-it-knows.md))
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `4f45a69`.
+- **Final version:** committed as `9fbf63f`.
+- **In-between versions:** The three-run suite used the round 1 version. Round 2 changed only `mind-map.md`, and only `phase1-briefing-and-mind-map` was rerun on it. The committed version matches round 2.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `9fbf63f`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-14/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **Links (R5.1):** `references/sources.md` now says to open every link

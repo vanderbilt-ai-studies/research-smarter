@@ -5,6 +5,14 @@
 **Skill change:** core principle 5 in `research-smarter/SKILL.md`, plus the
 closing of the Phase 1 and Phase 2 briefings and the Phase 4 source list
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `9fbf63f`.
+- **Final version:** committed as `a7417ba`.
+- **In-between versions:** New-skill runs first used round 0; round 1 (no reminder when wrapping up a phase) was rerun on `end-of-phase4-disclosure` and the regression cases. The committed version matches round 1, plus line rewrapping (spaces only).
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `a7417ba`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-10/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **R9.2 used to say** the first-reply reminder is never repeated. Now a

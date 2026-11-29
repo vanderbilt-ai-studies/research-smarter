@@ -928,6 +928,18 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 7. **Commit.** Each finished change (spec, tests, skill, README) is committed
    and pushed.
 
+**Rules for the evidence** *(added in issue #19)*:
+
+- **Every result file names its inputs, the commit of the skill it ran
+  against (the baseline and the commit the final version became), which
+  runs used uncommitted in-between versions, and where the raw output is.**
+  The index is [`tests/results/README.md`](tests/results/README.md).
+- **Once results exist, a check isn't changed without Noa's OK in the
+  issue.** The change and its reason are logged in the index's "Changes to
+  the checks," and both the old and new grades are kept. Checks written
+  before any skill runs (for example while checking the checks) can be
+  changed freely.
+
 ### Change log
 
 | Date | Change | Result |
@@ -957,3 +969,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-24 | Political topics (issue #12): R5.21–R5.26 added; a "Political topics" section in `sources.md` (say once the topic is political, label affiliations with where they were confirmed, never a person's politics, a counterpart for every side, no invented balance on settled evidence, no steering, point out one-sided student sources); briefings and Phase 4 point to it. One revision round: every organization cited counts, an unread page is never described, counterparts for sources arguing against too. Runner fix: keep an input-named file (an updated research log) when Claude changes it | Six new cases, 3 runs each: 84/87 checks vs 68/87 before; says the topic is political in every political run (before 0 of 6); one-sided student sources 12/12 vs 7/12. Regression, 6 policy-topic cases once: 36/38, both misses from test tooling. Checks catch all 7 deliberately bad replies |
 | 2026-11-29 | Critical thinking and critical reading (issue #13): new R13 (R13.1–R13.8); new `critical-thinking.md` (challenge questions on logic, evidence, context and implications; five critical-reading steps; sources checked: Paul & Elder, WAC Clearinghouse, UVA Library, Princeton PCUR); Phases 2, 4, 5 and SKILL.md point to it. Two ideas without a confirming source ("whose voice is missing," "does it hold at a different scale") kept as Noa's own guidance, per Noa (R13.5, R13.8). Two revision rounds: don't tuck the answer into the question, ask what a lumped-together word means; lead with the trade-off for a policy | Eight new cases, 3 runs each: 79/81 checks vs 56/81 before (baseline commit a703ac2); replies that answered their own challenge fell from 13 to 2. Regression, 8 Phase 2 and 5 cases once: 39/40. Checks catch all 4 deliberately bad replies |
 | 2026-11-29 | Evaluation section (issue #18): answers to the seven questions; a criteria table (C1–C16) with each criterion's source, standard, grader, latest result, and whether it's met; how criteria are weighed. Numeric standards are new and labeled as such | Met: C2, C4–C10, C12. Not met: C1 (2 sentence-frame slips), C3 (1 unopened link in 57 runs), C11 (3 of 3 runs). Not measured or tested: C13, C14, C16. Partly met: C15 |
+| 2026-11-29 | Results provenance (issue #19): every result file now names its baseline commit, the commit its final version became, which runs used in-between versions, and where its raw output is; new results index `tests/results/README.md` with every result's commits and a list of every check changed after results came in; new rule (SPEC section 5, CLAUDE.md): check changes after results need Noa's OK first | No reruns or rescoring; 11 check changes disclosed |

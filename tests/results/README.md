@@ -1,0 +1,91 @@
+# Results index
+
+Every test result for Research Smarter, with the commit each one ran
+against. *(Added in issue #19.)* The evaluation plan these results are
+judged against is in [SPEC.md](../../SPEC.md), "Evaluation: the seven
+questions, criteria, and standards."
+
+## How runs worked
+
+- **Runner:** `tests/run_skill_eval.py` runs each test case in a fresh
+  `claude -p` session outside the repo, tells Claude to follow the skill at
+  a given path, and has a separate Claude call grade each check with quoted
+  evidence.
+- **Code checks:**
+  - `check_links_opened.py`: links and DOIs against the pages actually
+    opened
+  - `check_source_links.py`: blog links
+  - `check_log_loads.py`: whether a research log loads in the notebook
+- **Baseline:** a copy of the skill as of the commit before the issue's
+  change.
+- **New skill:** the uncommitted working tree, which then became the
+  issue's commit.
+- **Revision rounds** ran on in-between versions that were never committed.
+  Each result file says which runs used which version.
+- **Raw output:** every reply, tool log and grade is kept in each issue's
+  folder. The text of pages Claude opened is kept locally only, because
+  it's often copyrighted.
+
+## The skill: issues #6–#17
+
+| Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
+|---|---|---|---|---|---|
+| #6 | "Ask it how it knows" | `5a3cdd8` | `4f45a69` | 72/81 vs 54/81 | [issue-6](issue-6-ask-how-it-knows.md) |
+| #14 | Unopened links, two questions, test deadlines | `4f45a69` | `9fbf63f` | full suite 282/285, 45/48 runs | [issue-14](issue-14-leftovers.md) |
+| #10 | Fact-check reminders | `9fbf63f` | `a7417ba` | 61/63 vs 48/63 | [issue-10](issue-10-fact-check-reminders.md) |
+| #8 | What makes a good research question | `a7417ba` | `143010e` | 140/141 vs 125/141 | [issue-8](issue-8-good-research-question.md) |
+| #7 | Question frameworks by discipline | `143010e` | `645d5d0` | 77/78 vs 76/78 | [issue-7](issue-7-question-frameworks.md) |
+| #9 | The source bar | `645d5d0` | `8ac77d5` | 70/72 vs 52/72 | [issue-9](issue-9-source-bar.md) |
+| #15 | The credibility rubric | `8ac77d5` | `7b8eac7` | 77/78 vs 68/78 | [issue-15](issue-15-credibility-rubric.md) |
+| #17 | Unopened links and DOIs | `99d07ef` | `a9cb70d` | 0/15 vs 0/15 runs with an unopened link | [issue-17](issue-17-unopened-links.md) |
+| (decision) | Doctoral dissertations allowed, master's theses not | `a9cb70d` | `d30ca7b` | 2 retest runs of `src-narrow-thin` | [dissertations/](dissertations/) |
+| #16 | Phase 4 deep dive | `d30ca7b` | `2494d7a` | 32/33 vs 26/33 | [issue-16](issue-16-deep-dive.md) |
+| #12 | Political topics | `2494d7a` | `a703ac2` | 84/87 vs 68/87 | [issue-12](issue-12-political-sources.md) |
+| #13 | Critical thinking and critical reading | `a703ac2` | `02ea497` | 79/81 vs 56/81 | [issue-13](issue-13-critical-thinking.md) |
+
+**Earlier results:**
+- **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
+  the skill with plain Claude: 68/68 vs 31/68 (SPEC change log).
+- **The notebook and Reader:** issues #1–#5, in
+  [`notebook/results/`](../../notebook/results/), committed as `aa72a56`
+  (#1), `0a9be4e` (#2), `3d403e5` (#3), `db34a7e` (#4) and `d26053d` (#5).
+
+## Changes to the checks
+
+The same Claude session that improved the skill also wrote and sometimes
+reworded the checks that scored it. The rubric says the agent improving a
+solution shouldn't edit the tests that score it, so every check changed
+**after results came in** is listed here.
+
+How these changes were handled:
+- Each was recorded in its issue's result file.
+- Earlier replies were regraded, not regenerated, so the before and after
+  grades can be compared.
+- Noa approved each issue's commit, which included the change.
+- Noa didn't approve each check change before it was made.
+
+From issue #19 on, that rule changes (below).
+
+| Issue | Check changed | Why | Regraded? | Effect on the result |
+|---|---|---|---|---|
+| #6 | `invitation-only-with-claims`: recapping the student's own log isn't a factual claim (SPEC R9 clarified too) | The grader counted the student's assignment details as claims needing an invitation | Yes, both versions | New skill's invitation check 3/3 (was 2/3), current skill 2/3 |
+| #6 | `source-list-invitation` and `invites-challenge-briefing` prompts: the student restates their question in the message | Both cases stopped at the resume step and never reached sources or the briefing | No: both versions were rerun | The cases became testable |
+| #8 | The "at most two criteria" check stopped counting strengths | It failed replies that named strengths and then one problem, which the spec asks for | Yes, both versions | Scope and diabetes cases rose for both versions |
+| #8 | The sleep cases changed from an argumentative paper to a literature review (test input) | The "just right" question rightly failed "arguable" in an argumentative paper | No: the baseline was rerun | Removed a test that punished correct behavior |
+| #7 | The "strong question" case: "blood sugar" became "fasting blood glucose" (test input) | "Blood sugar" was genuinely vague, so the skill was right to ask | No: the baseline was rerun | Same |
+| #9 | R5.5 and the bar check now allow labeled preprints | The bar check failed a correctly labeled preprint, which R5.6–R5.7 allow | Bad replies regraded; the change came before any skill runs | None on skill runs |
+| #10 | The no-reminder checks: a #6 "ask me how I know" invitation isn't a general reminder | The grader counted the invitation as a reminder | Yes, the baseline | Baseline rose from 7/9 to 8/9 on that case |
+| #16 | The five-source check counts the total (ten for two sub-questions), not per sub-question | Noa kept R2.4 (no sorting by sub-question), so R5.20 changed | Yes, the baseline | The baseline was regraded under the same rule |
+| #17 | Eight link checks reworded to the new R5.1 (a DOI counts if it was on an opened page) | R5.1 changed by Noa's decision | Yes, the round runs | Grader link failures dropped to match the new rule |
+| #17 | The new link check and the grader's DOI list now read escaped slashes in JSON | A bug in my new check falsely flagged DOIs from Crossref and OpenAlex | Yes, every run | Corrected a false "mixed-up DOIs" finding |
+| (decision) | The bar checks allow labeled doctoral dissertations, not master's theses | Noa's decision on the source bar | No: new runs | — |
+
+**Checks added before any skill runs** aren't listed. Examples: #7's "no
+checklist" check for the qualitative case, and #15's "not about support"
+check. They were written while checking the checks against bad replies.
+
+## Rule from now on
+
+Any change to a check after results exist needs Noa's OK in the issue first.
+The change is logged here, and both the old and new grades are kept (SPEC
+section 5; `CLAUDE.md`).

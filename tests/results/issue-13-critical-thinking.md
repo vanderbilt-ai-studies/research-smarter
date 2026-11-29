@@ -9,6 +9,14 @@ Phases 2, 4, 5 and `SKILL.md` point to it
   before any change.
 - **New skill:** the working tree that became the commit closing #13.
 
+**Provenance** *(added in issue #19)*
+
+- **Baseline:** the skill as of commit `a703ac2`.
+- **Final version:** committed as `02ea497`.
+- **In-between versions:** Round 1 was rerun on five cases, round 2 only on `ct-policy-tradeoff`. The committed version matches round 2.
+- **Inputs:** the test cases named below, in `research-smarter/evals/` at commit `02ea497`.
+- **Raw output:** every reply, tool log and grade in `tests/results/issue-13/`. Pages Claude opened aren't included, for copyright.
+
 ## What changed
 
 - **Challenge questions,** in four groups:
