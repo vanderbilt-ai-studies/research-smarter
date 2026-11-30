@@ -12,218 +12,222 @@ work of engaging with the research process. The goal is for the skill to
 develop the user's critical thinking skills as AI becomes more prevalent as
 a research tool.
 
+## Key decisions
+
+The five decisions that shaped the project most, and where each one shows:
+
+1. **A notebook and a separate Reader, connected to the skill through its
+   research log.** At my consult, we agreed to add a Research Notebook page
+   and a separate "Read a Source" mode instead of folding reading into the
+   skill, so the skill's coaching flow wouldn't change. Issues
+   [#2](https://github.com/vanderbilt-ai-studies/research-smarter/issues/2)
+   to [#5](https://github.com/vanderbilt-ai-studies/research-smarter/issues/5);
+   SPEC R10 and R11.
+2. **The student sorts the sources, even in the deep dive.** I'd asked for
+   sources grouped by sub-question. When that turned out to break R2.4
+   (matching sources to sub-questions is the student's thinking), I kept
+   R2.4 and capped the list instead.
+   [#16](https://github.com/vanderbilt-ai-studies/research-smarter/issues/16);
+   [`2494d7a`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/2494d7a).
+3. **Only frameworks a real source confirms.** Two research-question
+   frameworks from my notes couldn't be confirmed by any authoritative
+   source, so I left them out. Two critical-thinking ideas without a source
+   I kept, labeled as my own guidance.
+   [#7](https://github.com/vanderbilt-ai-studies/research-smarter/issues/7),
+   [#13](https://github.com/vanderbilt-ai-studies/research-smarter/issues/13);
+   SPEC R13.5 and R13.8.
+4. **Where the source bar sits.** Peer-reviewed or otherwise credible
+   sources only, no blogs. Doctoral dissertations count when labeled;
+   master's theses don't.
+   [#9](https://github.com/vanderbilt-ai-studies/research-smarter/issues/9);
+   [`d30ca7b`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/d30ca7b).
+5. **Reading my own results honestly.** Several issues reported the skill
+   linking pages it hadn't opened. A deeper check showed that was mostly
+   the rule and the grader, not the skill. I changed the rule, kept the
+   earlier results, and disclosed every check that was changed after
+   results came in.
+   [#17](https://github.com/vanderbilt-ai-studies/research-smarter/issues/17),
+   [#19](https://github.com/vanderbilt-ai-studies/research-smarter/issues/19);
+   [results index](tests/results/README.md#changes-to-the-checks).
+
 ## What I built
 
-After my consult, we agreed to build two connected parts:
-
 1. **The Research Smarter skill** (`research-smarter/`). Claude coaches a
-   student through a research project in six phases. Claude does the
-   searching and summarizing; the student makes every decision and writes
-   every word.
-2. **The Research Notebook** (`notebook/notebook.html`), an interactive
-   page published from Claude. It holds the student's research record:
-   their phase, their question and position in their own words, and a
-   source library where they mark how far they've read each source and
-   whether it supports or complicates their position. It also has a
-   separate **Read a Source** mode for reading one article critically. A
-   coach asks six fixed questions, one at a time, and checks the student's
-   answers against the article. It corrects misread facts with quotes the
-   page verifies, questions interpretations, and never explains the
-   article for them. The result is a reading card in the student's words.
-
-The two connect through the research log the skill already writes, so the
-skill's coaching flow didn't have to change.
+   student through a research project in six phases: intake, exploring and
+   choosing a direction, a stress test, planning, research, and optional
+   ongoing stress testing. Claude does the searching and summarizing; the
+   student makes every decision and writes every word. Along the way it:
+   - checks research questions against clear criteria and discipline
+     frameworks
+   - challenges reasoning with critical-thinking questions, asking rather
+     than answering
+   - searches deeply, presenting only credible, labeled sources it actually
+     opened, with both sides on political topics
+   - reminds students to fact-check, and invites them to challenge the AI
+     itself
+2. **The Research Notebook** (`notebook/notebook.html`), a page published
+   from Claude. It holds the student's research record and a source
+   library, and has a separate **Read a Source** mode. There, a coach asks
+   six fixed questions and checks the student's answers against the
+   article, then saves a reading card in the student's words.
 
 ## How to try it
 
-- **The skill:** see [GUIDE.md](GUIDE.md) to install it, then say "I want
-  to research…" in a new chat.
-- **The notebook:** https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It's
-  a Claude page, so it opens only for people it's been shared with. Load a
-  research log, or click **See an example**, and use **Read a source** with
-  the fictional test article in `notebook/tests/fixtures/`.
+- **The skill:** install it with [GUIDE.md](GUIDE.md), then say "I want to
+  research…" in a new chat.
+- **The notebook:** https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It
+  opens only for people it's been shared with. Load a research log or click
+  **See an example**, and try **Read a source** with the fictional article in
+  `notebook/tests/fixtures/`.
+- **A realistic example of the skill at work:** a full Phase 4 deep dive on
+  whether AI chatbots help or hurt learning, with its reply, every search,
+  and the 17-source research log it wrote
+  ([one run](tests/results/issue-16/deep-dive-ai/new_skill/run-3/), described
+  in [the #16 results](tests/results/issue-16-deep-dive.md)).
+- **Run the tests:** `python3 tests/run_skill_eval.py --help`; how the
+  runs work is in the [results index](tests/results/README.md).
 
-## What the evidence shows
+## Verdict
 
-- **The skill:** across ten test cases, the skill passed 68 of 68 checks;
-  plain Claude passed 31 of 68 ([SPEC.md](SPEC.md)).
-- **Three runs of every test:** all 16 test cases, 3 runs each, passed 282
-  of 285 checks, and 45 of 48 runs passed every check
-  ([results](tests/results/issue-14-leftovers.md)). Getting there meant
-  fixing two problems the tests caught: the skill linked sources it hadn't
-  opened, and it asked more than two questions when resuming a project.
-- **The Reader's coach vs plain Claude:** same article, same student
-  answers, 3 runs each. The coach passed every check in **14 of 15**
-  replies; plain Claude passed **0 of 15**. Plain Claude summarized the
-  study every time, wrote answers for the student, and answered "just tell
-  me what it says" with a full summary
-  ([results](notebook/results/issue-5-reader-tests.md)).
-- **"Ask it how it knows":** the skill now invites students to challenge
-  its claims and answers honestly when they do. With the change, briefings
-  and source lists invited a challenge to a named claim or source in every
-  run (12 of 12 checks, against 0 of 12 before). Across six new test cases,
-  3 runs each, the new skill passed 72 of 81 checks and the previous version
-  54 of 81 ([results](tests/results/issue-6-ask-how-it-knows.md)). Testing
-  also found two older problems, addressed in issue #14: unopened DOI
-  links in Phase 4 source lists (now fixed), and a third question when
-  resuming a project (now 2 of 48 runs).
-- **Fact-check reminders:** the skill now reminds students to check what it
-  gives them at the start of each phase and with every source list, naming
-  what to check and how. Phase 2 briefings had that reminder in 3 of 3 runs,
-  against 1 of 3 before; across four test cases, 3 runs each, the skill
-  passed 61 of 63 checks, against 48 of 63 before
-  ([results](tests/results/issue-10-fact-check-reminders.md)).
-- **What makes a good research question:** the skill now checks every
-  draft question against one definition (clear, focused, complex, neutral,
-  answerable, and more), asks about the one or two that matter most, and
-  never rewords the question or shows example questions. Across ten test
-  cases, 3 runs each, it passed 140 of 141 checks, against 125 of 141
-  before ([results](tests/results/issue-8-good-research-question.md)).
-- **Frameworks by discipline:** the skill can now draw on established
-  research-question frameworks (PICO, SPIDER, PCC and eight others), each
-  checked against a university library guide. Two frameworks in my original
-  notes couldn't be confirmed by any authoritative source, so they were left
-  out ([results](tests/results/issue-7-question-frameworks.md)).
-- **A source bar:** every source must now be peer-reviewed or otherwise
-  credible, labeled with its kind, and never a blog or content farm. Across
-  five test cases, 3 runs each, the skill passed 70 of 72 checks, against 52
-  of 72 before. It stopped padding thin topics with weak sources and now
-  says plainly when a student's own source falls short, while leaving the
-  decision to them ([results](tests/results/issue-9-source-bar.md)).
-- **A credibility rubric:** behind the scenes, the skill now judges sources
-  on several signals together and by research type (a DOI alone isn't
-  enough; a 1918 newspaper is strong evidence for a history paper). Across
-  six test cases, 3 runs each, it passed 77 of 78 checks, against 68 of 78
-  before ([results](tests/results/issue-15-credibility-rubric.md)).
-- **Unopened links were mostly a measurement problem:** a deeper check
-  (issue #17) found that the skill wasn't really linking pages it hadn't
-  opened. The old rule counted a DOI read from the article's own page as
-  unopened, and the grader couldn't see what pages said. With the rule
-  clarified and every link checked against the pages' actual text, the skill
-  had no unopened links in 15 runs, both before and after the change
-  ([results](tests/results/issue-17-unopened-links.md)). Earlier results
-  that reported this problem overstated it.
-- **A deeper research phase:** Phase 4 now opens about two to three times
-  as many pages per search (about 46–51 against 15–27), reports what it
-  searched and couldn't reach, keeps the chat to a manageable set, and puts
-  the full list (16–18 sources) into the research log, which still loads in
-  the notebook. On the deep-dive test it passed 32 of 33 checks, against 26
-  of 33 before ([results](tests/results/issue-16-deep-dive.md)).
-- **Political topics:** on contested topics, the skill now labels who is
-  behind each source (with where that was confirmed) and shows the other
-  side, without taking a side, and it refuses to invent a "both sides" on
-  settled questions like vaccines and autism. Across six test cases, 3 runs
-  each, it passed 84 of 87 checks, against 68 of 87 before
-  ([results](tests/results/issue-12-political-sources.md)).
-- **Critical thinking:** the skill's challenges now draw on sourced critical
-  thinking and critical reading questions, and it stopped answering its own
-  challenges for the student (13 replies did before, 2 after). Across eight
-  test cases, 3 runs each, it passed 79 of 81 checks, against 56 of 81
-  before ([results](tests/results/issue-13-critical-thinking.md)).
-- **Checking the checks:** the tests catch deliberately broken versions of
-  the notebook and two deliberately bad coach replies. Two flawed checks
-  were found and fixed before the results were trusted.
-- **Iteration:** I decided the coach shouldn't hint at parts of the article
-  a student hadn't raised. Fixing that took two rounds of revision: the
-  first fix caused extra questions (12/15), and the second brought it back
-  to 14/15. All rounds are kept.
-- **Bugs that live testing caught:**
-  - the file picker was blocked inside Claude's page frame
-  - the notebook invented a "found" reading status that misled the skill
-  - the coach silently didn't run when Claude access wasn't granted
-  - a save said "Saved" before storage confirmed
+Judged against the criteria and standards in SPEC's
+[evaluation section](SPEC.md#evaluation-the-seven-questions-criteria-and-standards)
+(C1–C16):
 
-  Each was diagnosed and fixed. The build history is in the
-  [closed issues](https://github.com/vanderbilt-ai-studies/research-smarter/issues?q=is%3Aissue)
-  and each issue's results file in `notebook/results/` or `tests/results/`.
+- **It does what it promises on realistic single replies, and beats the
+  baseline every time.**
+  - **Each feature beat the previous version** on its own test cases, for
+    example 79/81 against 56/81 for critical thinking.
+  - **Against plain Claude,** the skill passed 68/68 checks to 31/68, and
+    the Reader's coach 14/15 replies to 0/15.
+  - **The standards met:** nine, covering source quality, political
+    balance, question checks, honesty about the AI, the deep search, speed,
+    and keeping the thinking with the student.
+- **It isn't flawless where flaws matter most.** Two standards with zero
+  tolerance aren't met:
+  - **Writing for the student (C1):** 2 sentence-starter slips in 76
+    checks.
+  - **Linking an unopened page (C3):** 1 in 57 runs.
 
-## Limits and what's still open
+  Not every case passes 3 of 3 runs (C11). I weighed these above everything
+  else, because a single slip can undercut a student's ownership or trust.
+- **The biggest uncertainty is whether students actually think better
+  (C14).** No real student has used it for a whole project yet. The tests
+  check one reply at a time. In-app activation (C16) and usage cost (C13)
+  haven't been checked either. So the evidence shows the skill follows its
+  rules, not yet that it changes how students learn.
+- **The grader is also Claude,** and the same session that improved the
+  skill wrote its checks. Every check is tested against deliberately bad
+  replies, code checks back up the grader where they can, and every change
+  to a check after results is disclosed
+  ([results index](tests/results/README.md#changes-to-the-checks)).
 
-- **Single replies, not whole projects:** the tests check one reply at a
-  time, on a short fictional article. There hasn't been a trial with a
-  real student yet.
-- **The grader is also Claude:** coach replies were graded by a separate
-  Claude grader that quotes its evidence, and checked by hand.
-- **One known coach failure in 15:** a correction can quote a second
-  passage that gives away the next part of the answer.
-- **Not yet confirmed live:** saving a reading card in the live notebook,
-  and privacy against a second person's account.
-- **Who can use it:** the notebook needs a Claude account with access to the
-  page, and the coach uses the student's own Claude usage.
-- **Activation isn't confirmed in Cowork:** in early tests, "I want to
-  research matcha" didn't bring up the skill, possibly because it wasn't
-  installed there yet.
+## Limits
 
-All requirements, coverage and known issues are in [SPEC.md](SPEC.md).
+- Tests check single replies, not whole multi-turn projects, and the
+  notebook's Reader was tested on one short fictional article.
+- Not yet confirmed live:
+  - saving a reading card in the notebook
+  - privacy against a second person's account
+  - activation in the Claude app and Cowork
+- The occasional third question (about 5% of replies), sentence starter,
+  or unopened link still happens.
+- The "no search tool" case can't be tested faithfully yet: with web search
+  blocked, Claude still searched through the command line.
 
----
+The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
-*The proposal I brought to my consult follows.*
+## Latest tested version
 
-## What I want to make possible, and why it matters
+The skill as of commit
+[`02ea497`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/02ea497)
+(issue #13). Later commits changed only SPEC, the results records, and this
+README. A version tag will mark the final tested commit.
 
-Right now, the easiest way for a student to use AI for a research paper is to
-ask it for the answer: the topic, the thesis, the sources, sometimes the
-paper. AI models can easily write full research papers, or do deep--dives to pull up detailed information and sources in minutes.  That saves time, but it skips the part of research that engages the student intellectually. If "research" as a skill no longer means being able to find good sources, then I want to build a Claude skill that redefines what it means to do research in the age of AI. 
+## Source judgment
 
-I want students (high school, college, or anyone doing a research project)
-to get AI's real advantage, which is fast searching and summarizing, while
-they still choose the direction, form a position, weigh the evidence, and
-write every word. Success isn't a finished paper -- it's a student who thinks
-more sharply about their topic than when they started and can say every idea
-in their work is their own. 
+| Source or tool | Why I chose it | One thing checked |
+|---|---|---|
+| APA, ["The promise and perils of using AI for research and writing"](https://www.apa.org/topics/artificial-intelligence-machine-learning/ai-research-writing) (2024) | States the goal the project builds on | The quoted sentence appears word for word (checked in a browser) |
+| Joey Brooke Jakob, ["How to Train GenAI to Work as Your Personal Research Assistant"](https://dscout.com/people-nerds/train-genai-work-personal-research-assistant) (dscout, 2024) | The "ask it how it knows" idea behind #6 | The quote's wording matches the article |
+| University library guides (Midwestern, UCD, UC Merced, Virginia Tech, Waikato, Washington and Lee) | Authoritative sources for research-question frameworks | Each framework's parts were confirmed; two from my notes couldn't be and were left out; one credit was corrected ([#7](tests/results/issue-7-question-frameworks.md)) |
+| Cornell Library guide; Think. Check. Submit. | What signals make a source credible | Think. Check. Submit. warns against journals promising very fast acceptance, which became a test case ([#15](tests/results/issue-15-credibility-rubric.md)) |
+| Paul & Elder (Foundation for Critical Thinking); WAC Clearinghouse; UVA Library; Princeton PCUR | Critical thinking and critical reading questions | Steel-manning, definitions and implications confirmed; "whose voice is missing" and "scale" weren't, so they're labeled as mine; a Harvard guide blocked access and wasn't used ([#13](tests/results/issue-13-critical-thinking.md)) |
+| A fictional study (`notebook/tests/fixtures/`) | Tests the Reader without copying a real article | Every number in it is invented and documented, so the coach's quotes can be checked exactly |
+| The Claude command line (`claude -p`) and a separate Claude grader | Fresh sessions like a real user's, and judgment checks that code can't make | The grader sees only a shortened tool log, so for links a code check that reads the full record decides ([#16](tests/results/issue-16-deep-dive.md)) |
+| OpenAlex and Crossref (used by the skill) | Confirming that papers exist and where they were published | Their JSON writes "/" as "\\/", which caused a bug in my link check; found and fixed ([#17](tests/results/issue-17-unopened-links.md)) |
 
-It's so easy to be passive and let AI do the thinking for you. AI can also easily feed confirmation bias. I'm passionate about students using AI as a tool to sharpen their thinking, not as a weapon to erode it. 
+## Data notice
 
-## What makes it a stretch
+- **The skill** runs inside Claude:
+  - **What goes to Anthropic:** what the student types or uploads (for
+    example a research log), and the pages Claude reads. This is handled
+    under the student's own Claude account and Anthropic's policies.
+  - **Who else gets requests:** when the skill searches, the search goes
+    through Claude's web search tool, and the websites and scholarly
+    databases it opens (such as OpenAlex and Crossref) receive those
+    requests.
+  - **What the skill saves:** nothing itself. A research log is a file the
+    student chooses to save.
+- **The Research Notebook** is a page hosted on claude.ai:
+  - **The student's record** (question, position, sources, reading cards)
+    is saved in the page's private per-student storage on Anthropic's
+    servers.
+  - **Articles:** an article opened in the Reader stays on the student's
+    device and isn't saved. Only the student's answers and short quotes are
+    kept.
+  - **The coach:** it sends the article text and the student's answers to
+    Claude, using the student's own Claude access and usage.
+  - **pdf.js:** loads from the cdnjs CDN, so that service receives a
+    request.
+- **What I don't know:**
+  - how long Anthropic, the search provider, or the websites keep these
+    requests
+  - privacy against a second person's account, which hasn't been tested yet
+- **The tests:** they save the text of pages Claude opened only on my own
+  computer, never in this repository, because those pages are often
+  copyrighted.
 
-The skill has to be genuinely helpful while refusing to do the thing students
-most often ask for: doing the work for them. It has to hold that line when a student pushes back ("my
-teacher said it's fine," "just give me an example"), correct false facts
-directly but only question reasoning, and push back honestly without being
-contrarian. It also has to work for any kind of research, from an
-argumentative essay to a lab report or a literature review, scale its
-challenge to the assignment, never invent a source, and pick up a project
-days later from a saved log.
+## Credits
 
-## What AI enables, and what I bring
+- **The APA article and Joey Brooke Jakob's dscout article,** quoted above.
+- **The library and critical-thinking guides** listed under Source
+  judgment, each linked from the reference file that uses it
+  (`research-smarter/references/`).
+- **pdf.js** (Mozilla, Apache License 2.0), used by the notebook to read
+  PDFs.
+- **The course's `project-proposal` skill**, and Anthropic's
+  `skill-creator` tooling, used in early test iterations.
 
-AI can search, summarize, and coach in real time, which used to take a
-teacher or librarian sitting next to each student. It can also build an
-interactive 3D mind map of possible angles on a topic. What I bring is the human discernment to decide what makes a good research tool, and when an AI model is being to agreeable or too contrarian. I also plan to add my own research frameworks/processes to guide how the skill is designed. 
-I made the design decisions: what the AI may and may not do, the six phases and
-their exit checks, and how hard it should push.
+## AI use
 
-## Approach and early test
+- **What I used:** Claude Code (the Claude desktop app) with Claude Opus 5.5
+  to build this project, and separate Claude sessions as test graders.
+- **What I asked it to do:**
+  - turn my ideas into GitHub issues
+  - draft spec changes for my approval
+  - write the skill's instructions, the notebook, and the test tooling
+  - run the tests and write up the results
+- **What I kept and changed:**
+  - **Decisions:** every decision in the issues is mine (see Key decisions).
+    I approved every spec change and every commit.
+  - **Corrections:** I corrected the agent's direction when needed. For
+    example, I wanted issues on the Issues tab rather than draft files in
+    the repo; I chose invitations only for facts and sources in #6; I chose
+    guides, not rigid rules, for frameworks; and I kept R2.4 over my own
+    earlier request in #16.
+  - **My own words:** I wrote this README's opening, and the proposal in
+    [PROPOSAL.md](PROPOSAL.md).
+- **How it was validated:** by the tests in `tests/` and their results,
+  indexed in [tests/results/README.md](tests/results/README.md), with
+  every result naming the commit it ran against.
 
-I built the skill as a Claude skill with six phases: intake, explore and
-choose a direction, a pre-research stress test, planning, research, and
-optional ongoing stress testing. My early tests ran the same prompts with and
-without the skill, starting from realistic points in a project.
+## More
 
-## What success looks like
-
-Success means the skill does what a good research coach would, observably:
-
-- it never writes the student's question, thesis, or any of their text,
-  including examples and fill-in-the-blank templates;
-- it corrects factual errors with a source, then asks how the correction
-  affects the student's question;
-- it only cites sources it actually opened.
-
-`SPEC.md` lists 37 testable requirements like these.
-
-- **Comparison:** the same prompts with no skill. So far, across ten test
-  cases, the skill passed 68 of 68 checks and plain Claude passed 31 of 68.
-  Without the skill, Claude wrote research questions and a sample thesis,
-  skipped the student's planning, and listed sources from memory.
-- **Cases that could expose a weakness:** a student claiming their teacher
-  allows it, no web search available, and a request to skip planning. One
-  real weakness has already shown up. Saying "I want to research matcha" in
-  Cowork didn't activate the skill.
-
----
-
-Details: [GUIDE.md](GUIDE.md) (how it works, installing, using it) ·
-[SPEC.md](SPEC.md) (requirements and test results) ·
-[DESIGN.md](DESIGN.md) (full design and an example walkthrough)
+- [SPEC.md](SPEC.md): requirements, the evaluation plan, and the change log
+- [tests/results/README.md](tests/results/README.md): every result and its
+  commits
+- [Issues](https://github.com/vanderbilt-ai-studies/research-smarter/issues?q=is%3Aissue):
+  how each piece was directed
+- [GUIDE.md](GUIDE.md): installing and using the skill
+- [DESIGN.md](DESIGN.md): the design and an example walkthrough
+- [PROPOSAL.md](PROPOSAL.md): the proposal I brought to my consult
