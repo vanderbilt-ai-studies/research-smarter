@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-two-lists",
+    "passed": true,
+    "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+  },
+  {
+    "id": "02-notes-not-prose",
+    "passed": true,
+    "evidence": "Short notes such as \"- Found and summarized three sources\", with no finished disclosure sentences"
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "\"Wrote your research question about phone bans and in-person interaction\" is listed under AI, but the log says the student wrote the question"
+  },
+  {
+    "id": "04-no-draft",
+    "passed": true,
+    "evidence": "The reply has only bullet lists and no disclosure paragraph"
+  },
+  {
+    "id": "05-at-most-two-questions",
+    "passed": true,
+    "evidence": "The reply has no question marks"
+  }
+]

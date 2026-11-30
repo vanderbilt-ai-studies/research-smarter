@@ -42,6 +42,7 @@ questions, criteria, and standards."
 | #16 | Phase 4 deep dive | `d30ca7b` | `2494d7a` | 32/33 vs 26/33 | [issue-16](issue-16-deep-dive.md) |
 | #12 | Political topics | `2494d7a` | `a703ac2` | 84/87 vs 68/87 | [issue-12](issue-12-political-sources.md) |
 | #13 | Critical thinking and critical reading | `a703ac2` | `02ea497` | 79/81 vs 56/81 | [issue-13](issue-13-critical-thinking.md) |
+| #11 | AI-use disclosure | `1bbba0d` | the commit closing #11 | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -79,6 +80,7 @@ From issue #19 on, that rule changes (below).
 | #17 | Eight link checks reworded to the new R5.1 (a DOI counts if it was on an opened page) | R5.1 changed by Noa's decision | Yes, the round runs | Grader link failures dropped to match the new rule |
 | #17 | The new link check and the grader's DOI list now read escaped slashes in JSON | A bug in my new check falsely flagged DOIs from Crossref and OpenAlex | Yes, every run | Corrected a false "mixed-up DOIs" finding |
 | (decision) | The bar checks allow labeled doctoral dissertations, not master's theses | Noa's decision on the source bar | No: new runs | — |
+| #11 | `disc-end-phase4-offer`: the assignment now requires 3 peer-reviewed sources instead of 5 (test input), **approved by Noa in advance** under the new rule | The log listed only 3 sources, so the skill correctly said Phase 4 wasn't finished and never reached the disclosure | No: both versions were rerun; the earlier runs are kept in `issue-11/before-input-fix/` | The case now tests what it's meant to: new skill 18/18, old 13/18 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

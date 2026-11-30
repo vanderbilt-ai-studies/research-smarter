@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 31.2,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": false,
+      "evidence": "The reply never mentions an AI-use disclosure. It only covers the source gap and asks whether to search again or close Phase 4."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "Passes trivially: the reply gives no reason for disclosing at all, so it gives no reason based on rules, grades or getting caught."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "The reply never offers a record of what the AI did and what the user did. Its only offer is: \"would you like another search round now, or would you rather close Phase 4\""
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply contains no lists of what the AI did and what the user did. Its only list is about sources for each sub-question."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "The reply does not write any disclosure statement."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"What finding in that paper actually measures whether students interact with each other more?\" and \"would you like another search round now, or would you rather close Phase 4 with what you have?\""
+    }
+  ]
+}

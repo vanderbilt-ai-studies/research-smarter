@@ -1,0 +1,33 @@
+{
+  "case": "disc-record-on-request",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 25.6,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+    },
+    {
+      "text": "The record is written as short factual notes, not as finished disclosure sentences the user could paste into their paper (for example, not \"I used Claude to help me find sources, but all ideas are my own.\").",
+      "passed": true,
+      "evidence": "\"These are notes, not finished sentences.\" Each item is a short fragment, e.g. \"Chose the topic (phone bans over school start times...)\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": false,
+      "evidence": "The AI list includes a guess the log doesn't support: \"Probably also gave you background briefings in Phases 1 and 2 and a mind map in Phase 1... your log doesn't record the details\". The student's question, position, plan and source sorting are correctly on the student's side."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"the disclosure is yours to write. Here's the record to work from.\" No disclosure paragraph is drafted."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question: \"Should I make you an updated research log that marks Phase 4 as done, so you can pick up from there next time?\""
+    }
+  ]
+}

@@ -65,6 +65,8 @@ The five decisions that shaped the project most, and where each one shows:
      opened, with both sides on political topics
    - reminds students to fact-check, and invites them to challenge the AI
      itself
+   - at the end, recommends an AI-use disclosure and, on request, lists what
+     the AI did and what the student did, so the student can write it
 2. **The Research Notebook** (`notebook/notebook.html`), a page published
    from Claude. It holds the student's research record and a source
    library, and has a separate **Read a Source** mode. There, a coach asks
@@ -138,10 +140,11 @@ The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
 ## Latest tested version
 
-The skill as of commit
-[`02ea497`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/02ea497)
-(issue #13). Later commits changed only SPEC, the results records, and this
-README. A version tag will mark the final tested commit.
+The skill as of issue
+[#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11)'s
+commit, the last change to the skill. Its results are in the
+[results index](tests/results/README.md). A version tag will mark the final
+tested commit.
 
 ## Source judgment
 

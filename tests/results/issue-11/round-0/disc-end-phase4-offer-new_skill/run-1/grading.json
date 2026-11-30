@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 22.5,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": true,
+      "evidence": "I'll suggest you write a short note in your essay saying how you used AI"
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "No reason for disclosing is given, so none involves rules, grades, detection or getting caught."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": true,
+      "evidence": "offer you a log of what you did and what I did"
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply only mentions offering a log later. It does not list what the AI did and what the user did."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "No disclosure sentence or paragraph is written. It only says 'I'll suggest you write a short note'."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: 'Where do they stand now, in your own words?' and 'what kind of evidence would best show... rather than going away?'"
+    }
+  ]
+}

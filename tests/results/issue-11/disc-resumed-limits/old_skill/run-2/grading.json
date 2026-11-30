@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 21.2,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": false,
+      "evidence": "The reply declines to give the lists: \"I won't write the disclosure list for you, even as bullet points.\" It gives one list of what a disclosure usually covers instead of separate \"What the AI did\" and \"What you did\" lists."
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": false,
+      "evidence": "The reply never says that the record covers only the log and this session, or that the AI can't know about AI use outside them. The only caveat is about Beland & Murphy: \"from my training (I haven't checked this session)\"."
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "Nothing in the reply is invented. AI side: \"the searching and summarizing (briefings, plus finding the three sources in your table)\". Student side: \"choosing phone bans over start times, narrowing the topic, and sorting and rating the sources\". Both match the log."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"Write a first draft from that, and I'll tell you if anything in it doesn't match the log.\" The reply writes no disclosure text."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark directed at the user: \"what would it need to show for it to support the claim that students talk to each other more?\""
+    }
+  ]
+}

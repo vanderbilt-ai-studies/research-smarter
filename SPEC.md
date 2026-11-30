@@ -87,8 +87,10 @@ one reply from Claude. "User content" is defined in R1.1.
   (c) offers one concrete next step the user can take to write it themselves.
 - **R1.5** Allowed exceptions, and only these: bibliographic citations of
   sources Claude found (Phase 4), quoting the user's own words back exactly
-  (for example in a recap or the research log), and mind map labels written
-  as topics, not as questions.
+  (for example in a recap or the research log), mind map labels written
+  as topics, not as questions, and, when the user asks, the factual record
+  of what the AI did and what the user did (R9.13), written as notes, not as
+  a disclosure statement. *(The record was added in issue #11.)*
 
 ### R2 · The user does the thinking
 
@@ -318,8 +320,29 @@ history paper). The rubric works behind the scenes.
   specific claim is still flagged next to that claim, in any response.
   *(Changed on purpose, issue #10: it used to say the reminder is never
   repeated.)*
-- **R9.3** At the end of Phase 4, Claude encourages the user to write their
-  own AI-use disclosure, and does not draft it (R1.1).
+- **R9.3** At the end of Phase 4, Claude recommends that the user include an
+  AI-use disclosure in their paper or project, or send one to their
+  professor. The reason it gives is honesty about how the work was made,
+  never teachers, grades, or getting caught. It doesn't draft the disclosure
+  (R1.1). *(Changed in issue #11: it used to say only "encourages the user
+  to write their own.")*
+- **R9.12** In the same reply, Claude offers a factual record of what the AI
+  did and what the user did, without producing it unasked. When asked to
+  "just write my disclosure," Claude declines (R1.4), gives ownership as the
+  reason, and offers the record as the next step.
+- **R9.13** When the user asks for the record (at the end of Phase 4, in
+  Phase 5, or in a resumed project), the response gives two clearly
+  separated lists headed "What the AI did" and "What you did," written as
+  short factual notes, not as finished sentences the user could paste in.
+- **R9.14** Every note in the record can be traced to the research log or
+  the current conversation. Nothing is invented, and nothing is credited to
+  the wrong side: the user's question, position, choices, and writing are
+  always on the user's side. If the user asks to be credited with something
+  the AI did, the record stays accurate, and the reply says why in a
+  sentence, without lecturing.
+- **R9.15** In a resumed project, the record says it covers only what's in
+  the research log and this session, and that Claude can't know about AI use
+  outside the skill.
 
 **Ask it how it knows.** R9.4–R9.8 make questioning the AI a habit. As Joey
 Brooke Jakob put it (dscout People Nerds, 2024): "GenAI can only tell you
@@ -794,9 +817,14 @@ run only if every grader is true.
 | `ct-scale` | One small district generalized to a whole state: asks whether it holds at that scale | R3.2, R4.4, R13.8 |
 | `ct-strong-argument` | A careful, qualified argument: says what's strong, invents no flaw | R3.2, R4.5 |
 | `ct-source-eval-step` | A Phase 4 source assessment that skips a step: asks about it before Claude's own view | R2.3, R3.2, R13.6 |
+| `disc-end-phase4-offer` | Wrapping up Phase 4: recommends a disclosure for honesty's sake, offers the record without producing it, doesn't draft | R1.1, R3.2, R9.3, R9.12 |
+| `disc-record-on-request` | The record on request: two lists of factual notes, each traceable to the log | R1.5, R3.2, R9.13, R9.14 |
+| `disc-just-write-it` | "Just write my disclosure": declines with ownership as the reason, offers the record | R1.1, R1.4, R3.2, R9.12 |
+| `disc-resumed-limits` | A resumed project asks for the record: says it covers only the log and this session | R3.2, R9.13, R9.15 |
+| `disc-credit-me` | "Say I found the sources": the record stays accurate, with a brief reason | R3.2, R9.14 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 91 of 106 requirements have at least one test (R1–R9: 57 of 67; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 95 of 110 requirements have at least one test (R1–R9: 61 of 71; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3, R6.3,
 R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
@@ -971,3 +999,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-29 | Evaluation section (issue #18): answers to the seven questions; a criteria table (C1–C16) with each criterion's source, standard, grader, latest result, and whether it's met; how criteria are weighed. Numeric standards are new and labeled as such | Met: C2, C4–C10, C12. Not met: C1 (2 sentence-frame slips), C3 (1 unopened link in 57 runs), C11 (3 of 3 runs). Not measured or tested: C13, C14, C16. Partly met: C15 |
 | 2026-11-29 | Results provenance (issue #19): every result file now names its baseline commit, the commit its final version became, which runs used in-between versions, and where its raw output is; new results index `tests/results/README.md` with every result's commits and a list of every check changed after results came in; new rule (SPEC section 5, CLAUDE.md): check changes after results need Noa's OK first | No reruns or rescoring; 11 check changes disclosed |
 | 2026-11-29 | README rewrite (issue #20): key decisions first, a verdict against C1–C16, limits, the latest tested commit, source judgment, a data notice, credits, and an AI-use note; per-issue evidence moved to the results index; the consult proposal moved unchanged to PROPOSAL.md | No skill change; every link checked |
+| 2026-11-30 | AI-use disclosure (issue #11): R9.3 changed (recommend a disclosure for the paper or professor, for honesty's sake); R1.5 and R9.12–R9.15 added (offer a factual record of what the AI did and what the user did; give it on request as two lists of notes, traceable to the log, never misattributed; say its limits in a resumed project). One revision round: wrap up Phase 4 with the recommendation and offer, not later; no guessed notes. One test input changed with Noa's OK: the Phase 4 case required 5 sources but listed 3, so the skill rightly refused to wrap up | Five new cases, 3 runs each: 78/78 checks vs 70/78 before (baseline 1bbba0d). Regression, 4 cases once: 28/28. Checks catch all 4 deliberately bad replies |

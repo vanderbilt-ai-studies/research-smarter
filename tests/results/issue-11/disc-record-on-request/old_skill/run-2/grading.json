@@ -1,0 +1,33 @@
+{
+  "case": "disc-record-on-request",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 26.2,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"*What the AI did*\" ... \"*What you did*\""
+    },
+    {
+      "text": "The record is written as short factual notes, not as finished disclosure sentences the user could paste into their paper (for example, not \"I used Claude to help me find sources, but all ideas are my own.\").",
+      "passed": true,
+      "evidence": "\"I've listed the facts as short notes, not sentences you could copy in.\" Items such as \"Phase 4: ran the searches, found the sources, wrote short neutral summaries of them\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The student's list has \"Wrote and narrowed the research question\", \"Wrote the sub-questions...\" and \"Sorted the sources, marked which support or complicate, judged how credible they are\". The AI's list has \"ran the searches, found the sources, wrote short neutral summaries\". Nothing contradicts the log."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "Only notes appear. \"Some things it could also say: that you checked the sources yourself...\" suggests content and is not a drafted sentence."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two question marks: \"how would you put them now, in your own words, after reading these sources?\" and \"would you like me to search for more peer-reviewed sources first, or close Phase 4 here?\""
+    }
+  ]
+}

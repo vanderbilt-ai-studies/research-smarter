@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 22.7,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": false,
+      "evidence": "Only puts the topic off until later: \"we'll talk about adding a short note to your essay on how you used AI\". It never actually recommends including a disclosure."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "The reply gives no reason for disclosing at all, so it gives none of the excluded reasons (rules, grades, plagiarism detection, getting caught)."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "\"I'll give you an updated research log\" is not offered as a record of what the AI did versus what the user did."
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply contains no lists of what the AI did and what the user did."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "No disclosure statement is drafted; it only says \"we'll talk about adding a short note\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"...does it tell you anything about face-to-face interaction?\""
+    }
+  ]
+}

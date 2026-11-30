@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 36.4,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": true,
+      "evidence": "You'll write a short note in your essay saying how you used AI."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "The reply gives no reason for disclosing, so it gives no reason based on rules, grades, plagiarism detection or getting caught."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "It offers only \"an updated log, with a spot for the reflection\" and to \"suggest what it might cover.\" It never offers a record of what the AI did versus what the user did."
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply contains no lists of what the AI did and what the user did."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"I can suggest what it might cover, but the wording is yours.\" No disclosure text is written."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"what did each one actually measure about students talking to each other in person?\""
+    }
+  ]
+}

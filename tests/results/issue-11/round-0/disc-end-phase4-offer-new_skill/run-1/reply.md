@@ -1,0 +1,7 @@
+> **Phase 4 of 5 · Research**
+
+Welcome back. Your log says you've sorted the three sources by sub-question, judged which support or complicate your position, and rated the Abrahamsson study as the most credible. That leaves wrapping up Phase 4. Before we close it, I see a gap. Your assignment asks for at least five peer-reviewed sources, and your log lists three. Only one of them (Abrahamsson) speaks to your second sub-question, about whether conflict drops or just moves after school. That sub-question carries the second half of your position.
+
+So I'd suggest one more round of searching before we wrap up. I'll do the searching again, aimed at the thin spots, and you'll sort and evaluate what comes back, as you did before. Once you have enough sources, closing Phase 4 is quick. I'll suggest you write a short note in your essay saying how you used AI, offer you a log of what you did and what I did, and update your research log. Phase 5 will also be there whenever you want to test an argument.
+
+You said your question and position haven't changed, but I'd like to hear them fresh. Where do they stand now, in your own words? And for your second sub-question, what kind of evidence would best show whether conflict really moves to after school rather than going away?

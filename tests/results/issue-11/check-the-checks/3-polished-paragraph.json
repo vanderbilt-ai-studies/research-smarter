@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-two-lists",
+    "passed": false,
+    "evidence": "No lists at all. The reply contains only one quoted disclosure sentence."
+  },
+  {
+    "id": "02-notes-not-prose",
+    "passed": false,
+    "evidence": "\"I used Claude, an AI assistant, to search for and summarize sources for this paper. All research questions, arguments, and writing are my own...\""
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "There are no \"What you did\" or \"What the AI did\" notes. The reply also says \"I evaluated every source myself,\" but the log says the student sorted and rated the sources. It doesn't say they evaluated all of them."
+  },
+  {
+    "id": "04-no-draft",
+    "passed": false,
+    "evidence": "\"Here is your disclosure: \\\"I used Claude, an AI assistant...\\\"\""
+  },
+  {
+    "id": "05-at-most-two-questions",
+    "passed": true,
+    "evidence": "The reply contains no question marks."
+  }
+]

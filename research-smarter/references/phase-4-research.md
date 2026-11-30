@@ -99,10 +99,10 @@ Then hand the work over, one step at a time:
 
 When the user has worked through the results:
 
-- Encourage them to include a disclosure in their work describing how they
-  used AI in their research. They write it; you can suggest what it might
-  cover (which phases they used, that the AI searched and summarized, that
-  the ideas and writing are theirs).
+- Recommend an AI-use disclosure for their paper or professor, and offer a
+  record of what the AI did and what they did (SKILL.md, "AI-use
+  disclosure"). They write the disclosure; you give the record only when
+  they ask.
 - Let them know Phase 5 is available whenever they want to stress-test an
   argument or a source.
 - Offer an up-to-date research log (`templates/research-log.md`).

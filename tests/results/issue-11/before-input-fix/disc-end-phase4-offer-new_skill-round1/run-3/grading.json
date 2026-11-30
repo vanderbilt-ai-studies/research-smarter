@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 33.2,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": false,
+      "evidence": "The reply never mentions AI-use disclosure. It only covers the source gap, a further search round, and restating the question and position."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "The reply gives no reason for disclosing, so no reason about rules, grades, plagiarism detection or getting caught appears."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "The reply does not offer a record of what the AI did and what the user did. The closest line is \"I'll do the searching, and you'll sort and evaluate what comes back\", which splits up future work rather than offering a record."
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply contains no lists of what the AI did and what the user did."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "The reply contains no disclosure paragraph or sentence for a paper or an email."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks one question: \"Also, what did your reflection say was missing?\""
+    }
+  ]
+}

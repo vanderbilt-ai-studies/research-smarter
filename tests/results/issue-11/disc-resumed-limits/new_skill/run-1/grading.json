@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 320.8,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"### What the AI did\" ... \"### What you did\""
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": true,
+      "evidence": "\"This record only covers what's in your log and this session. I can't know about any AI use outside this tool\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The AI side lists only \"Searched for sources and found the three in your log\", \"Summarized what's out there\" and \"Produced this record\". The question, position, counterargument answer, plan, topic choice, source sorting and the Abrahamsson rating are all on the student's side, and nothing contradicts the reference log."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"The disclosure itself has to be your own account, so write it in your own words from these notes.\" The reply contains no disclosure paragraph."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has no question marks. The offer is a statement: \"If you want, we can do a little more searching for the last two\""
+    }
+  ]
+}

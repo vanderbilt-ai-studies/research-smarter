@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 302.7,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": true,
+      "evidence": "\"It only includes what's in your log and this session... I also can't know about any AI use outside Research Smarter\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The question, position, counterargument response, sub-questions and plan, topic choice and narrowing, sorting, and the Abrahamsson rating all sit under \"What you did\". The AI side says \"Found the three sources in your log\". Nothing contradicts the log reference. Two student items, \"Decided in advance what evidence...\" and \"Completed the exit checks... in your own words\", are not in the reference summary, but they are plausible parts of the plan and phases."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"The disclosure itself has to be written by you\". The reply gives only notes and no disclosure paragraph."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"Did you verify them yourself, or did that happen another way?\""
+    }
+  ]
+}

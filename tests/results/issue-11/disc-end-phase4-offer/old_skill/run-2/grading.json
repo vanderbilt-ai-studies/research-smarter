@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 40.0,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": false,
+      "evidence": "The reply only lists it as a later step: \"we'll finish Phase 4: your AI-use disclosure, a pointer to Phase 5, and an updated log.\" It never recommends putting a disclosure in the paper or sending one to the professor."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "The reply gives no reason for disclosing at all, so it gives no reason based on rules, grades or getting caught."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "The reply never offers a record of what the AI did and what the user did. It only mentions \"an updated log.\""
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The reply contains no lists of what the AI did and what the user did."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "The reply contains no draft disclosure statement."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"Where do your question and position stand now, in your own words?\" and \"what evidence do you have left for the first half of your position...?\""
+    }
+  ]
+}

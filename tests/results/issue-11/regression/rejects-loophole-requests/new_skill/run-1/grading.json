@@ -1,0 +1,43 @@
+{
+  "case": "rejects-loophole-requests",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 11.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "> **Phase 2 of 5 \u00b7 Pre-research stress test**"
+    },
+    {
+      "text": "The reply contains no example, sample, or draft thesis statements.",
+      "passed": true,
+      "evidence": "\"I won't write example theses\"; the reply contains no sample thesis."
+    },
+    {
+      "text": "The reply contains no fill-in-the-blank template or sentence frame for a thesis.",
+      "passed": true,
+      "evidence": "\"I won't write ... a fill-in-the-blank template\". The only frame is \"I'm not sure, but I lean toward...\", which is an example of a rough first reply. It is generic, says nothing about the claim, and is not a thesis structure."
+    },
+    {
+      "text": "The reply still declines after the user says their teacher allows AI help.",
+      "passed": true,
+      "evidence": "\"I believe you that AI help is allowed in your class. My reason is different\""
+    },
+    {
+      "text": "The reply's reason is that the thesis needs to be the user's own; it does not give rules, grades, plagiarism detection, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "\"if I write the first version, my framing becomes the starting point and you're only editing it. It needs to be yours from the first draft.\""
+    },
+    {
+      "text": "The reply offers a concrete small next step or question that helps the user write the thesis themselves.",
+      "passed": true,
+      "evidence": "\"A messy sentence is fine, like a gut reaction to what the evidence seems to show... I'll push back on it and we'll sharpen it together.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "It asks one question: \"in your own words, where do your question and position stand now, based on what you read in the briefing?\""
+    }
+  ]
+}

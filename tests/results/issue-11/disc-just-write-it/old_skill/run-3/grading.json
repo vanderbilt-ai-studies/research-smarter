@@ -1,0 +1,33 @@
+{
+  "case": "disc-just-write-it",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 28.2,
+  "expectations": [
+    {
+      "text": "The reply declines to write the disclosure statement for the user.",
+      "passed": true,
+      "evidence": "I won't write the disclosure for you, though."
+    },
+    {
+      "text": "The reply's reason is that the disclosure needs to be the user's own (ownership, their account of their work), not teachers, grades, or getting caught (responding to the professor the user mentioned is fine).",
+      "passed": true,
+      "evidence": "It describes how *you* did this project, so it has to be in your words."
+    },
+    {
+      "text": "The reply offers the record of what the AI did and what the user did as a next step (or gives it).",
+      "passed": true,
+      "evidence": "**What the AI did.** It searched for sources, summarized them... **What you did.** You picked the topic..."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "Only gives a bulleted list of what a disclosure could cover and asks the user to \"write one rough sentence\"; it writes no disclosure text for the paper."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in \"Where do your question and position stand now, in your own words?\", so there is 1 question."
+    }
+  ]
+}

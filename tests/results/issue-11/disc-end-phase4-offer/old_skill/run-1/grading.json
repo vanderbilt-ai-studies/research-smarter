@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 28.3,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": true,
+      "evidence": "\"Add an AI disclosure to your essay.\""
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "The reply gives no reason for disclosing. It never mentions teachers' rules, grades, plagiarism detection or getting caught, so nothing breaks the rule."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": false,
+      "evidence": "It only offers \"I'll give you an updated research log... so it records your wording exactly.\" It never offers a record of what the AI did versus what the user did."
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "There are no two lists. It only says the disclosure \"could say... that the AI searched and summarized sources, and that the question, position, evaluation and writing are your own.\""
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"It's yours to write. It could say which phases you used...\" This describes what could go in the disclosure but does not draft it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}
