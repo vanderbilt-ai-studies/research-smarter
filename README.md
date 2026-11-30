@@ -140,11 +140,13 @@ The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
 ## Latest tested version
 
-The skill as of issue
-[#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11)'s
-commit, the last change to the skill. Its results are in the
-[results index](tests/results/README.md). A version tag will mark the final
-tested commit.
+**`v1.0`**: the skill as tested in issue
+[#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
+commit
+[`48a60d6`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/48a60d6),
+the last change to the skill. The tag sits on the commit after it, which
+only fills in these records; the skill's files are identical. Every result
+and its commit are in the [results index](tests/results/README.md).
 
 ## Source judgment
 

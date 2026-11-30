@@ -8,7 +8,7 @@
 **Provenance**
 
 - **Baseline:** the skill as of commit `1bbba0d`, copied with `git archive`.
-- **Final version:** the commit that closes #11.
+- **Final version:** committed as `48a60d6`.
 - **In-between versions:** round 0 ran on all five cases. Round 1 (wrap up
   Phase 4 with the recommendation and offer; no guessed notes) was rerun on
   `disc-end-phase4-offer` and `disc-record-on-request`. The committed

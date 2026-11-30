@@ -42,7 +42,7 @@ questions, criteria, and standards."
 | #16 | Phase 4 deep dive | `d30ca7b` | `2494d7a` | 32/33 vs 26/33 | [issue-16](issue-16-deep-dive.md) |
 | #12 | Political topics | `2494d7a` | `a703ac2` | 84/87 vs 68/87 | [issue-12](issue-12-political-sources.md) |
 | #13 | Critical thinking and critical reading | `a703ac2` | `02ea497` | 79/81 vs 56/81 | [issue-13](issue-13-critical-thinking.md) |
-| #11 | AI-use disclosure | `1bbba0d` | the commit closing #11 | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
+| #11 | AI-use disclosure | `1bbba0d` | `48a60d6` | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
