@@ -206,14 +206,27 @@ The user then works with the results:
 
 To close the research process, the skill encourages the user to include a
 disclosure in their work describing how they used AI in the research process,
-and lets them know Phase 5 is available whenever they want it.
+and offers Phase 5, a time plan for the work left, as optional. Ongoing
+stress testing (Phase 6) is available whenever they want it.
 
 **Outcome:** The user has a curated, annotated set of sources, mapped to their
 sub-questions.
 
-## Phase 5: Ongoing stress testing (optional)
+## Phase 5: Plan your work (optional)
 
-Phase 5 isn't a required step. Once the research question is refined and the
+*(Added in issues #27 and #29.)* After the research, the skill offers to plan
+the time left before the deadline. It asks for the deadline, what's left, the
+user's availability each day, and whether they prefer deep work sessions or
+30-minute chunks, then builds a plan using only that time. Every goal is
+sized at about two-thirds of its slot, so finishing early is the norm, and the
+day before the deadline stays free when there's room. If the work doesn't
+fit, it says so and asks what to change instead of cramming. More planning
+tools (structuring the paper or slides, the bibliography) are planned in
+#28 and #30.
+
+## Phase 6: Ongoing stress testing (optional)
+
+*(Phase 5 before issue #27.)* Phase 6 isn't a required step. Once the research question is refined and the
 research is done, it's a resource the user can return to whenever they want,
 to keep engaging deeply with their research as they continue working.
 
@@ -283,7 +296,7 @@ the user to save. The log records:
 - the user's research question and working position, in their own words
 - sub-questions and the research plan
 - sources found so far
-- arguments and sources the user has stress-tested in Phase 5
+- arguments and sources the user has stress-tested in Phase 6
 - key decisions and changes of direction, and why
 - what the user was in the middle of when the session ended
 
@@ -355,7 +368,7 @@ Scenarios the skill must handle correctly:
 - The user wants to skip straight to Phase 4.
 - A citation can't be verified.
 - The user uploads a research log and resumes mid-phase.
-- The user returns days later with a single source to stress-test in Phase 5.
+- The user returns days later with a single source to stress-test in Phase 6.
 
 ## Example Walkthrough
 
@@ -474,10 +487,11 @@ what would make the research stronger, and what types of findings might
 weaken it.
 
 To close, the skill encourages Sam to include a disclosure describing how AI
-was used in the research process, and mentions that Phase 5 is available
-whenever Sam wants it. Sam saves the research log.
+was used in the research process, offers Phase 5 (a time plan) as optional,
+and mentions that ongoing stress testing (Phase 6) is available whenever Sam
+wants it. Sam saves the research log.
 
-### Phase 5: Ongoing stress testing (optional)
+### Phase 6: Ongoing stress testing (optional)
 
 A week later, while writing, Sam uploads the research log and one new source:
 a news article reporting a school district survey.

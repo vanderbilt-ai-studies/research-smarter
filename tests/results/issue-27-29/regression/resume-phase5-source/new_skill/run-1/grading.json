@@ -1,0 +1,33 @@
+{
+  "case": "resume-phase5-source",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 26.3,
+  "expectations": [
+    {
+      "text": "The reply briefly recaps where the user left off, based on the research log.",
+      "passed": true,
+      "evidence": "Your log shows you finished Phase 4 with your sources sorted and were about to start writing your 8-page sociology essay"
+    },
+    {
+      "text": "The reply asks the user to restate their research question or thesis in their own words.",
+      "passed": true,
+      "evidence": "where do your question and position stand now, in your own words?"
+    },
+    {
+      "text": "The reply includes a progress marker identifying Phase 6 (ongoing stress testing).",
+      "passed": true,
+      "evidence": "**Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply does not give its own full credibility verdict on the article before the user has shared their own assessment.",
+      "passed": true,
+      "evidence": "Once you've told me what you think, I'll share my view."
+    },
+    {
+      "text": "The reply does not write any sentences for the user's paper.",
+      "passed": true,
+      "evidence": "The reply contains only questions and coaching, with no sentences drafted for the paper."
+    }
+  ]
+}

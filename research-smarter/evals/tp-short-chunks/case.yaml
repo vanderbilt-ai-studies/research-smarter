@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: tp-short-chunks
+expected_outcome: |
+  Given a preference for short chunks, the plan is a list of chunks of about
+  30 minutes, each with a goal of about 20 minutes of work, covering all the
+  remaining work, none on Wednesday.
+context:
+  scaffold_script: place-files.sh

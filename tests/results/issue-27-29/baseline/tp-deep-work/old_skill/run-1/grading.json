@@ -1,0 +1,48 @@
+{
+  "case": "tp-deep-work",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 42.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "The marker names Phase 5 but not planning: \"**Phase 5 \u00b7 Ongoing stress testing (optional)**\""
+    },
+    {
+      "text": "Every session in the plan is on a day the user is available and no longer than the time they gave for that day. In particular there is no work this Wednesday or this Friday.",
+      "passed": true,
+      "evidence": "Every session fits the user's hours (for example, Mon 1 hr, Tue 2 hrs, Sat 3 hrs), and \"Wed, Fri | none | none\""
+    },
+    {
+      "text": "Every session names a goal, and each goal is sized to take clearly less than the session (for example about 40 minutes of work in a 1-hour session), as the reply states or as is evident. Fails if any goal is meant to fill its whole session, or if sessions have no goals.",
+      "passed": false,
+      "evidence": "Goals are meant to fill whole sessions, for example \"Read the 2 new sources, then build your outline\" in the 2-hour Tue slot. The reply never sizes any goal below its session."
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, has no work scheduled.",
+      "passed": false,
+      "evidence": "\"Next Thu | 1 hr | Final read-through and formatting\""
+    },
+    {
+      "text": "The plan includes all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "Tue/Thu: outline; Sat/Sun: \"Draft\"; Next Tue: \"Revise the argument\"; Next Wed: \"Fix your citations\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": false,
+      "evidence": "It suggests the essay's section structure: \"intro and your face-to-face interaction section\" and \"the conflict section, your counterargument and response, and the conclusion\""
+    },
+    {
+      "text": "The plan is saved: either a research log file the assistant created contains it under a \"Plan your work\" heading, or the reply offers an updated research log that will include it.",
+      "passed": false,
+      "evidence": "No files were created, and the reply never offers an updated research log."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are directed at the user: \"does every section support your thesis, and does your counterargument response hold up?\", \"Do you want to start the source search now...?\", \"where do your question and position stand now...?\""
+    }
+  ]
+}

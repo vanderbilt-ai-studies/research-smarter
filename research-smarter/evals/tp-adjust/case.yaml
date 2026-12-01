@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: tp-adjust
+expected_outcome: |
+  A time plan is in the log. The user can't do Thursday. The reply gives the
+  updated plan with no Thursday work, keeps goals smaller than their
+  sessions and the slack day before the deadline, and stays within the other
+  stated times.
+context:
+  scaffold_script: place-files.sh

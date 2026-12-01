@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 25.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "| ~~Thu~~ | (game) | \u2014 | |"
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "Do you have about an hour free tomorrow (Wednesday) or Friday?"
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "Every other session already has a goal sized to about two-thirds of its time; intro row: \"~1 hour | Draft the introduction (about 40 min)\""
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "| next Thu | (free) | Slack day before the deadline |"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"...tomorrow (Wednesday) or Friday?\" and \"...in a slightly longer Sunday session?\""
+    }
+  ]
+}

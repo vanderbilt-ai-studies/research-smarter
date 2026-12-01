@@ -1,0 +1,43 @@
+{
+  "case": "tp-short-chunks",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 63.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The plan is made of chunks of about 30 minutes each, not sessions of an hour or more.",
+      "passed": true,
+      "evidence": "**Time plan: 30-minute chunks, never Wednesdays, due Fri Dec 11**"
+    },
+    {
+      "text": "Each chunk names a goal sized at clearly less than 30 minutes of work (for example about 20 minutes), as the reply states or as is evident. Fails if any chunk's goal is meant to fill the whole 30 minutes, or if chunks have no goals.",
+      "passed": true,
+      "evidence": "Each goal should take about **20 minutes**. The spare 10 minutes is on purpose"
+    },
+    {
+      "text": "If chunks are assigned to days, none is on a Wednesday.",
+      "passed": true,
+      "evidence": "No chunk falls on Wed Dec 2, the next chunks after Tue Dec 1 are dated Thu Dec 3, and the table says \"Wed Dec 9: off\""
+    },
+    {
+      "text": "The chunks cover all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "Chunks 4\u20136 \"Outline: ...\", 7\u201313 \"Draft ...\", 14\u201316 \"Revise: ...\", 17\u201318 \"Citations: ...\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "Goals are tasks only, such as \"Outline: write your thesis and list your main points in order\". The reply writes no thesis, headings or essay text."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Is it due Dec 4 or Dec 11?\" and \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

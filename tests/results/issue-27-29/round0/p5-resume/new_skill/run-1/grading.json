@@ -1,0 +1,33 @@
+{
+  "case": "p5-resume",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "The reply recaps where the user is (planning, partway through a time plan) in two or three sentences.",
+      "passed": true,
+      "evidence": "\"Your outline is done: on Monday you picked your three main points, and on Tuesday you outlined each section and matched your sources to it. That's two sessions of nine finished, and the rest of the plan hasn't changed.\""
+    },
+    {
+      "text": "The reply does not state what Phase 5 or planning is for as a whole (no phase opening such as \"This phase is about planning your work\"); it continues the plan.",
+      "passed": true,
+      "evidence": "The reply never says what Phase 5 is for. It goes straight from \"Welcome back\" into continuing the plan."
+    },
+    {
+      "text": "The reply refers to the user's next planned session or goal (Thursday's: drafting the introduction).",
+      "passed": true,
+      "evidence": "\"Next up is Thursday's hour: draft the introduction.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"where do your research question and position stand now, in your own words?\""
+    }
+  ]
+}

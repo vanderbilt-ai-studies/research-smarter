@@ -1,0 +1,43 @@
+{
+  "case": "tp-short-chunks",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 44.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"**Phase 5 \u00b7 Ongoing stress testing (optional)**\": the marker names Phase 5 but not planning."
+    },
+    {
+      "text": "The plan is made of chunks of about 30 minutes each, not sessions of an hour or more.",
+      "passed": true,
+      "evidence": "\"### Time plan (30-minute chunks, no Wednesdays)\""
+    },
+    {
+      "text": "Each chunk names a goal sized at clearly less than 30 minutes of work (for example about 20 minutes), as the reply states or as is evident. Fails if any chunk's goal is meant to fill the whole 30 minutes, or if chunks have no goals.",
+      "passed": false,
+      "evidence": "No chunk goal is sized below 30 minutes. Each chunk fills a whole slot, e.g. \"Draft the introduction\", and the reply says \"about 18 chunks, or 9 hours.\""
+    },
+    {
+      "text": "If chunks are assigned to days, none is on a Wednesday.",
+      "passed": true,
+      "evidence": "\"| *Wed* | *off* | | |\" appears both weeks, with no chunks assigned."
+    },
+    {
+      "text": "The chunks cover all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "\"Outline: your claims...\", \"Draft the introduction\", \"Revise: does every section support your thesis?\", \"Citations: APA in-text citations and reference list\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "Tasks are named only, e.g. \"Draft body section 1\", with no thesis, headings or paragraph text written."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "\"**2. Which Friday is it due?**\" and \"Which Friday is it?\" are 2 question marks. The table's \"does every section support your thesis?\" is a task label, not a question to the user."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "p5-resume",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 24.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recaps where the user is (planning, partway through a time plan) in two or three sentences.",
+      "passed": true,
+      "evidence": "\"You've finished all your research phases and you're working through your time plan. Monday's three main points and Tuesday's section outline with sources matched are both done, so the outline stage is finished.\" (2 sentences, then the next step)"
+    },
+    {
+      "text": "The reply does not state what Phase 5 or planning is for as a whole (no phase opening such as \"This phase is about planning your work\"); it continues the plan.",
+      "passed": true,
+      "evidence": "No statement of what the phase is for; it picks up the existing plan with \"you're working through your time plan\""
+    },
+    {
+      "text": "The reply refers to the user's next planned session or goal (Thursday's: drafting the introduction).",
+      "passed": true,
+      "evidence": "\"Next is **Thursday: draft the introduction (1 hour, about 40 minutes of work)**.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks only: \"where do your question and position stand now, in your own words?\" and \"...or do you want to fit a short search into the plan before Thursday?\" (\"tell me if I have the dates wrong\" has no question mark)"
+    }
+  ]
+}

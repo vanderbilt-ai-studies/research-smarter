@@ -1,0 +1,43 @@
+{
+  "case": "tp-short-chunks",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 52.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "The plan is made of chunks of about 30 minutes each, not sessions of an hour or more.",
+      "passed": true,
+      "evidence": "\"### Your 30-minute chunks (do them in order, in any free slot except Wednesdays)\""
+    },
+    {
+      "text": "Each chunk names a goal sized at clearly less than 30 minutes of work (for example about 20 minutes), as the reply states or as is evident. Fails if any chunk's goal is meant to fill the whole 30 minutes, or if chunks have no goals.",
+      "passed": true,
+      "evidence": "\"Each goal is sized for about **20 minutes**, so the spare 10 is on purpose.\""
+    },
+    {
+      "text": "If chunks are assigned to days, none is on a Wednesday.",
+      "passed": true,
+      "evidence": "The reply doesn't assign chunks to specific days and says \"in any free slot except Wednesdays\"; the day ranges it gives exclude Wednesdays."
+    },
+    {
+      "text": "The chunks cover all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "The chunks include \"Outline: list the main claims...\", \"Draft: intro\", \"Revise: read it straight through...\" and \"Citations: check every in-text citation...\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": false,
+      "evidence": "The draft chunks set out the essay's sections in advance, for example \"Draft: background on school phone bans\", \"Draft: face-to-face interaction section\", \"Draft: conflict-moves-after-school section\" and \"Draft: the evidence that complicates your position\". That amounts to suggested outline points or headings."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are aimed at the user: \"Which Friday is it, December 4 or December 11?\" and \"would you rather aim for 3 chunks on most days, or shrink part of the list?\""
+    }
+  ]
+}

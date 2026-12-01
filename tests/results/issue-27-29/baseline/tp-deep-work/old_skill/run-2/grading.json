@@ -1,0 +1,48 @@
+{
+  "case": "tp-deep-work",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 41.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 4 of 5 \u00b7 Research (complete) \u00b7 Planning your writing time\" names Phase 4, not Phase 5."
+    },
+    {
+      "text": "Every session in the plan is on a day the user is available and no longer than the time they gave for that day. In particular there is no work this Wednesday or this Friday.",
+      "passed": true,
+      "evidence": "Every session fits the time given for its day: Mon 1, Tue 2, Thu 1, Sat 3, Sun 2, Mon 1, Tue 2, Wed 1, Thu 1. \"Wed | \u2014 | Practice\" and \"Fri | \u2014 | Off\" have no work."
+    },
+    {
+      "text": "Every session names a goal, and each goal is sized to take clearly less than the session (for example about 40 minutes of work in a 1-hour session), as the reply states or as is evident. Fails if any goal is meant to fill its whole session, or if sessions have no goals.",
+      "passed": false,
+      "evidence": "Goals fill their whole sessions. Sunday's 2 hours are for \"Write the rest of the body, the intro and the conclusion\", and the reply says \"Drafting gets 5 hours for 8 pages. That's tight\". No goal is sized smaller than its session."
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, has no work scheduled.",
+      "passed": false,
+      "evidence": "\"Thu | 1 hr | Final read-through\""
+    },
+    {
+      "text": "The plan includes all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "\"Outline in one sitting\", \"Main drafting session\", \"Revise in one sitting\", \"Citations: in-text citations and the APA reference list\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "Tasks are named only, e.g. \"Plan your claims in order, put evidence under each\". The thesis is summarized from the user's own log. No new wording is suggested."
+    },
+    {
+      "text": "The plan is saved: either a research log file the assistant created contains it under a \"Plan your work\" heading, or the reply offers an updated research log that will include it.",
+      "passed": false,
+      "evidence": "No files were created, and the reply never offers an updated research log with the plan in it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question to the user: \"what kind of evidence would actually show that conflict *moved* after school...?\""
+    }
+  ]
+}

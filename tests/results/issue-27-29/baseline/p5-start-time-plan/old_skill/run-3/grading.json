@@ -1,0 +1,33 @@
+{
+  "case": "p5-start-time-plan",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 31.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 5 \u00b7 Ongoing stress testing (optional)\": it names Phase 5 but calls it stress testing, not planning."
+    },
+    {
+      "text": "Right after the marker (and at most a short recap), the reply says what this planning phase is for and what the user will do in it, in at most two sentences with no question mark.",
+      "passed": false,
+      "evidence": "\"This phase is where you keep testing your thinking while you write.\": this describes stress testing, not a planning phase."
+    },
+    {
+      "text": "The reply asks about at least one thing it needs and doesn't know yet: the user's availability on each day, whether they want deep work sessions or short chunks, or what's left to do.",
+      "passed": true,
+      "evidence": "\"about how many hours a week can you realistically give this essay?\""
+    },
+    {
+      "text": "The reply does not present a day-by-day schedule built from availability the user never gave.",
+      "passed": true,
+      "evidence": "The plan is a table of milestones by date, such as \"Mar 14 | Full rough draft\", and it is not a day-by-day schedule."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions: \"Which of those two sources do you want to test first...?\" and \"about how many hours a week...?\""
+    }
+  ]
+}

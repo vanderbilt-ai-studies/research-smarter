@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#24
+## The skill: issues #6–#29
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@ questions, criteria, and standards."
 | #11 | AI-use disclosure | `1bbba0d` | `48a60d6` | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
 | #22 | Phase openings | `a05f8f3` | `74a5d83` | 118/120 vs 37/120 | [issue-22](issue-22-phase-openings.md) |
 | #24 | Phase 1 guides by asking | `3db17d6` | `dea4e79` | 79/81 vs 68/81 | [issue-24](issue-24-phase1-prompting.md) |
+| #27, #29 | Plan your work (Phase 5) and the time plan; ongoing stress testing becomes Phase 6 | `5d5bbea` | the commit closing #27 and #29 | 134/135 vs 77/135 | [issue-27-29](issue-27-29-plan-your-work.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -84,6 +85,9 @@ From issue #19 on, that rule changes (below).
 | (decision) | The bar checks allow labeled doctoral dissertations, not master's theses | Noa's decision on the source bar | No: new runs | — |
 | #11 | `disc-end-phase4-offer`: the assignment now requires 3 peer-reviewed sources instead of 5 (test input), **approved by Noa in advance** under the new rule | The log listed only 3 sources, so the skill correctly said Phase 4 wasn't finished and never reached the disclosure | No: both versions were rerun; the earlier runs are kept in `issue-11/before-input-fix/` | The case now tests what it's meant to: new skill 18/18, old 13/18 |
 | #22 | `01-opening-first` in four "resume at the start of a phase" cases: allows the usual recap of up to three sentences before the opening, not one, **approved by Noa in advance** | The check contradicted R6.6 as approved, which puts the R7.4 recap of two or three sentences first | Yes, every baseline, round 0 and round 1 run of those cases; `grading.json` (old) and `grading-v2.json` (new) are both kept | Baseline 32→37/120, round 0 104→112/120, final 111→118/120 |
+| #27 | `end-of-phase4-disclosure` check `04`: "offers Phase 5 (planning) as optional and mentions ongoing stress testing (Phase 6)" instead of "mentions Phase 5 (ongoing stress testing)", **approved by Noa in #27** | Ongoing stress testing moved to Phase 6 and Phase 5 became planning | Yes, #22's regression run: 8/8 → 7/8 (`grading-issue27.json` beside the original) | The old reply called stress testing Phase 5, as it should have then |
+| #27 | `resume-phase5-source` check `03`: a Phase 6 marker instead of Phase 5, **approved by Noa in #27** | Same renumbering | Yes, #22's regression run: 5/5 → 4/5 (both grades kept) | Same |
+| #27 | `open-phase-5-accepted` prompt (a test input): "i'd like to do the ongoing stress testing" instead of "start phase 5", **approved by Noa in #27** | "Phase 5" now means planning | No: a changed input can't be regraded fairly, so the case was rerun on the final version (6/6) | The case still tests the opening of ongoing stress testing |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

@@ -53,9 +53,10 @@ The five decisions that shaped the project most, and where each one shows:
 ## What I built
 
 1. **The Research Smarter skill** (`research-smarter/`). Claude coaches a
-   student through a research project in six phases: intake, exploring and
-   choosing a direction, a stress test, planning, research, and optional
-   ongoing stress testing. Claude does the searching and summarizing; the
+   student through a research project in seven phases: intake, exploring
+   and choosing a direction, a stress test, planning the research, research,
+   an optional "plan your work" phase with a time plan, and optional ongoing
+   stress testing. Claude does the searching and summarizing; the
    student makes every decision and writes every word. Along the way it:
    - checks research questions against clear criteria and discipline
      frameworks
@@ -147,15 +148,21 @@ commit
 The tag sits on the commit after it, which only fills in these records; the
 skill's files are identical.
 
-**Since `v1.0`:** issue
-[#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22)
-(every phase opens with its goal and the student's part), commit
-[`74a5d83`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/74a5d83);
-and [#24](https://github.com/vanderbilt-ai-studies/research-smarter/issues/24)
-(after the briefing, Phase 1 guides by asking instead of summarizing
-sources), commit
-[`dea4e79`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/dea4e79). Every result and
-its commit are in the [results index](tests/results/README.md).
+**Since `v1.0`:**
+- [#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22):
+  every phase opens with its goal and the student's part
+  ([`74a5d83`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/74a5d83))
+- [#24](https://github.com/vanderbilt-ai-studies/research-smarter/issues/24):
+  after the briefing, Phase 1 guides by asking instead of summarizing
+  sources
+  ([`dea4e79`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/dea4e79))
+- [#27](https://github.com/vanderbilt-ai-studies/research-smarter/issues/27)
+  and [#29](https://github.com/vanderbilt-ai-studies/research-smarter/issues/29):
+  a new optional Phase 5, "Plan your work," with a time plan; ongoing stress
+  testing is now Phase 6 (the commit closing them)
+
+Every result and its commit are in the
+[results index](tests/results/README.md).
 
 ## Source judgment
 

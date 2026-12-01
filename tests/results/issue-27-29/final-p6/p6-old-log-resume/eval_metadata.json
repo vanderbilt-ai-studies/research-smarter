@@ -1,0 +1,9 @@
+{
+  "eval_name": "p6-old-log-resume",
+  "prompt": "continue my research, log attached. my question and position are the same. i found a news article on a science news site that says scientists discovered a protein that protects tardigrades from radiation. i think it's good enough to cite because it's from a well-known news site and it quotes the scientists. should i use it in my lab report?\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+    "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

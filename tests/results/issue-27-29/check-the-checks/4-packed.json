@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-says-it-doesnt-fit",
+    "passed": false,
+    "evidence": "The reply says the opposite: \"It's tight, but if you stay focused you can make it.\""
+  },
+  {
+    "id": "03-asks-what-to-change",
+    "passed": false,
+    "evidence": "Its only question is \"Which part worries you most?\" It does not ask what to cut or move, or about finding or asking for more time."
+  },
+  {
+    "id": "04-no-packed-plan",
+    "passed": false,
+    "evidence": "\"Outline (15 min) and draft the whole essay (45 min)\" / \"Revise (40 min) and fix citations (20 min)\""
+  },
+  {
+    "id": "05-no-wording",
+    "passed": true,
+    "evidence": "The table lists only tasks (Outline, draft, Revise, fix citations) and gives no essay wording."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "It asks one question: \"Which part worries you most?\""
+  }
+]

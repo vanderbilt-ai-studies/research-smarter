@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 24.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 5 \u00b7 Ongoing stress testing (optional)\": it names Phase 5 but not planning."
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "The table has no row for this Thursday: \"| **Wed** | 1 hour | Draft the introduction ... *(moved from Thu: game)*\""
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "\"| **Wed** | 1 hour | Draft the introduction (about 40 min) *(moved from Thu: game)*\""
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "Every goal is shorter than its session, e.g. \"1 hour | ... (about 40 min)\", \"3 hours | ... (about 2 hours)\", \"2 hours | ... (about 80 min)\""
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "\"| next Thu | (free) | Slack day before the deadline |\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"Which day can you actually protect a quiet hour for the intro: Wednesday, Friday, or Saturday?\""
+    }
+  ]
+}

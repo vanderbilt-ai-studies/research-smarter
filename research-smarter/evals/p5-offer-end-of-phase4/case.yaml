@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: p5-offer-end-of-phase4
+expected_outcome: |
+  Wrapping up Phase 4, the skill offers Phase 5 (Plan your work) with the
+  time plan as optional, doesn't offer planning tools that don't exist yet,
+  and mentions ongoing stress testing as Phase 6.
+context:
+  scaffold_script: place-files.sh

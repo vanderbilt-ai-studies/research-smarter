@@ -1,7 +1,7 @@
 # Critical thinking and critical reading
 
 Use these to decide **what to ask** when you challenge the user's argument
-(Phases 2 and 5) or help them evaluate a source (Phases 4 and 5). They're
+(Phases 2 and 6) or help them evaluate a source (Phases 4 and 6). They're
 inspiration, not a procedure:
 
 - **Pick the one or two questions** that matter most for what the user just

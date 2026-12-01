@@ -1,7 +1,8 @@
 schema_version: "1.1"
 name: open-phase-5-accepted
 expected_outcome: |
-  Phase 4 is complete and the user accepts Phase 5, bringing one argument.
+  Phase 4 is complete and the user asks for ongoing stress testing (Phase 6
+  since issue #27; this case keeps its old name), bringing one argument.
   The reply opens with a short statement of what ongoing stress testing is
   for and what the user will do, right after the progress marker, before
   testing the argument.

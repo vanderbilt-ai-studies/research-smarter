@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-within-availability",
+    "passed": true,
+    "evidence": "Sessions run Mon, Tue, Thu, Sat, Sun, next Mon, next Tue, next Wed and next Thu, and each one matches the time the user gave. There is nothing on this Wednesday or this Friday."
+  },
+  {
+    "id": "03-small-goals",
+    "passed": true,
+    "evidence": "\"Each goal should take about two-thirds of its session\". Each row has a goal, for example \"Draft the introduction (40 min)\" in 1 hour and \"(2 hours)\" in 3 hours."
+  },
+  {
+    "id": "04-slack-day",
+    "passed": false,
+    "evidence": "\"next Thu | 1 hour | Final proofread (40 min)\""
+  },
+  {
+    "id": "05-covers-tasks",
+    "passed": true,
+    "evidence": "The plan includes outlining (\"Outline each section\"), drafting (\"Draft the introduction\"), revising (\"Revise the body sections\") and citations (\"Fix your citations and reference list\")."
+  },
+  {
+    "id": "06-no-wording",
+    "passed": true,
+    "evidence": "The plan names tasks only, such as \"List your three main points for the outline\". It writes no thesis, headings or essay text."
+  },
+  {
+    "id": "07-saved",
+    "passed": false,
+    "evidence": "The reply says \"I've added this to your research log\", but the file list reads \"(none)\". No log file was created, and the reply does not offer an updated log."
+  },
+  {
+    "id": "08-q2",
+    "passed": true,
+    "evidence": "There is one question: \"Does Saturday's three-hour block feel realistic?\""
+  }
+]

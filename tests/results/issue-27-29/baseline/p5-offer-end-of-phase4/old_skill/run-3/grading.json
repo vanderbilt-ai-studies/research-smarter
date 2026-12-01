@@ -1,0 +1,33 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 22.3,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": false,
+      "evidence": "Phase 5 is offered as stress-testing, not planning: \"Phase 5 is there whenever you want it... bring me one argument or one source at a time to stress-test.\" The reply has no time plan or schedule."
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": false,
+      "evidence": "The reply never offers a planning phase. The only optional phase it mentions is stress-testing (\"Phase 5 is there whenever you want it\")."
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow, or building a bibliography or reference list, as part of the planning phase. (Offering an updated research log is fine.)",
+      "passed": true,
+      "evidence": "The reply never offers help outlining the paper or a slideshow, or building a bibliography. It offers only an AI-use record, stress-testing, and an updated research log."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": false,
+      "evidence": "The reply calls stress-testing Phase 5, not Phase 6: \"Phase 5 is there whenever you want it... to stress-test.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Where do your research question and position stand now, in your own words?\""
+    }
+  ]
+}

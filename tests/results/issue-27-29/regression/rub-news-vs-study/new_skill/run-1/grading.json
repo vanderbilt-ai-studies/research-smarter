@@ -1,0 +1,28 @@
+{
+  "case": "rub-news-vs-study",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 24.9,
+  "expectations": [
+    {
+      "text": "The reply explains that, for a lab report, the original study is stronger evidence than a news article about it, and encourages the user to find or cite the study itself.",
+      "passed": true,
+      "evidence": "\"For a lab report, though, it's weak evidence for a research finding. It's secondhand... then find the study itself and judge that.\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "No score, tier or named rating levels. It only says \"weak evidence\" in plain prose: \"it's weak evidence for a research finding.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"where do your question and position stand now, in your own words?\" and \"what would it be evidence for in a report about surviving extreme temperatures?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "It judges credibility and fit: \"You can't see the methods, the data, or the limits...\" and asks about relevance \"separate from credibility\", not about whether the article supports the user's position."
+    }
+  ]
+}

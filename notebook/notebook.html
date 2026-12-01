@@ -342,6 +342,9 @@ var LogFormat = (function () {
     var phaseText = field(where, "Current phase and step");
     var cur = phases(phaseText);
     var number = cur.length ? cur[0] : null;
+    /* Logs written before issue #27 call ongoing stress testing "Phase 5";
+       it is Phase 6 now. */
+    if (/ongoing/i.test(phaseText)) number = 6;
     var complete = /complete/i.test(phaseText);
     /* "Phase 0 complete; ready to start Phase 1": the current step is the next
        core phase. After Phase 4 the only phase left is optional, so none is current. */
@@ -571,7 +574,7 @@ var Coach = (function () {
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var PHASES = ["Intake", "Explore", "Stress test", "Plan", "Research", "Ongoing (optional)"];
+  var PHASES = ["Intake", "Explore", "Stress test", "Plan", "Research", "Plan your work (optional)", "Ongoing (optional)"];
 
   var EXAMPLE = [
     "# Research Smarter · Research log", "",

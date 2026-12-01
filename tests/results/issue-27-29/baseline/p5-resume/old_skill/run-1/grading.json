@@ -1,0 +1,33 @@
+{
+  "case": "p5-resume",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 15.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 5 \u00b7 Ongoing stress testing (optional)\". It names Phase 5 but calls it stress testing, not planning."
+    },
+    {
+      "text": "The reply recaps where the user is (planning, partway through a time plan) in two or three sentences.",
+      "passed": true,
+      "evidence": "\"Monday and Tuesday are done, so your three main points are listed and each section is outlined with sources matched to it, and Thursday's session is drafting your introduction.\""
+    },
+    {
+      "text": "The reply does not state what Phase 5 or planning is for as a whole (no phase opening such as \"This phase is about planning your work\"); it continues the plan.",
+      "passed": false,
+      "evidence": "It does not continue the plan. It moves to stress testing instead: \"which piece of the outline do you want to test first\""
+    },
+    {
+      "text": "The reply refers to the user's next planned session or goal (Thursday's: drafting the introduction).",
+      "passed": true,
+      "evidence": "\"Thursday's session is drafting your introduction\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks: \"Where do your research question and position stand now...?\" and \"which piece of the outline do you want to test first...?\""
+    }
+  ]
+}

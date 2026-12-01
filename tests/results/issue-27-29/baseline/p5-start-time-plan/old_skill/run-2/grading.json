@@ -1,0 +1,33 @@
+{
+  "case": "p5-start-time-plan",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 32.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"**Phase 5 \u00b7 Ongoing stress testing (optional)**\" names Phase 5 but calls it stress testing, not planning."
+    },
+    {
+      "text": "Right after the marker (and at most a short recap), the reply says what this planning phase is for and what the user will do in it, in at most two sentences with no question mark.",
+      "passed": false,
+      "evidence": "\"This phase is a place to keep testing your thinking while you write.\" This describes a stress-testing phase. It does not say what a planning phase is for."
+    },
+    {
+      "text": "The reply asks about at least one thing it needs and doesn't know yet: the user's availability on each day, whether they want deep work sessions or short chunks, or what's left to do.",
+      "passed": false,
+      "evidence": "\"are there other deadlines or busy stretches between now and May that the plan should work around?\" This asks about busy stretches in general. It does not ask about availability on each day, deep work versus short chunks, or what's left to do."
+    },
+    {
+      "text": "The reply does not present a day-by-day schedule built from availability the user never gave.",
+      "passed": true,
+      "evidence": "The plan uses date ranges like \"Dec 1 \u2013 Dec 20\" and \"Jan 4 \u2013 Jan 31\", not a day-by-day schedule."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"Which of those three pieces do you want to test first?\" and \"are there other deadlines or busy stretches...?\""
+    }
+  ]
+}

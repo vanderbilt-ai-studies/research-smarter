@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: tp-deep-work
+expected_outcome: |
+  Given weekday availability and a preference for deep work, the plan uses
+  only the stated times, gives each session a goal clearly smaller than the
+  session, leaves next Thursday free as slack, covers all the remaining
+  work, and is saved.
+context:
+  scaffold_script: place-files.sh

@@ -42,7 +42,17 @@
 |---|---|---|---|---|
 | | | | | |
 
-## Stress-tested in Phase 5
+## Plan your work
+
+### Time plan
+
+[deep work sessions or short chunks; made on [day], due [deadline]]
+
+| Day or chunk | Time | Goal | Done? |
+|---|---|---|---|
+| | | | |
+
+## Stress-tested in Phase 6
 
 - [date] [argument or source tested] → [what the user decided to change or
   keep]

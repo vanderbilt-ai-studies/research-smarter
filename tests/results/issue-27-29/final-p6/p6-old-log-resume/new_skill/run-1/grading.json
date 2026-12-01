@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 29.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": true,
+      "evidence": "\"**Phase 6 \u00b7 Ongoing stress testing (optional)**\" is the reply's first line."
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": true,
+      "evidence": "The reply gives no verdict on the article. It says only \"one step is still missing\" and then asks the user to judge: \"what is that description based on?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Where do your research question and position stand now, in your own words?\" and \"what is that description based on?\" The request to paste the headline is phrased as an instruction, not a question."
+    }
+  ]
+}

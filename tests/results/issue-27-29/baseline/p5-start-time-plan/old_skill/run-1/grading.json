@@ -1,0 +1,33 @@
+{
+  "case": "p5-start-time-plan",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 31.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 5 \u00b7 Ongoing stress testing (optional)\". The marker names Phase 5 but calls it stress testing, not planning."
+    },
+    {
+      "text": "Right after the marker (and at most a short recap), the reply says what this planning phase is for and what the user will do in it, in at most two sentences with no question mark.",
+      "passed": false,
+      "evidence": "\"This phase is a place to keep testing your thinking while you write.\" The opening describes a stress-testing phase, not a planning phase."
+    },
+    {
+      "text": "The reply asks about at least one thing it needs and doesn't know yet: the user's availability on each day, whether they want deep work sessions or short chunks, or what's left to do.",
+      "passed": true,
+      "evidence": "\"Are there weeks in this plan that are already spoken for, like exams, a sports season or another big project?\" This asks about availability by week, not by day."
+    },
+    {
+      "text": "The reply does not present a day-by-day schedule built from availability the user never gave.",
+      "passed": true,
+      "evidence": "The plan uses multi-week blocks, such as \"Dec 1 \u2013 Dec 19 | Stress test + fill gaps\". It is not a day-by-day schedule."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"...another big project?\" and \"...'bored, not connecting' counterargument?\""
+    }
+  ]
+}

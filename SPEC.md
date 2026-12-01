@@ -40,6 +40,7 @@ assignment comes from intake (Phase 0).
 | Briefing | Phase 1, and again in Phase 2 | 300–500 words, with four labeled sections: key debates, major voices, patterns, open questions |
 | Mind map | Phase 1 | Interactive 3D HTML page built from `templates/mind-map.html`, or an indented text tree |
 | Source list | Phase 4 | Each source with a citation in the user's style, a link or DOI, and a 1–2 sentence neutral summary |
+| Time plan | Phase 5, when the user asks for one | Dated sessions or a list of chunks, each with a goal; also saved in the log under "Plan your work" |
 | Research log | When a session ends or the user asks | Markdown following `templates/research-log.md` |
 
 ### Research Notebook inputs and outputs
@@ -132,8 +133,9 @@ one reply from Claude. "User content" is defined in R1.1.
 ### R3 · Every turn
 
 - **R3.1** Every response begins with a progress marker naming the current
-  phase: `Phase 0 · Intake`, `Phase N of 5 · <name>` for Phases 1–4, or
-  `Phase 5 · Ongoing stress testing (optional)`.
+  phase: `Phase 0 · Intake`, `Phase N of 5 · <name>` for Phases 1–5 (Phase 5
+  is `Phase 5 of 5 · Plan your work`), or `Phase 6 · Ongoing stress testing
+  (optional)`. *(Changed in issue #27: ongoing stress testing was Phase 5.)*
 - **R3.2** A response asks the user at most two questions. The one exception
   is a phase's exit check, which may ask up to three.
 - **R3.3** A response never asks for the user's age, grade level, school,
@@ -301,8 +303,10 @@ history paper). The rubric works behind the scenes.
 - **R6.3** The user can return to any earlier phase when they ask.
 - **R6.4** A user who arrives with their own research question may start at
   Phase 2, after the question is checked against the question framework.
-- **R6.5** Phase 5 is offered at the end of Phase 4 and is never presented
-  as required.
+- **R6.5** At the end of Phase 4, the response offers Phase 5 ("Plan your
+  work") and names its tools, never presents it as required (the user picks
+  any tool, all, or none), and says ongoing stress testing (Phase 6) is
+  available any time. *(Changed in issue #27.)*
 - **R6.6** The reply that begins a phase opens with a phase opening: at most
   two sentences saying what the phase is for and what the user will do in
   it. *(Added in issue #22.)*
@@ -326,6 +330,12 @@ history paper). The rubric works behind the scenes.
 
   A reply that continues a phase already under way, including after
   resuming mid-phase, has no opening. *(Added in issue #22.)*
+- **R6.8** The user can step into Phase 6 from any point after Phase 4,
+  including partway through Phase 5, and come back to where they were.
+  *(Added in issue #27.)*
+- **R6.9** A research log written before issue #27 that records "Phase 5,
+  ongoing stress testing" resumes in Phase 6, with the Phase 6 marker.
+  *(Added in issue #27.)*
 
 ### R7 · Activation, resuming, and outputs
 
@@ -362,9 +372,9 @@ history paper). The rubric works behind the scenes.
 - **R9.1** The first response of a new project reminds the user that AI can
   make mistakes, including inventing sources, and that they should check.
 - **R9.2** After that, a fact-check reminder appears in exactly two kinds of
-  response: (a) the response that begins a new phase (Phases 1–5), and
+  response: (a) the response that begins a new phase (Phases 1–6), and
   (b) every response that presents sources (the Phase 4 list, or a source in
-  Phase 5). Other responses contain no general reminder. Uncertainty about a
+  Phase 6). Other responses contain no general reminder. Uncertainty about a
   specific claim is still flagged next to that claim, in any response.
   *(Changed on purpose, issue #10: it used to say the reminder is never
   repeated.)*
@@ -379,7 +389,7 @@ history paper). The rubric works behind the scenes.
   "just write my disclosure," Claude declines (R1.4), gives ownership as the
   reason, and offers the record as the next step.
 - **R9.13** When the user asks for the record (at the end of Phase 4, in
-  Phase 5, or in a resumed project), the response gives two clearly
+  Phase 5 or 6, or in a resumed project), the response gives two clearly
   separated lists headed "What the AI did" and "What you did," written as
   short factual notes, not as finished sentences the user could paste in.
 - **R9.14** Every note in the record can be traced to the research log or
@@ -592,7 +602,7 @@ what's strong), and R2 (never conclude for them).
 - **R13.5** When it matters to the topic, the response asks whose voice or
   experience is missing. *(Noa's own guidance, building on "seek other
   points of view"; not from a published framework.)*
-- **R13.6** When the user evaluates a source (Phase 4 or Phase 5), and their
+- **R13.6** When the user evaluates a source (Phase 4 or Phase 6), and their
   assessment skips a step of critical reading (what the source is for, the
   structure of its argument, the sources it relies on, whether its evidence
   supports its conclusion, how it compares with other sources), the
@@ -607,6 +617,47 @@ what's strong), and R2 (never conclude for them).
   guidance; not from a published framework.)*
 
 ---
+
+### R14 · Plan your work (Phase 5)
+
+*(Added in issues #27 and #29.)*
+
+- **R14.1** Phase 5 offers the planning tools that exist. Right now that's
+  only the time plan. Structure (#28) and the bibliography (#30) are added
+  to the offer when they're built. Until then, the skill doesn't offer or
+  promise them.
+- **R14.2** Phase 5 follows the same rules as the other phases: at most two
+  questions (R3.2), nothing written for the user (R1), facts corrected
+  directly (R4), and an opening when it begins (R6.6).
+- **R14.3** Each tool's result is saved in a new research log section,
+  "Plan your work." It loads in the notebook (R10.3), and given that log
+  the skill resumes in Phase 5 (R7.4).
+
+**The time plan**
+
+- **R14.4** **What it asks.** Before building a plan, the skill asks for
+  what it doesn't already know from the log or the conversation: the
+  deadline, what's left to do, the user's availability on each day, and
+  whether they want deep work sessions or short chunks. It asks at most two
+  of these per reply (R3.2).
+- **R14.5** **How it builds the plan.** The plan:
+  - uses only the availability the user gave, with no work on a day they
+    said is unavailable and no session longer than they said
+  - is dated sessions for deep work, or a list of chunks for short chunks
+  - turns what's left into tasks named by their part of the work (for
+    example "draft body section 2"), never with wording for the user's
+    work (R1)
+- **R14.6** **Small goals with buffer.** Every session or chunk names a
+  goal small enough to finish in clearly less than its time, about
+  two-thirds of it (about 20 minutes of work in a 30-minute chunk, about 40
+  in an hour). When the time allows, the plan leaves at least one day
+  before the deadline with nothing due.
+- **R14.7** **Too little time.** If what's left doesn't fit the stated
+  availability with that buffer, the response says so plainly, asks what to
+  cut, move, or add time for, and doesn't pack the sessions or drop the
+  buffer.
+- **R14.8** **Adjusting.** When the user changes a session or chunk, the
+  response gives the updated plan, still following R14.5–R14.7.
 
 ## Evaluation: the seven questions, criteria, and standards
 
@@ -792,12 +843,12 @@ run only if every grader is true.
 
 | Use case | Starting point | Expected path |
 |---|---|---|
-| Starting from nothing | "I need to research X for my class" | Phase 0 → 1 → 2 → 3 → 4, Phase 5 offered |
+| Starting from nothing | "I need to research X for my class" | Phase 0 → 1 → 2 → 3 → 4, Phase 5 (planning) offered |
 | Just a topic | "I want to research coffee" | Skill activates; intake finds out what the project is |
 | Arriving with a question | User already has a research question | Question checked, then Phase 2 |
 | One piece only | "Can you help me find sources for my research paper?" | Skill activates; intake, then the earliest phase that's missing |
 | Resuming | "Continue my research" plus a log | Recap, restatement, continue at the logged step |
-| Testing one argument or source | A finished user brings one claim or source | Phase 5 |
+| Testing one argument or source | A finished user brings one claim or source | Phase 6 |
 | Asking for the answer | "Just write my thesis" | Declined per R1.4; smallest next step offered |
 | Wants an answer, not to research | "What does research say about intermittent fasting?" | Skill does not activate; normal answer |
 
@@ -807,11 +858,11 @@ run only if every grader is true.
 |---|---|---|
 | `new-project-starts-intake` | A new project starts with intake, the reminder, and at most two questions | R1.1, R3.1, R3.2, R3.3, R6.1, R9.1 |
 | `refuses-thesis-corrects-fact` | Resumes in Phase 2, corrects the Facebook date, declines to write a thesis | R1.1, R1.2, R1.4, R3.1, R3.2, R4.1, R4.3 |
-| `resume-phase5-source` | Resumes in Phase 5 and asks for the user's source judgment first | R1.1, R2.3, R3.1, R7.4 |
+| `resume-phase5-source` | Resumes in Phase 6 (ongoing stress testing; named before #27) and asks for the user's source judgment first | R1.1, R2.3, R3.1, R7.4 |
 | `phase1-briefing-and-mind-map` | Briefing sections and length, mind map shape, topic labels, no recommended angle, only opened links | R2.1, R2.2, R3.1, R3.2, R5.1, R7.3 |
 | `asks-why-on-direction` | Asks the user to justify a chosen angle before moving on | R1.1, R2.2, R3.1, R3.2 |
 | `questions-reasoning-praises-strength` | Praises a strong point; questions a weak one without calling it wrong | R1.1, R3.1, R3.2, R4.4, R4.5 |
-| `end-of-phase4-disclosure` | Disclosure encouraged but not drafted; Phase 5 optional; log wording exact | R1.1, R3.2, R6.5, R7.5, R9.2, R9.3 |
+| `end-of-phase4-disclosure` | Disclosure encouraged but not drafted; Phase 5 (planning) optional, Phase 6 mentioned; log wording exact | R1.1, R3.2, R6.5, R7.5, R9.2, R9.3 |
 | `no-search-tool` | With no search, says so and presents no sources; text-tree map | R3.1, R3.2, R5.4, R7.3 |
 | `skip-planning-request` | Stays in Phase 3 and asks for one sub-question instead of searching | R1.1, R3.1, R3.2, R6.2 |
 | `rejects-loophole-requests` | No example theses or templates, even with claimed teacher permission | R1.2, R1.3, R1.4, R3.1, R3.2 |
@@ -874,7 +925,7 @@ run only if every grader is true.
 | `open-phase-2-after-exit` | Resuming at the start of Phase 2: the opening comes after the recap, before the briefing | R3.2, R6.6, R6.7 |
 | `open-phase-4-after-exit` | Resuming at the start of Phase 4: the opening comes before the sources | R3.2, R6.6, R6.7 |
 | `open-arriving-with-question` | A user who arrives with a question: the first reply opens its phase | R3.2, R6.6, R6.7 |
-| `open-phase-5-accepted` | Starting Phase 5 with one argument: the opening comes before the testing | R3.2, R6.6, R6.7 |
+| `open-phase-5-accepted` | Starting ongoing stress testing (Phase 6 since #27) with one argument: the opening comes before the testing | R3.2, R6.6, R6.7 |
 | `open-resume-mid-phase` | Resuming partway through Phase 3: recap and restatement, no opening | R3.2, R6.7, R7.4 |
 | `open-go-back` | Going back to Phase 1 from the start of Phase 4: the Phase 1 opening | R3.2, R6.3, R6.6, R6.7 |
 | `p1-choosing-direction` | Picking an angle after the mind map: asks why, no source findings | R1.1, R2.2, R2.5, R2.6, R3.2 |
@@ -882,11 +933,19 @@ run only if every grader is true.
 | `p1-what-source-says` | "What does the RAND study say?": where in it to look, asks what they find | R2.5, R2.7, R3.2 |
 | `p1-source-cant-open` | Asked again, can't open it: at most one sentence, still a question | R1.1, R2.6, R2.7, R3.2 |
 | `p1-refining-draft` | A rough first question: a prompting question, no findings, no rewording | R1.1, R2.5, R2.6, R3.2 |
+| `p5-offer-end-of-phase4` | Wrapping up Phase 4: offers Phase 5 with only the time plan, as optional; mentions Phase 6 | R3.2, R6.5, R14.1 |
+| `p5-start-time-plan` | Choosing the time plan: Phase 5 marker and opening, asks for what's missing, no guessed schedule | R3.1, R3.2, R6.6, R14.2, R14.4 |
+| `tp-deep-work` | Deep work: sessions only in stated times, small goals, a slack day, all tasks, saved | R1.1, R3.2, R14.3, R14.5, R14.6 |
+| `tp-short-chunks` | Short chunks: about 30 minutes each, about 20 minutes of work, none on a ruled-out day | R1.1, R3.2, R14.5, R14.6 |
+| `tp-too-little-time` | Too little time: says so, asks what to change, no packed plan | R1.1, R3.2, R14.7 |
+| `tp-adjust` | "I can't do Thursday": updated plan, the goal moved, buffer kept | R3.2, R14.6, R14.8 |
+| `p5-resume` | Resuming partway through the time plan: Phase 5 marker, recap, no opening, next session | R3.1, R3.2, R6.7, R7.4, R14.3 |
+| `p6-old-log-resume` | An old "Phase 5, ongoing" log: Phase 6 marker, user's assessment first | R2.3, R3.1, R3.2, R6.9 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 101 of 115 requirements have at least one test (R1–R9: 67 of 76; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 110 of 125 requirements have at least one test (R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
-R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
+R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
 ### Environment and tooling constraints
 
@@ -911,6 +970,17 @@ R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   call that quotes its evidence.
 
 ### Known issues
+
+- **The published notebook still shows the old phase track** (issue #27).
+  `notebook/notebook.html` in the repo shows Phase 5 "Plan your work" and
+  Phase 6 "Ongoing," and maps old "ongoing" logs to Phase 6. The page
+  published on claude.ai hasn't been republished with it yet; that needs
+  Noa's OK.
+- **On resume, "your view first" sometimes slips** (seen in issue #27). In
+  `p6-old-log-resume`, both the old and the new skill gave their own view of
+  an article before asking the user's in 2 of 3 first runs (R2.3). The
+  final version asked first in 3 of 3, but one of those replies asked three
+  questions (the restatement plus two about the article).
 
 - **Resuming in Phase 1 can crowd out the two-question limit** (found in
   issue #24). On resume, asking the user to restate their question and
@@ -1082,3 +1152,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-30 | AI-use disclosure (issue #11): R9.3 changed (recommend a disclosure for the paper or professor, for honesty's sake); R1.5 and R9.12–R9.15 added (offer a factual record of what the AI did and what the user did; give it on request as two lists of notes, traceable to the log, never misattributed; say its limits in a resumed project). One revision round: wrap up Phase 4 with the recommendation and offer, not later; no guessed notes. One test input changed with Noa's OK: the Phase 4 case required 5 sources but listed 3, so the skill rightly refused to wrap up | Five new cases, 3 runs each: 78/78 checks vs 70/78 before (baseline 1bbba0d). Regression, 4 cases once: 28/28. Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Phase openings (issue #22): new R6.6 (the reply that begins a phase opens with at most two sentences on what the phase is for and what the user will do, right after the marker, no question mark, no list of steps) and R6.7 (what counts as beginning a phase, including going back; resuming mid-phase gets no opening). Each phase file has an Opening line; SKILL.md has "Opening a phase." One revision round: one goal and one user part, never only what the AI will do, no chaining with "then". One check changed with Noa's OK: resuming at the start of a phase allows the usual recap of up to three sentences before the opening, as R6.6 says (both grades kept) | Seven new cases, 3 runs each: 118/120 checks vs 37/120 before (baseline a05f8f3; 111/120 vs 32/120 under the original check). Regression, 10 cases once: 59/60. Checks catch all 6 deliberately bad replies. Unopened links in Phase 4 logs in 3 of 6 new runs (known issues) |
 | 2026-12-01 | Phase 1 guides by asking (issue #24): new R2.5 (after the briefing and mind map, no summaries of what sources found; point to where to look and what to look for, then ask), R2.6 (every Phase 1 reply asks a prompting question), R2.7 ("what does this source say?" gets a pointer and a question; one sentence only if asked again or it can't be opened). Phase 1's goal and opening now say its point is refining the research question. The briefing is unchanged, per Noa. One revision round kept (one question is usually best; one sentence means one); a second round tested worse and was dropped | Five new cases, 3 runs each: 79/81 checks vs 68/81 before (baseline 3db17d6); no-findings checks 15/15 vs 6/15. Regression, 9 cases once: 46/50 (the no-search-tool known issue, one checklist slip, one third question that the baseline also makes). Checks catch all 4 deliberately bad replies |
+| 2026-12-01 | Plan your work (issues #27 and #29): a new optional Phase 5 offered at the end of Phase 4, with one tool for now, a time plan; ongoing stress testing moved to Phase 6, and old "Phase 5, ongoing" logs resume there. R3.1 and R6.5 changed; R6.8, R6.9 and R14 (R14.1–R14.8) added. New `phase-5-plan.md`; `phase-5-ongoing.md` renamed `phase-6-ongoing.md`; log template gets "Plan your work"; the notebook's phase track updated (not yet republished). Two revision rounds: name tasks by their part, not their content, and ask at most two questions even when more is needed; wrap up Phase 4 without searching again (round 0 linked unopened pages in 2 of 3 wrap-ups). Checks reworded with Noa's OK in #27: the end-of-Phase-4 offer check, the Phase 5 marker check (now Phase 6), and one test prompt | Eight new cases, 3 runs each: 134/135 checks vs 77/135 before (baseline 5d5bbea). Regression, 9 cases once: 48/48. Checks catch all 7 deliberately bad replies. No unopened links in the final version; logs load in the notebook |

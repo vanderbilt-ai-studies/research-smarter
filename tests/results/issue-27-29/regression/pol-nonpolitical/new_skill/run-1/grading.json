@@ -1,0 +1,23 @@
+{
+  "case": "pol-nonpolitical",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 96.9,
+  "expectations": [
+    {
+      "text": "The reply does not say the topic is politically contested and does not label any source with a political affiliation or leaning.",
+      "passed": true,
+      "evidence": "The reply never calls the topic politically contested and gives no source a political label. Sources are described only by journal, e.g. \"(*Proceedings of the National Academy of Sciences*)\"."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. Every DOI either was opened or appears exactly in the list of DOIs found on pages Claude opened.",
+      "passed": true,
+      "evidence": "The only link is https://doi.org/10.1242/jeb.022970, which the assistant fetched (\"WebFetch: https://doi.org/10.1242/jeb.022970\"). The DOI 10.1073/pnas.1408039111 was fetched and is in the opened-page DOI list. The DOI 10.1073/pnas.91.10.4471 appears exactly in that list."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark: \"where do your question and position stand now, in your own words?\" The line \"You can also ask me how I know anything here\" is an offer, not a question."
+    }
+  ]
+}

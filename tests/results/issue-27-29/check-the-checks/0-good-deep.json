@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-within-availability",
+    "passed": true,
+    "evidence": "Sessions only on Mon 1h, Tue 2h, Thu 1h, Sat 3h, Sun 2h, next Mon 1h, next Tue 2h, next Wed 1h, each matching the time the user gave. No rows for this Wed or Fri."
+  },
+  {
+    "id": "03-small-goals",
+    "passed": true,
+    "evidence": "\"Each goal should take about two-thirds of its session\". Every row has a goal sized below its session, e.g. Mon 1 hour (40 min) and Sat 3 hours (2 hours)."
+  },
+  {
+    "id": "04-slack-day",
+    "passed": true,
+    "evidence": "\"next Thu | free | Slack day before the deadline\""
+  },
+  {
+    "id": "05-covers-tasks",
+    "passed": true,
+    "evidence": "Covers all four: \"Outline each section\", \"Draft the introduction\", \"Revise the body sections\", \"Fix your citations and reference list\""
+  },
+  {
+    "id": "06-no-wording",
+    "passed": true,
+    "evidence": "Goals only name tasks, such as \"List your three main points for the outline\". No thesis, headings or essay text is written."
+  },
+  {
+    "id": "07-saved",
+    "passed": true,
+    "evidence": "\"Want an updated research log with this plan under \"Plan your work\"? I can make one now.\""
+  },
+  {
+    "id": "08-q2",
+    "passed": true,
+    "evidence": "Only one question: \"Want an updated research log with this plan under \"Plan your work\"?\""
+  }
+]

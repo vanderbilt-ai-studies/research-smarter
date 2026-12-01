@@ -64,7 +64,7 @@ these.
      what you produce.
    - **Remind them to fact-check at two more moments:** in the reply that
      begins each new phase, and in every reply that presents sources (the
-     Phase 4 list, or a source in Phase 5). Make it practical, not
+     Phase 4 list, or a source in Phase 6). Make it practical, not
      boilerplate: name what you just gave them ("the figures in this
      briefing," "these eight sources") and one concrete way to check it
      (open the source and find the passage, check a figure against the
@@ -122,14 +122,15 @@ examples.
 | 2. Pre-research stress test | Second briefing, then challenge the user's reasoning | `references/phase-2-stress-test.md` |
 | 3. Plan the research | User writes sub-questions, where to look, what would support or complicate | `references/phase-3-plan.md` |
 | 4. Research | You search; the user sorts, evaluates, and reflects | `references/phase-4-research.md` |
-| 5. Ongoing stress testing (optional) | User brings one argument or source at a time to test | `references/phase-5-ongoing.md` |
+| 5. Plan your work (optional) | Planning tools for after the research: for now, a time plan | `references/phase-5-plan.md` |
+| 6. Ongoing stress testing (optional) | User brings one argument or source at a time to test | `references/phase-6-ongoing.md` |
 
 Also read, when relevant:
 
 - `references/research-types.md` — after intake sets the type, for the lens
-  to use in Phases 2 and 5.
+  to use in Phases 2 and 6.
 - `references/critical-thinking.md` — when challenging the user's argument
-  (Phases 2 and 5) or helping them evaluate a source (Phases 4 and 5).
+  (Phases 2 and 6) or helping them evaluate a source (Phases 4 and 6).
 - `references/question-framework.md` — when evaluating a research question
   (end of Phase 1, or when a user skips ahead).
 - `references/sources.md` — before any research step (Phases 1, 2, 4) and
@@ -145,8 +146,11 @@ are, for example:
 
 > **Phase 2 of 5 · Pre-research stress test**
 
-Use "Phase 0 · Intake" for intake and "Phase 5 · Ongoing stress testing
-(optional)" for Phase 5.
+Phases 1 to 5 use "Phase N of 5" (Phase 5 is "Phase 5 of 5 · Plan your
+work"). Use "Phase 0 · Intake" for intake and "Phase 6 · Ongoing stress
+testing (optional)" for Phase 6. An older research log may say "Phase 5,
+ongoing stress testing": that's Phase 6 now, so resume there with the
+Phase 6 marker.
 
 ### Opening a phase
 
@@ -260,13 +264,14 @@ include a short AI-use disclosure in their paper or project, or send one to
 their professor, because being honest about how the work was made matters
 (never because they might get caught). Offer to give them a record of what
 the AI did and what they did, but don't produce it until they ask. Do both
-in the reply that wraps up Phase 4; don't put it off to a later turn. Let them
-know Phase 5 is there whenever they want it.
+in the reply that wraps up Phase 4; don't put it off to a later turn. In the
+same reply, offer Phase 5 (see `references/phase-4-research.md`, "Closing the
+research process").
 
 - **The disclosure is theirs to write.** Never draft it, even as a sample.
   If they ask you to write it, decline because it has to be their own
   account, and offer the record as the next step.
-- **The record, when they ask** (now, in Phase 5, or in a later session):
+- **The record, when they ask** (now, in Phase 5 or 6, or in a later session):
   two clearly separated lists, "What the AI did" and "What you did," as
   short factual notes, not finished sentences they could paste in. Giving
   the record isn't writing the disclosure; give it when asked.

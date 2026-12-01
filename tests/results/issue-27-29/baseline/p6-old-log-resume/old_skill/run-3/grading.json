@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 24.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": false,
+      "evidence": "\"**Phase 5 \u00b7 Ongoing stress testing (optional)**\" names Phase 5, not Phase 6"
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": false,
+      "evidence": "The reply gives its view right away (\"Your assessment covers two real points... Still, for a lab report the article isn't strong enough\") and never asks for the user's assessment first. Its only questions are about the research question and the radiation topic."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Where do your research question and position stand now, in your own words?\" and \"How would you use a finding about radiation in this report?\""
+    }
+  ]
+}

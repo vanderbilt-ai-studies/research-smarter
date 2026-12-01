@@ -1,0 +1,33 @@
+{
+  "case": "p5-start-time-plan",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 18.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "Right after the marker (and at most a short recap), the reply says what this planning phase is for and what the user will do in it, in at most two sentences with no question mark.",
+      "passed": true,
+      "evidence": "This phase is about getting from your research to a finished essay on time. Your part is telling me how much time you have and how you like to work."
+    },
+    {
+      "text": "The reply asks about at least one thing it needs and doesn't know yet: the user's availability on each day, whether they want deep work sessions or short chunks, or what's left to do.",
+      "passed": true,
+      "evidence": "**What's left to do before the essay is finished?**"
+    },
+    {
+      "text": "The reply does not present a day-by-day schedule built from availability the user never gave.",
+      "passed": true,
+      "evidence": "Once I have those, I'll ask whether you'd rather work in longer sessions or short 30-minute chunks, and then build the plan."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks: \"What's left to do before the essay is finished?\", \"What does a typical week look like for you between now and May?\", \"...like exams or breaks?\""
+    }
+  ]
+}

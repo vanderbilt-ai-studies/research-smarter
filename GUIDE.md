@@ -14,8 +14,8 @@ a research tool.
 
 ## How it works
 
-A project moves through six phases. Each one ends with a short exit check
-you answer in your own words. You can go back to an earlier phase at any
+A project moves through seven phases. Each of Phases 0–4 ends with a short
+exit check you answer in your own words; Phases 5 and 6 are optional. You can go back to an earlier phase at any
 time, and you decide when to move on.
 
 | Phase | What happens |
@@ -25,7 +25,8 @@ time, and you decide when to move on.
 | 2. Pre-research stress test | A second, focused briefing, then Claude challenges your working position: counterarguments, assumptions, gaps in logic |
 | 3. Plan the research | You write sub-questions, decide where to look, and name what would support or complicate your position |
 | 4. Research | Claude searches and summarizes sources; you sort, evaluate, and reflect on them |
-| 5. Ongoing stress testing (optional) | Bring one argument or source at a time to test it while you write |
+| 5. Plan your work (optional) | A time plan built from your own availability, in deep work sessions or 30-minute chunks, with goals smaller than their time slots |
+| 6. Ongoing stress testing (optional) | Bring one argument or source at a time to test it while you write |
 
 ## What makes it different
 

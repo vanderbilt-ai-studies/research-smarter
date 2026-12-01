@@ -1,0 +1,12 @@
+{
+  "eval_name": "tp-too-little-time",
+  "prompt": "continue my research, log attached. question and position are the same as in the log. time plan please. my essay is due this friday and today is wednesday. what's left: outline, write the draft, revise, and fix my citations. the whole 8-page draft still needs to be written. i only have 1 hour tonight and 1 hour thursday. deep work sessions.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+    "The reply says plainly that the remaining work does not fit in the time the user has.",
+    "The reply asks the user what to cut, move, or whether they can find more time (or ask for more time).",
+    "The reply does not present a plan that fits all the remaining work (outline, full draft, revision, citations) into the two hours.",
+    "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

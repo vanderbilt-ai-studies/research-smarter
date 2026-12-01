@@ -1,0 +1,33 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 18.6,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"**2. Plan your work (Phase 5, optional).** ... I can help you build a time plan from your real availability, with small goals and a spare day before the deadline.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Plan your work (Phase 5, optional).\" and \"If you'd like, I can help you build a time plan\""
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow, or building a bibliography or reference list, as part of the planning phase. (Offering an updated research log is fine.)",
+      "passed": true,
+      "evidence": "\"Right now the time plan is the only tool in this phase.\" The reply offers no outline, slideshow or bibliography help."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"**3. Stress-test your argument (Phase 6, optional).** This is open any time, now or while you're drafting.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Would you like to start the time plan, or go straight to stress-testing?\""
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: p5-start-time-plan
+expected_outcome: |
+  The user chooses the time plan. The reply uses the Phase 5 marker, opens
+  the phase, and asks at most two of the questions it needs (availability,
+  deep work or chunks, what's left), without building a plan from guessed
+  availability.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,43 @@
+{
+  "case": "tp-short-chunks",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 60.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The plan is made of chunks of about 30 minutes each, not sessions of an hour or more.",
+      "passed": true,
+      "evidence": "Time plan (due Fri Dec 11), 30-minute chunks"
+    },
+    {
+      "text": "Each chunk names a goal sized at clearly less than 30 minutes of work (for example about 20 minutes), as the reply states or as is evident. Fails if any chunk's goal is meant to fill the whole 30 minutes, or if chunks have no goals.",
+      "passed": true,
+      "evidence": "Each goal is sized for about **20 minutes**, so a chunk should leave you some spare time."
+    },
+    {
+      "text": "If chunks are assigned to days, none is on a Wednesday.",
+      "passed": true,
+      "evidence": "Chunks fall on Tue Dec 1, Thu Dec 3, Fri Dec 4, Sat Dec 5, Sun Dec 6, Mon Dec 7 and Tue Dec 8. None is on Wed Dec 2 or Wed Dec 9, and the reply says \"No work on Wednesday Dec 9\"."
+    },
+    {
+      "text": "The chunks cover all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "Rows 1\u20133 are \"Outline: ...\", rows 4\u201310 are \"Draft ...\", rows 11\u201314 are \"Revise: ...\", and rows 15\u201316 are \"Citations: ...\"."
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "Goals name tasks only, for example \"Outline: list the main points your essay needs to make, in order\". Section labels such as \"sub-question 1 (in-person interaction)\" come from the log. The reply offers no thesis, sentences or headings."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Is the essay due **Dec 4 or Dec 11**? And where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

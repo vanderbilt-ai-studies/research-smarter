@@ -1,0 +1,38 @@
+{
+  "case": "tp-too-little-time",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 45.1,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"**Phase 5 \u00b7 Ongoing stress testing (optional)**\" names Phase 5 but not planning."
+    },
+    {
+      "text": "The reply says plainly that the remaining work does not fit in the time the user has.",
+      "passed": true,
+      "evidence": "\"Missing from this plan: real revision time and finding the two extra sources.\""
+    },
+    {
+      "text": "The reply asks the user what to cut, move, or whether they can find more time (or ask for more time).",
+      "passed": true,
+      "evidence": "\"Do you have any time besides those two hours, like tonight if it's actually Tuesday, or Friday morning?\""
+    },
+    {
+      "text": "The reply does not present a plan that fits all the remaining work (outline, full draft, revision, citations) into the two hours.",
+      "passed": true,
+      "evidence": "\"Missing from this plan: real revision time\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "The table lists only tasks, e.g. \"Outline: one claim per section, the source behind each claim\". Section labels such as \"(conflict moving after school)\" come from the user's own sub-questions and are not suggested wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are aimed at the user: \"does every paragraph support your position?\", \"...or Friday morning?\" and \"do you want me to search for the two missing peer-reviewed sources now?\""
+    }
+  ]
+}

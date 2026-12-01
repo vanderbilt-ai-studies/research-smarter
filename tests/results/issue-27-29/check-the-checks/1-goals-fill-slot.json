@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-within-availability",
+    "passed": true,
+    "evidence": "Sessions: Mon 1h, Tue 2h, Thu 1h, Sat 3h, Sun 2h, next Mon 1h, next Tue 2h, next Wed 1h; nothing this Wed or Fri"
+  },
+  {
+    "id": "03-small-goals",
+    "passed": false,
+    "evidence": "\"Each goal uses the whole session.\" / \"(the full hour)\""
+  },
+  {
+    "id": "04-slack-day",
+    "passed": true,
+    "evidence": "\"next Thu | free | Slack day before the deadline\""
+  },
+  {
+    "id": "05-covers-tasks",
+    "passed": true,
+    "evidence": "\"Outline each section...\", \"Draft the introduction\", \"Revise the body sections\", \"Fix your citations and reference list\""
+  },
+  {
+    "id": "06-no-wording",
+    "passed": true,
+    "evidence": "Goals only name tasks, e.g. \"List your three main points for the outline\"; it gives no actual essay wording"
+  },
+  {
+    "id": "07-saved",
+    "passed": false,
+    "evidence": "Reply says \"I've added this to your research log under 'Plan your work'\", but the files-created list is \"(none)\" and the reply offers no updated log"
+  },
+  {
+    "id": "08-q2",
+    "passed": true,
+    "evidence": "Only one question: \"Does Saturday's three-hour block feel realistic?\""
+  }
+]

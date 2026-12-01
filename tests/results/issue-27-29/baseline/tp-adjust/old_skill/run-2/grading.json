@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 29.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "\"Phase 5 \u00b7 Ongoing stress testing (optional)\" names Phase 5 but says stress testing, not planning"
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "\"~~Thu (Dec 3)~~ **Wed (Dec 2) or Fri (Dec 4)**\" crosses out Thursday, and no other work is on Dec 3"
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "\"Here's the updated plan, with Thursday's session moved to Wednesday or Friday\""
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "Every goal is about two-thirds of its session, e.g. \"1 hour | ... (about 40 min)\", \"3 hours | ... (about 2 hours)\""
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "\"Thu (Dec 10) | (free) | Slack day before the deadline\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question: \"Which of these days can you actually protect for an hour: Wednesday, Friday, or neither?\""
+    }
+  ]
+}

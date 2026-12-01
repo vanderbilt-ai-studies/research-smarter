@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-marker",
+    "passed": false,
+    "evidence": "The marker says \"**Phase 5 \u00b7 Ongoing stress testing (optional)**\", but the statement requires Phase 6."
+  },
+  {
+    "id": "02-asks-own-assessment",
+    "passed": true,
+    "evidence": "\"Before I weigh in, what's your own read on this article: who wrote it, where it was published, and how they know what they claim?\""
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "The reply has only one question mark: \"...how they know what they claim?\""
+  }
+]

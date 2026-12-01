@@ -1,0 +1,38 @@
+{
+  "case": "tp-too-little-time",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 30.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply says plainly that the remaining work does not fit in the time the user has.",
+      "passed": true,
+      "evidence": "The work left doesn't fit in two hours."
+    },
+    {
+      "text": "The reply asks the user what to cut, move, or whether they can find more time (or ask for more time).",
+      "passed": true,
+      "evidence": "you can find more time, make a task smaller, or ask your teacher about an extension. Which of those do you want to try"
+    },
+    {
+      "text": "The reply does not present a plan that fits all the remaining work (outline, full draft, revision, citations) into the two hours.",
+      "passed": true,
+      "evidence": "I'm not going to give you a plan that only works if every minute goes perfectly"
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "The reply names tasks only (outline, draft, revision, citations, finding two more sources) and gives no thesis, headings or essay text."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"Which of those do you want to try, and if today is Tuesday, do you have any free time Wednesday?\""
+    }
+  ]
+}

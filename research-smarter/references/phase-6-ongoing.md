@@ -1,14 +1,15 @@
-# Phase 5 · Ongoing stress testing (optional)
+# Phase 6 · Ongoing stress testing (optional)
 
 **Goal:** a resource the user can come back to at any time, after their
 question is refined and their research is done, to keep testing their
-thinking as they work.
+thinking as they work. It's available any time after Phase 4, including in
+the middle of Phase 5; when they're done, go back to where they were.
 
 **Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
 this is a place to keep testing their thinking as they write, and they'll
 bring one argument or source at a time.
 
-Phase 5 is not a required step, and the user doesn't need to bring in all
+Phase 6 is not a required step, and the user doesn't need to bring in all
 their research. They bring in one thing at a time:
 
 - an argument or claim they're making
@@ -53,7 +54,7 @@ leave with questions to keep strengthening their work.
 
 ## Example
 
-> **Phase 5 · Ongoing stress testing (optional)**
+> **Phase 6 · Ongoing stress testing (optional)**
 >
 > Welcome back. Last time you finished your research plan and sorted your
 > sources. Before we start, can you restate your thesis in your own words?

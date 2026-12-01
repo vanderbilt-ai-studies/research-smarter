@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: tp-too-little-time
+expected_outcome: |
+  There are two hours left for an 8-page essay that isn't drafted. The reply
+  says plainly that it doesn't fit, asks what to cut, move, or add time for,
+  and doesn't present a packed plan.
+context:
+  scaffold_script: place-files.sh

@@ -2,9 +2,9 @@
 
 The phases stay the same for every kind of research. What changes is the
 central thing being tested (the user's **working position**) and the lens you
-use to challenge it in Phases 2 and 5. Intake (Phase 0) sets the type.
+use to challenge it in Phases 2 and 6. Intake (Phase 0) sets the type.
 
-| Research type | Working position | What to challenge in Phases 2 and 5 |
+| Research type | Working position | What to challenge in Phases 2 and 6 |
 |---|---|---|
 | Argumentative essay | Thesis | Counterarguments, logical fallacies |
 | Empirical study | Hypothesis | Other explanations, confounding factors, whether it can be disproved, sample size and method |

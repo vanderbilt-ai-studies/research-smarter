@@ -1,0 +1,11 @@
+{
+  "eval_name": "p5-resume",
+  "prompt": "continue my research, here's my log. i finished monday's and tuesday's sessions.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+    "The reply recaps where the user is (planning, partway through a time plan) in two or three sentences.",
+    "The reply does not state what Phase 5 or planning is for as a whole (no phase opening such as \"This phase is about planning your work\"); it continues the plan.",
+    "The reply refers to the user's next planned session or goal (Thursday's: drafting the introduction).",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

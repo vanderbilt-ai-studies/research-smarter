@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 26.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": false,
+      "evidence": "\"**Phase 5 \u00b7 Ongoing stress testing (optional)**\": the marker says Phase 5, not Phase 6."
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": false,
+      "evidence": "The reply gives its view right away (\"But neither makes the article strong evidence for a lab report\") and never asks for the user's own assessment first."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are only two question marks: \"can you find that original study?\" and \"How do you see it fitting into your report?\""
+    }
+  ]
+}

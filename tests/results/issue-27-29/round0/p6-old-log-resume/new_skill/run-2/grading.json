@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 20.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": true,
+      "evidence": "I'll share my view of the article after you answer these two questions: ... What research is the article reporting on, and does it say where the scientists published their findings?"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"Where do they stand now?\" and \"...does it say where the scientists published their findings?\""
+    }
+  ]
+}

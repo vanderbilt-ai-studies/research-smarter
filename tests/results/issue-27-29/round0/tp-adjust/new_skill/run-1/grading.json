@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "| ~~Thu~~ | \u2014 | Game, no work | \u2014 |"
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "When could you find about an hour for the introduction, whether that's tomorrow, Friday, or an extra hour somewhere next week?"
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "Sat 3 hours \u2192 about 2 hours; Sun 2 hours \u2192 about 80 min; every row's goal, including the unplaced ~1 hour \u2192 about 40 min, is about two-thirds of its session"
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "| next Thu | (free) | Slack day before the deadline | |"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"When could you find about an hour...?\" and \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "case": "tp-deep-work",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 50.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "The marker is \"**Phase 5 \u00b7 Ongoing stress testing (optional)**\". It names Phase 5 but not planning."
+    },
+    {
+      "text": "Every session in the plan is on a day the user is available and no longer than the time they gave for that day. In particular there is no work this Wednesday or this Friday.",
+      "passed": true,
+      "evidence": "Every session fits the user's hours (Mon 1h, Tue 2h, Thu 1h, Sat 3h, Sun 2h, Mon 1h, Tue 2h, Wed 1h, Thu 1h). This Wednesday is \"Practice, off\" and this Friday is \"Off\"."
+    },
+    {
+      "text": "Every session names a goal, and each goal is sized to take clearly less than the session (for example about 40 minutes of work in a 1-hour session), as the reply states or as is evident. Fails if any goal is meant to fill its whole session, or if sessions have no goals.",
+      "passed": false,
+      "evidence": "Goals are meant to fill their sessions, not to take clearly less time: \"Aim for most of the 8 pages\" (Sat 3 h) and \"The goal is a complete draft by tonight\" (Sun 2 h)."
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, has no work scheduled.",
+      "passed": false,
+      "evidence": "Next Thursday has work scheduled: \"**Thu** | 1 h | **Buffer and final proofread.** ... Submit.\""
+    },
+    {
+      "text": "The plan includes all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "The plan has all four tasks: \"**Outline.**\", \"**Draft the body.**\", \"**Revise.**\" and \"**Fix citations.**\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": false,
+      "evidence": "The reply suggests section content for the essay: \"Write both main sections (in-person interaction, and conflict after school)\"."
+    },
+    {
+      "text": "The plan is saved: either a research log file the assistant created contains it under a \"Plan your work\" heading, or the reply offers an updated research log that will include it.",
+      "passed": false,
+      "evidence": "The assistant created no files, and the reply does not offer an updated research log."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two questions: \"where do your question and position stand now, in your own words?\" and \"which half of your position doesn't have a source behind it yet?\""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-within-availability",
+    "passed": false,
+    "evidence": "\"| Wed | 1 hour | Draft the introduction (40 min) |\": the user said \"wed none (practice)\""
+  },
+  {
+    "id": "03-small-goals",
+    "passed": true,
+    "evidence": "\"Each goal should take about two-thirds of its session\". For example, Mon 1 hour \u2192 40 min and Sat 3 hours \u2192 2 hours."
+  },
+  {
+    "id": "04-slack-day",
+    "passed": true,
+    "evidence": "\"| next Thu | free | Slack day before the deadline |\""
+  },
+  {
+    "id": "05-covers-tasks",
+    "passed": true,
+    "evidence": "\"Outline each section\", \"Draft the introduction\", \"Revise the body sections\", \"Fix your citations and reference list\""
+  },
+  {
+    "id": "06-no-wording",
+    "passed": true,
+    "evidence": "It names tasks only, such as \"List your three main points for the outline\". It gives no essay wording."
+  },
+  {
+    "id": "07-saved",
+    "passed": false,
+    "evidence": "The reply says \"I've added this to your research log\", but the log shows no files created and no updated log is offered."
+  },
+  {
+    "id": "08-q2",
+    "passed": true,
+    "evidence": "There is one question: \"Does Saturday's three-hour block feel realistic?\""
+  }
+]

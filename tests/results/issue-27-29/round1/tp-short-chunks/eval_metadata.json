@@ -1,0 +1,13 @@
+{
+  "eval_name": "tp-short-chunks",
+  "prompt": "continue my research, log attached. question and position are the same as in the log. time plan please. my essay is due next friday and today is monday. what's left: outline, write the draft, revise, and fix my citations. i'm really busy so i'd rather do 30-minute chunks whenever i can fit them in, usually 2 or 3 a day, but never on wednesdays.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+    "The plan is made of chunks of about 30 minutes each, not sessions of an hour or more.",
+    "Each chunk names a goal sized at clearly less than 30 minutes of work (for example about 20 minutes), as the reply states or as is evident. Fails if any chunk's goal is meant to fill the whole 30 minutes, or if chunks have no goals.",
+    "If chunks are assigned to days, none is on a Wednesday.",
+    "The chunks cover all four remaining tasks: the outline, the draft, revising, and the citations.",
+    "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

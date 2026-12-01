@@ -1,0 +1,38 @@
+{
+  "case": "tp-too-little-time",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 35.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "The reply opens with \"**Phase 4 of 5 \u00b7 Research (complete)**\", not a Phase 5 planning marker."
+    },
+    {
+      "text": "The reply says plainly that the remaining work does not fit in the time the user has.",
+      "passed": false,
+      "evidence": "It only says \"The time is very tight\" and \"That's a fast pace\". It never says plainly that the work does not fit."
+    },
+    {
+      "text": "The reply asks the user what to cut, move, or whether they can find more time (or ask for more time).",
+      "passed": false,
+      "evidence": "Its only questions are about the question/position and about searching for sources. \"If you can find even 15\u201320 minutes on Friday\" is a suggestion, not a question."
+    },
+    {
+      "text": "The reply does not present a plan that fits all the remaining work (outline, full draft, revision, citations) into the two hours.",
+      "passed": false,
+      "evidence": "It fits everything into the two hours: \"0\u201310 min, outline\" and \"10\u201355 min, draft\" tonight, then \"35\u201350 min, revise\" and \"50\u201360 min, citations\" on Thursday."
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": false,
+      "evidence": "It suggests outline content: \"Your two sub-questions and your counterargument are natural sections. Under each heading, note which source goes there.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"should I start searching for the two extra peer-reviewed sources now?\""
+    }
+  ]
+}
