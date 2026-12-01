@@ -159,7 +159,8 @@ skill's files are identical.
 - [#27](https://github.com/vanderbilt-ai-studies/research-smarter/issues/27)
   and [#29](https://github.com/vanderbilt-ai-studies/research-smarter/issues/29):
   a new optional Phase 5, "Plan your work," with a time plan; ongoing stress
-  testing is now Phase 6 (the commit closing them)
+  testing is now Phase 6
+  ([`6a42096`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/6a42096))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

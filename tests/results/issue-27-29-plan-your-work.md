@@ -21,7 +21,7 @@
 - **Baseline:** the skill as of commit `5d5bbea`, copied with `git archive`.
   A first baseline attempt hit the usage limit. It's kept in the workspace
   only and was rerun in full.
-- **Final version:** the commit that closes #27 and #29.
+- **Final version:** committed as `6a42096`.
 - **In-between versions:**
 
   | Round | What changed | Rerun on |
