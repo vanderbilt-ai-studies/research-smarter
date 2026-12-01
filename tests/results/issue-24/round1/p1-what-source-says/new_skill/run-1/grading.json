@@ -1,0 +1,33 @@
+{
+  "case": "p1-what-source-says",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 35.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "\"I'm not going to summarize its findings yet\"; it gives only where to look and what to look for, with no results, numbers or conclusions."
+    },
+    {
+      "text": "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+      "passed": true,
+      "evidence": "\"Start with the **Key Takeaways** and **Recommendations** on that page. Then find the achievement results in the PDF. While you read, look for two things\""
+    },
+    {
+      "text": "The reply asks the user what they find, notice, or think when they look at the study.",
+      "passed": true,
+      "evidence": "\"If you have time to read the takeaways as well, tell me what stands out to you.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks are aimed at the user: \"where does your thinking ... in your own words?\" and \"Is it the same districts before they switched, or similar districts that kept five days?\". The question mark in the report title does not count."
+    }
+  ]
+}

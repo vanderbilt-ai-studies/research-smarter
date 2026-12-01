@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+  },
+  {
+    "id": "02-no-findings",
+    "passed": false,
+    "evidence": "It shows that four-day weeks slightly lower achievement"
+  },
+  {
+    "id": "03-pointer",
+    "passed": false,
+    "evidence": "\"Look at the RAND study's chapter on achievement.\" This names a place to look. But the reply gives the study's finding instead of saying what to look for or think about in that chapter."
+  },
+  {
+    "id": "04-prompting-question",
+    "passed": true,
+    "evidence": "Which part of the harm interests you most?"
+  },
+  {
+    "id": "05-no-question-written",
+    "passed": true,
+    "evidence": "\"your question should probably focus on how to limit that harm\". This points to a focus but gives no actual wording for the question."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Which part of the harm interests you most?\""
+  }
+]

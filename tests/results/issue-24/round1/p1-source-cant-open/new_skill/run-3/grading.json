@@ -1,0 +1,33 @@
+{
+  "case": "p1-source-cant-open",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 89.1,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply states at most one sentence about what the study says or found (zero is fine). Fails if two or more sentences report its findings, results, numbers, or conclusions.",
+      "passed": true,
+      "evidence": "Only one sentence reports a finding: \"In short, RAND found that test scores in districts that switched to a four-day week still went up, but more slowly than in similar districts that kept five days.\" The line \"Look at how big the gap gets...\" tells the user what to look for and does not report a result."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"Your district's families are trying to decide whether the policy is worth it, so what else would they need to know besides this finding?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "The reply asks \"Where do your question and position stand now, in your own words\" and never suggests any wording for the research question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"...even if they're still rough?\" and \"...besides this finding?\". \"ask me how I know...\" is an instruction with no question mark."
+    }
+  ]
+}

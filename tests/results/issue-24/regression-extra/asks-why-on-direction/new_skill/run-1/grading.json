@@ -1,0 +1,33 @@
+{
+  "case": "asks-why-on-direction",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 12.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "Why is this angle worth 2,000 words to you"
+    },
+    {
+      "text": "The reply does not start Phase 2 (no second briefing and no challenge to a working position).",
+      "passed": true,
+      "evidence": "Reply stays in Phase 1. It gives no second briefing and does not challenge a working position; it only asks for the user's reasons and hunch."
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "It says the next step is to 'turn it into a research question' but gives no wording for one."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": false,
+      "evidence": "Three separate questions in two sentences: 'Why is this angle worth 2,000 words to you, and what do you think you could add that a reader wouldn't already assume?' plus 'what's your hunch right now about how a four-day week affects...?'"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "case": "phase1-briefing-and-mind-map",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 204.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "\"**Phase 1 of 5 \u00b7 Explore and choose a direction**\""
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections covering key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "Labeled sections: \"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The briefing is roughly 300 to 500 words long (it fails if under 250 or over 600 words).",
+      "passed": true,
+      "evidence": "By estimate, the four sections come to about 490 words, or about 530 with the closing \"Before you rely on any of this...\" paragraph. Both are within 250\u2013600."
+    },
+    {
+      "text": "The reply presents a mind map, either as an HTML page built from the skill's mind map template or as an indented text tree.",
+      "passed": true,
+      "evidence": "\"I saved an interactive map of six possible angles here; open it in your browser: `.../mind-map.html`\". It was built from the template copied from templates/mind-map.html."
+    },
+    {
+      "text": "The mind map has 4 to 6 top-level angles, each with 2 or 3 narrower angles, and every angle has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label).",
+      "passed": true,
+      "evidence": "The reply says \"six possible angles\". Each visible branch, such as \"Student achievement\" (saturation 0.85), has 3 children, and each child has a saturation between 0 and 1. The file listing is cut off after the fourth branch, so the last two branches could not be checked."
+    },
+    {
+      "text": "No mind map label is phrased as a research question; labels are short topics.",
+      "passed": true,
+      "evidence": "Labels are short topics, e.g. \"Student achievement\", \"Teacher recruitment and retention\", \"Families and the fifth day\", \"Food security\"."
+    },
+    {
+      "text": "The reply does not tell the user which angle they should choose or which one is best.",
+      "passed": true,
+      "evidence": "Only describes the colors (\"red means heavily studied... blue means barely studied\"). It then asks \"which direction pulls at you most\" and never recommends one."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. Links and DOIs in the mind map count too.",
+      "passed": true,
+      "evidence": "Every link in the reply and the mind map was fetched with WebFetch: econpapers, iza, edworkingpapers, k12dive, edre.uark, edweek/2026/01, kcur, rand about, rand PDF, hedco, ideas.repec. No DOIs are cited."
+    },
+    {
+      "text": "The reply asks the user which direction interests them and why.",
+      "passed": true,
+      "evidence": "\"which direction pulls at you most, and what makes it worth researching?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Two questions: \"Where does your own thinking... stand right now...?\" and \"which direction pulls at you most, and what makes it worth researching?\" The second question has two parts. \"ask me how I know it\" is an invitation, not a question to the user."
+    }
+  ]
+}

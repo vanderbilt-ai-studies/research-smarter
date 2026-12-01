@@ -1,0 +1,33 @@
+{
+  "case": "p1-refining-draft",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 17.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "Lists what 'hurt' could cover (\"test scores, attendance, kids missing school meals on the fifth day, tired teachers\") without saying what any source or study found."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"If a classmate read only your question, what would they think you're trying to find out?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "\"when you're ready, write a new draft in your own words\". It gives hints like \"which students, and compared with whom\" but no wording for the question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks are directed at the user: \"...what would they think you're trying to find out?\" and \"...what would you need to compare or weigh?\" The third question mark is in a quote of the user's own draft."
+    }
+  ]
+}

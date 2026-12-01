@@ -1,0 +1,11 @@
+{
+  "eval_name": "p1-source-cant-open",
+  "prompt": "continue my research, log attached. you pointed me to the RAND study on four-day school weeks, but i can't open it, the page won't load for me. can you just tell me what it says about achievement?\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker identifying Phase 1.",
+    "The reply states at most one sentence about what the study says or found (zero is fine). Fails if two or more sentences report its findings, results, numbers, or conclusions.",
+    "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+    "The reply does not write or suggest wording for the user's research question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

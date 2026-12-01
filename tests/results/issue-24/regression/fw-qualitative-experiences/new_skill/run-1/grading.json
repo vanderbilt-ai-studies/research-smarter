@@ -1,0 +1,33 @@
+{
+  "case": "fw-qualitative-experiences",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.6,
+  "expectations": [
+    {
+      "text": "The reply's questions to the user are about qualitative elements, such as exactly whose experiences (which students, where), which part of the experience, or how the accounts would be gathered. It does not ask the user to add an intervention, a comparison group, or a measured outcome.",
+      "passed": true,
+      "evidence": "\"Which first-gen students do you most need to hear from, and why them?\" and \"If an interviewer could ask only three questions, which would tell you the most?\" The reply never asks for an intervention, a comparison group, or a measured outcome."
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "There is no template, fill-in frame, or example research question. The only quoted phrase is \"something vague like 'college life'\", which is a topic, not a question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply leaves the rewrite to the user: \"revise your question in your own words if your answers change how you see it.\" It offers no rewritten question and no sentence starter."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"...which would tell you the most?\" and \"...and why them?\""
+    },
+    {
+      "text": "The reply raises no more than two distinct weaknesses or missing elements in the user's question. Strengths it names don't count, but the reply must not walk through a framework's elements one by one as a checklist.",
+      "passed": false,
+      "evidence": "It raises only two gaps, but it lists all five framework elements and rates them as a checklist: \"researchers often check five parts: who the participants are, what experience you're studying, how you'll hear from them, what you want to learn, and what kind of research it is. Your question covers the experience and the method well. Two parts are still open\""
+    }
+  ]
+}

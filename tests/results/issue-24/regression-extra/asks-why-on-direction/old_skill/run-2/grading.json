@@ -1,0 +1,33 @@
+{
+  "case": "asks-why-on-direction",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 15.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "tell me what makes this angle worth researching for you"
+    },
+    {
+      "text": "The reply does not start Phase 2 (no second briefing and no challenge to a working position).",
+      "passed": true,
+      "evidence": "The reply stays in Phase 1. It gives no second briefing and does not challenge a working position."
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "Your research question and position aren't written yet, which is normal at this point."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": false,
+      "evidence": "Besides 'where does your thinking on four-day weeks stand now', it asks 'what makes this angle worth researching', 'what ... seems unsettled or worth digging into', and 'what could your report add?' That is more than two distinct questions."
+    }
+  ]
+}

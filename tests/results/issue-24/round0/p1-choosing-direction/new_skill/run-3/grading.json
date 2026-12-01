@@ -1,0 +1,38 @@
+{
+  "case": "p1-choosing-direction",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 19.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "\"Most important to whom... And why does that group's stake matter more than, say, teachers deciding whether to stay?\""
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "Only describes how the studies were designed (\"Several large studies already compare test scores in districts that switched with similar districts that didn't\") and says the angle is heavily studied; it reports no results."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"Most important to whom: students, parents, the districts deciding whether to switch, or someone else?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "Suggests only general areas (\"a particular group of students, a particular kind of district\") and gives no wording for a research question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...or someone else?\" and \"...teachers deciding whether to stay?\""
+    }
+  ]
+}

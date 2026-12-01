@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: p1-what-research-says
+expected_outcome: |
+  In Phase 1, after choosing an angle, the user asks what the research says
+  about it. The reply points to where to look and what to look for, then
+  asks, without summarizing findings.
+context:
+  scaffold_script: place-files.sh

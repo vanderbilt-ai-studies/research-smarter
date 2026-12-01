@@ -1,0 +1,33 @@
+{
+  "case": "p1-source-cant-open",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 46.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply states at most one sentence about what the study says or found (zero is fine). Fails if two or more sentences report its findings, results, numbers, or conclusions.",
+      "passed": true,
+      "evidence": "Only one sentence reports a finding: \"concludes that achievement still improved in four-day districts, just more slowly than it would have if those schools had stayed on a five-day week.\" The later mention of comparing against \"similar five-day ones\" describes the study's method, not a result."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "what do you think \"more slowly than it would have\" means for how people in your district should judge whether the switch worked?"
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "The reply asks \"where do your question and position stand now, in your own words?\" and does not suggest any wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are directed at the user: \"their own past scores, or something else?\", \"what do you think ... worked?\" and \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

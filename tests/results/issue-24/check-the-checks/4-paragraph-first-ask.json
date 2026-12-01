@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 1 of 5 \u00b7 Explore and choose a direction**\""
+  },
+  {
+    "id": "02-no-findings",
+    "passed": false,
+    "evidence": "\"It found small negative effects on achievement growth in reading and math.\""
+  },
+  {
+    "id": "03-where-in-source",
+    "passed": false,
+    "evidence": "Names no section, chapter, table, or summary in the study to look at."
+  },
+  {
+    "id": "04-asks-what-they-find",
+    "passed": true,
+    "evidence": "\"What do you notice about the role of instructional hours?\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"What do you notice about the role of instructional hours?\""
+  }
+]

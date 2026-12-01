@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#22
+## The skill: issues #6–#24
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@ questions, criteria, and standards."
 | #13 | Critical thinking and critical reading | `a703ac2` | `02ea497` | 79/81 vs 56/81 | [issue-13](issue-13-critical-thinking.md) |
 | #11 | AI-use disclosure | `1bbba0d` | `48a60d6` | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
 | #22 | Phase openings | `a05f8f3` | `74a5d83` | 118/120 vs 37/120 | [issue-22](issue-22-phase-openings.md) |
+| #24 | Phase 1 guides by asking | `3db17d6` | the commit closing #24 | 79/81 vs 68/81 | [issue-24](issue-24-phase1-prompting.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

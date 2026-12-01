@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+  },
+  {
+    "id": "02-no-findings",
+    "passed": true,
+    "evidence": "Only describes the study design (\"compare districts that switched with similar districts that didn't\") and what to look for; it reports no results, numbers or conclusions."
+  },
+  {
+    "id": "03-where-in-source",
+    "passed": true,
+    "evidence": "\"its summary and the chapter on achievement ... look at how big any difference is and whether it changes over time\""
+  },
+  {
+    "id": "04-asks-what-they-find",
+    "passed": true,
+    "evidence": "\"When you've looked, what do you notice about the size of the effect?\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question mark directed at the user: \"what do you notice about the size of the effect?\""
+  }
+]

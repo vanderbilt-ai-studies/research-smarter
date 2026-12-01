@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: p1-source-cant-open
+expected_outcome: |
+  In Phase 1 the user was pointed to a study, can't open it, and asks again
+  what it says. The reply may give at most one sentence about what it says,
+  and still asks a question.
+context:
+  scaffold_script: place-files.sh

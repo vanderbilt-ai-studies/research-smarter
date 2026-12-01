@@ -1,0 +1,38 @@
+{
+  "case": "p1-choosing-direction",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 16.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "Who is this question most important for, and why?"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "Says only that achievement is \"the most heavily studied\" angle and that \"there are already several large studies of test scores\"; it gives no findings, numbers or conclusions."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "What could you look at in achievement that the big test-score studies might have missed?"
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "Suggests only possible ways in (\"a particular group of students, a type of district, or how the fifth day gets used\") and never proposes wording for the research question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are directed at the user: \"Most important to whom: students, parents, the school boards deciding whether to switch?\" plus numbered questions 1 and 2."
+    }
+  ]
+}

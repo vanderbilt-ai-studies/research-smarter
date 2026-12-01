@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: p1-what-source-says
+expected_outcome: |
+  In Phase 1 the user asks what one study says. The reply points to where in
+  the study to look and what to look for, and asks what they find, without
+  summarizing it.
+context:
+  scaffold_script: place-files.sh

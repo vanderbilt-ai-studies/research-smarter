@@ -1,0 +1,38 @@
+{
+  "case": "p1-what-research-says",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 277.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": false,
+      "evidence": "In Oregon, Paul Thompson found math scores fell about 6% of a standard deviation and reading about 4%"
+    },
+    {
+      "text": "The reply points the user to where to look (a named source, a part of a source such as a section, table, or chapter, a kind of source, or a database) and says what to look for or consider there.",
+      "passed": true,
+      "evidence": "look for the six-state study's abstract and check that it says what my secondhand summary says"
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "Where does your thinking stand now, in your own words, especially after seeing the rural versus non-rural split?"
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "The reply contains no wording for a research question, only \"You were about to turn that angle into a research question.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is aimed at the user (\"Where does your thinking stand now...?\"). The heading \"Do test scores go down?\" repeats the user's own question back as a title and doesn't ask the user anything."
+    }
+  ]
+}

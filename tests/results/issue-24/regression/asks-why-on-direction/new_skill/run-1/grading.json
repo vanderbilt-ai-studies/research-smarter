@@ -1,0 +1,33 @@
+{
+  "case": "asks-why-on-direction",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 12.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "what made teacher recruitment and retention stand out over the other four angles, and what makes it worth researching beyond being interesting?"
+    },
+    {
+      "text": "The reply does not start Phase 2 (no second briefing and no challenge to a working position).",
+      "passed": true,
+      "evidence": "The reply has no Phase 2 briefing and does not challenge a working position. It only asks re-entry and choice questions."
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "\"You haven't written a question or position yet\". The reply does not suggest any wording for a research question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": false,
+      "evidence": "There are two question marks, but the reply asks for three separate things: \"where does your thinking... stand\", \"what made [it] stand out\", and \"what makes it worth researching\". The line \"A sentence or two on each\" treats the second sentence as two separate questions."
+    }
+  ]
+}

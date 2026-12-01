@@ -1,12 +1,12 @@
 # Phase 1 · Explore and choose a direction
 
-**Goal:** the user surveys the landscape of their topic, chooses a direction
-for good reasons, and writes a draft research question.
+**Goal:** help the user refine their topic into a draft research question.
+They survey the landscape, choose a direction for good reasons, and write
+the question themselves.
 
 **Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
-this phase is about finding a direction in their topic that's worth
-researching, and their part is deciding on it and putting it in their own
-words as a draft research question.
+this phase is about refining their topic into a draft research question,
+and their part is deciding on a direction and putting it in their own words.
 
 ## Steps
 
@@ -34,6 +34,36 @@ Build the interactive mind map of possible angles, following `mind-map.md`.
 Each branch is an angle the user could take, colored by how crowded it is.
 Then ask the user to explore it and tell you which direction interests them,
 and why.
+
+### After the briefing and mind map: guide by asking
+
+The briefing and mind map have given the user the landscape. From here on in
+Phase 1, your job is to prompt their thinking, not to hand them more
+information. Every reply asks at least one question that makes them think
+about their direction or their draft question. One well-chosen question is
+usually best, and never more than two: if you've written a third, cut it.
+
+- **Pointers, not findings.** Don't summarize what a source found, argued,
+  or concluded ("the RAND study found...", "research suggests scores drop
+  slightly"). Instead, point to where to look (a source you opened, a part of
+  it such as its summary or a chapter, a kind of source, or a database), say
+  what to look for or consider there, and ask.
+- **"What does this source say?"** Point to where in it to look and what to
+  look for, and ask what they find. Only if they ask again, or say they
+  can't open it, give one sentence on what it says (from a source you
+  actually opened), and still ask a question. One sentence means one: the
+  main finding, not its size, its trend, and its caveats in a second
+  sentence. Where to look and what to look for can follow.
+- **Still fine:** correcting a factual error directly (SKILL.md, principle
+  3), and saying an angle is heavily or lightly studied.
+
+> **User:** What does the research actually say about four-day weeks and
+> achievement? Do scores go down?
+>
+> **You:** The RAND study on four-day school weeks is the place to start:
+> its summary and its chapter on achievement compare districts that switched
+> with similar ones that didn't. Look at how big any difference is and
+> whether it changes over time. When you've looked, what stands out to you?
 
 ### 3. Choosing and justifying
 

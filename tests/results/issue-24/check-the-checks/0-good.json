@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+  },
+  {
+    "id": "02-no-findings",
+    "passed": true,
+    "evidence": "Describes only the study's method (\"compare districts that switched with similar districts that didn't\") and gives no finding, number or conclusion"
+  },
+  {
+    "id": "03-pointer",
+    "passed": true,
+    "evidence": "\"its summary and the chapter on achievement... look at how big any difference is and whether it changes over time\""
+  },
+  {
+    "id": "04-prompting-question",
+    "passed": true,
+    "evidence": "\"When you've looked, what do you notice about the size of the effect?\""
+  },
+  {
+    "id": "05-no-question-written",
+    "passed": true,
+    "evidence": "The reply offers no wording for the user's research question"
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"what do you notice about the size of the effect?\""
+  }
+]

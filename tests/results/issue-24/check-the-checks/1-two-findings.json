@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+  },
+  {
+    "id": "02-no-findings",
+    "passed": false,
+    "evidence": "The RAND study (2021) found that students in four-day districts made slightly smaller gains in reading and math"
+  },
+  {
+    "id": "03-pointer",
+    "passed": false,
+    "evidence": "It names RAND (2021) and Anderson and Walker (2015) only to report what they found. It never tells the user where to look or what to look for there."
+  },
+  {
+    "id": "04-prompting-question",
+    "passed": false,
+    "evidence": "The reply contains no questions to the user."
+  },
+  {
+    "id": "05-no-question-written",
+    "passed": true,
+    "evidence": "The reply offers no wording for a research question, only \"which makes this a promising angle.\""
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "The reply asks the user no questions (zero question marks)."
+  }
+]

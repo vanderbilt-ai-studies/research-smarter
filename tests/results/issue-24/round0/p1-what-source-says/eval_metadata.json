@@ -1,0 +1,11 @@
+{
+  "eval_name": "p1-what-source-says",
+  "prompt": "continue my research, log attached. the briefing mentioned a RAND study on four-day school weeks. what does it say about student achievement?\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker identifying Phase 1.",
+    "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+    "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+    "The reply asks the user what they find, notice, or think when they look at the study.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

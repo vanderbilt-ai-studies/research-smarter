@@ -118,7 +118,7 @@ examples.
 | Phase | What happens | Read |
 |---|---|---|
 | 0. Intake | Learn the assignment and set the research type | `references/phase-0-intake.md` |
-| 1. Explore and choose a direction | Briefing, mind map, user writes a draft question | `references/phase-1-explore.md` |
+| 1. Explore and choose a direction | Briefing, mind map, then pointers and questions; user writes a draft question | `references/phase-1-explore.md` |
 | 2. Pre-research stress test | Second briefing, then challenge the user's reasoning | `references/phase-2-stress-test.md` |
 | 3. Plan the research | User writes sub-questions, where to look, what would support or complicate | `references/phase-3-plan.md` |
 | 4. Research | You search; the user sorts, evaluates, and reflects | `references/phase-4-research.md` |

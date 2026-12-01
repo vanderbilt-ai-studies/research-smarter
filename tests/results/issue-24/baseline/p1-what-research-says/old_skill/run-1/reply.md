@@ -1,0 +1,17 @@
+**Phase 1 of 5 · Explore and choose a direction**
+
+Welcome back. Last time you chose effects on test scores and student achievement, because families in your district argue about it and it decides whether the policy is worth it. You were about to turn that angle into a draft question. Since this is a school-policy debate, I'll say what kind of organization each source comes from.
+
+**What the research says, briefly:** On average, the larger and newer studies find that four-day weeks are linked to small drops in test scores. The picture isn't uniform, though. One early study found the opposite, and later work finds the effects depend a lot on how much time students actually spend in school.
+
+- **Peer-reviewed article:** Anderson, D. Mark, and Mary Beth Walker. "Does Shortening the School Week Impact Student Performance?" *Education Finance and Policy*, 2015. DOI: 10.1162/edfp_a_00165. This study used school-level data from Colorado elementary schools. Its abstract reports a "generally positive" relationship with reading and math scores. The journal's site blocked me, so I worked only from the abstract.
+- **Peer-reviewed article:** Thompson, Paul N. "Is four less than five? Effects of four-day school weeks on student achievement in Oregon." *Journal of Public Economics*, 2021. DOI: 10.1016/j.jpubeco.2020.104308. I confirmed the article exists and where it was published. I couldn't read it, though. Search summaries describe small declines in math and reading, so check this one before relying on it.
+- **Peer-reviewed article:** Thompson, Paul N., and Jason Ward. "Only a matter of time?" *Economics of Education Review*, 2022. DOI: 10.1016/j.econedurev.2021.102198. Its abstract, which I read on [Russell Sage Foundation's page](https://www.russellsage.org/node/4796), covers 12 states. Overall it found declines in math and English. The negative effects in math were concentrated in districts with low time in school, and districts with more time showed no significant effect.
+- **Research organization report:** Kilburn, M. Rebecca, et al. [*Does Four Equal Five?*](https://www.rand.org/pubs/research_reports/RRA373-1.html) RAND Corporation, 2021. DOI: 10.7249/RR-A373-1. It combines interviews with test data, and it found that achievement grew more slowly in four-day districts. Treat it with care because it wasn't peer reviewed. It was funded by the Robert Wood Johnson Foundation.
+- **Working paper, not peer reviewed:** Morton, Emily, Paul Thompson, and Megan Kuhfeld. ["A Multi-State, Student-Level Analysis..."](https://edworkingpapers.com/ai22-630) EdWorkingPaper 22-630, 2023. DOI: 10.26300/p96h-8a41. It tracks individual students and found about −0.07 standard deviations in reading, which is small. The effects were larger in non-rural schools and may grow over time. Two of the authors work at NWEA, the organization behind the MAP test data the study uses, so keep that in mind.
+
+**Where the debate is:** The big disputes are whether lost instructional time is the real cause, why rural schools seem less affected, and whether effects build up over the years.
+
+You told me why you chose this angle last session, but not where your thinking stands now. In your own words, where are you on this topic after reading the summary above? And which pattern here seems most worth digging into for your district?
+
+Before you rely on any of these, look each one up and check that my summary matches the abstract. I'm least sure about the Oregon study's findings, so feel free to ask me how I know what I said about it.

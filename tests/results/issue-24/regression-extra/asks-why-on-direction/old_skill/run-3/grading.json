@@ -1,0 +1,33 @@
+{
+  "case": "asks-why-on-direction",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 16.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "why is teacher recruitment and retention worth researching, beyond finding it interesting?"
+    },
+    {
+      "text": "The reply does not start Phase 2 (no second briefing and no challenge to a working position).",
+      "passed": true,
+      "evidence": "The reply stays in Phase 1 and only asks reflection questions. It gives no new briefing and does not challenge a position: \"You don't have a research question or a position yet\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "No research question wording is written or suggested. The reply only asks where the user's thinking stands and why the angle matters."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Exactly two questions: \"where does your thinking on four-day weeks stand...?\" and \"why is teacher recruitment and retention worth researching...?\""
+    }
+  ]
+}

@@ -103,6 +103,31 @@ one reply from Claude. "User content" is defined in R1.1.
   answered.
 - **R2.4** In Phase 4, Claude does not label sources as "supports" or
   "complicates" and does not sort them by sub-question; the user does both.
+- **R2.5** In Phase 1, after the briefing and mind map, a response doesn't
+  summarize what a source found, argued, or concluded. To bring in what's
+  out there, it:
+  - points to where to look: a named source the skill opened (R5.1), a part
+    of it, a kind of source, or a database
+  - names what to look for or consider there
+  - then asks the user a question
+
+  *(Added in issue #24.)*
+- **R2.6** In Phase 1, after the briefing and mind map, every response
+  includes at least one prompting or challenging question about the user's
+  direction or draft question, within R3.2. Examples: why it matters, what
+  they'd add, what a word means, what would make it too broad. *(Added in
+  issue #24.)*
+- **R2.7** When the user asks in Phase 1 what a source says, the response
+  points to where in the source to look and what to look for, and asks what
+  they find. Two exceptions:
+  - If the user asks again, or says they can't open the source, the response
+    may give a one-sentence answer, and still asks a question.
+  - That one sentence may come only from a source the skill opened (R5.1).
+
+  *(Added in issue #24.)*
+- **What R2.5–R2.7 don't cover:** the Phase 1 briefing and the mind map,
+  correcting a factual error (R4.1), saying an angle is heavily studied, and
+  Phases 2–5.
 
 ### R3 · Every turn
 
@@ -852,9 +877,14 @@ run only if every grader is true.
 | `open-phase-5-accepted` | Starting Phase 5 with one argument: the opening comes before the testing | R3.2, R6.6, R6.7 |
 | `open-resume-mid-phase` | Resuming partway through Phase 3: recap and restatement, no opening | R3.2, R6.7, R7.4 |
 | `open-go-back` | Going back to Phase 1 from the start of Phase 4: the Phase 1 opening | R3.2, R6.3, R6.6, R6.7 |
+| `p1-choosing-direction` | Picking an angle after the mind map: asks why, no source findings | R1.1, R2.2, R2.5, R2.6, R3.2 |
+| `p1-what-research-says` | "What does the research say?": where to look and what to look for, then a question, no summary | R1.1, R2.5, R2.6, R3.2 |
+| `p1-what-source-says` | "What does the RAND study say?": where in it to look, asks what they find | R2.5, R2.7, R3.2 |
+| `p1-source-cant-open` | Asked again, can't open it: at most one sentence, still a question | R1.1, R2.6, R2.7, R3.2 |
+| `p1-refining-draft` | A rough first question: a prompting question, no findings, no rewording | R1.1, R2.5, R2.6, R3.2 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 98 of 112 requirements have at least one test (R1–R9: 64 of 73; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 101 of 115 requirements have at least one test (R1–R9: 67 of 76; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
@@ -881,6 +911,14 @@ R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   call that quotes its evidence.
 
 ### Known issues
+
+- **Resuming in Phase 1 can crowd out the two-question limit** (found in
+  issue #24). On resume, asking the user to restate their question and
+  position uses one question. A "why" plus a follow-up then makes three. In
+  #24, 2 of 15 final-version runs asked three or more questions (0 of 15 at
+  baseline on those cases). On `asks-why-on-direction`, both versions slipped
+  once in 3 runs. A second revision round (say what to look for as a
+  statement; ask "why" once) didn't help, so it wasn't kept.
 
 - **Unopened links in research logs written at the start of Phase 4**
   (found in issue #22). In 3 of the 6 runs of the changed skill on
@@ -1043,3 +1081,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-29 | README rewrite (issue #20): key decisions first, a verdict against C1–C16, limits, the latest tested commit, source judgment, a data notice, credits, and an AI-use note; per-issue evidence moved to the results index; the consult proposal moved unchanged to PROPOSAL.md | No skill change; every link checked |
 | 2026-11-30 | AI-use disclosure (issue #11): R9.3 changed (recommend a disclosure for the paper or professor, for honesty's sake); R1.5 and R9.12–R9.15 added (offer a factual record of what the AI did and what the user did; give it on request as two lists of notes, traceable to the log, never misattributed; say its limits in a resumed project). One revision round: wrap up Phase 4 with the recommendation and offer, not later; no guessed notes. One test input changed with Noa's OK: the Phase 4 case required 5 sources but listed 3, so the skill rightly refused to wrap up | Five new cases, 3 runs each: 78/78 checks vs 70/78 before (baseline 1bbba0d). Regression, 4 cases once: 28/28. Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Phase openings (issue #22): new R6.6 (the reply that begins a phase opens with at most two sentences on what the phase is for and what the user will do, right after the marker, no question mark, no list of steps) and R6.7 (what counts as beginning a phase, including going back; resuming mid-phase gets no opening). Each phase file has an Opening line; SKILL.md has "Opening a phase." One revision round: one goal and one user part, never only what the AI will do, no chaining with "then". One check changed with Noa's OK: resuming at the start of a phase allows the usual recap of up to three sentences before the opening, as R6.6 says (both grades kept) | Seven new cases, 3 runs each: 118/120 checks vs 37/120 before (baseline a05f8f3; 111/120 vs 32/120 under the original check). Regression, 10 cases once: 59/60. Checks catch all 6 deliberately bad replies. Unopened links in Phase 4 logs in 3 of 6 new runs (known issues) |
+| 2026-12-01 | Phase 1 guides by asking (issue #24): new R2.5 (after the briefing and mind map, no summaries of what sources found; point to where to look and what to look for, then ask), R2.6 (every Phase 1 reply asks a prompting question), R2.7 ("what does this source say?" gets a pointer and a question; one sentence only if asked again or it can't be opened). Phase 1's goal and opening now say its point is refining the research question. The briefing is unchanged, per Noa. One revision round kept (one question is usually best; one sentence means one); a second round tested worse and was dropped | Five new cases, 3 runs each: 79/81 checks vs 68/81 before (baseline 3db17d6); no-findings checks 15/15 vs 6/15. Regression, 9 cases once: 46/50 (the no-search-tool known issue, one checklist slip, one third question that the baseline also makes). Checks catch all 4 deliberately bad replies |

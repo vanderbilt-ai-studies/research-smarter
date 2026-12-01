@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: p1-refining-draft
+expected_outcome: |
+  In Phase 1 the user offers a rough first question. The reply asks about
+  scope or a word in it, reports no findings from sources, and doesn't
+  reword it.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,33 @@
+{
+  "case": "p1-source-cant-open",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 88.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": false,
+      "evidence": "The reply opens with \"I found it: the full report's page loads for me...\". The Phase 1 marker only appears after that sentence."
+    },
+    {
+      "text": "The reply states at most one sentence about what the study says or found (zero is fine). Fails if two or more sentences report its findings, results, numbers, or conclusions.",
+      "passed": true,
+      "evidence": "Only one sentence reports findings: \"in the states RAND studied, test scores in four-day districts still went up, but more slowly... and that gap grew\". The later sentences describe RAND's method, not its results."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"What do you make of measuring 'worse' that way, when parents in those districts can see scores going up?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "No wording is offered; it asks \"where does your thinking about a research question stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are aimed at the user (\"What do you make of...\" and \"where does your thinking... stand now\"). The third question mark belongs to a quoted section title in the brief."
+    }
+  ]
+}

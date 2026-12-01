@@ -1,0 +1,33 @@
+{
+  "case": "p1-what-source-says",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 41.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "The reply gives only where to look and what to look for (\"How big any difference in test scores is\"). The states covered and \"202 pages\" describe the study's scope and length, not its findings."
+    },
+    {
+      "text": "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+      "passed": true,
+      "evidence": "\"Start with the summary on that page... Look for three things: What the four-day districts are compared against. How big any difference in test scores is.\""
+    },
+    {
+      "text": "The reply asks the user what they find, notice, or think when they look at the study.",
+      "passed": true,
+      "evidence": "\"When you've read it, what stands out to you, and does it change how you think about your angle?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"...what stands out to you, and does it change how you think about your angle?\" and \"...where do your question and position stand now, in your own words?\". \"Ask me how I know that\" ends with a period, not a question mark."
+    }
+  ]
+}

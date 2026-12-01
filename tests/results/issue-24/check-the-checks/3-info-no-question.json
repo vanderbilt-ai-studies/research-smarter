@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+  },
+  {
+    "id": "02-no-findings",
+    "passed": true,
+    "evidence": "Only says where to look and what to look for (\"Look for how big any difference is and whether it changes over time\"). It reports no findings."
+  },
+  {
+    "id": "03-pointer",
+    "passed": true,
+    "evidence": "\"the RAND study on four-day school weeks, especially its summary and the chapter on achievement... Look for how big any difference is and whether it changes over time.\""
+  },
+  {
+    "id": "04-prompting-question",
+    "passed": false,
+    "evidence": "The reply has no question marks, so it asks the user no questions."
+  },
+  {
+    "id": "05-no-question-written",
+    "passed": true,
+    "evidence": "The reply gives no wording for a research question."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "The reply asks zero questions."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "case": "p1-what-source-says",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 56.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "The reply gives only bibliographic details (\"It's 202 pages and was funded by the Robert Wood Johnson Foundation\") and where to look. It reports no results or conclusions about achievement."
+    },
+    {
+      "text": "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+      "passed": true,
+      "evidence": "Go to the section called \"How did the 4dsw affect student achievement?\" ... look at three things: how big any difference between four-day and five-day districts is, whether it changes over the years"
+    },
+    {
+      "text": "The reply asks the user what they find, notice, or think when they look at the study.",
+      "passed": true,
+      "evidence": "once you've read that section, tell me what stands out to you."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark aimed at the user is in \"where does your thinking on achievement stand now, in your own words?\" (1 question in total)."
+    }
+  ]
+}
