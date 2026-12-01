@@ -12,7 +12,7 @@
 
 - **Baseline:** the skill as of commit `a05f8f3` (tag `v1.0`), copied with
   `git archive`.
-- **Final version:** the commit that closes #22.
+- **Final version:** committed as `74a5d83`.
 - **In-between versions:**
   - Round 0 ran on all seven cases.
   - Round 1 (one goal and one user part, never only what the AI will do,
