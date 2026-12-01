@@ -153,7 +153,8 @@ skill's files are identical.
 [`74a5d83`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/74a5d83);
 and [#24](https://github.com/vanderbilt-ai-studies/research-smarter/issues/24)
 (after the briefing, Phase 1 guides by asking instead of summarizing
-sources). Every result and
+sources), commit
+[`dea4e79`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/dea4e79). Every result and
 its commit are in the [results index](tests/results/README.md).
 
 ## Source judgment

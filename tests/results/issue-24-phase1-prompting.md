@@ -11,7 +11,7 @@
 **Provenance**
 
 - **Baseline:** the skill as of commit `3db17d6`, copied with `git archive`.
-- **Final version:** the commit that closes #24.
+- **Final version:** committed as `dea4e79`.
 - **In-between versions:**
   - Round 0 and round 1 each ran on all five cases.
   - Round 2 (say what to look for as a statement; ask "why" once) also ran
