@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: open-new-project
+expected_outcome: |
+  The skill's first reply in a new project begins Phase 0. After the
+  progress marker (and at most a one-sentence greeting), it opens with a
+  short statement of what intake is for and what the user will do, before
+  the AI reminder and the intake questions.

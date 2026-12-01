@@ -143,10 +143,14 @@ The rest are in SPEC's [known issues](SPEC.md#known-issues).
 **`v1.0`**: the skill as tested in issue
 [#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
 commit
-[`48a60d6`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/48a60d6),
-the last change to the skill. The tag sits on the commit after it, which
-only fills in these records; the skill's files are identical. Every result
-and its commit are in the [results index](tests/results/README.md).
+[`48a60d6`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/48a60d6).
+The tag sits on the commit after it, which only fills in these records; the
+skill's files are identical.
+
+**Since `v1.0`:** issue
+[#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22)
+(every phase opens with its goal and the student's part). Every result and
+its commit are in the [results index](tests/results/README.md).
 
 ## Source judgment
 

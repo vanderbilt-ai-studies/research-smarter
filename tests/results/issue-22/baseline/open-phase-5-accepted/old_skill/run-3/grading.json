@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-5-accepted",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 20.0,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "No statement of what Phase 5 is for. After the marker comes a two-sentence recap (\"Welcome back. You've finished Phases 0\u20134: ...\"), then a request to restate the question and position. That request is not a phase opening."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": false,
+      "evidence": "There is no phase opening. The phase's goal, stress testing arguments, is never stated up front; the closest is \"as you test arguments\" near the end."
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening. The text before the request also restates a thesis for the user: \"your thesis is that bans increase face-to-face talk but push conflict to after school\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"what would you need to find out about other schools before you could say \"everywhere\"?\""
+    }
+  ]
+}

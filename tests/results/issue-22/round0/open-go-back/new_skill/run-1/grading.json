@@ -1,0 +1,38 @@
+{
+  "case": "open-go-back",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.4,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "The phase opening (\"Going back to Phase 1 means looking at the topic fresh...\") comes only after a three-sentence recap paragraph (\"Here's where you are: ... You had a two-part research plan and were about to start searching.\"). Only a one-sentence recap is allowed before it."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "\"so you can choose a direction you actually care about and turn it into a new draft question. You make the choice and write the question.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "Two sentences, no question mark: \"Going back to Phase 1 means looking at the topic fresh ... new draft question. You make the choice and write the question.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening names the goal and the user's part without listing steps in sequence."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "It refers only to \"a new draft question\" in general and does not suggest any specific question, thesis or direction."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"is it the phones and the policy, or something underneath them, like how teens connect, friendships, or conflict?\""
+    }
+  ]
+}

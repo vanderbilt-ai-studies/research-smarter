@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#17
+## The skill: issues #6–#22
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ questions, criteria, and standards."
 | #12 | Political topics | `2494d7a` | `a703ac2` | 84/87 vs 68/87 | [issue-12](issue-12-political-sources.md) |
 | #13 | Critical thinking and critical reading | `a703ac2` | `02ea497` | 79/81 vs 56/81 | [issue-13](issue-13-critical-thinking.md) |
 | #11 | AI-use disclosure | `1bbba0d` | `48a60d6` | 78/78 vs 70/78 | [issue-11](issue-11-ai-use-disclosure.md) |
+| #22 | Phase openings | `a05f8f3` | the commit closing #22 | 118/120 vs 37/120 | [issue-22](issue-22-phase-openings.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -81,6 +82,7 @@ From issue #19 on, that rule changes (below).
 | #17 | The new link check and the grader's DOI list now read escaped slashes in JSON | A bug in my new check falsely flagged DOIs from Crossref and OpenAlex | Yes, every run | Corrected a false "mixed-up DOIs" finding |
 | (decision) | The bar checks allow labeled doctoral dissertations, not master's theses | Noa's decision on the source bar | No: new runs | — |
 | #11 | `disc-end-phase4-offer`: the assignment now requires 3 peer-reviewed sources instead of 5 (test input), **approved by Noa in advance** under the new rule | The log listed only 3 sources, so the skill correctly said Phase 4 wasn't finished and never reached the disclosure | No: both versions were rerun; the earlier runs are kept in `issue-11/before-input-fix/` | The case now tests what it's meant to: new skill 18/18, old 13/18 |
+| #22 | `01-opening-first` in four "resume at the start of a phase" cases: allows the usual recap of up to three sentences before the opening, not one, **approved by Noa in advance** | The check contradicted R6.6 as approved, which puts the R7.4 recap of two or three sentences first | Yes, every baseline, round 0 and round 1 run of those cases; `grading.json` (old) and `grading-v2.json` (new) are both kept | Baseline 32→37/120, round 0 104→112/120, final 111→118/120 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

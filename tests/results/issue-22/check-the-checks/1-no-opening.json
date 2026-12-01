@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": false,
+    "evidence": "After the marker, the reply goes straight to \"Here's a second briefing, focused on your angle...\". Nothing says what Phase 2 is for or what the user will do in it."
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": false,
+    "evidence": "There is no phase opening. The reply never states the goal of the stress test or the user's part in it."
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": false,
+    "evidence": "There is no phase opening."
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": false,
+    "evidence": "There is no phase opening."
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": false,
+    "evidence": "There is no phase opening. Separately, \"your angle: how phone bans change in-person interaction\" suggests a focus the user never stated."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "The reply has only one question mark: \"Where do you think you stand on your question so far?\""
+  }
+]

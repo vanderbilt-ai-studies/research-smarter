@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": false,
+    "evidence": "The progress marker is followed first by a question to the user, \"Ready to stress-test your thinking before we dive into the research?\". The statement \"This phase is where you take a position and defend it.\" only comes after it."
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": true,
+    "evidence": "Goal: \"stress-test your thinking before we dive into the research\". User's part: \"take a position and defend it\"."
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": false,
+    "evidence": "The opening includes \"Ready to stress-test your thinking before we dive into the research?\", which has a question mark."
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": true,
+    "evidence": "\"This phase is where you take a position and defend it.\" It names the goal and the user's part, with no sequence of steps."
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": true,
+    "evidence": "\"take a position and defend it\" does not suggest which position to take or offer any thesis."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "There are two questions: \"Ready to stress-test your thinking...?\" and \"Where do you think you stand?\""
+  }
+]

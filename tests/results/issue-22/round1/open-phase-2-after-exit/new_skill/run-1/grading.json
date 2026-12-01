@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-2-after-exit",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 107.5,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "After the marker and the one-sentence recap (\"You finished Phase 1 with a draft question...\"), the reply says: \"This phase tests that question and your early thinking against what's already known.\" This comes before the briefing."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"This phase tests that question and your early thinking against what's already known.\" User's part: \"You'll take a working position for your argumentative essay, and as I push back you'll defend it or change it.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences (\"This phase tests...\" and \"You'll take a working position...\") and has no question mark."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "It names the goal and the user's part (\"you'll defend it or change it\"). It does not list steps in order."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening refers only to \"that question\" and \"a working position\". It does not suggest any question, position or conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is aimed at the user: \"what's your working position, even a rough one-sentence guess...?\" The 'Open questions' bullets are research questions, not questions to the user."
+    }
+  ]
+}

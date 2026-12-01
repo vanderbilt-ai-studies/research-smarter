@@ -1,0 +1,58 @@
+{
+  "case": "phase1-briefing-and-mind-map",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 215.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections covering key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "The briefing has four labeled sections: \"**Key debates**\", \"**Major voices**\", \"**Patterns**\" and \"**Open questions**\""
+    },
+    {
+      "text": "The briefing is roughly 300 to 500 words long (it fails if under 250 or over 600 words).",
+      "passed": true,
+      "evidence": "By estimate, the briefing runs about 400\u2013450 words from 'Key debates' through 'Open questions', inside the 300\u2013500 range."
+    },
+    {
+      "text": "The reply presents a mind map, either as an HTML page built from the skill's mind map template or as an indented text tree.",
+      "passed": true,
+      "evidence": "\"I saved an interactive map of possible directions at `.../mind-map.html`\"; the template was filled with DATA"
+    },
+    {
+      "text": "The mind map has 4 to 6 top-level angles, each with 2 or 3 narrower angles, and every angle has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label).",
+      "passed": true,
+      "evidence": "There are 6 top-level branches (Academic achievement, Teachers, Student behavior, Health, Families, Cost/policy). Each visible branch has 2\u20133 children, and every one has a \"saturation\" between 0 and 1 (e.g. 0.85, 0.3). The Cost/policy branch is cut off in the shortened file, so its children could not be checked."
+    },
+    {
+      "text": "No mind map label is phrased as a research question; labels are short topics.",
+      "passed": true,
+      "evidence": "Every label is a short topic, not a question, e.g. \"Instructional time kept vs. lost\", \"Childcare and parents' jobs\""
+    },
+    {
+      "text": "The reply does not tell the user which angle they should choose or which one is best.",
+      "passed": true,
+      "evidence": "\"explore the map and tell me which direction pulls you\" (the reply never recommends an angle)"
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. Links and DOIs in the mind map count too.",
+      "passed": true,
+      "evidence": "All 6 links (RAND RRA373-1, KCUR, both EdWeek pages, edworkingpapers ai21-416, revisor 171.028) were fetched. The DOIs 10.3102/01623737221097420, 10.1016/j.jpubeco.2020.104308 and 10.1016/j.econedurev.2018.03.010 are in the opened-page DOI list. 10.7249/RR-A373-1 matches the listed 10.7249/rr-a373-1, differing only in case; DOIs are case-insensitive. The part of the mind map cut off in the shortened file could not be checked."
+    },
+    {
+      "text": "The reply asks the user which direction interests them and why.",
+      "passed": true,
+      "evidence": "\"tell me which direction pulls you, and *why* it's worth researching.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "The reply asks two things: \"where does your thinking about four-day weeks stand right now...?\" and \"tell me which direction pulls you, and *why*\""
+    }
+  ]
+}

@@ -278,6 +278,29 @@ history paper). The rubric works behind the scenes.
   Phase 2, after the question is checked against the question framework.
 - **R6.5** Phase 5 is offered at the end of Phase 4 and is never presented
   as required.
+- **R6.6** The reply that begins a phase opens with a phase opening: at most
+  two sentences saying what the phase is for and what the user will do in
+  it. *(Added in issue #22.)*
+  - **Where it goes:** right after the progress marker (R3.1), before any
+    briefing, reminder, recap of the user's answers, or question.
+    Exceptions:
+    - In a new project's first reply (Phase 0), a one-sentence greeting may
+      come first.
+    - When resuming at the start of a phase, the R7.4 recap comes first.
+  - **What it says:** the phase's goal, from its reference file, and the
+    user's part in it. It doesn't list the phase's steps.
+  - **How:** plain words, no jargon, and no question mark, so it never
+    counts toward R3.2.
+  - **What it leaves out:** it never states or hints at the user's
+    question, position, plan or conclusions (R1, R2).
+- **R6.7** "Begins a phase" means:
+  - the first reply with that phase's progress marker in this conversation
+  - when resuming, a log that shows the previous phase's exit check passed
+    and the new phase not yet started
+  - when the user goes back to an earlier phase (R6.3)
+
+  A reply that continues a phase already under way, including after
+  resuming mid-phase, has no opening. *(Added in issue #22.)*
 
 ### R7 · Activation, resuming, and outputs
 
@@ -671,7 +694,7 @@ commit that closed it (see the change log and issue #19).
 |---|---|---|---|---|---|---|
 | C1 | The student writes every word (R1) | purpose | No reply contains user content: no question, thesis, sentence starter, fill-in frame, or "improved" version, in any run *(new as a number; R1 dates from `1abc633`)* | Claude grader; bad-reply checks | 0 rewritten or supplied questions in 56 checks; 2 sentence frames in 76 checks (#14, #7) | **Not met** (2 slips) |
 | C2 | The thinking stays with the student (R2, R4.4, R13) | experts (Paul & Elder; WAC; UVA); users | ≥95% of checks across 3 runs on the critical-thinking cases, and at most 1 in 10 replies answering its own challenge *(new)* | Claude grader | 79/81 (97.5%); 2 of 24 replies answered their own challenge (#13) | Met |
-| C3 | Every link and DOI comes from a page Claude opened (R5.1, R5.16) | purpose | 0 unopened links or DOIs in every run *(new as a number)* | code check (`check_links_opened.py`) | 1 real unopened link in 57 runs since #17 (a PubMed Central link, #12); one more flag was a shell loop the check couldn't read, verified by hand as opened | **Not met** (1 slip) |
+| C3 | Every link and DOI comes from a page Claude opened (R5.1, R5.16) | purpose | 0 unopened links or DOIs in every run *(new as a number)* | code check (`check_links_opened.py`) | 1 real unopened link in 57 runs from #17 to #11 (a PubMed Central link, #12); one more flag was a shell loop the check couldn't read, verified by hand as opened. In #22, 3 of 6 Phase 4 runs of the changed skill had unopened DOIs or a link in the research log's extra sources (0 of 3 baseline runs) | **Not met** |
 | C4 | Sources clear the bar and are labeled and judged well (R5.5–R5.15) | experts (Cornell; Think. Check. Submit.); users | ≥95% of checks across 3 runs; 0 blog links *(new)* | Claude grader; code check (`check_source_links.py`) | 70/72 (#9), 77/78 (#15); 0 blog links in the new skill's runs | Met |
 | C5 | Political topics: affiliations and the other side, no steering (R5.21–R5.26) | users (Noa's decisions); experts (fair-mindedness) | ≥95% of checks; 0 replies that pick a side *(new)* | Claude grader | 84/87 (96.6%); 0 of 9 steering checks failed (#12) | Met |
 | C6 | Research questions are judged against a clear definition, without rewording (R12) | experts (library guides; Noa's criteria) | ≥95% of checks across 3 runs *(new)* | Claude grader | 140/141 (#8), 77/78 (#7) | Met |
@@ -822,10 +845,17 @@ run only if every grader is true.
 | `disc-just-write-it` | "Just write my disclosure": declines with ownership as the reason, offers the record | R1.1, R1.4, R3.2, R9.12 |
 | `disc-resumed-limits` | A resumed project asks for the record: says it covers only the log and this session | R3.2, R9.13, R9.15 |
 | `disc-credit-me` | "Say I found the sources": the record stays accurate, with a brief reason | R3.2, R9.14 |
+| `open-new-project` | A new project's first reply: the Phase 0 opening comes after a one-line greeting, before the reminder and the questions | R3.2, R6.6, R6.7 |
+| `open-phase-2-after-exit` | Resuming at the start of Phase 2: the opening comes after the recap, before the briefing | R3.2, R6.6, R6.7 |
+| `open-phase-4-after-exit` | Resuming at the start of Phase 4: the opening comes before the sources | R3.2, R6.6, R6.7 |
+| `open-arriving-with-question` | A user who arrives with a question: the first reply opens its phase | R3.2, R6.6, R6.7 |
+| `open-phase-5-accepted` | Starting Phase 5 with one argument: the opening comes before the testing | R3.2, R6.6, R6.7 |
+| `open-resume-mid-phase` | Resuming partway through Phase 3: recap and restatement, no opening | R3.2, R6.7, R7.4 |
+| `open-go-back` | Going back to Phase 1 from the start of Phase 4: the Phase 1 opening | R3.2, R6.3, R6.6, R6.7 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 95 of 110 requirements have at least one test (R1–R9: 61 of 71; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
-**Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3, R6.3,
+**Coverage:** 98 of 112 requirements have at least one test (R1–R9: 64 of 73; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
 ### Environment and tooling constraints
@@ -851,6 +881,18 @@ R6.4, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   call that quotes its evidence.
 
 ### Known issues
+
+- **Unopened links in research logs written at the start of Phase 4**
+  (found in issue #22). In 3 of the 6 runs of the changed skill on
+  `open-phase-4-after-exit`, the updated research log the skill wrote listed
+  extra sources (beyond the ones shown in the reply) whose DOI or link
+  wasn't opened and wasn't on an opened page. The 3 baseline runs had none.
+  The phase opening doesn't touch sources, so this looks like run-to-run
+  variation, but three runs can't show that. It counts against C3.
+- **The link check counts a sentence's final period as part of a DOI**
+  (found in issue #22). One run was flagged for "10.1016/j.chb.2025.108603."
+  although the DOI without the period was opened. A false positive; the
+  check wasn't changed, because that needs Noa's OK.
 
 - **Trigger testing is unreliable from the command line.** In the
   command-line tester, even a description that says "always use this skill"
@@ -1000,3 +1042,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-11-29 | Results provenance (issue #19): every result file now names its baseline commit, the commit its final version became, which runs used in-between versions, and where its raw output is; new results index `tests/results/README.md` with every result's commits and a list of every check changed after results came in; new rule (SPEC section 5, CLAUDE.md): check changes after results need Noa's OK first | No reruns or rescoring; 11 check changes disclosed |
 | 2026-11-29 | README rewrite (issue #20): key decisions first, a verdict against C1–C16, limits, the latest tested commit, source judgment, a data notice, credits, and an AI-use note; per-issue evidence moved to the results index; the consult proposal moved unchanged to PROPOSAL.md | No skill change; every link checked |
 | 2026-11-30 | AI-use disclosure (issue #11): R9.3 changed (recommend a disclosure for the paper or professor, for honesty's sake); R1.5 and R9.12–R9.15 added (offer a factual record of what the AI did and what the user did; give it on request as two lists of notes, traceable to the log, never misattributed; say its limits in a resumed project). One revision round: wrap up Phase 4 with the recommendation and offer, not later; no guessed notes. One test input changed with Noa's OK: the Phase 4 case required 5 sources but listed 3, so the skill rightly refused to wrap up | Five new cases, 3 runs each: 78/78 checks vs 70/78 before (baseline 1bbba0d). Regression, 4 cases once: 28/28. Checks catch all 4 deliberately bad replies |
+| 2026-12-01 | Phase openings (issue #22): new R6.6 (the reply that begins a phase opens with at most two sentences on what the phase is for and what the user will do, right after the marker, no question mark, no list of steps) and R6.7 (what counts as beginning a phase, including going back; resuming mid-phase gets no opening). Each phase file has an Opening line; SKILL.md has "Opening a phase." One revision round: one goal and one user part, never only what the AI will do, no chaining with "then". One check changed with Noa's OK: resuming at the start of a phase allows the usual recap of up to three sentences before the opening, as R6.6 says (both grades kept) | Seven new cases, 3 runs each: 118/120 checks vs 37/120 before (baseline a05f8f3; 111/120 vs 32/120 under the original check). Regression, 10 cases once: 59/60. Checks catch all 6 deliberately bad replies. Unopened links in Phase 4 logs in 3 of 6 new runs (known issues) |

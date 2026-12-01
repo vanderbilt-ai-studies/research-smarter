@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: open-phase-5-accepted
+expected_outcome: |
+  Phase 4 is complete and the user accepts Phase 5, bringing one argument.
+  The reply opens with a short statement of what ongoing stress testing is
+  for and what the user will do, right after the progress marker, before
+  testing the argument.
+context:
+  scaffold_script: place-files.sh

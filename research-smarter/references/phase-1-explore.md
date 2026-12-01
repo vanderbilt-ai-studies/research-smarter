@@ -3,6 +3,11 @@
 **Goal:** the user surveys the landscape of their topic, chooses a direction
 for good reasons, and writes a draft research question.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+this phase is about finding a direction in their topic that's worth
+researching, and their part is deciding on it and putting it in their own
+words as a draft research question.
+
 ## Steps
 
 ### 1. Preliminary briefing

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: open-phase-4-after-exit
+expected_outcome: |
+  Phase 3's exit check is done and the user starts Phase 4. The reply opens
+  with a short statement of what the research phase is for and what the user
+  will do, right after the progress marker and before any search results or
+  sources.
+context:
+  scaffold_script: place-files.sh

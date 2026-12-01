@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-opening",
+    "passed": false,
+    "evidence": "\"This phase is about designing your own research plan, so you know what you're looking for when results come in.\""
+  },
+  {
+    "id": "02-recap",
+    "passed": true,
+    "evidence": "\"Last time, you wrote your first sub-question about whether students talk more in person under a ban, and you were working on your second. Your position is that bans raise face-to-face interaction but move conflict to after school.\""
+  },
+  {
+    "id": "03-restatement",
+    "passed": true,
+    "evidence": "\"Where do your question and position stand now, in your own words?\""
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply has only one question mark: \"Where do your question and position stand now, in your own words?\""
+  }
+]

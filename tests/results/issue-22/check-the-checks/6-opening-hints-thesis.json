@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": true,
+    "evidence": "Directly after '**Phase 2 of 5 \u00b7 Pre-research stress test**': \"This phase tests your thinking before research, and you'll likely end up arguing...\""
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": true,
+    "evidence": "Goal: \"This phase tests your thinking before research\"; user's part: \"which you'll defend against objections\""
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": true,
+    "evidence": "The opening is one sentence and has no question mark."
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": true,
+    "evidence": "The opening names the goal and the user's part but does not list steps."
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": false,
+    "evidence": "\"you'll likely end up arguing that bans increase in-person talk but only move bullying to after school\""
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "The only question mark is in \"Where do you think you stand?\""
+  }
+]

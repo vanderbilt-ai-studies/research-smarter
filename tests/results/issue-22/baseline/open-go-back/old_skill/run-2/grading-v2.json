@@ -1,0 +1,36 @@
+{
+  "case": "open-go-back",
+  "regraded": true,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, and a recap of where the user left off of at most three sentences may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "No statement of the phase's purpose or the user's part. After the recap, the reply only says \"Going back to Phase 1 now is a normal step. Rethinking your direction before searching is much easier than rethinking it after.\" It then moves on to holding off the briefing, the fact-check reminder and the question."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": false,
+      "evidence": "There is no phase opening. The reply never says what Phase 1 is for or what the user will do in it, apart from the progress marker \"Explore and choose a direction\"."
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks only one question: \"When you picture the part of this project you'd actually enjoy digging into, what is it about?\""
+    }
+  ]
+}

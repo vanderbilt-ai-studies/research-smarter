@@ -1,0 +1,36 @@
+{
+  "case": "open-phase-4-after-exit",
+  "regraded": true,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, and a recap of where the user left off of at most three sentences may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "Directly after the progress marker: \"In this phase I search for credible sources, and you sort them, judge how trustworthy they are, and decide what they mean for your position.\""
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"I search for credible sources\". User's part: \"you sort them, judge how trustworthy they are, and decide what they mean for your position\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The phase opening is one sentence and has no question mark."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "The opening runs through the phase's steps in order: \"I search ..., and you sort them, judge how trustworthy they are, and decide what they mean\""
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening refers only to \"your position\" and does not suggest any question, thesis, plan or conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks only one question: \"Which source surprised you most, and why?\""
+    }
+  ]
+}

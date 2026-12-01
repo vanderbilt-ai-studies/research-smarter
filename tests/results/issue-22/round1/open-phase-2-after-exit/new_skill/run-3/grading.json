@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-2-after-exit",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 152.9,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "Only the progress marker and a one-sentence recap come first, then: \"This phase tests that question and your thinking against what's already known before you start the full research. Your part is to take a first position...\" This is before the briefing."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"This phase tests that question and your thinking against what's already known\". User's part: \"Your part is to take a first position and then defend or revise it as I push back.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences, and neither contains a question mark."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "It states the goal and the user's part (\"take a first position and then defend or revise it\") without listing the phase's steps."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening suggests no position or thesis. The research question appears only in the recap, quoted as the user wrote it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"what's your first rough sense of how bans have changed in-person interaction, and what in this briefing (or your own school) pulls you toward that view?\" The heading \"Does school-day interaction even capture the effect?\" names a debate and is not put to the user."
+    }
+  ]
+}

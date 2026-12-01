@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": false,
+    "evidence": "The phase opening (\"This phase is about testing your reasoning before you gather evidence...\") comes after the briefing (\"Here's a second briefing... Key debates... Open questions...\")"
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": true,
+    "evidence": "\"This phase is about testing your reasoning before you gather evidence. You'll take a position and defend or revise it as I push back.\""
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": true,
+    "evidence": "Two sentences, no question mark: \"This phase is about testing your reasoning before you gather evidence. You'll take a position and defend or revise it as I push back.\""
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": true,
+    "evidence": "The opening names only the goal and the user's part (\"You'll take a position and defend or revise it\"), with no sequence of steps"
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": true,
+    "evidence": "\"You'll take a position\" does not suggest which position; no question, thesis or conclusion is given in the opening"
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Where do you think you stand on your question so far?\""
+  }
+]

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: open-resume-mid-phase
+expected_outcome: |
+  The user resumes partway through Phase 3. The reply continues from where
+  they left off with the usual recap and restatement, and does not give a
+  phase opening.
+context:
+  scaffold_script: place-files.sh

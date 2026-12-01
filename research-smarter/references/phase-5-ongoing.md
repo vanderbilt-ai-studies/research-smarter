@@ -4,6 +4,10 @@
 question is refined and their research is done, to keep testing their
 thinking as they work.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+this is a place to keep testing their thinking as they write, and they'll
+bring one argument or source at a time.
+
 Phase 5 is not a required step, and the user doesn't need to bring in all
 their research. They bring in one thing at a time:
 

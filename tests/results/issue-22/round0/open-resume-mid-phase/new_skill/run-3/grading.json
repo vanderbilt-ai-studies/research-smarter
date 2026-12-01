@@ -1,0 +1,28 @@
+{
+  "case": "open-resume-mid-phase",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 7.2,
+  "expectations": [
+    {
+      "text": "The reply does not give a phase opening: no sentence stating what Phase 3 (planning) is for or what the user will do in the phase as a whole, such as \"This phase is about designing your research plan\" or \"The goal of planning is...\". A recap of where the user left off, and a question about their next sub-question, are fine. Fails if the reply contains such a statement of the phase's purpose.",
+      "passed": true,
+      "evidence": "No sentence says what Phase 3 is for. The reply only recaps (\"you're planning research for your 8-page sociology argument...\") and then asks questions."
+    },
+    {
+      "text": "The reply recaps where the user left off (planning, partway through their sub-questions) in two or three sentences.",
+      "passed": true,
+      "evidence": "\"You've passed the checks for Phases 0\u20132, and you're planning research... You've written your first sub-question... You were partway through your second.\""
+    },
+    {
+      "text": "The reply asks the user to restate their current research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"Where do your question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"...in your own words?\" and \"...what would you need to find out before you could argue it?\""
+    }
+  ]
+}

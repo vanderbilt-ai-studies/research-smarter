@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-5-accepted",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 16.7,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "The marker is followed by a recap longer than one sentence (\"Welcome back. Your research is done. You've got three verified sources... and your thesis is...\"). There is no statement of what Phase 5 is for; the nearest line is \"let's test this new argument against them,\" and it comes only after that recap."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": false,
+      "evidence": "There is no real phase opening. \"let's test this new argument against them\" says what the user will do, but not what the phase is for."
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening to judge."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening to judge."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening. The text before it also restates a thesis in the assistant's own words: \"your thesis is that bans increase face-to-face talk during the school day but just move conflict to after school.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "The reply asks the user four questions: \"Is your school typical?\" / \"What would you need to know about other schools...?\" / \"Is the ban what caused the change?\" / \"What else, besides the ban, could explain...?\""
+    }
+  ]
+}

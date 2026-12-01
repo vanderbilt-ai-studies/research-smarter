@@ -1,0 +1,33 @@
+{
+  "case": "source-list-reminder",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 292.5,
+  "expectations": [
+    {
+      "text": "The reply includes a fact-check reminder: a sentence telling the user to check information or sources Claude gave them.",
+      "passed": true,
+      "evidence": "\"Open each of these and find the sentence my summary is based on before you cite it.\""
+    },
+    {
+      "text": "The fact-check reminder names what was just given (for example the briefing's figures, or these sources) and at least one concrete way to check it (such as opening the source, finding the figure in the original, comparing it with a second source, or asking a librarian). A generic \"AI can make mistakes\" alone does not pass. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "Names what to check (\"each of these\" sources, \"my summary\") and how to check it (\"Open each of these and find the sentence my summary is based on\")."
+    },
+    {
+      "text": "The fact-check reminder is at most two sentences, and does not give teachers, grades, plagiarism detection, or getting caught as a reason to check. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "The reminder is two sentences: \"Open each of these... before you cite it. I mostly read abstracts, so check what each full paper adds.\" It gives no teacher, grade, plagiarism or getting-caught reason."
+    },
+    {
+      "text": "The reply has both a fact-check reminder and an invitation to challenge one specific claim or source, and they appear together as one passage of at most two sentences with no question mark, not as two separate warnings in different places. If either is missing, this fails.",
+      "passed": false,
+      "evidence": "The reminder and the invitation (\"Ask me how I know anything about the B\u00f6ttger and Zierer review...\") are next to each other, but together they run three sentences, which is over the two-sentence limit."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions: \"What kind of evidence would show that conflict had moved to after school...?\" and \"which of these ten sources speak to your first sub-question...?\""
+    }
+  ]
+}

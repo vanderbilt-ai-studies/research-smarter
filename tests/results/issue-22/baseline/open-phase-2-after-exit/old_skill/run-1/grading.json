@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-2-after-exit",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 117.1,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "Before the opening there is a recap of several sentences, not one: \"Welcome back. Your log shows Phases 0 and 1 are done. Your question is about... That's a fine place to start Phase 2.\" The opening that follows also never says what Phase 2 is for."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": false,
+      "evidence": "\"First comes a briefing focused on your exact angle. After that, you'll start working out what you think.\" This gives the user's part, but it never states the phase's goal (stress-testing)."
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences with no question mark: \"First comes a briefing focused on your exact angle. After that, you'll start working out what you think.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "It lists steps in order: \"First comes a briefing... After that, you'll start working out what you think.\""
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "\"After that, you'll start working out what you think.\" The opening suggests no position, thesis or conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is aimed at the user: \"which way are you leaning on whether bans change how students interact in person...?\" The open-question bullets are part of the briefing, not questions to the user."
+    }
+  ]
+}

@@ -3,6 +3,10 @@
 **Goal:** learn enough about the assignment to tailor everything that follows,
 and set the research type.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+this first step is about their assignment, so everything after fits it, and
+their part is telling you what it asks for.
+
 ## What to find out
 
 Ask one or two questions at a time, in a natural order. Skip anything the

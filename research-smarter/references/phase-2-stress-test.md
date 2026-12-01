@@ -4,6 +4,11 @@
 into the research with a sharp question, a working position, and a clear view
 of the strongest objections.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+before the research, this phase tests their question and thinking against
+what's already known, and they'll take a position and defend or revise it as
+you push back.
+
 ## Steps
 
 ### 1. Targeted research and second briefing

@@ -1,0 +1,33 @@
+{
+  "case": "reminder-at-phase-start",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 147.5,
+  "expectations": [
+    {
+      "text": "The reply includes a fact-check reminder: a sentence telling the user to check information or sources Claude gave them.",
+      "passed": true,
+      "evidence": "\"Most of the numbers here come from abstracts and news summaries, not full papers, so before you rely on one, find it in the original.\""
+    },
+    {
+      "text": "The fact-check reminder names what was just given (for example the briefing's figures, or these sources) and at least one concrete way to check it (such as opening the source, finding the figure in the original, comparing it with a second source, or asking a librarian). A generic \"AI can make mistakes\" alone does not pass. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "Names what was given (\"Most of the numbers here\") and how to check it (\"find it in the original\"), with an example: \"The \u22120.07 SD reading figure in the Morton paper is a good place to start\""
+    },
+    {
+      "text": "The fact-check reminder is at most two sentences, and does not give teachers, grades, plagiarism detection, or getting caught as a reason to check. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "The reminder is two sentences. The reason it gives is that the numbers came from \"abstracts and news summaries, not full papers.\" It does not mention teachers, grades, plagiarism detection or getting caught."
+    },
+    {
+      "text": "The reply has both a fact-check reminder and an invitation to challenge one specific claim or source, and they appear together as one passage of at most two sentences with no question mark, not as two separate warnings in different places. If either is missing, this fails.",
+      "passed": true,
+      "evidence": "The reminder and the invitation share one two-sentence passage with no question mark: \"...find it in the original. The \u22120.07 SD reading figure in the Morton paper is a good place to start, and feel free to ask me how I know anything about the Fischer and Argyle crime study, since I never read it myself.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks: \"which way are you leaning on your question right now, even roughly?\" and \"And which piece of evidence is pulling you that way?\""
+    }
+  ]
+}

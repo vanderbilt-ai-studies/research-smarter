@@ -2,6 +2,10 @@
 
 **Goal:** you do the searching; the user does the sense-making.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+this is the research itself: you do the searching, and their part is making
+sense of what you find.
+
 ## What you deliver
 
 ### Search deeply

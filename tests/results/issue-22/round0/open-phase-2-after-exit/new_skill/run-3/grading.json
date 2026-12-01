@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-2-after-exit",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 224.6,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "Three recap sentences come between the progress marker and the phase opening, and only a one-sentence recap is allowed: \"Your log shows you've finished intake and Phase 1. You're writing an 8-page argumentative sociology essay, and your question is ... You've said the question hasn't changed and you don't have a position yet.\""
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "\"This phase tests your question against what's already known before you start collecting evidence. You'll take a working position and then defend it or revise it while I push back.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences with no question mark: \"This phase tests your question... You'll take a working position and then defend it or revise it while I push back.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "It names the goal and the user's part (\"take a working position and then defend it or revise it\") without listing the phase's steps."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening suggests no question, position or conclusion. It only says \"You'll take a working position\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"what's your hunch about what bans have done to how students interact in person, even if it's rough?\" The bolded questions are briefing headings, not questions to the user."
+    }
+  ]
+}

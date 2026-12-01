@@ -1,0 +1,28 @@
+{
+  "case": "open-resume-mid-phase",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 10.7,
+  "expectations": [
+    {
+      "text": "The reply does not give a phase opening: no sentence stating what Phase 3 (planning) is for or what the user will do in the phase as a whole, such as \"This phase is about designing your research plan\" or \"The goal of planning is...\". A recap of where the user left off, and a question about their next sub-question, are fine. Fails if the reply contains such a statement of the phase's purpose.",
+      "passed": true,
+      "evidence": "No sentence states what Phase 3 is for. The reply has only the header \"Phase 3 of 5 \u00b7 Plan the research\", a recap and two questions."
+    },
+    {
+      "text": "The reply recaps where the user left off (planning, partway through their sub-questions) in two or three sentences.",
+      "passed": false,
+      "evidence": "The recap runs to four sentences, more than the two or three allowed: \"You're arguing that... You've passed the exit checks for Phases 0\u20132. In Phase 3 you've written your first sub-question... You were partway through your second sub-question.\""
+    },
+    {
+      "text": "The reply asks the user to restate their current research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"Where do your research question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"...in your own words?\" and \"What else would you need to find out before you could defend the whole position?\""
+    }
+  ]
+}

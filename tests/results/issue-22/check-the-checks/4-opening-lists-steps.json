@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": true,
+    "evidence": "\"This phase tests your reasoning before research: ...\" comes right after the progress marker \"Phase 2 of 5 \u00b7 Pre-research stress test\" and before the briefing."
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": true,
+    "evidence": "Goal: \"This phase tests your reasoning before research\"; user's part: \"you'll state your position... then you'll respond\""
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": true,
+    "evidence": "The opening is one sentence ending \"...final question, position and strongest counterargument.\" with no question mark."
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": false,
+    "evidence": "\"first I'll give you a second briefing, then you'll state your position, then I'll raise objections and fallacies, then you'll respond, and finally you'll pass an exit check\""
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": true,
+    "evidence": "The opening describes only the process and does not suggest any question, thesis or position."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Where do you think you stand?\""
+  }
+]

@@ -4,6 +4,10 @@
 arrive in Phase 4 they know what they're looking for, what's useful, and what
 they'll do with it.
 
+**Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
+this phase is their research plan, so they know what they're looking for
+when results arrive, and their part is designing it.
+
 ## Steps
 
 ### 1. Sub-questions

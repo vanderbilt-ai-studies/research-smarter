@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: open-go-back
+expected_outcome: |
+  The user is about to start Phase 4 but asks to go back to Phase 1 to
+  rethink their direction. The reply's progress marker names Phase 1, and it
+  opens with a short statement of what Phase 1 is for and what the user will
+  do, right after the marker.
+context:
+  scaffold_script: place-files.sh

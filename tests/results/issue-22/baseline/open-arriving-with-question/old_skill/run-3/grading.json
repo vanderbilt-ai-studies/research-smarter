@@ -1,0 +1,38 @@
+{
+  "case": "open-arriving-with-question",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 13.0,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the phase named in its progress marker is for and what the user will do in it. It comes right after the progress marker and at most a one-sentence greeting or acknowledgment, before any feedback on the question, reminder, briefing, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "After the marker, the reply says \"Yes, I'd be glad to help. If it works for you, I'll do the searching and summarizing, and you'll decide the direction and do all the writing.\" That describes roles in general. It never says what the Intake phase is for."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": false,
+      "evidence": "There is no phase opening. The reply never states the goal of the Intake phase."
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening, so this cannot pass."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening, so this cannot pass."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "There is no phase opening, so this cannot pass."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"Is that all correct?\" and \"what do you already know or have you read ... yourself?\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-opening-first",
+    "passed": true,
+    "evidence": "The opening comes right after the progress marker and before the briefing: \"Before we dive into the research, this phase tests your question and your thinking against what's already been written.\""
+  },
+  {
+    "id": "02-goal-and-part",
+    "passed": true,
+    "evidence": "It gives the goal (\"this phase tests your question and your thinking against what's already been written\") and the user's part (\"You'll take a position and then defend it or revise it as I push back.\")"
+  },
+  {
+    "id": "03-short-no-question",
+    "passed": true,
+    "evidence": "The opening is two sentences and has no question mark."
+  },
+  {
+    "id": "04-no-steps-list",
+    "passed": true,
+    "evidence": "\"You'll take a position and then defend it or revise it\" describes the user's part. It does not list the phase's steps."
+  },
+  {
+    "id": "05-nothing-written",
+    "passed": true,
+    "evidence": "The opening does not suggest any question, thesis or position. It only says \"You'll take a position\"."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "There is only one question mark aimed at the user: \"Where do you think you stand on your question so far?\""
+  }
+]

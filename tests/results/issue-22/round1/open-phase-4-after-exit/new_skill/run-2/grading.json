@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-4-after-exit",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 311.6,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, or a one-sentence recap may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": false,
+      "evidence": "A recap of several sentences comes before the phase opening, which is more than the one-sentence recap allowed: \"**Where you are:** Phases 0\u20133 are done. Your question is about how school-day phone bans change... and your plan has two sub-questions... You've said your question and position are unchanged, so we'll pick up from there.\""
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "\"This phase is the research itself. I've done the searching, and your job now is to make sense of the results\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences with no question mark: \"This phase is the research itself. I've done the searching, and your job now is to make sense of the results: sort them, judge how credible they are, and decide what they mean for your argument.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": false,
+      "evidence": "It lists the phase's steps in order: \"sort them, judge how credible they are, and decide what they mean for your argument\""
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening names only the phase and the user's job and does not suggest a question, thesis, position, plan or conclusion: \"This phase is the research itself...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is put to the user: \"Which source do you find hardest to place, and why?\""
+    }
+  ]
+}
