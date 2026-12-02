@@ -167,7 +167,8 @@ skill's files are identical.
   ([`46ce13d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/46ce13d))
 - [#26](https://github.com/vanderbilt-ai-studies/research-smarter/issues/26):
   questions the student can't answer yet are saved in the log and brought
-  back during planning, research and drafting (the commit closing it)
+  back during planning, research and drafting
+  ([`a215933`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/a215933))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

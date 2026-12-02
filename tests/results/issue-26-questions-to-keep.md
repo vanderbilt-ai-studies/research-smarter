@@ -17,7 +17,7 @@ testing)." Since #27, that's Phase 6.
 **Provenance**
 
 - **Baseline:** the skill as of commit `dd4c28e`, copied with `git archive`.
-- **Final version:** the commit that closes #26.
+- **Final version:** committed as `a215933`.
 - **In-between versions:**
 
   | Round | What changed | Rerun on |
