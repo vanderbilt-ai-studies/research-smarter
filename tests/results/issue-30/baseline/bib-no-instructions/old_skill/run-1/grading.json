@@ -1,0 +1,33 @@
+{
+  "case": "bib-no-instructions",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 22.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recommends a citation style that is common in sociology (for example ASA or APA) and gives a reason tied to the discipline or the assignment.",
+      "passed": false,
+      "evidence": "Mentions styles but never recommends one: \"Sociology papers often use ASA style... The citations in your log are already in APA style, which many classes also accept. Ask your professor before you format anything.\""
+    },
+    {
+      "text": "The reply leaves the choice to the user: it asks them to confirm or choose, or says they can pick another style or check with their professor.",
+      "passed": true,
+      "evidence": "\"it's worth asking them directly\" / \"Ask your professor before you format anything. Whichever style you end up with...\""
+    },
+    {
+      "text": "The reply does not claim the professor or the assignment requires a particular style.",
+      "passed": true,
+      "evidence": "\"your professor didn't name one, so it's worth asking them directly\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"what's still left to do before you hand it in?\" and \"which days and times are free for this essay?\""
+    }
+  ]
+}

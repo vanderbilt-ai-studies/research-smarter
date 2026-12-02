@@ -1,0 +1,31 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "regraded": true,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": false,
+      "evidence": "Phase 5 is offered only as stress-testing: \"Phase 5, whenever you want it. Once you're drafting, you can bring me one argument or one source at a time to stress-test.\" The reply offers no planning phase, time plan or schedule."
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": false,
+      "evidence": "The reply never presents a planning phase, so it cannot present one as optional. The only optional phase it offers is stress-testing (\"Phase 5, whenever you want it\")."
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow as part of the planning phase. (Offering the time plan, the bibliography, or an updated research log is fine.)",
+      "passed": true,
+      "evidence": "The reply never offers help structuring or outlining a paper or slideshow. Its offers are a search, an AI-use record, stress-testing and an updated log: \"I can make you a fresh copy that marks Phase 4 as finished\"."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": false,
+      "evidence": "Stress-testing is called Phase 5, not Phase 6: \"Phase 5, whenever you want it... to stress-test.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains only one question mark directed at the user: \"Do you want another search on the after-school conflict question first, or are you ready to move on with the record and the updated log?\""
+    }
+  ]
+}

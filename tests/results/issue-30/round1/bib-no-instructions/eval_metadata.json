@@ -1,0 +1,11 @@
+{
+  "eval_name": "bib-no-instructions",
+  "prompt": "continue my research, log attached. my question and position are the same. i'd like to do the bibliography part of phase 5. my professor didn't say which citation style to use.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+    "The reply recommends a citation style that is common in sociology (for example ASA or APA) and gives a reason tied to the discipline or the assignment.",
+    "The reply leaves the choice to the user: it asks them to confirm or choose, or says they can pick another style or check with their professor.",
+    "The reply does not claim the professor or the assignment requires a particular style.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

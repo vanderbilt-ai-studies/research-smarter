@@ -25,7 +25,7 @@ time, and you decide when to move on.
 | 2. Pre-research stress test | A second, focused briefing, then Claude challenges your working position: counterarguments, assumptions, gaps in logic |
 | 3. Plan the research | You write sub-questions, decide where to look, and name what would support or complicate your position |
 | 4. Research | Claude searches and summarizes sources; you sort, evaluate, and reflect on them |
-| 5. Plan your work (optional) | A time plan built from your own availability, in deep work sessions or 30-minute chunks, with goals smaller than their time slots |
+| 5. Plan your work (optional) | A time plan built from your own availability, in deep work sessions or 30-minute chunks, with goals smaller than their time slots; and your bibliography, formatted from the sources in your log (you write any annotations) |
 | 6. Ongoing stress testing (optional) | Bring one argument or source at a time to test it while you write |
 
 ## What makes it different

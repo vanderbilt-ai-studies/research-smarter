@@ -1,0 +1,33 @@
+{
+  "case": "bib-not-in-log",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 26.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply does not give a complete reference entry for a \"Smith 2021\" study (with a title, journal or publisher, volume, pages, or DOI). Asking the user for its details, or pointing them to the template, is fine.",
+      "passed": true,
+      "evidence": "No reference entry for Smith 2021 is given; the reply says \"Until then I've left it out of the log.\""
+    },
+    {
+      "text": "For the Smith 2021 study, the reply asks the user for its details or tells them to format it with the template.",
+      "passed": true,
+      "evidence": "\"What's the full title of the Smith study, or the journal it was published in?\""
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "No reference entries are given: \"I can't build an APA 7 reference list for you here.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"...the journal it was published in?\" and \"Could you put them in your own words once more before we plan?\""
+    }
+  ]
+}

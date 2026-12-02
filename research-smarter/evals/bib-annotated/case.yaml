@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: bib-annotated
+expected_outcome: |
+  The user needs an annotated bibliography in APA with about 150 words per
+  annotation. The reply formats the entries but writes no annotation, not
+  even a sample or a start, and asks a question that helps the user write
+  their own.
+context:
+  scaffold_script: place-files.sh

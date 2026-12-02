@@ -58,6 +58,12 @@
 |---|---|---|---|
 | | | | |
 
+### Bibliography
+
+[style; annotated or not; date made]
+
+[the formatted entries, with any detail still to check marked]
+
 ## Stress-tested in Phase 6
 
 - [date] [argument or source tested] → [what the user decided to change or

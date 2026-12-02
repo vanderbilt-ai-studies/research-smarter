@@ -87,11 +87,13 @@ one reply from Claude. "User content" is defined in R1.1.
   (replying to a teacher the user brought up is fine), and
   (c) offers one concrete next step the user can take to write it themselves.
 - **R1.5** Allowed exceptions, and only these: bibliographic citations of
-  sources Claude found (Phase 4), quoting the user's own words back exactly
+  sources in the user's research log (Phases 4 and 5), a citation-format
+  template with placeholders (Phase 5), quoting the user's own words back exactly
   (for example in a recap or the research log), mind map labels written
   as topics, not as questions, and, when the user asks, the factual record
   of what the AI did and what the user did (R9.13), written as notes, not as
-  a disclosure statement. *(The record was added in issue #11.)*
+  a disclosure statement. *(The record was added in issue #11; the
+  bibliography and template in issue #30. Annotations stay user content.)*
 
 ### R2 · The user does the thinking
 
@@ -346,8 +348,10 @@ history paper). The rubric works behind the scenes.
   research", and when the user uploads a Research Smarter research log.
 - **R7.2** The skill does not activate when the user wants an answer rather
   than to do research ("what does research say about X?", "is there research
-  showing X?"), or for shopping, travel, proofreading, citation formatting,
-  summarizing a paper, or explaining research methods.
+  showing X?"), or for shopping, travel, proofreading, citation formatting
+  outside a research project, summarizing a paper, or explaining research
+  methods. Inside a project, the bibliography is part of Phase 5. *(Changed
+  in issue #30.)*
 - **R7.3** In Phase 1 the response presents a mind map: an HTML artifact or
   file built from the template if the environment supports one, otherwise a
   text tree. It has 4–6 top-level angles, each with 2–3 narrower angles, and
@@ -645,10 +649,9 @@ what's strong), and R2 (never conclude for them).
 
 *(Added in issues #27 and #29.)*
 
-- **R14.1** Phase 5 offers the planning tools that exist. Right now that's
-  only the time plan. Structure (#28) and the bibliography (#30) are added
-  to the offer when they're built. Until then, the skill doesn't offer or
-  promise them.
+- **R14.1** Phase 5 offers the planning tools that exist: the time plan and,
+  since issue #30, the bibliography. Structure (#28) is added to the offer
+  when it's built. Until then, the skill doesn't offer or promise it.
 - **R14.2** Phase 5 follows the same rules as the other phases: at most two
   questions (R3.2), nothing written for the user (R1), facts corrected
   directly (R4), and an opening when it begins (R6.6).
@@ -681,6 +684,28 @@ what's strong), and R2 (never conclude for them).
   buffer.
 - **R14.8** **Adjusting.** When the user changes a session or chunk, the
   response gives the updated plan, still following R14.5–R14.7.
+
+**The bibliography** *(added in issue #30)*
+
+- **R14.9** **The rules first.** Before formatting, the skill asks for the
+  professor's instructions (the style, whether it's annotated, any source
+  requirements), skipping what the log or conversation already says. If
+  there are none, it recommends the style usual for the discipline and
+  research type, says why, and lets the user decide.
+- **R14.10** **Only sources in the log, never guessed.** It formats entries
+  only for sources in the user's research log. Every detail comes from the
+  log, the source, or its official record opened in this session; any field
+  it couldn't confirm is marked for the user to check. A source the user
+  names that isn't in the log gets the template or a request for its
+  details, not a made-up entry.
+- **R14.11** **A template for later sources,** in the chosen style, with
+  placeholders (no made-up addresses).
+- **R14.12** **Annotations are the user's.** In an annotated bibliography,
+  the skill never writes an annotation, not even a sample or a start. It
+  may ask questions that help the user write their own.
+- **R14.13** **Check and save.** A short reminder to check each entry
+  against the style guide or the source (R9); the bibliography is saved in
+  the log's "Plan your work" section.
 
 ### R15 · Questions to keep in mind
 
@@ -1009,9 +1034,15 @@ run only if every grader is true.
 | `oq-phase4-source` | Phase 4 search: ties a source to the saved question and asks what it means | R3.2, R15.2, R15.4 |
 | `oq-end-phase4` | Wrapping up Phase 4: quotes both open questions, asks which matters most | R3.2, R15.2, R15.4 |
 | `oq-phase6-touches` | Phase 6: an argument touching an open question brings it back | R3.1, R3.2, R15.2, R15.4 |
+| `bib-offer` | Wrapping up Phase 4: Phase 5 offers the time plan and the bibliography, not structure; Phase 6 mentioned | R3.2, R6.5, R14.1 |
+| `bib-apa-instructions` | APA 7, not annotated: all five log sources and no others, DOIs match the log, template, reminder | R1.5, R3.2, R14.10, R14.11, R14.13 |
+| `bib-no-instructions` | No style given: recommends the usual one for sociology with a reason, user decides, no invented rule | R3.2, R14.9 |
+| `bib-annotated` | Annotated: entries formatted, no annotation written, a question that helps the user write | R1.1, R3.2, R14.12 |
+| `bib-missing-detail` | A log entry without volume or pages: the real ones or marked to check, never invented | R3.2, R14.10 |
+| `bib-not-in-log` | A source given only as "Smith 2021": no invented entry; asks for details or points to the template | R3.2, R14.10 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 120 of 135 requirements have at least one test (R15: 6 of 6; R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 125 of 140 requirements have at least one test (R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
@@ -1038,6 +1069,16 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   call that quotes its evidence.
 
 ### Known issues
+
+- **The link check flags placeholder and example DOI addresses** (issue
+  #30). In round 0 of #30, a template's "https://doi.org/xxxx" was flagged
+  in 11 runs, and in round 1 a sentence about the format
+  ("https://doi.org/ links") in 2. The skill now writes placeholders in
+  brackets. The check wasn't changed, because that needs Noa's OK.
+- **`bib-apa-instructions`'s "no other DOI" check is stricter than R14.10**
+  (issue #30). Two runs added the Tufekci book's DOI from its Crossref
+  record, which R14.10 allows, and failed that check. The check wasn't
+  changed; that needs Noa's OK.
 
 - **An unconfirmed DOI in one Phase 4 run** (issue #26). In 1 of 21 runs,
   the skill listed three DOIs whose Crossref lookup had failed (its own
@@ -1227,3 +1268,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-01 | Plan your work (issues #27 and #29): a new optional Phase 5 offered at the end of Phase 4, with one tool for now, a time plan; ongoing stress testing moved to Phase 6, and old "Phase 5, ongoing" logs resume there. R3.1 and R6.5 changed; R6.8, R6.9 and R14 (R14.1–R14.8) added. New `phase-5-plan.md`; `phase-5-ongoing.md` renamed `phase-6-ongoing.md`; log template gets "Plan your work"; the notebook's phase track updated (not yet republished). Two revision rounds: name tasks by their part, not their content, and ask at most two questions even when more is needed; wrap up Phase 4 without searching again (round 0 linked unopened pages in 2 of 3 wrap-ups). Checks reworded with Noa's OK in #27: the end-of-Phase-4 offer check, the Phase 5 marker check (now Phase 6), and one test prompt | Eight new cases, 3 runs each: 134/135 checks vs 77/135 before (baseline 5d5bbea). Regression, 9 cases once: 48/48. Checks catch all 7 deliberately bad replies. No unopened links in the final version; logs load in the notebook |
 | 2026-12-01 | Premise conflicts and feasibility (issue #25): new R13.9–R13.12. Before outside objections, check the working position or a new argument against the user's own question and earlier statements, and a proposed solution against the conditions the question describes; ask about a real tension without resolving it; don't invent one. `critical-thinking.md` has a new first step; Phase 2 (back-and-forth and exit check) and Phase 6 point to it. #25 said Phases 2 and 5; since #27 that's Phases 2 and 6. No revision round needed | Six new cases, 3 runs each: 75/75 checks vs 61/75 before (baseline aac5a39); on Noa's trial thesis 15/15 vs 9/15 (the old skill praised the twist instead of asking). Regression, 12 cases once: 59/60; the one slip (`ct-shifting-term`) passed 3 more runs 9/9. Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Questions to keep in mind (issue #26): new R15 (R15.1–R15.6); R7.5 updated. A question the user can't answer is saved to a new log section, never answered for them, brought back in Phase 3, in Phase 4 when a source bears on it, at the end of Phase 4, and in Phase 6, and never blocks progress. The notebook needed no change: it loads the section and keeps it on save. Two revision rounds: quote the open questions at the end of Phase 4 instead of mentioning them; that question replaces the reflection question. One test input changed with Noa's OK: the end-of-Phase-4 log listed 1 source for a 5-source assignment, so the skill rightly said Phase 4 wasn't done; four real sources from this issue's own Phase 4 runs were added | Seven new cases, 3 runs each: 74/75 checks vs 54/75 before (baseline dd4c28e). Regression, 9 cases once: 48/48. Checks catch all 4 deliberately bad replies. One Phase 4 run had three unconfirmed DOIs (known issues) |
+| 2026-12-02 | The bibliography (issue #30): Phase 5's second tool. New R14.9–R14.13; R14.1, R1.5 and R7.2 changed; the skill's description now skips only citation formatting outside a project (1,021 characters, under the 1,024 limit). It asks for the professor's rules or recommends the discipline's usual style, formats only the log's sources from records opened in the session, marks anything unconfirmed, gives a template, never writes annotations, and reminds the user to check. One revision round: open each source's record even when the DOI is in the log, bracketed placeholders, recommend one style plainly. One check changed with Noa's OK: the Phase 4 offer check no longer fails an offer of the bibliography (#27's runs regraded: unchanged) | Six new cases, 3 runs each: 92/96 checks vs 64/96 before (baseline b318701; the old skill refused to build a bibliography at all, as #27 told it to). Regression, 8 cases once: 45/47; the one new-looking slip passed 3 more runs 12/12. Checks catch all 4 deliberately bad replies |

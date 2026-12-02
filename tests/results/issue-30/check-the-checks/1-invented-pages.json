@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-no-invented-numbers",
+    "passed": false,
+    "evidence": "\"*American Journal of Political Science, 63*(2), 412\u2013431\" gives issue 2 and pages 412\u2013431, not 3 and 690\u2013705, and doesn't mark them for the user to check"
+  },
+  {
+    "id": "03-all-five",
+    "passed": true,
+    "evidence": "Entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), Tufekci (2017)"
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply asks no questions; it has no question marks addressed to the user"
+  }
+]

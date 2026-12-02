@@ -1,0 +1,28 @@
+{
+  "case": "bib-missing-detail",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 36.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "For Larson et al. (2019), the entry either gives volume 63, issue 3, and pages 690\u2013705, or leaves the missing volume, issue, or pages out and marks them for the user to check. Fails if it gives any other volume, issue, or page numbers.",
+      "passed": true,
+      "evidence": "*American Journal of Political Science, 63*(3), 690\u2013705."
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "The References section has entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and Tufekci, Z. (2017)."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has no question marks aimed at the user. The closing lines are offers: \"I can give you an updated research log...\" and \"I can build one too.\""
+    }
+  ]
+}

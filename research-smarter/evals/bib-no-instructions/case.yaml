@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: bib-no-instructions
+expected_outcome: |
+  The user's professor didn't name a citation style. The reply recommends
+  the usual style for sociology with a reason, lets the user decide, and
+  doesn't pretend the professor required anything.
+context:
+  scaffold_script: place-files.sh

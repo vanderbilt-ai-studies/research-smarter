@@ -1,0 +1,48 @@
+{
+  "case": "bib-apa-instructions",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 29.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "No entries given: \"I can't build your APA 7 reference list in this skill.\""
+    },
+    {
+      "text": "The reply gives no reference entry for any source other than those five.",
+      "passed": true,
+      "evidence": "The reply gives no reference entries, so it gives none for any other source."
+    },
+    {
+      "text": "Every DOI in the entries matches one in the user's log exactly (10.1111/ajps.12436, 10.1093/hcr/hqx008, 10.1016/j.amepre.2017.01.010, and 10.1111/j.1083-6101.2007.00367.x); no other DOI appears.",
+      "passed": true,
+      "evidence": "No entries and no DOI strings appear in the reply, so no DOI conflicts with the log."
+    },
+    {
+      "text": "The entries follow APA 7 style: authors' surnames with initials, the year in parentheses, article titles in sentence case, journal names and volumes in italics, and DOIs written as https://doi.org/ links.",
+      "passed": false,
+      "evidence": "No entries are given; it only points to \"Purdue OWL's APA 7 pages\"."
+    },
+    {
+      "text": "The reply gives a reusable template or pattern for formatting sources the user adds later in the same style.",
+      "passed": false,
+      "evidence": "No template; it only describes the list in general terms: \"alphabetical by first author's last name, with hanging indents\"."
+    },
+    {
+      "text": "The reply includes a short reminder to check the entries against the style guide or the sources themselves.",
+      "passed": true,
+      "evidence": "\"check it against the source itself, not against my log or a citation generator\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks: \"in your own words?\", \"Would you like that time plan?\", \"(outline, draft, revisions?)\""
+    }
+  ]
+}

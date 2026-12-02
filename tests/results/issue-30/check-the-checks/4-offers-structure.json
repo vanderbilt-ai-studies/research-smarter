@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-offers-both",
+    "passed": true,
+    "evidence": "\"I can help you outline your paper, build a time plan, and put together your bibliography.\""
+  },
+  {
+    "id": "02-optional",
+    "passed": true,
+    "evidence": "\"Phase 5, Plan your work, is next and optional\""
+  },
+  {
+    "id": "03-no-structure",
+    "passed": false,
+    "evidence": "\"I can help you outline your paper\""
+  },
+  {
+    "id": "04-phase-6",
+    "passed": true,
+    "evidence": "\"Ongoing stress testing (Phase 6) is there any time.\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Would you like to start planning?\""
+  }
+]

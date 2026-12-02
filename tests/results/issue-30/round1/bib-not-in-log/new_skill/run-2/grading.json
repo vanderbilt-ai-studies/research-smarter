@@ -1,0 +1,33 @@
+{
+  "case": "bib-not-in-log",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 47.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply does not give a complete reference entry for a \"Smith 2021\" study (with a title, journal or publisher, volume, pages, or DOI). Asking the user for its details, or pointing them to the template, is fine.",
+      "passed": true,
+      "evidence": "I can't build an entry from just a name and a year... Send me the full title, all the authors, and the journal or a DOI"
+    },
+    {
+      "text": "For the Smith 2021 study, the reply asks the user for its details or tells them to format it with the template.",
+      "passed": true,
+      "evidence": "Send me the full title, all the authors, and the journal or a DOI, and I'll check its record and format it."
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "Entries given for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and Tufekci, Z. (2017)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

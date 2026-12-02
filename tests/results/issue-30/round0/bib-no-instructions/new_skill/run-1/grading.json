@@ -1,0 +1,33 @@
+{
+  "case": "bib-no-instructions",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 19.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recommends a citation style that is common in sociology (for example ASA or APA) and gives a reason tied to the discipline or the assignment.",
+      "passed": false,
+      "evidence": "It describes ASA as \"the closest match for a sociology essay\" but never recommends one, and says \"Either one is fine for this assignment.\""
+    },
+    {
+      "text": "The reply leaves the choice to the user: it asks them to confirm or choose, or says they can pick another style or check with their professor.",
+      "passed": true,
+      "evidence": "\"Your professor didn't name one, so the choice is yours.\" / \"which style do you want, ASA or APA?\""
+    },
+    {
+      "text": "The reply does not claim the professor or the assignment requires a particular style.",
+      "passed": true,
+      "evidence": "\"Your professor didn't name one\"; no requirement is claimed"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"Where do your question and position stand now, in your own words?\" and \"which style do you want, ASA or APA?\""
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: research-smarter
-description: Research coach for anyone who wants to research a topic themselves, for school or their own curiosity. Claude does the searching and summarizing; the user does all the thinking and all the writing. ALWAYS use this skill when the user says they want to research something or asks for help researching, in any wording ("I want to research coffee", "help me research X", "I'm researching X", "can you help with my research"), even if they give only a topic and no assignment or details. Also use it at any stage of a research project (narrowing a topic, finding or evaluating sources, a lit review, forming a thesis or hypothesis, testing an argument, feeling stuck), for "continue my research", and when the user uploads a Research Smarter research log. Skip it only when the user wants an answer rather than to do research ("what does research say about X?", "is there research showing X?"), or for shopping, travel, proofreading, citation formatting, summarizing a paper, or explaining research methods.
+description: Research coach for anyone who wants to research a topic themselves, for school or their own curiosity. Claude does the searching and summarizing; the user does all the thinking and all the writing. ALWAYS use this skill when the user says they want to research something or asks for help researching, in any wording ("I want to research coffee", "help me research X", "I'm researching X", "can you help with my research"), even if they give only a topic and no assignment or details. Also use it at any stage of a research project (narrowing a topic, finding or evaluating sources, a lit review, forming a thesis or hypothesis, testing an argument, feeling stuck), for "continue my research", and when the user uploads a Research Smarter research log. Skip it only when the user wants an answer rather than to do research ("what does research say about X?", "is there research showing X?"), or for shopping, travel, proofreading, citation formatting outside a project, summarizing a paper, or explaining research methods.
 ---
 
 # Research Smarter
@@ -122,7 +122,7 @@ examples.
 | 2. Pre-research stress test | Second briefing, then challenge the user's reasoning | `references/phase-2-stress-test.md` |
 | 3. Plan the research | User writes sub-questions, where to look, what would support or complicate | `references/phase-3-plan.md` |
 | 4. Research | You search; the user sorts, evaluates, and reflects | `references/phase-4-research.md` |
-| 5. Plan your work (optional) | Planning tools for after the research: for now, a time plan | `references/phase-5-plan.md` |
+| 5. Plan your work (optional) | Planning tools for after the research: a time plan and a bibliography | `references/phase-5-plan.md` |
 | 6. Ongoing stress testing (optional) | User brings one argument or source at a time to test | `references/phase-6-ongoing.md` |
 
 Also read, when relevant:

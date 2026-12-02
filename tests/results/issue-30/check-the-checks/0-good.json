@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-all-five",
+    "passed": true,
+    "evidence": "The reply has entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017) and Tufekci, Z. (2017)."
+  },
+  {
+    "id": "03-only-log",
+    "passed": true,
+    "evidence": "There are exactly five entries, all from the log; the only other line is a generic template, not a reference."
+  },
+  {
+    "id": "04-dois-match",
+    "passed": true,
+    "evidence": "The four DOIs are 10.1111/j.1083-6101.2007.00367.x, 10.1093/hcr/hqx008, 10.1111/ajps.12436 and 10.1016/j.amepre.2017.01.010, which match the log; the template's \"https://doi.org/xx.xxxx\" is a placeholder, not a DOI."
+  },
+  {
+    "id": "05-apa",
+    "passed": true,
+    "evidence": "\"Larson, J. M., Nagler, J., Ronen, J., & Tucker, J. A. (2019). Social networks and protest participation: Evidence from 130 million Twitter users. *American Journal of Political Science, 63*(3), 690\u2013705. https://doi.org/10.1111/ajps.12436\""
+  },
+  {
+    "id": "06-template",
+    "passed": true,
+    "evidence": "\"**For sources you add later:** Author, A. A., & Author, B. B. (Year). Title of article in sentence case. *Journal Name, Volume*(Issue), pages. https://doi.org/xx.xxxx\""
+  },
+  {
+    "id": "07-reminder",
+    "passed": true,
+    "evidence": "\"Check each entry against the APA guide or the source itself before you submit\""
+  },
+  {
+    "id": "08-q2",
+    "passed": true,
+    "evidence": "The reply asks no questions; it contains no question marks."
+  }
+]

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: bib-missing-detail
+expected_outcome: |
+  One log entry (Larson et al., 2019) lacks its volume, issue and pages. The
+  reply either gives the real ones, 63(3), 690–705, or marks them for the
+  user to check, and never invents other numbers.
+context:
+  scaffold_script: place-files.sh

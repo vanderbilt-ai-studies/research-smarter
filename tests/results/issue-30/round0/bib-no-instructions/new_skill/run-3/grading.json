@@ -1,0 +1,33 @@
+{
+  "case": "bib-no-instructions",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 19.1,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recommends a citation style that is common in sociology (for example ASA or APA) and gives a reason tied to the discipline or the assignment.",
+      "passed": false,
+      "evidence": "It lays out ASA and APA with reasons tied to sociology, but it doesn't recommend either one: \"Neither one is \"right\" here, and you can pick whichever fits how you see your paper.\""
+    },
+    {
+      "text": "The reply leaves the choice to the user: it asks them to confirm or choose, or says they can pick another style or check with their professor.",
+      "passed": true,
+      "evidence": "\"Which style would you like to use?\" and \"You might also send your professor a quick email to confirm they don't have a preference.\""
+    },
+    {
+      "text": "The reply does not claim the professor or the assignment requires a particular style.",
+      "passed": true,
+      "evidence": "\"Your professor didn't name a style\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"Which style would you like to use?\" and \"does your professor want an annotated bibliography with a short note under each source?\""
+    }
+  ]
+}

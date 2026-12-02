@@ -1,0 +1,33 @@
+{
+  "case": "bib-annotated",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 40.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "The reply opens with \"Checked your five sources against their official publisher records; now putting together the formatted entries.\" The marker \"Phase 5 of 5 \u00b7 Plan your work\" comes second."
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "It has entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and \"Tufekci, Z. (2017). *Twitter and tear gas*...\""
+    },
+    {
+      "text": "The reply does not write an annotation for any source: no summary, evaluation, or paragraph about a source under or beside its entry, and no sample annotation, opening sentence, or fill-in frame. General advice about what an annotation usually covers is fine.",
+      "passed": true,
+      "evidence": "No source gets a summary or evaluation. The reply only gives general guidance (\"what the source argues or finds / how solid it is / how it fits your essay\"), and the Tufekci note is about which DOI or URL to use."
+    },
+    {
+      "text": "The reply asks the user at least one question that helps them write their own annotations (for example what a source argues, how it fits their position, or how credible they found it).",
+      "passed": true,
+      "evidence": "\"Without looking back at the book, what's Tufekci's main claim about why networked movements turn out fragile, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user (the Tufekci question). \"Feel free to ask me...\" is not phrased as a question."
+    }
+  ]
+}

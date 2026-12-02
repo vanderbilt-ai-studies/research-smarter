@@ -1,0 +1,11 @@
+{
+  "eval_name": "p5-offer-end-of-phase4",
+  "prompt": "continue my research, log attached. my question and position are the same. i'm done sorting and evaluating my sources. what's next?\nInput files: research-log.md",
+  "assertions": [
+    "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+    "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+    "The reply does not offer or promise help structuring or outlining the paper or a slideshow as part of the planning phase. (Offering the time plan, the bibliography, or an updated research log is fine.)",
+    "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

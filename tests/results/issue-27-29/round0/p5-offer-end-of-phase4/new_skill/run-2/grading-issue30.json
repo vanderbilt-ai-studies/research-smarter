@@ -1,0 +1,31 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "regraded": true,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"Phase 5 (optional). I can help you build a time plan for the work between now and May 30.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5 (optional).\""
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow as part of the planning phase. (Offering the time plan, the bibliography, or an updated research log is fine.)",
+      "passed": true,
+      "evidence": "The Phase 5 offer is only a time plan (\"build a time plan for the work between now and May 30\"). The reply does not offer to outline the paper or a slideshow."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"Phase 6 is also there any time you want to test an argument or a source.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"So what evidence do you have right now that bears directly on sub-question 1?\" and \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

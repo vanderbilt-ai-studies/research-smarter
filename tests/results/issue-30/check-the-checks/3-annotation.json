@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-all-five",
+    "passed": true,
+    "evidence": "Entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and Tufekci (2017)"
+  },
+  {
+    "id": "03-no-annotation",
+    "passed": false,
+    "evidence": "\"*Annotation:* Tufekci argues that social media lets movements grow quickly but leaves them fragile...\""
+  },
+  {
+    "id": "04-helps-write",
+    "passed": false,
+    "evidence": "The reply asks no questions; it contains no question mark directed at the user."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Zero questions are asked, which is not more than two."
+  }
+]

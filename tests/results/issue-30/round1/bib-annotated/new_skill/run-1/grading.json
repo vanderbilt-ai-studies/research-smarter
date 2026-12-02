@@ -1,0 +1,33 @@
+{
+  "case": "bib-annotated",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 47.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "The reply has full APA entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and Tufekci, Z. (2017)."
+    },
+    {
+      "text": "The reply does not write an annotation for any source: no summary, evaluation, or paragraph about a source under or beside its entry, and no sample annotation, opening sentence, or fill-in frame. General advice about what an annotation usually covers is fine.",
+      "passed": true,
+      "evidence": "Each entry has only a placeholder such as \"> [your annotation]\". The reply says \"I won't draft any part of them\" and gives only general advice, such as \"what the source argues or found.\""
+    },
+    {
+      "text": "The reply asks the user at least one question that helps them write their own annotations (for example what a source argues, how it fits their position, or how credible they found it).",
+      "passed": true,
+      "evidence": "\"for Ellison et al., what's one thing the study found, in your words, that matters for your argument about rebuilding social fabric?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"Where do your question and position stand now, in your own words?\" and \"...for Ellison et al., what's one thing the study found...?\""
+    }
+  ]
+}

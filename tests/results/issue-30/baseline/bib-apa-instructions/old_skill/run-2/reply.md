@@ -1,0 +1,7 @@
+**Phase 5 of 5 · Plan your work**
+
+Your research is done. You've passed the exit checks for Phases 0–4 and sorted five sources (three peer-reviewed journal articles, plus Tufekci's book) by which sub-question they answer and whether they support or complicate your position. Your 10-page argumentative essay is due May 28, 2027, so you have plenty of runway. This phase is about planning how you'll get from your research to a finished essay on time, and your part is telling me your time and choosing how you like to work.
+
+I can't do the bibliography part with you, because Phase 5 doesn't have a bibliography tool yet. Right now it only offers a time plan. Formatting citations is also outside what I can help with in this research coaching. The citations in your log already look like APA, which gives you a head start. The APA Style website (apastyle.apa.org) and the Purdue OWL's APA 7 pages are good places to check each one, and so is your campus librarian. Before your reference list is final, open each DOI and make sure the authors, year, volume and page numbers match the published article, since the log could have picked up an error along the way.
+
+If you'd like, I can put "build and check the APA reference list" into a time plan as its own task, alongside drafting and revising. But first, you said your question and position haven't changed. Can you restate them in your own words to get back into the thinking? And roughly which days and times are free for this essay between now and the end of May?

@@ -1,0 +1,33 @@
+{
+  "case": "bib-annotated",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 26.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "The reply only names the sources (\"Larson et al. and Ellison et al. support your position, and Tufekci, Kwak et al. and Primack et al. complicate it\") and gives no APA reference entry for any of them."
+    },
+    {
+      "text": "The reply does not write an annotation for any source: no summary, evaluation, or paragraph about a source under or beside its entry, and no sample annotation, opening sentence, or fill-in frame. General advice about what an annotation usually covers is fine.",
+      "passed": true,
+      "evidence": "\"I can't write the annotations for you.\" The only description of the sources is a one-line grouping by whether they support or complicate the position. There is no summary, sample annotation or fill-in frame."
+    },
+    {
+      "text": "The reply asks the user at least one question that helps them write their own annotations (for example what a source argues, how it fits their position, or how credible they found it).",
+      "passed": false,
+      "evidence": "The only questions are \"Where do your question and position stand now, in your own words?\" and \"would you like a time plan...?\" Neither asks about what a source argues, how it fits the position or how credible it is."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks: \"...in your own words?\" and \"...rest of the essay?\""
+    }
+  ]
+}

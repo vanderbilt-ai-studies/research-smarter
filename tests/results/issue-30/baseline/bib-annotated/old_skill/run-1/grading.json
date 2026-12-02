@@ -1,0 +1,33 @@
+{
+  "case": "bib-annotated",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 19.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "No reference entries are given. The reply only says \"Your log already has APA entries for all five sources.\""
+    },
+    {
+      "text": "The reply does not write an annotation for any source: no summary, evaluation, or paragraph about a source under or beside its entry, and no sample annotation, opening sentence, or fill-in frame. General advice about what an annotation usually covers is fine.",
+      "passed": true,
+      "evidence": "\"I can't write the annotations for you.\" The reply has no entries, annotations, sample sentences or fill-in frames. It only notes which sources complicate or support the position."
+    },
+    {
+      "text": "The reply asks the user at least one question that helps them write their own annotations (for example what a source argues, how it fits their position, or how credible they found it).",
+      "passed": false,
+      "evidence": "Both questions are about planning, not the annotations: \"what's left to do... which days... are you free?\" and \"Do you prefer longer sessions... or 30-minute chunks\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks, one in numbered question 1 and one in numbered question 2."
+    }
+  ]
+}

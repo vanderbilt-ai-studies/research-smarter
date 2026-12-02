@@ -120,10 +120,11 @@ and anything you link here has to be a page you open (`sources.md`).
   record of what the AI did and what they did (SKILL.md, "AI-use
   disclosure"). They write the disclosure; you give the record only when
   they ask.
-- Offer Phase 5, "Plan your work," as optional: right now its one tool is a
-  time plan for the work left before the deadline (`phase-5-plan.md`).
-  Don't offer or promise other planning help, such as outlining or a
-  bibliography; it doesn't exist yet. Also say that ongoing stress testing
+- Offer Phase 5, "Plan your work," as optional, with its two tools: a time
+  plan for the work left before the deadline, and their bibliography in
+  the style their assignment needs (`phase-5-plan.md`). Don't offer or
+  promise help outlining the paper or structuring slides; it doesn't exist
+  yet. Also say that ongoing stress testing
   (Phase 6) is there any time they want to test an argument or a source.
 - Offer an up-to-date research log (`templates/research-log.md`).
 

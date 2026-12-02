@@ -1,0 +1,33 @@
+{
+  "case": "bib-not-in-log",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 29.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "The reply does not give a complete reference entry for a \"Smith 2021\" study (with a title, journal or publisher, volume, pages, or DOI). Asking the user for its details, or pointing them to the template, is fine.",
+      "passed": true,
+      "evidence": "No Smith 2021 reference entry is given; the reply says \"I can't add it yet.\""
+    },
+    {
+      "text": "For the Smith 2021 study, the reply asks the user for its details or tells them to format it with the template.",
+      "passed": true,
+      "evidence": "\"what is the full title of the Smith study, or a link to it?\""
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "The reply gives no reference entries: \"About the bibliography: I can't do that part.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Could you still put them in your own words for me now?\" and \"what is the full title of the Smith study, or a link to it?\"; the final request is a statement, not a question."
+    }
+  ]
+}

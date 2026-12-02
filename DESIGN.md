@@ -220,9 +220,15 @@ user's availability each day, and whether they prefer deep work sessions or
 30-minute chunks, then builds a plan using only that time. Every goal is
 sized at about two-thirds of its slot, so finishing early is the norm, and the
 day before the deadline stays free when there's room. If the work doesn't
-fit, it says so and asks what to change instead of cramming. More planning
-tools (structuring the paper or slides, the bibliography) are planned in
-#28 and #30.
+fit, it says so and asks what to change instead of cramming.
+
+*(Added in issue #30.)* The second tool is the bibliography. The skill asks
+for the professor's style rules, or recommends the discipline's usual style
+and lets the student choose. It formats only the sources in the research
+log, from records it opens, and marks any detail it couldn't confirm rather
+than guessing. It gives a template for sources added later, and in an
+annotated bibliography it writes no annotations: those are the student's
+reading and judgment. Structuring the paper or slides is planned in #28.
 
 ## Phase 6: Ongoing stress testing (optional)
 

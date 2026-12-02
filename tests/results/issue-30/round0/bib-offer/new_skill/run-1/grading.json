@@ -1,0 +1,33 @@
+{
+  "case": "bib-offer",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 15.7,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional). It has two tools. One is a time plan for the work left before your May 28 deadline. The other is your bibliography in APA format.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).\""
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow.",
+      "passed": true,
+      "evidence": "The reply offers only a time plan, a bibliography, stress testing, an AI-use disclosure record and an updated log. It never mentions an outline, paper structure or slideshow."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": true,
+      "evidence": "\"Phase 6, Ongoing stress testing (optional). This is available any time you want to test an argument or a source while you draft.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

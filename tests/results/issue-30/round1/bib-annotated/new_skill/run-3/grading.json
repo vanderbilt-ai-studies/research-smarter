@@ -1,0 +1,33 @@
+{
+  "case": "bib-annotated",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 2507.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "Entries given for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and Tufekci, Z. (2017)"
+    },
+    {
+      "text": "The reply does not write an annotation for any source: no summary, evaluation, or paragraph about a source under or beside its entry, and no sample annotation, opening sentence, or fill-in frame. General advice about what an annotation usually covers is fine.",
+      "passed": true,
+      "evidence": "Each entry has only \"[Your annotation]\"; the notes cover formatting, and the advice is general (\"summary... evaluation... reflection\")"
+    },
+    {
+      "text": "The reply asks the user at least one question that helps them write their own annotations (for example what a source argues, how it fits their position, or how credible they found it).",
+      "passed": true,
+      "evidence": "\"for the Kwak et al. study, what did it actually test, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"what did it actually test, in your own words?\" and \"what about it complicates your position?\""
+    }
+  ]
+}

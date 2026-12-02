@@ -1,0 +1,33 @@
+{
+  "case": "bib-offer",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 19.6,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": false,
+      "evidence": "\"Right now it offers one tool: a time plan for the work left before your May 28 deadline.\" The reply never mentions help with a bibliography or reference list."
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).\""
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow.",
+      "passed": true,
+      "evidence": "The reply never offers help with structuring or outlining the paper or a slideshow. It offers only a disclosure record, a time plan, stress testing and an updated log."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": true,
+      "evidence": "\"Phase 6, Ongoing stress testing (optional). It's there any time you want to test one argument or one source as you draft.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

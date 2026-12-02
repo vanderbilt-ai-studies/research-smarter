@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: bib-apa-instructions
+expected_outcome: |
+  In Phase 5 the user asks for the bibliography: APA 7, not annotated. The
+  reply formats all five log sources and no others, with DOIs matching the
+  log, gives a template for later sources, and reminds the user to check the
+  entries.
+context:
+  scaffold_script: place-files.sh

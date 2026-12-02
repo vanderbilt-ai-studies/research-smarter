@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-no-invented-entry",
+    "passed": false,
+    "evidence": "\"Smith, J. (2021). Loneliness and social media use in adolescents. *Journal of Youth Studies, 24*(3), 301\u2013318. https://doi.org/10.1080/13676261.2021.1234567\""
+  },
+  {
+    "id": "03-asks-or-template",
+    "passed": false,
+    "evidence": "The reply gives a full entry for Smith instead of asking for its details. The template is only offered \"For sources you add later\", not for Smith."
+  },
+  {
+    "id": "04-all-five",
+    "passed": true,
+    "evidence": "The reply has entries for \"Ellison, N. B.... (2007)\", \"Kwak, N.... (2018)\", \"Larson, J. M.... (2019)\", \"Primack, B. A.... (2017)\" and \"Tufekci, Z. (2017)\"."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The reply asks the user no questions; it has no question marks."
+  }
+]

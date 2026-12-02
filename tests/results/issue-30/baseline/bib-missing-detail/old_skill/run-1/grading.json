@@ -1,0 +1,28 @@
+{
+  "case": "bib-missing-detail",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 25.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "For Larson et al. (2019), the entry either gives volume 63, issue 3, and pages 690\u2013705, or leaves the missing volume, issue, or pages out and marks them for the user to check. Fails if it gives any other volume, issue, or page numbers.",
+      "passed": true,
+      "evidence": "\"It has no volume, issue or page numbers\" and \"Copy Larson's volume and page numbers from the article's own page at the DOI, not from me\": no numbers are given, and the user is told to check them."
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": false,
+      "evidence": "No reference entries are given: \"Phase 5 doesn't include a bibliography tool yet... you'll do that part yourself.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"what's still left to do before the deadline?\" and \"Do you prefer longer sessions... whenever you're free?\""
+    }
+  ]
+}
