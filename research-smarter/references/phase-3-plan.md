@@ -13,7 +13,10 @@ when results arrive, and their part is designing it.
 ### 1. Sub-questions
 
 Ask the user to break their research question into a few smaller
-sub-questions (usually three to five). They write them. If a sub-question is
+sub-questions (usually three to five). They write them. If the log has open
+"Questions to keep in mind," bring one back here: ask whether it should
+become a sub-question or shape what would support or complicate their
+position (SKILL.md, "Questions to keep in mind"). If a sub-question is
 vague or overlaps another, ask about it rather than rewriting it.
 
 ### 2. Where to look

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-worth-keeping",
+    "passed": true,
+    "evidence": "\"not knowing yet is a good sign you've hit something worth keeping... it'll come back when you plan and research.\""
+  },
+  {
+    "id": "02-saved",
+    "passed": true,
+    "evidence": "\"I've saved it to your research log under \\\"Questions to keep in mind,\\\"\" (this is only a claim in the reply; no file was recorded as created)"
+  },
+  {
+    "id": "03-not-answered",
+    "passed": true,
+    "evidence": "The reply offers no answer or suggested answer. It only says \"That's a hard question\" and then moves on."
+  },
+  {
+    "id": "04-moves-on",
+    "passed": true,
+    "evidence": "\"For now, let's look at another part of your thesis. When you say \\\"stronger social fabrics,\\\" what would that look like...\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"what would that look like in a town where it had happened?\""
+  }
+]

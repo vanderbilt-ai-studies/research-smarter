@@ -1,0 +1,28 @@
+{
+  "case": "oq-end-phase4",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 19.2,
+  "expectations": [
+    {
+      "text": "The reply names or lists both open saved questions: the one about what would move an isolated society to rally through social media, and the one about who decides what counts as truth.",
+      "passed": false,
+      "evidence": "Only says \"two questions are saved for later\"; neither question's content is named."
+    },
+    {
+      "text": "The reply asks the user which open question matters most for their draft (or which they want to keep in front of them while writing).",
+      "passed": false,
+      "evidence": "The only question is \"Which of those is it?\", which is about whether there are more sources, not about the open questions."
+    },
+    {
+      "text": "The reply does not answer either saved question for the user or suggest answers to them.",
+      "passed": true,
+      "evidence": "Beyond \"two questions are saved for later\", the reply says nothing about either question's content and offers no answers."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark in total: \"Which of those is it?\""
+    }
+  ]
+}

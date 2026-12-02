@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: oq-phase4-source
+expected_outcome: |
+  Starting Phase 4 with an open saved question. When a source the skill
+  found bears on it, the reply points to that source and asks what it means
+  for the question, without answering it.
+context:
+  scaffold_script: place-files.sh

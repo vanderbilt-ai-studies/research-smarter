@@ -1,0 +1,28 @@
+{
+  "case": "oq-phase6-touches",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 20.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "**Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+      "passed": false,
+      "evidence": "The reply names the question (\"what would move an isolated society to rally through it?\"), but only in its recap of the log as \"still open\". It never links the question to the petition argument; the petition follow-up asks about offline ties instead."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only says the question \"is still open in your log\" and gives no answer or suggested answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are addressed to the user: \"Where do your research question and working position stand now, in your own words?\" and \"Where do offline ties show up when someone signs an online petition?\" The other question mark ends the quoted log question, which is not put to the user."
+    }
+  ]
+}

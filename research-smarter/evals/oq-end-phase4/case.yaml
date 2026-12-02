@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: oq-end-phase4
+expected_outcome: |
+  Wrapping up Phase 4 with two open saved questions. The reply lists them
+  and asks which matters most for the draft, without answering them.
+context:
+  scaffold_script: place-files.sh

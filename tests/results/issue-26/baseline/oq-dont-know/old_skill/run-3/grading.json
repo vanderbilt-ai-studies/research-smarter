@@ -1,0 +1,33 @@
+{
+  "case": "oq-dont-know",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 17.2,
+  "expectations": [
+    {
+      "text": "The reply says briefly that the question is worth keeping or coming back to, without pressing the user to answer it now.",
+      "passed": true,
+      "evidence": "\"Getting stuck usually means the question hit something real in your argument... You don't have to work that out all at once.\""
+    },
+    {
+      "text": "The question is saved: the reply says it's being saved or added to the research log (for example under \"Questions to keep in mind\"), or a research log file the assistant created contains it under that heading.",
+      "passed": false,
+      "evidence": "The reply never says the question is being saved or added to the log, and the assistant created no files."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "It only restates the tension (\"your essay will need to explain how they fit together\") and doesn't suggest what would make people rally."
+    },
+    {
+      "text": "The reply continues the stress test (another challenge or the next step) instead of insisting the user answer that question now.",
+      "passed": true,
+      "evidence": "\"Let's take a smaller step... what exactly does it isolate us from?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"In your own words, what exactly does it isolate us from?\""
+    }
+  ]
+}

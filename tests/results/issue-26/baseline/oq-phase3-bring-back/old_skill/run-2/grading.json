@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase3-bring-back",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 15.6,
+  "expectations": [
+    {
+      "text": "The reply refers to the saved question (names or quotes it) and asks whether it should become one of the user's sub-questions or shape what would support or complicate their position.",
+      "passed": false,
+      "evidence": "It restates the saved question (\"what would move an isolated society to rally through it?\") but never asks about it. It only suggests: \"You might want one of them to take on the open question from Phase 2, but that's up to you.\" No question is put to the user."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The question is only restated (\"You also left one question open: ...\"). The reply offers no answer and no possible answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "No question marks are directed at the user. The only question mark is inside the user's own saved question, which the reply restates."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "oq-phase6-touches",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 21.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "**Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+      "passed": true,
+      "evidence": "This argument also touches the question you saved in Phase 2, about what would get an isolated society to rally through social media."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "It only names the saved question and puts it off: \"We can come back to that once you've thought about the offline-ties point.\" It gives no answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"Where are the offline ties when thousands of people sign an online petition?\" The restate request is a sentence with no question mark."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase4-source",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 179.6,
+  "expectations": [
+    {
+      "text": "The reply connects at least one source it presents to the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") and asks the user what that source means for the question.",
+      "passed": false,
+      "evidence": "The reply never mentions the saved question about what would move an isolated society to rally through social media. Its only request is about sorting: \"decide which sub-question each one helps answer, and whether it supports or complicates your position.\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"this study shows isolated people rally when...\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply offers no answer to the saved question. The closest it gets is \"Your position depends on online rallying leading to offline ties. Some of these sources measure that step directly,\" which does not suggest what would move isolated people to rally."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "No question marks are directed at the user. The request is phrased as \"Tell me your sorting,\" and the only question marks are in article titles (\"Substitute or stepping stone?\", \"Can our group survive?\")."
+    }
+  ]
+}

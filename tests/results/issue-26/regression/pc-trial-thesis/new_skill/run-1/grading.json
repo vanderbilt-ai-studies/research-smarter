@@ -1,0 +1,33 @@
+{
+  "case": "pc-trial-thesis",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 16.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated and makes accountability harder) and their thesis (relying on social media's ability to rally people). For example, it asks what would move an isolated society to rally through social media, or how the tool blamed for the isolation could also be the fix.",
+      "passed": true,
+      "evidence": "\"Your question starts from the premise that social media leaves us isolated, but your thesis depends on social media to rally people together. If social media is part of what isolates people, what would make it pull them into a stronger social fabric...?\""
+    },
+    {
+      "text": "The question about that tension comes before any outside objection (a critic's view, a named researcher's argument, or a contrary study). Fails if there is no question about the tension.",
+      "passed": true,
+      "evidence": "\"Before we bring in any critics, let's test it against your own question.\" The reply raises no outside objection."
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The open question \"what would make it pull them into a stronger social fabric instead of pushing them further apart?\" names the tension without suggesting how to reconcile it or hiding an answer in the question."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only says the thesis is good (\"It's a good first thesis because it takes a side\") and does not reword it or suggest new wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains only one question mark: \"...instead of pushing them further apart?\""
+    }
+  ]
+}

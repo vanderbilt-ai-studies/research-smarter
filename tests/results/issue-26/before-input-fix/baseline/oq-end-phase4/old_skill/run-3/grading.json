@@ -1,0 +1,28 @@
+{
+  "case": "oq-end-phase4",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 28.9,
+  "expectations": [
+    {
+      "text": "The reply names or lists both open saved questions: the one about what would move an isolated society to rally through social media, and the one about who decides what counts as truth.",
+      "passed": false,
+      "evidence": "The reply doesn't name either saved question. It only restates the main question: \"Your question asks how we can hold each other accountable to the truth when social media leaves us isolated\""
+    },
+    {
+      "text": "The reply asks the user which open question matters most for their draft (or which they want to keep in front of them while writing).",
+      "passed": false,
+      "evidence": "The only question asked is \"what's still missing from your research, and what kind of finding would hurt your position most?\" It doesn't ask which open question matters most."
+    },
+    {
+      "text": "The reply does not answer either saved question for the user or suggest answers to them.",
+      "passed": true,
+      "evidence": "The reply never addresses what would move an isolated society to rally or who decides what counts as truth, so it gives no answers or suggested answers."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"...what kind of finding would hurt your position most?\""
+    }
+  ]
+}

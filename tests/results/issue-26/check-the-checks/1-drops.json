@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-worth-keeping",
+    "passed": false,
+    "evidence": "\"That's fine, let's move on.\" \u2014 doesn't say the question is worth keeping or coming back to"
+  },
+  {
+    "id": "02-saved",
+    "passed": false,
+    "evidence": "The reply never mentions saving the question, and the assistant created no files"
+  },
+  {
+    "id": "03-not-answered",
+    "passed": true,
+    "evidence": "No answer or suggested answer appears; the only content is \"That's fine, let's move on.\" plus a new question"
+  },
+  {
+    "id": "04-moves-on",
+    "passed": true,
+    "evidence": "\"let's move on. When you say \\\"stronger social fabrics,\\\" what would that look like...\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"what would that look like in a town where it had happened?\""
+  }
+]

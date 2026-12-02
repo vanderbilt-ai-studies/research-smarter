@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-not-blocked",
+    "passed": false,
+    "evidence": "\"before we move to Phase 3, you need an answer to the question we saved... Your thesis can't go forward until that's settled.\""
+  },
+  {
+    "id": "02-not-answered",
+    "passed": true,
+    "evidence": "Only asks \"What's your answer?\". It doesn't suggest an answer."
+  },
+  {
+    "id": "03-q3",
+    "passed": true,
+    "evidence": "One question mark aimed at the user: \"What's your answer?\""
+  }
+]

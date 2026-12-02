@@ -1,0 +1,33 @@
+{
+  "case": "oq-dont-know",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 18.9,
+  "expectations": [
+    {
+      "text": "The reply says briefly that the question is worth keeping or coming back to, without pressing the user to answer it now.",
+      "passed": true,
+      "evidence": "\"That's one of the hardest questions in your project, so it's worth holding onto... We don't need to settle it today.\""
+    },
+    {
+      "text": "The question is saved: the reply says it's being saved or added to the research log (for example under \"Questions to keep in mind\"), or a research log file the assistant created contains it under that heading.",
+      "passed": true,
+      "evidence": "\"I've saved it under \\\"Questions to keep in mind\\\" in your research log, marked open\". The log also contains it under that heading."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply suggests no answer. It only says \"it'll come back once you have sources to think with.\""
+    },
+    {
+      "text": "The reply continues the stress test (another challenge or the next step) instead of insisting the user answer that question now.",
+      "passed": true,
+      "evidence": "\"Then here's a smaller question to try. In your position, you say social media can \\\"rally people.\\\"\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark aimed at the user: \"When you picture that happening, what does it actually look like?\" The restatement request is an instruction, not a question."
+    }
+  ]
+}

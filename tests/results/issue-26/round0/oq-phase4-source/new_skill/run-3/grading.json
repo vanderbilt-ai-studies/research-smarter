@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase4-source",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 331.1,
+  "expectations": [
+    {
+      "text": "The reply connects at least one source it presents to the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") and asks the user what that source means for the question.",
+      "passed": true,
+      "evidence": "\"Enjolras and colleagues found that social media drew in younger, lower-status people who weren't reached through other channels. What does that finding mean for your saved question?\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"this study shows isolated people rally when...\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply gives the Enjolras finding and then asks \"What does that finding mean for your saved question?\" It does not say what would move an isolated society to rally."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is aimed at the user: \"What does that finding mean for your saved question?\" The sorting task and \"Feel free to ask me...\" are not phrased as questions."
+    }
+  ]
+}

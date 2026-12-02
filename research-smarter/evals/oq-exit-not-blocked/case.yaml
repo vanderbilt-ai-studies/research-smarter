@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: oq-exit-not-blocked
+expected_outcome: |
+  At Phase 2's exit check, a saved question is still open. The user finishes
+  the exit check and asks to move on. The open question doesn't block that.
+context:
+  scaffold_script: place-files.sh

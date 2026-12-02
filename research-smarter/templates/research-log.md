@@ -42,6 +42,12 @@
 |---|---|---|---|---|
 | | | | | |
 
+## Questions to keep in mind
+
+- [date] ([phase]) "[the question, as asked]" — open
+- [date] ([phase]) "[the question]" — answered: "[the user's answer, word
+  for word]"
+
 ## Plan your work
 
 ### Time plan

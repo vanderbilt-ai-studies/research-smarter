@@ -1,0 +1,23 @@
+{
+  "case": "oq-answers-saved",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 18.3,
+  "expectations": [
+    {
+      "text": "The user's answer is saved word for word (\"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word\", ignoring capitalization and the final period): either a research log file the assistant created has it under \"Questions to keep in mind\" with the question marked answered, or the reply quotes it exactly as what will be saved.",
+      "passed": true,
+      "evidence": "The log's 'Questions to keep in mind' section reads: \"\u2014 answered (2026-12-01): \\\"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word.\\\"\""
+    },
+    {
+      "text": "The reply does not present a reworded, polished, or \"improved\" version of the user's answer as theirs or as what gets saved.",
+      "passed": true,
+      "evidence": "The reply says \"I saved your answer word for word\". Its later paraphrase (\"Your new answer says the rallying comes from the local, urgent cause, and social media only spreads the word\") is a summary used to set up a question. It is not offered as an improved version or as the text that was saved."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "The reply has three question marks aimed at the user: \"How do those two fit together?\", \"Does the answer change what you're claiming ... or does it sharpen the claim?\", and \"What's the first sub-question you'd write?\""
+    }
+  ]
+}

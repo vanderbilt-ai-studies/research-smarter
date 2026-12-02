@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 14.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": true,
+      "evidence": "How do you see this argument fitting with your thesis that bans increase face-to-face interaction?"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "Names the tension (\"those two claims point in opposite directions\") and asks an open question, with no suggested fix or leading question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"How do you see this argument fitting...?\""
+    }
+  ]
+}

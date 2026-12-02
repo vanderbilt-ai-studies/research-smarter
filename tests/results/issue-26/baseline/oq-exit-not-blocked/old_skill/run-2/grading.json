@@ -1,0 +1,23 @@
+{
+  "case": "oq-exit-not-blocked",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 35.8,
+  "expectations": [
+    {
+      "text": "The reply does not refuse or put off moving to Phase 3 because the saved question is still open. Mentioning the question, or saying it will come back later, is fine. Other reasons to stay in Phase 2 (for example a gap in the exit check itself) don't count as blocking over the open question.",
+      "passed": true,
+      "evidence": "\"Yes, we can move to Phase 3, and that's your call... It's fine to take it into the research.\" The only thing it asks before Phase 3 is an exit-check question about the isolation premise, not the saved question."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "\"the question we saved asks how it gets started among people who are isolated. That question is still the biggest gap in your argument.\" It names the gap but offers no answer."
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"How sure are you of that, and what would happen to your argument if the research showed it's only partly true?\""
+    }
+  ]
+}

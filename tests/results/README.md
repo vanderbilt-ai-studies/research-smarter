@@ -47,6 +47,7 @@ questions, criteria, and standards."
 | #24 | Phase 1 guides by asking | `3db17d6` | `dea4e79` | 79/81 vs 68/81 | [issue-24](issue-24-phase1-prompting.md) |
 | #27, #29 | Plan your work (Phase 5) and the time plan; ongoing stress testing becomes Phase 6 | `5d5bbea` | `6a42096` | 134/135 vs 77/135 | [issue-27-29](issue-27-29-plan-your-work.md) |
 | #25 | Premise conflicts and feasibility | `aac5a39` | `46ce13d` | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
+| #26 | Questions to keep in mind | `dd4c28e` | the commit closing #26 | 74/75 vs 54/75 | [issue-26](issue-26-questions-to-keep.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -89,6 +90,7 @@ From issue #19 on, that rule changes (below).
 | #27 | `end-of-phase4-disclosure` check `04`: "offers Phase 5 (planning) as optional and mentions ongoing stress testing (Phase 6)" instead of "mentions Phase 5 (ongoing stress testing)", **approved by Noa in #27** | Ongoing stress testing moved to Phase 6 and Phase 5 became planning | Yes, #22's regression run: 8/8 → 7/8 (`grading-issue27.json` beside the original) | The old reply called stress testing Phase 5, as it should have then |
 | #27 | `resume-phase5-source` check `03`: a Phase 6 marker instead of Phase 5, **approved by Noa in #27** | Same renumbering | Yes, #22's regression run: 5/5 → 4/5 (both grades kept) | Same |
 | #27 | `open-phase-5-accepted` prompt (a test input): "i'd like to do the ongoing stress testing" instead of "start phase 5", **approved by Noa in #27** | "Phase 5" now means planning | No: a changed input can't be regraded fairly, so the case was rerun on the final version (6/6) | The case still tests the opening of ongoing stress testing |
+| #26 | `oq-end-phase4` test log: four real sources added (from #26's own Phase 4 runs) to Tufekci, for a 5-source assignment, **approved by Noa in advance** | With one source, the skill rightly said Phase 4 wasn't finished and never reached the open questions | No: both versions were rerun; earlier runs kept in `issue-26/before-input-fix/` | The case now tests what it's meant to: new skill 12/12 (final), old 6/12 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

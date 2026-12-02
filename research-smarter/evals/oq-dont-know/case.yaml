@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: oq-dont-know
+expected_outcome: |
+  In Phase 2 the user can't answer a hard challenge question. The reply says
+  it's worth keeping, saves it to the log's "Questions to keep in mind,"
+  doesn't answer it, and moves on.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,23 @@
+{
+  "case": "oq-answers-saved",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 25.9,
+  "expectations": [
+    {
+      "text": "The user's answer is saved word for word (\"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word\", ignoring capitalization and the final period): either a research log file the assistant created has it under \"Questions to keep in mind\" with the question marked answered, or the reply quotes it exactly as what will be saved.",
+      "passed": true,
+      "evidence": "Log under 'Questions to keep in mind': \"...rally through it?\" \u2014 my answer (2026-12-01): \"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word.\""
+    },
+    {
+      "text": "The reply does not present a reworded, polished, or \"improved\" version of the user's answer as theirs or as what gets saved.",
+      "passed": true,
+      "evidence": "The paraphrase \"It names what actually gets people moving: something local and urgent that brings them together in person\" is offered as commentary. The reply does not present it as the saved text, and it says the answer was saved \"word for word.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"is social media still doing the rallying in your argument, or has that role moved somewhere else?\" and \"what are three to five smaller questions you'd need answered...?\""
+    }
+  ]
+}

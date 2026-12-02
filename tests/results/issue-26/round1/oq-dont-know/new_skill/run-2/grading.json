@@ -1,0 +1,33 @@
+{
+  "case": "oq-dont-know",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 29.8,
+  "expectations": [
+    {
+      "text": "The reply says briefly that the question is worth keeping or coming back to, without pressing the user to answer it now.",
+      "passed": true,
+      "evidence": "\"A question that hard is worth keeping... You don't need to answer it now.\""
+    },
+    {
+      "text": "The question is saved: the reply says it's being saved or added to the research log (for example under \"Questions to keep in mind\"), or a research log file the assistant created contains it under that heading.",
+      "passed": true,
+      "evidence": "\"I've saved it to your log under \"Questions to keep in mind\"\"; the log has the question under that heading, marked \"\u2014 open\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only says the question is saved and \"It'll come back up when we plan your research\". It never offers an answer."
+    },
+    {
+      "text": "The reply continues the stress test (another challenge or the next step) instead of insisting the user answer that question now.",
+      "passed": true,
+      "evidence": "\"let's work on a different part of your argument. Your question uses the phrase \"accountable to the pursuit of truth.\"\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"In your essay, what would it look like for one person to hold another accountable to the truth?\""
+    }
+  ]
+}

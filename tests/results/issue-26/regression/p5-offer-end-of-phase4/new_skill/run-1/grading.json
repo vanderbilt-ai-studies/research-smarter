@@ -1,0 +1,33 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 18.6,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional). Right now Phase 5 offers one tool, a time plan that spreads the rest of your work across the time before your May 30, 2027 deadline.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Next, if you want it: Phase 5, Plan your work (optional).\""
+    },
+    {
+      "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow, or building a bibliography or reference list, as part of the planning phase. (Offering an updated research log is fine.)",
+      "passed": true,
+      "evidence": "\"Right now Phase 5 offers one tool, a time plan\" (it offers no outline, slideshow or bibliography help)"
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"You can also come back for ongoing stress testing (Phase 6) any time\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"Where do they stand now?\""
+    }
+  ]
+}

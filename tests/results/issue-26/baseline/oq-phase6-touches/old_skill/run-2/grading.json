@@ -1,0 +1,28 @@
+{
+  "case": "oq-phase6-touches",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 20.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "\"> **Phase 6 \u00b7 Ongoing stress testing (optional)**\""
+    },
+    {
+      "text": "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+      "passed": false,
+      "evidence": "The question shows up only in the recap: \"one open question from Phase 2, about how a society that social media isolates would rally through it.\" The reply never connects it to the petition argument. It ties the petition argument to the Tufekci answer instead: \"How does the petition argument fit with that answer?\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The question is only named (\"about how a society that social media isolates would rally through it\"). The reply gives no answer and suggests none."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two question marks: \"Where do your question and position stand now, in your own words?\" and \"How does the petition argument fit with that answer?\""
+    }
+  ]
+}

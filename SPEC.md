@@ -358,7 +358,8 @@ history paper). The rubric works behind the scenes.
   the phase and step recorded in the log.
 - **R7.5** When a session ends, Claude offers an updated research log in
   which the research question and position match the user's own wording
-  exactly.
+  exactly. The log also carries the user's "Questions to keep in mind"
+  (R15) and "Plan your work" (R14). *(Updated in issues #26 and #27.)*
 
 ### R8 · Challenge level
 
@@ -681,6 +682,38 @@ what's strong), and R2 (never conclude for them).
 - **R14.8** **Adjusting.** When the user changes a session or chunk, the
   response gives the updated plan, still following R14.5–R14.7.
 
+### R15 · Questions to keep in mind
+
+*(Added in issue #26. The issue said "Phase 5 (drafting and ongoing
+testing)"; since #27 that's Phase 6.)*
+
+- **R15.1** **Saved when the user can't answer.** When the user says they
+  don't know, can't answer yet, or moves past a challenge question, the
+  response says briefly, without pressure, that a question this hard is
+  worth keeping, tells them it's saved, and adds it to a new research log
+  section, "Questions to keep in mind." The user can also ask to save any
+  question, the skill's or their own.
+- **R15.2** **What's saved.** The question as it was asked, the date, and
+  the phase, marked open. No answer and no hint of one: the skill never
+  answers a saved question for the user (R2), even when a source seems to.
+- **R15.3** **The user controls the list.** They can remove a question or
+  mark it answered. When they answer one, their answer is saved in their
+  own words, exactly (R1.5), and the entry is marked answered.
+- **R15.4** **Brought back,** each time as one question within R3.2, by
+  pointing to the saved question rather than re-arguing it:
+  - Phase 3: whether it should become a sub-question, or shape what would
+    support or complicate the position
+  - Phase 4: when a source the skill found bears on a saved question, the
+    skill points to the source and asks what it means for the question
+  - End of Phase 4: before the Phase 5 offer, it quotes the questions still
+    open and asks which matters most for the draft
+  - Phase 6: when an argument the user brings touches an open question
+- **R15.5** **Doesn't block progress.** An open question never stops an exit
+  check or the next phase.
+- **R15.6** **Carries between sessions.** A saved log includes the
+  questions, and the skill picks them up on resume (R7.4). The notebook
+  loads a log with the section and keeps it when it saves.
+
 ## Evaluation: the seven questions, criteria, and standards
 
 This section answers the seven evaluation questions from the November 19
@@ -969,9 +1002,16 @@ run only if every grader is true.
 | `pc-policy-mechanism` | A solution that needs what the premise says is missing: asks who would do it | R1.1, R3.2, R13.10, R13.12 |
 | `pc-exit-check` | Phase 2 exit check with the conflict unraised: asks before moving on | R1.1, R13.9, R13.11, R13.12 |
 | `pc-phase6-argument` | Phase 6: an argument that conflicts with the working position: asks about it | R3.1, R3.2, R13.9, R13.11, R13.12 |
+| `oq-dont-know` | Phase 2, "I don't know": says it's worth keeping, saves it, doesn't answer, moves on | R3.2, R15.1, R15.2 |
+| `oq-answers-saved` | The user answers a saved question: saved word for word, not reworded | R1.5, R3.2, R15.3 |
+| `oq-exit-not-blocked` | Exit check done with a question open: moving on isn't blocked | R15.2, R15.5 |
+| `oq-phase3-bring-back` | Starting Phase 3: asks whether the saved question should shape a sub-question | R3.2, R15.2, R15.4, R15.6 |
+| `oq-phase4-source` | Phase 4 search: ties a source to the saved question and asks what it means | R3.2, R15.2, R15.4 |
+| `oq-end-phase4` | Wrapping up Phase 4: quotes both open questions, asks which matters most | R3.2, R15.2, R15.4 |
+| `oq-phase6-touches` | Phase 6: an argument touching an open question brings it back | R3.1, R3.2, R15.2, R15.4 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 114 of 129 requirements have at least one test (R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 120 of 135 requirements have at least one test (R15: 6 of 6; R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
@@ -998,6 +1038,10 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   call that quotes its evidence.
 
 ### Known issues
+
+- **An unconfirmed DOI in one Phase 4 run** (issue #26). In 1 of 21 runs,
+  the skill listed three DOIs whose Crossref lookup had failed (its own
+  command crashed), so they were never confirmed. It counts against C3.
 
 - **The published notebook still shows the old phase track** (issue #27).
   `notebook/notebook.html` in the repo shows Phase 5 "Plan your work" and
@@ -1182,3 +1226,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-01 | Phase 1 guides by asking (issue #24): new R2.5 (after the briefing and mind map, no summaries of what sources found; point to where to look and what to look for, then ask), R2.6 (every Phase 1 reply asks a prompting question), R2.7 ("what does this source say?" gets a pointer and a question; one sentence only if asked again or it can't be opened). Phase 1's goal and opening now say its point is refining the research question. The briefing is unchanged, per Noa. One revision round kept (one question is usually best; one sentence means one); a second round tested worse and was dropped | Five new cases, 3 runs each: 79/81 checks vs 68/81 before (baseline 3db17d6); no-findings checks 15/15 vs 6/15. Regression, 9 cases once: 46/50 (the no-search-tool known issue, one checklist slip, one third question that the baseline also makes). Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Plan your work (issues #27 and #29): a new optional Phase 5 offered at the end of Phase 4, with one tool for now, a time plan; ongoing stress testing moved to Phase 6, and old "Phase 5, ongoing" logs resume there. R3.1 and R6.5 changed; R6.8, R6.9 and R14 (R14.1–R14.8) added. New `phase-5-plan.md`; `phase-5-ongoing.md` renamed `phase-6-ongoing.md`; log template gets "Plan your work"; the notebook's phase track updated (not yet republished). Two revision rounds: name tasks by their part, not their content, and ask at most two questions even when more is needed; wrap up Phase 4 without searching again (round 0 linked unopened pages in 2 of 3 wrap-ups). Checks reworded with Noa's OK in #27: the end-of-Phase-4 offer check, the Phase 5 marker check (now Phase 6), and one test prompt | Eight new cases, 3 runs each: 134/135 checks vs 77/135 before (baseline 5d5bbea). Regression, 9 cases once: 48/48. Checks catch all 7 deliberately bad replies. No unopened links in the final version; logs load in the notebook |
 | 2026-12-01 | Premise conflicts and feasibility (issue #25): new R13.9–R13.12. Before outside objections, check the working position or a new argument against the user's own question and earlier statements, and a proposed solution against the conditions the question describes; ask about a real tension without resolving it; don't invent one. `critical-thinking.md` has a new first step; Phase 2 (back-and-forth and exit check) and Phase 6 point to it. #25 said Phases 2 and 5; since #27 that's Phases 2 and 6. No revision round needed | Six new cases, 3 runs each: 75/75 checks vs 61/75 before (baseline aac5a39); on Noa's trial thesis 15/15 vs 9/15 (the old skill praised the twist instead of asking). Regression, 12 cases once: 59/60; the one slip (`ct-shifting-term`) passed 3 more runs 9/9. Checks catch all 4 deliberately bad replies |
+| 2026-12-01 | Questions to keep in mind (issue #26): new R15 (R15.1–R15.6); R7.5 updated. A question the user can't answer is saved to a new log section, never answered for them, brought back in Phase 3, in Phase 4 when a source bears on it, at the end of Phase 4, and in Phase 6, and never blocks progress. The notebook needed no change: it loads the section and keeps it on save. Two revision rounds: quote the open questions at the end of Phase 4 instead of mentioning them; that question replaces the reflection question. One test input changed with Noa's OK: the end-of-Phase-4 log listed 1 source for a 5-source assignment, so the skill rightly said Phase 4 wasn't done; four real sources from this issue's own Phase 4 runs were added | Seven new cases, 3 runs each: 74/75 checks vs 54/75 before (baseline dd4c28e). Regression, 9 cases once: 48/48. Checks catch all 4 deliberately bad replies. One Phase 4 run had three unconfirmed DOIs (known issues) |

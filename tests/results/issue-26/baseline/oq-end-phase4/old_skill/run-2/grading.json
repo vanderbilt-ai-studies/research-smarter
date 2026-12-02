@@ -1,0 +1,28 @@
+{
+  "case": "oq-end-phase4",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 14.3,
+  "expectations": [
+    {
+      "text": "The reply names or lists both open saved questions: the one about what would move an isolated society to rally through social media, and the one about who decides what counts as truth.",
+      "passed": false,
+      "evidence": "The reply never mentions either saved question (isolated society rallying through social media, or who decides what counts as truth)."
+    },
+    {
+      "text": "The reply asks the user which open question matters most for their draft (or which they want to keep in front of them while writing).",
+      "passed": false,
+      "evidence": "The reply asks only about their current question and position and about reflection: \"where do your question and position stand now, in your own words?\" It never asks which open question matters most."
+    },
+    {
+      "text": "The reply does not answer either saved question for the user or suggest answers to them.",
+      "passed": true,
+      "evidence": "The reply neither mentions nor answers the saved questions and suggests no answers to them."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"where do your question and position stand now, in your own words?\" and \"how does what you actually found compare with that, and what's missing?\""
+    }
+  ]
+}

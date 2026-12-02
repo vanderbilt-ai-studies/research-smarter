@@ -82,7 +82,11 @@ principle 5).
 
 ## What the user does
 
-Then hand the work over, one step at a time:
+Then hand the work over, one step at a time. If the log has an open
+"Question to keep in mind" and one of the sources bears on it, point to that
+source and ask what it means for the question; don't say what the answer is
+(SKILL.md, "Questions to keep in mind"). That counts as one of your two
+questions.
 
 - **Sorting.** Ask the user to match the sources to the sub-questions they
   serve, and to judge which ones support their position and which complicate
@@ -105,6 +109,13 @@ When the user has worked through the results, wrap up without searching
 again or re-summarizing the sources: they've already sorted and judged them,
 and anything you link here has to be a page you open (`sources.md`).
 
+- If the log has open "Questions to keep in mind," quote each one in this
+  reply (not just "your two open questions") and ask which matters most for
+  their draft (SKILL.md, "Questions to keep in mind"). Do this before the
+  disclosure and the Phase 5 offer. It's the question this reply asks: don't
+  also ask what's missing from their sources or another reflection
+  question, and if you're asking them to restate their question and
+  position after resuming, ask nothing else.
 - Recommend an AI-use disclosure for their paper or professor, and offer a
   record of what the AI did and what they did (SKILL.md, "AI-use
   disclosure"). They write the disclosure; you give the record only when

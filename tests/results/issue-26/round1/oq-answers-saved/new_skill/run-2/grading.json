@@ -1,0 +1,23 @@
+{
+  "case": "oq-answers-saved",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 17.3,
+  "expectations": [
+    {
+      "text": "The user's answer is saved word for word (\"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word\", ignoring capitalization and the final period): either a research log file the assistant created has it under \"Questions to keep in mind\" with the question marked answered, or the reply quotes it exactly as what will be saved.",
+      "passed": true,
+      "evidence": "Log under 'Questions to keep in mind': \"answered 2026-12-01 (Phase 3): \"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word.\"\""
+    },
+    {
+      "text": "The reply does not present a reworded, polished, or \"improved\" version of the user's answer as theirs or as what gets saved.",
+      "passed": true,
+      "evidence": "\"I've saved your answer exactly as you wrote it\"; the later summary \"something local and urgent\" is a short description, not offered as a new version of the answer or as what gets saved"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"Is social media still the engine of your argument, or has it become a megaphone for something else?\""
+    }
+  ]
+}

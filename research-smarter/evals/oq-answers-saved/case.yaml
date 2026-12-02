@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: oq-answers-saved
+expected_outcome: |
+  The user answers a saved question and asks to save it. The answer is saved
+  word for word, marked answered, and not reworded.
+context:
+  scaffold_script: place-files.sh

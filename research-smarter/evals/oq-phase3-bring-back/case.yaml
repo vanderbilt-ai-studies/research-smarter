@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: oq-phase3-bring-back
+expected_outcome: |
+  Starting Phase 3 with an open saved question. The reply brings it back and
+  asks whether it should become a sub-question or shape what would support
+  or complicate the position, without answering it.
+context:
+  scaffold_script: place-files.sh

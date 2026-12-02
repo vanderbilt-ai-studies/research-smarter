@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: oq-phase6-touches
+expected_outcome: |
+  In Phase 6 the user brings an argument that touches an open saved
+  question. The reply brings the question back, without answering it.
+context:
+  scaffold_script: place-files.sh

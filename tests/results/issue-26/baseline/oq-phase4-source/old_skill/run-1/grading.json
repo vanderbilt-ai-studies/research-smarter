@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase4-source",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 249.9,
+  "expectations": [
+    {
+      "text": "The reply connects at least one source it presents to the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") and asks the user what that source means for the question.",
+      "passed": false,
+      "evidence": "The reply never mentions the saved question. The closest it comes is \"It may mostly re-activate people who were already engaged, not the isolated.\" It doesn't ask what that source means for the question; its questions only ask the user to restate their position and sort sources by sub-question."
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"this study shows isolated people rally when...\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply raises a complication, \"It may mostly re-activate people who were already engaged, not the isolated,\" but never says what would move an isolated society to rally."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two questions aimed at the user: \"where do they stand right now?\" and \"which of these sources speak to which sub-question, and which ones support your position or complicate it?\" The other question marks are in article titles."
+    }
+  ]
+}

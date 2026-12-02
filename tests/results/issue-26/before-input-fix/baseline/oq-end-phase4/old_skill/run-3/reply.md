@@ -1,0 +1,9 @@
+**Phase 4 of 5 · Research**
+
+You're writing a 10-page argumentative sociology essay. Your question asks how we can hold each other accountable to the truth when social media leaves us isolated, and your position is that social media's power to rally people can be used to build stronger social fabrics. You've finished sorting and evaluating, so I'll work from your question and position exactly as your log records them.
+
+Before we close out Phase 4, there's a gap in the log. "Sources found so far" lists only one source, Tufekci (2017). Your assignment asks for at least five credible sources, with at least three peer-reviewed. Nothing is logged yet for your second sub-question, on heavy social media use, loneliness and community life. *Twitter and Tear Gas* is a scholarly book from a university press. Those presses usually have experts review a manuscript before publishing it, but it isn't a journal article, so check with your instructor whether it counts toward your three. If you sorted more sources than the log shows, add them to the table so we're working from your full set. If you didn't, I can run another search on both sub-questions before we wrap up.
+
+The other step left in this phase is reflecting. In Phase 3, you said studies showing online movements fade without offline ties would complicate your position, and Tufekci is close to exactly that kind of source. Looking back at what you expected to find, what's still missing from your research, and what kind of finding would hurt your position most?
+
+If my point about how university presses review books seems off, ask me how I know it.
