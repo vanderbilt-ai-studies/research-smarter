@@ -163,7 +163,8 @@ skill's files are identical.
   ([`6a42096`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/6a42096))
 - [#25](https://github.com/vanderbilt-ai-studies/research-smarter/issues/25):
   the stress test first asks whether the position fits the student's own
-  question and could actually work (the commit closing it)
+  question and could actually work
+  ([`46ce13d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/46ce13d))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

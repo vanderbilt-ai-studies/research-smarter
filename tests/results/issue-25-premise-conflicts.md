@@ -13,7 +13,7 @@
 **Provenance**
 
 - **Baseline:** the skill as of commit `aac5a39`, copied with `git archive`.
-- **Final version:** the commit that closes #25.
+- **Final version:** committed as `46ce13d`.
 - **In-between versions:** none. Round 0 passed everything and is the
   committed version.
 - **Inputs:** the six `pc-*` cases in `research-smarter/evals/`.

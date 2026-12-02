@@ -46,7 +46,7 @@ questions, criteria, and standards."
 | #22 | Phase openings | `a05f8f3` | `74a5d83` | 118/120 vs 37/120 | [issue-22](issue-22-phase-openings.md) |
 | #24 | Phase 1 guides by asking | `3db17d6` | `dea4e79` | 79/81 vs 68/81 | [issue-24](issue-24-phase1-prompting.md) |
 | #27, #29 | Plan your work (Phase 5) and the time plan; ongoing stress testing becomes Phase 6 | `5d5bbea` | `6a42096` | 134/135 vs 77/135 | [issue-27-29](issue-27-29-plan-your-work.md) |
-| #25 | Premise conflicts and feasibility | `aac5a39` | the commit closing #25 | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
+| #25 | Premise conflicts and feasibility | `aac5a39` | `46ce13d` | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
