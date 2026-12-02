@@ -15,7 +15,7 @@
 **Provenance**
 
 - **Baseline:** the skill as of commit `b318701`, copied with `git archive`.
-- **Final version:** the commit that closes #30.
+- **Final version:** committed as `7edf24c`.
 - **In-between versions:**
   - Round 0 ran on all six cases.
   - Round 1 also ran on all six: open each source's record even when the

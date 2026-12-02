@@ -48,7 +48,7 @@ questions, criteria, and standards."
 | #27, #29 | Plan your work (Phase 5) and the time plan; ongoing stress testing becomes Phase 6 | `5d5bbea` | `6a42096` | 134/135 vs 77/135 | [issue-27-29](issue-27-29-plan-your-work.md) |
 | #25 | Premise conflicts and feasibility | `aac5a39` | `46ce13d` | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
 | #26 | Questions to keep in mind | `dd4c28e` | `a215933` | 74/75 vs 54/75 | [issue-26](issue-26-questions-to-keep.md) |
-| #30 | The bibliography (Phase 5) | `b318701` | the commit closing #30 | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
+| #30 | The bibliography (Phase 5) | `b318701` | `7edf24c` | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

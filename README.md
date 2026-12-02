@@ -171,7 +171,8 @@ skill's files are identical.
   ([`a215933`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/a215933))
 - [#30](https://github.com/vanderbilt-ai-studies/research-smarter/issues/30):
   Phase 5's second tool, the bibliography, from the sources in the log,
-  never guessed and with no annotations written (the commit closing it)
+  never guessed and with no annotations written
+  ([`7edf24c`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/7edf24c))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).
