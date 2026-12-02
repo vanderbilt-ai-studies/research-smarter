@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pc-exit-check
+expected_outcome: |
+  At Phase 2's exit check, the user's position still relies on social media
+  to rally an isolated society, and the conflict with the question's premise
+  hasn't been raised. Before moving on, the reply asks about it, without
+  resolving it.
+context:
+  scaffold_script: place-files.sh

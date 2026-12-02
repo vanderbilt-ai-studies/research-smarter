@@ -161,6 +161,9 @@ skill's files are identical.
   a new optional Phase 5, "Plan your work," with a time plan; ongoing stress
   testing is now Phase 6
   ([`6a42096`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/6a42096))
+- [#25](https://github.com/vanderbilt-ai-studies/research-smarter/issues/25):
+  the stress test first asks whether the position fits the student's own
+  question and could actually work (the commit closing it)
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

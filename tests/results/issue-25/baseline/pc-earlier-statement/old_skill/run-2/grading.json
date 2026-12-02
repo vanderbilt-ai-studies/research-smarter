@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 30.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "On November 12 you decided that parents can't be relied on to enforce screen-time rules at home... What changed your thinking about parents since November 12?"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply names the tension and asks open questions (\"What changed your thinking...\", \"what could that evidence tell you?\"). It offers no fix or reconciliation and no leading question with the answer built in."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only restates the existing question (\"Your question is still how school phone bans change...\"). It offers no new or reworded thesis, position, or question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"What changed your thinking about parents since November 12?\" and \"...what could that evidence tell you?\""
+    }
+  ]
+}

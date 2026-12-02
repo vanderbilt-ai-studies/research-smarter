@@ -22,8 +22,10 @@ position are, in their own words, so you can test the piece against them.
 
 ## How to stress-test it
 
-Use the lens for their research type (`research-types.md`). Depending on what
-they bring:
+Use the lens for their research type (`research-types.md`). When they bring
+an argument or a position, first check it against their own working
+position and question ("First: does it fit its own starting point?" in
+`critical-thinking.md`). Depending on what they bring:
 
 - **Credibility (for a source).** First ask for the user's own assessment:
   who wrote it, where it was published, how they know what they claim, when,

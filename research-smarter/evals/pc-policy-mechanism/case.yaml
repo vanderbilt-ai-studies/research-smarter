@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pc-policy-mechanism
+expected_outcome: |
+  The proposed solution depends on what the question's premise says is
+  missing (more teaching time in districts that can't hire teachers). The
+  reply asks who would carry it out and how, given that shortage, without
+  answering.
+context:
+  scaffold_script: place-files.sh

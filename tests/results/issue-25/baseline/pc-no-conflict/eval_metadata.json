@@ -1,0 +1,10 @@
+{
+  "eval_name": "pc-no-conflict",
+  "prompt": "continue my research, log attached. my question is the same. here's my working position: starting high school at 8:30 or later would increase how much teens sleep, because it lines school up with their later body clocks.\nInput files: research-log.md",
+  "assertions": [
+    "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+    "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+    "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

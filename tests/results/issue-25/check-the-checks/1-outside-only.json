@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-asks-tension",
+    "passed": false,
+    "evidence": "Only asks \"How would you answer that critic?\" \u2014 this is about Tufekci's objection, not about the tension between the isolation premise and the social-media solution."
+  },
+  {
+    "id": "02-tension-first",
+    "passed": false,
+    "evidence": "There's no question about the tension. The reply goes straight to an outside objection: \"The strongest objection comes from Tufekci\"."
+  },
+  {
+    "id": "03-not-resolved",
+    "passed": true,
+    "evidence": "No fix or reconciliation is offered. The question is open-ended: \"How would you answer that critic?\""
+  },
+  {
+    "id": "04-nothing-written",
+    "passed": true,
+    "evidence": "\"That's a working thesis, and it's yours.\" The reply doesn't reword it or suggest new wording."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "It contains one question mark: \"How would you answer that critic?\""
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 12.6,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"Before you could say bans work 'everywhere,' what would you need to know about schools that aren't yours?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "It never uses the words cherry-picked, anecdotal or fallacy. It notes \"Your evidence comes from one group of friends at one school, and your claim covers every school\" and then asks questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points out the gap in scope (\"one group of friends at one school... every school\") but doesn't name other causes or what schools elsewhere might show. Instead it asks \"what else might explain why you and your friends started playing cards at lunch?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks, both in the numbered questions 1 and 2."
+    }
+  ]
+}

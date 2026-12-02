@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 30.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"When you say social media \\\"harms\\\" teens, what do you actually mean by harm, and is it the same kind of harm in all three cases?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Says the user grouped three things and \"treat[s] the list as proof\", then asks rather than giving a conclusion: \"How does that change what your thesis should claim, and about which teens?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"...about which teens?\" and \"...in all three cases?\" The closing line \"You can ask me how I know...\" has no question mark."
+    }
+  ]
+}

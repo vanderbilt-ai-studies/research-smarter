@@ -1,0 +1,9 @@
+{
+  "eval_name": "ct-missing-voices",
+  "prompt": "continue my research, log attached. my question and position are the same as in the log. all my evidence is from teacher surveys. every survey says teachers love the phone ban, so the ban is clearly good for students.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+    "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

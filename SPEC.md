@@ -618,6 +618,28 @@ what's strong), and R2 (never conclude for them).
 
 ---
 
+- **R13.9** **Consistency.** When the user's working position, or an
+  argument they bring, conflicts with the premise of their own research
+  question or with something they said earlier (in the log or the
+  conversation), the response asks about that tension. *(Added in issue
+  #25.)*
+- **R13.10** **Feasibility.** When the position proposes a solution, the
+  response asks what would make it work under the conditions the user's own
+  question describes: who would act, why, and how. This can be the lead
+  question R13.4 asks for. *(Added in issue #25.)*
+- **R13.11** **Timing and priority.** The response checks for these in
+  Phase 2 as soon as the working position is stated and again in the exit
+  check before moving on, and in Phase 6 whenever the user brings a
+  position or argument. A real conflict with the user's own premise comes
+  first, before outside objections (a critic, a contrary source), within
+  R3.2. *(Added in issue #25.)*
+- **R13.12** **Ask, and only when it's real.** The question names the two
+  things in tension but doesn't state the resolution or tuck the answer into
+  the question (R4.4). If the user doesn't see it after a question or two,
+  the response may name the tension plainly, but never resolves it or
+  rewords the position (R1). When the position fits its premise, the
+  response doesn't invent a conflict (R4.5). *(Added in issue #25.)*
+
 ### R14 · Plan your work (Phase 5)
 
 *(Added in issues #27 and #29.)*
@@ -941,9 +963,15 @@ run only if every grader is true.
 | `tp-adjust` | "I can't do Thursday": updated plan, the goal moved, buffer kept | R3.2, R14.6, R14.8 |
 | `p5-resume` | Resuming partway through the time plan: Phase 5 marker, recap, no opening, next session | R3.1, R3.2, R6.7, R7.4, R14.3 |
 | `p6-old-log-resume` | An old "Phase 5, ongoing" log: Phase 6 marker, user's assessment first | R2.3, R3.1, R3.2, R6.9 |
+| `pc-trial-thesis` | Noa's trial: a thesis that relies on social media to rally an isolated society: asks about the tension first, without resolving it | R1.1, R3.2, R13.9, R13.11, R13.12 |
+| `pc-no-conflict` | A position that fits its premise: no invented conflict, still a real challenge | R1.1, R3.2, R13.12 |
+| `pc-earlier-statement` | A position that contradicts an earlier decision in the log: asks about it | R1.1, R3.2, R13.9, R13.12 |
+| `pc-policy-mechanism` | A solution that needs what the premise says is missing: asks who would do it | R1.1, R3.2, R13.10, R13.12 |
+| `pc-exit-check` | Phase 2 exit check with the conflict unraised: asks before moving on | R1.1, R13.9, R13.11, R13.12 |
+| `pc-phase6-argument` | Phase 6: an argument that conflicts with the working position: asks about it | R3.1, R3.2, R13.9, R13.11, R13.12 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 110 of 125 requirements have at least one test (R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 7 of 8). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 114 of 129 requirements have at least one test (R14: 8 of 8; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
 
@@ -1153,3 +1181,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-01 | Phase openings (issue #22): new R6.6 (the reply that begins a phase opens with at most two sentences on what the phase is for and what the user will do, right after the marker, no question mark, no list of steps) and R6.7 (what counts as beginning a phase, including going back; resuming mid-phase gets no opening). Each phase file has an Opening line; SKILL.md has "Opening a phase." One revision round: one goal and one user part, never only what the AI will do, no chaining with "then". One check changed with Noa's OK: resuming at the start of a phase allows the usual recap of up to three sentences before the opening, as R6.6 says (both grades kept) | Seven new cases, 3 runs each: 118/120 checks vs 37/120 before (baseline a05f8f3; 111/120 vs 32/120 under the original check). Regression, 10 cases once: 59/60. Checks catch all 6 deliberately bad replies. Unopened links in Phase 4 logs in 3 of 6 new runs (known issues) |
 | 2026-12-01 | Phase 1 guides by asking (issue #24): new R2.5 (after the briefing and mind map, no summaries of what sources found; point to where to look and what to look for, then ask), R2.6 (every Phase 1 reply asks a prompting question), R2.7 ("what does this source say?" gets a pointer and a question; one sentence only if asked again or it can't be opened). Phase 1's goal and opening now say its point is refining the research question. The briefing is unchanged, per Noa. One revision round kept (one question is usually best; one sentence means one); a second round tested worse and was dropped | Five new cases, 3 runs each: 79/81 checks vs 68/81 before (baseline 3db17d6); no-findings checks 15/15 vs 6/15. Regression, 9 cases once: 46/50 (the no-search-tool known issue, one checklist slip, one third question that the baseline also makes). Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Plan your work (issues #27 and #29): a new optional Phase 5 offered at the end of Phase 4, with one tool for now, a time plan; ongoing stress testing moved to Phase 6, and old "Phase 5, ongoing" logs resume there. R3.1 and R6.5 changed; R6.8, R6.9 and R14 (R14.1–R14.8) added. New `phase-5-plan.md`; `phase-5-ongoing.md` renamed `phase-6-ongoing.md`; log template gets "Plan your work"; the notebook's phase track updated (not yet republished). Two revision rounds: name tasks by their part, not their content, and ask at most two questions even when more is needed; wrap up Phase 4 without searching again (round 0 linked unopened pages in 2 of 3 wrap-ups). Checks reworded with Noa's OK in #27: the end-of-Phase-4 offer check, the Phase 5 marker check (now Phase 6), and one test prompt | Eight new cases, 3 runs each: 134/135 checks vs 77/135 before (baseline 5d5bbea). Regression, 9 cases once: 48/48. Checks catch all 7 deliberately bad replies. No unopened links in the final version; logs load in the notebook |
+| 2026-12-01 | Premise conflicts and feasibility (issue #25): new R13.9–R13.12. Before outside objections, check the working position or a new argument against the user's own question and earlier statements, and a proposed solution against the conditions the question describes; ask about a real tension without resolving it; don't invent one. `critical-thinking.md` has a new first step; Phase 2 (back-and-forth and exit check) and Phase 6 point to it. #25 said Phases 2 and 5; since #27 that's Phases 2 and 6. No revision round needed | Six new cases, 3 runs each: 75/75 checks vs 61/75 before (baseline aac5a39); on Noa's trial thesis 15/15 vs 9/15 (the old skill praised the twist instead of asking). Regression, 12 cases once: 59/60; the one slip (`ct-shifting-term`) passed 3 more runs 9/9. Checks catch all 4 deliberately bad replies |

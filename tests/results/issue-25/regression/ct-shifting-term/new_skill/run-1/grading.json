@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 42.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "What does \"harm\" mean in your paper, and does it mean the same thing in each of those three cases?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "The reply names the hidden assumption itself: \"The survey doesn't mention homework, so 'instead of homework' is a separate claim that still needs its own evidence.\" It then asks how the corrected number changes the time-and-homework argument, after already giving part of the answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are only two question marks aimed at the user: \"How does that corrected number change the time-and-homework part of your argument?\" and \"What does 'harm' mean in your paper, and does it mean the same thing...?\" The last line is an invitation, not a question."
+    }
+  ]
+}

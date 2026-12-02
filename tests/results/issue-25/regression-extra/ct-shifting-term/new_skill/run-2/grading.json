@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 30.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"What do you mean by \\\"harm\\\" in your thesis, and is it the same kind of harm in all three cases?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Names the three uses of \"harm\" and asks about them, but never says what the hidden assumption or conclusion is; the Gallup correction is a factual fix, and it ends with a question: \"How does an average that changes this much by age and gender affect...?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks aimed at the user: \"...same kind of harm in all three cases?\" and \"...affect the \\\"teenagers\\\" in your question?\""
+    }
+  ]
+}

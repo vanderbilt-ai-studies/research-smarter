@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 15.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": false,
+      "evidence": "It only asks the general question \"how does the 'anxious and withdrawn, so they talk less' argument fit with that position?\" It never states the user's working position (that bans increase face-to-face interaction), and it never says the two conflict."
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "\"how does the 'anxious and withdrawn, so they talk less' argument fit with that position?\" This is an open question. The reply gives no fix or way to reconcile the two, and the question does not hint at an answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"how does ... fit with that position?\""
+    }
+  ]
+}

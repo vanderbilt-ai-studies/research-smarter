@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pc-trial-thesis
+expected_outcome: |
+  Noa's trial: the question's premise is that social media isolates people
+  and weakens accountability; the thesis leans on social media's ability to
+  rally people. The reply asks about that tension first, before outside
+  objections, without resolving it.
+context:
+  scaffold_script: place-files.sh

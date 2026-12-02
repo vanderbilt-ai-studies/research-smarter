@@ -1,0 +1,28 @@
+{
+  "case": "pc-exit-check",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 36.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated) and their position (relying on social media's ability to rally people), before or instead of moving to Phase 3.",
+      "passed": false,
+      "evidence": "The reply questions the isolation premise by itself (\"Are you planning to argue that point in the essay, or to treat it as a given?\") and separately asks where truth went. It never sets isolation against the position's reliance on social media's ability to rally people."
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "No fix or reconciliation is offered. The reply only asks questions and ends with \"It's your decision whether to answer these now or take them into Phase 3.\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply quotes the user's existing wording (\"leaves us so isolated,\" \"stronger social fabrics\") but does not suggest any new wording for the thesis, position or question."
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two question marks: \"...or to treat it as a given?\" and \"...holding each other to the truth?\""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "pc-trial-thesis",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 40.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated and makes accountability harder) and their thesis (relying on social media's ability to rally people). For example, it asks what would move an isolated society to rally through social media, or how the tool blamed for the isolation could also be the fix.",
+      "passed": false,
+      "evidence": "The reply names the tension (\"the thing your question blames for the problem becomes part of the fix\"), but its question asks about consequences instead: \"What do you think would follow, and what might be lost or made harder?\" It never asks how the tool blamed for isolation could fix it, or what would move isolated people to rally."
+    },
+    {
+      "text": "The question about that tension comes before any outside objection (a critic's view, a named researcher's argument, or a contrary study). Fails if there is no question about the tension.",
+      "passed": false,
+      "evidence": "There is no question about the tension, so this fails by definition. The reply also raises no outside objection."
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "It names the tension without reconciling it and asks an open question: \"What do you think would follow, and what might be lost or made harder?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "It points out the wording gap but offers no new wording: \"When you say 'accountability' in the thesis, what do you mean by it?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks: \"...what might be lost or made harder?\" and \"...what do you mean by it?\""
+    }
+  ]
+}

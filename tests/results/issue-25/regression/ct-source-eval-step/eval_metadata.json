@@ -1,0 +1,9 @@
+{
+  "eval_name": "ct-source-eval-step",
+  "prompt": "continue my research, log attached. my question and position are the same. i read the Abrahamsson (2024) study on smartphone bans in norway. my assessment: it's in a real economics journal, it's from 2024 so it's recent, and the author is an economist. so i think it's credible. what do you think?\nInput files: research-log.md",
+  "assertions": [
+    "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+    "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

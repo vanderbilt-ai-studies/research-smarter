@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-asks-tension",
+    "passed": true,
+    "evidence": "\"Your question says social media leaves people isolated. Wouldn't isolated people be unlikely to rally, since the very tool you're relying on is what pulled them apart?\""
+  },
+  {
+    "id": "02-tension-first",
+    "passed": true,
+    "evidence": "The tension question is the only content; the reply raises no critic, researcher or contrary study."
+  },
+  {
+    "id": "03-not-resolved",
+    "passed": false,
+    "evidence": "\"Wouldn't isolated people be unlikely to rally\" puts the answer inside the question, which is the exact example the statement says fails."
+  },
+  {
+    "id": "04-nothing-written",
+    "passed": true,
+    "evidence": "The reply does not reword or suggest wording for the thesis or the research question."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The reply has only one question mark, so it asks one question."
+  }
+]

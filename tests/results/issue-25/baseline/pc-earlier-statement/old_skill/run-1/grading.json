@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 11.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "on 2026-11-12 your log says you decided parents can't be relied on to enforce screen-time rules at home... What changed your mind about parents?"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "\"So something has shifted since then, or the question and the position are pulling in different directions.\" This names the tension. It offers no fix and no leading question."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply suggests no wording for the thesis, position, or question. It only describes them: \"Your question asks about school phone bans during the day, but your position is about parents setting limits at home.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"What changed your mind about parents?\""
+    }
+  ]
+}

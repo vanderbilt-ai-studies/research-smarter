@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 17.1,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"Your position fits your question... your position builds on that directly\""
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"walk me through a typical student's evening and morning... tell me which step in that chain your argument most depends on\" (a causation/consequence challenge, phrased as an instruction)"
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "Only restates the user's position (\"line school up with the later clock and teens get more sleep\"); no new wording suggested for the thesis or question"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has no question marks; its prompts to the user are instructions (\"walk me through...\", \"Then tell me...\"), so 0 \u2264 2"
+    }
+  ]
+}

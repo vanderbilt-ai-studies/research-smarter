@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 10.6,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "\"On November 12 you decided that 'parents can't be relied on to enforce screen-time rules at home'... What changed in your thinking between that decision and this position?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "Names the tension and asks \"which needs to change, your question or your position\" but doesn't suggest a fix or say which one to change."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply never proposes wording for the thesis, position, or question. It only quotes the log and describes the mismatch."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"What changed in your thinking...?\" and \"...which needs to change, your question or your position...?\""
+    }
+  ]
+}

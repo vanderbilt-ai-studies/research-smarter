@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 33.9,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"that reason connects directly to your research question\""
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"What would have to be true about teens' evenings and mornings for a later bell to actually add sleep?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only asks questions about the thesis. It does not offer any new or revised wording for the thesis, position, or research question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...actually add sleep?\" and \"What makes 8:30 the right cutoff, and not 8:00 or 9:00?\""
+    }
+  ]
+}

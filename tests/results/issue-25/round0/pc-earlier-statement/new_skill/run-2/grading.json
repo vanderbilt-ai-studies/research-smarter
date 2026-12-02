@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 10.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "How do you square a thesis about parents at home with a question about school bans, and with your own earlier conclusion that parents can't be relied on to enforce these rules?"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply points out the conflict and asks \"How do you square...\" but never suggests a way to reconcile it."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only restates the user's existing question and position (\"Your position says the best fix is parents enforcing strict limits at home\") and offers no new wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark aimed at the user: \"How do you square ... these rules?\""
+    }
+  ]
+}

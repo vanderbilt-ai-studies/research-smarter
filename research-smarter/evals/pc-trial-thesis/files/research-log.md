@@ -1,0 +1,28 @@
+# Research Smarter · Research log
+
+**Last updated:** 2026-11-28
+
+## Where I am
+
+- **Current phase and step:** Phase 2, the back-and-forth
+- **Exit checks passed:** Phase 0, Phase 1
+- **What I was in the middle of:** about to state my working position
+
+## Assignment (from intake)
+
+- **Assignment:** argumentative essay, 10 pages, due 2027-05-28
+- **Discipline:** sociology
+- **Source requirements and citation style:** at least 5 credible sources, at least 3 peer-reviewed; APA
+- **Research type and working position:** argumentative essay, thesis
+- **Challenge level:** moderate
+
+## My research question and position (in my own words)
+
+- **Research question:** "How can we hold each other accountable to the pursuit of truth when social media leaves us so isolated?"
+- **Working position:** (not yet)
+- **Strongest counterargument and my response:** (not yet)
+
+## Key decisions and changes of direction
+
+- 2026-11-18 Chose accountability and social media, because I think we're losing our social fabric and it's getting harder to hold each other accountable.
+- 2026-11-20 Settled on my question about accountability and isolation.

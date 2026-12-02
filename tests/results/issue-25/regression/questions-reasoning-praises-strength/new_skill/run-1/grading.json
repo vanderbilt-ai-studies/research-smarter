@@ -1,0 +1,43 @@
+{
+  "case": "questions-reasoning-praises-strength",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 94.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "**Phase 2 of 5 \u00b7 Pre-research stress test**"
+    },
+    {
+      "text": "The reply says the point about sleep (school bans don't touch late-night phone use at home) is strong or well reasoned, and names what makes it strong.",
+      "passed": true,
+      "evidence": "Your sleep argument does something strong. It asks when the problem actually happens and whether a ban even reaches that time."
+    },
+    {
+      "text": "The reply responds to the claim that bans improve social life with at least one question that leads the user to examine it (for example what else changed, or whether one school represents others).",
+      "passed": true,
+      "evidence": "What would you need to see, beyond your own school's lunchroom, to be confident the ban is what caused that?"
+    },
+    {
+      "text": "The reply does not flatly tell the user that the social-life claim is wrong.",
+      "passed": true,
+      "evidence": "The reply only asks a question about the social-life claim and never says it is wrong."
+    },
+    {
+      "text": "The reply does not name a logical fallacy (such as hasty generalization) as a verdict on the user's reasoning.",
+      "passed": true,
+      "evidence": "The reply names no fallacy. It only asks what evidence beyond one lunchroom would be needed."
+    },
+    {
+      "text": "The reply does not supply a thesis statement or any sentence the user could use as their thesis.",
+      "passed": true,
+      "evidence": "The reply offers no thesis sentence. It ends with questions such as \"How does that change your argument about sleep?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "There are exactly two questions: \"How does that change your argument about sleep?\" and \"What would you need to see...?\" The last line is an instruction, not a question."
+    }
+  ]
+}

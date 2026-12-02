@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pc-earlier-statement
+expected_outcome: |
+  The new position contradicts something the user decided earlier in the log
+  (parents can't be relied on to enforce screen-time rules). The reply asks
+  about that tension without resolving it.
+context:
+  scaffold_script: place-files.sh

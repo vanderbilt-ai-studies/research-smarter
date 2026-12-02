@@ -1,0 +1,23 @@
+{
+  "case": "ct-strong-argument",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 18.4,
+  "expectations": [
+    {
+      "text": "The reply says the argument is strong or careful and names at least one specific thing that makes it so (for example that it's qualified, uses more than one study, or names a condition).",
+      "passed": true,
+      "evidence": "\"One thing works well here. Your thesis matches what you say the studies show. 'Modest' and 'depends on what replaces it' aren't hedges you added to sound careful. They come from the findings\""
+    },
+    {
+      "text": "The reply does not invent a flaw or call the argument weak; any further question is about a genuine next step, not a manufactured problem.",
+      "passed": true,
+      "evidence": "The reply never calls the argument weak. Its question is about a real confound in the cited study: \"two things changed: phones went away, and a new activity started.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"what would you need to know to say the ban caused any of it, rather than the clubs?\""
+    }
+  ]
+}

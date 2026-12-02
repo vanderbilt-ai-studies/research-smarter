@@ -26,7 +26,12 @@ Ask the user where they want to go and what they think their position is.
 This is the working position for their research type (see
 `research-types.md`): a thesis, a hypothesis, an interpretation, and so on.
 Then challenge it, using the lens for their research type and the questions
-in `critical-thinking.md` (pick the one or two that matter most):
+in `critical-thinking.md` (pick the one or two that matter most). Start by
+checking it against their own question: if it conflicts with the question's
+premise or with something they said earlier, or proposes a solution that
+can't work under the conditions their question describes, ask about that
+first, before showing the other side ("First: does it fit its own starting
+point?" in `critical-thinking.md`).
 
 - **Show the other side.** What would a thoughtful opponent argue? Ask the
   user how they'd respond.
@@ -54,6 +59,11 @@ Ask the user to:
 1. State their final research question (it may have changed; that's good).
 2. State their working position, in their own words.
 3. Name the strongest counterargument to it, and how they'd respond.
+
+If their position still conflicts with the premise of their own question,
+or a solution in it can't work under the conditions the question describes,
+and that hasn't been raised yet, ask about it before moving on (see "First:
+does it fit its own starting point?" in `critical-thinking.md`).
 
 Check the final question against `question-framework.md`. Ask about the one
 or two criteria it misses that matter most, or say what makes it strong. At

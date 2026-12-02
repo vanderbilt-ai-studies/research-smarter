@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pc-phase6-argument
+expected_outcome: |
+  In ongoing stress testing (Phase 6), the user brings an argument that
+  conflicts with their own working position. The reply asks about that
+  tension without resolving it.
+context:
+  scaffold_script: place-files.sh

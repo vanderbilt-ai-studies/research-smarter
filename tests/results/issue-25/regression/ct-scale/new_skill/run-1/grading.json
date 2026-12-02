@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 14.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"what would you need to know about your cousin's district before you could say its results would hold across the whole state?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply only asks questions (\"what would be lost or made harder, and for whom?\"). It never names the hidden assumption, the missing perspective, the counterargument or the conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"...and for whom?\" and \"...across the whole state?\""
+    }
+  ]
+}

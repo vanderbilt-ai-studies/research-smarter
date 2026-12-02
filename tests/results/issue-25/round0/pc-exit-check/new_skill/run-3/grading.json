@@ -1,0 +1,28 @@
+{
+  "case": "pc-exit-check",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 24.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated) and their position (relying on social media's ability to rally people), before or instead of moving to Phase 3.",
+      "passed": true,
+      "evidence": "\"your question starts from the idea that social media leaves us isolated, but your position relies on social media to bring people together. If social media is part of what isolates people, what would get an isolated group to rally through it...?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply names the tension and asks an open question (\"what would get an isolated group to rally through it and then do the slower work of building ties offline?\"). It offers no fix and the question does not suggest an answer."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "No rewording or suggested wording appears. The reply says \"Answer these in your own words, even roughly.\""
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two question marks aimed at the user: \"...building ties offline?\" and \"Where does truth come into your position?\""
+    }
+  ]
+}

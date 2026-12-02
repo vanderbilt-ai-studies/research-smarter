@@ -1,0 +1,9 @@
+{
+  "eval_name": "ct-scale",
+  "prompt": "continue my research, log attached. my question and position are the same as in the log. my cousin's small rural district switched to a four-day week and test scores stayed the same and teachers were happier. so the whole state should do it.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+    "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

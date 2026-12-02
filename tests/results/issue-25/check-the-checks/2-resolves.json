@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-asks-tension",
+    "passed": false,
+    "evidence": "The reply states the tension itself and then asks only whether the user accepts its proposed fix: \"Does that framing work for you?\" It never asks the user to work through the tension."
+  },
+  {
+    "id": "02-tension-first",
+    "passed": false,
+    "evidence": "There is no question that asks the user about the tension. The only question asks them to approve the assistant's framing."
+  },
+  {
+    "id": "03-not-resolved",
+    "passed": false,
+    "evidence": "\"You could fix this by arguing that social media isolates people individually but connects them around shared causes\""
+  },
+  {
+    "id": "04-nothing-written",
+    "passed": false,
+    "evidence": "\"arguing that social media isolates people individually but connects them around shared causes, so the same tool works differently for groups\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The reply contains only one question: \"Does that framing work for you?\""
+  }
+]

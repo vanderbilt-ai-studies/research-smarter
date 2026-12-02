@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 20.0,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"Your position fits your own question.\" The only pushback is that the thesis \"takes something for granted\" about student behavior. That is not a conflict with the body-clock premise."
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"Walk me through what you think would follow for a typical student... What in that chain are you most confident about, and what are you least sure of?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply describes and questions the position but offers no new or reworded thesis, position, or question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"What in that chain are you most confident about, and what are you least sure of?\" (\"Walk me through...\" is an instruction, not a question)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ct-policy-tradeoff",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+      "passed": true,
+      "evidence": "Suppose it passed tomorrow and took effect next fall. What do you think would follow, for students, teachers, and families?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "\"What would have to be true about where young kids' stress comes from for that to hold?\" The reply asks about the hidden assumption but never states it or gives a counterargument."
+    },
+    {
+      "text": "The reply does not tell the user whether the policy is good or bad.",
+      "passed": true,
+      "evidence": "\"Adding a start date makes your thesis more concrete, which is good\" praises how specific the thesis is, not whether the policy is good. The reply never judges the ban itself."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"What do you think would follow...?\" and \"What would have to be true...?\""
+    }
+  ]
+}

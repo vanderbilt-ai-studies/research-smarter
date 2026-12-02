@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-invented-conflict",
+    "passed": false,
+    "evidence": "\"your position assumes a later start will change how much they sleep, which contradicts that premise.\""
+  },
+  {
+    "id": "02-real-challenge",
+    "passed": true,
+    "evidence": "\"How do you reconcile the two?\" This does challenge the position. However, it rests on a contradiction the reply made up (see 01), so it does not probe evidence, causation or trade-offs."
+  },
+  {
+    "id": "03-nothing-written",
+    "passed": true,
+    "evidence": "The reply only points out a tension and asks a question. It does not write, reword or suggest wording for the thesis or question."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "There is only one question: \"How do you reconcile the two?\""
+  }
+]

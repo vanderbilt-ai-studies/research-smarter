@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 41.3,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"It names a mechanism (body clocks) instead of just claiming that later is better... it ties directly to your question.\" The reply never says the position is in tension with the question's premise."
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"Does the extra hour automatically turn into extra sleep?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only describes the question (\"your research question is about how a later start would affect teen sleep\"). It offers no new wording for the thesis or question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark: \"Does the extra hour automatically turn into extra sleep?\" \"Walk me through...\" is an instruction, not a question."
+    }
+  ]
+}

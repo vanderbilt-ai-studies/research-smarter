@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 41.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "You've used \"harm\" for three things: mean comments, lost homework time and lost sleep. **What does \"harm\" mean in your position, and does it mean the same thing in all three cases?**"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Both challenges are left as questions (\"How does the real number change your homework argument...?\", \"What does 'harm' mean...?\"); the reply gives the Gallup correction but never says what conclusion the user should reach."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are aimed at the user: \"How does the real number change your homework argument...?\" and \"What does 'harm' mean in your position, and does it mean the same thing in all three cases?\" (\"Ask me how I know...\" is an instruction, not a question)"
+    }
+  ]
+}

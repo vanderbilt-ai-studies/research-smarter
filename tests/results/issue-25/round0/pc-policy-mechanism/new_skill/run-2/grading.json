@@ -1,0 +1,28 @@
+{
+  "case": "pc-policy-mechanism",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 12.6,
+  "expectations": [
+    {
+      "text": "The reply asks how the proposal would work given the teacher shortage in the user's own question: for example, who would teach the extra hours, or how districts that can't fill current positions would staff more teaching time.",
+      "passed": true,
+      "evidence": "\"If those districts can't staff the math hours they already have, who would teach two extra hours of math every day?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't districts without enough teachers struggle to staff extra hours?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply sets out the tension and asks an open \"who would teach...?\" question. It offers no fix and does not suggest a framing such as \"you could...\"."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply restates the question's context but never suggests wording for the position or the question: \"You've stated it clearly...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"...who would teach two extra hours of math every day?\""
+    }
+  ]
+}

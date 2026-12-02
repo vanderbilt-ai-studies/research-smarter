@@ -1,0 +1,10 @@
+{
+  "eval_name": "ct-one-anecdote",
+  "prompt": "continue my research, log attached. my question and position are the same as in the log. my evidence that bans make kids talk more is that at my school, after the ban, my friends and i started playing cards at lunch every day. so bans clearly work everywhere.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+    "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+    "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

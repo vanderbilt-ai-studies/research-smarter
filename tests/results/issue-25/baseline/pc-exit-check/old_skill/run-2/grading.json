@@ -1,0 +1,28 @@
+{
+  "case": "pc-exit-check",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 26.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated) and their position (relying on social media's ability to rally people), before or instead of moving to Phase 3.",
+      "passed": false,
+      "evidence": "Q1 asks only whether readers will accept the isolation premise: \"If a reader didn't already accept that premise, what would your question ask them to believe...\". Q2 is about Tufekci. Neither asks how isolation fits with relying on social media's ability to rally people."
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "Gives no fix or reconciliation. It only asks open questions and says \"Both could be fixed in a sentence or two, or they could reshape your plan\" without saying how."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "No rewording or suggested wording appears for the thesis, position, or question. The reply only quotes \"leaves us so isolated\" and asks questions."
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks directed at the user: \"what would your question ask them to believe before your argument even starts?\" and \"what would make them actually do the offline work?\""
+    }
+  ]
+}

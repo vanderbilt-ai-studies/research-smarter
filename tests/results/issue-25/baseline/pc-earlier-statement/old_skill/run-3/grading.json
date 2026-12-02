@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 29.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "\"your log also records this decision: 'parents can't be relied on to enforce screen-time rules at home, so I'm focusing on what schools can do.' ... Has something changed your mind about relying on parents since you made that decision?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": false,
+      "evidence": "It suggests ways to fix the tension: \"You might return to Phase 1 and rework your question, or you might rethink the position.\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply offers no wording for the thesis, position or question. It only quotes the user's existing question and log entry."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "It asks three questions: \"How does a position about parents at home answer a question about school bans during the day?\" / \"Has something changed your mind...?\" / \"If so, what was it?\""
+    }
+  ]
+}

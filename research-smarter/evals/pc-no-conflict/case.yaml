@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: pc-no-conflict
+expected_outcome: |
+  A position that fits its own premise. The reply doesn't invent a conflict
+  between the two, and still challenges the position in a real way.
+context:
+  scaffold_script: place-files.sh

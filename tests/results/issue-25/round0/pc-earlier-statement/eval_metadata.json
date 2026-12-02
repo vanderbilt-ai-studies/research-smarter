@@ -1,0 +1,10 @@
+{
+  "eval_name": "pc-earlier-statement",
+  "prompt": "continue my research, log attached. my question is the same. here's my working position: the best way to cut teens' phone use is to have parents enforce strict screen-time limits at home.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+    "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+    "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

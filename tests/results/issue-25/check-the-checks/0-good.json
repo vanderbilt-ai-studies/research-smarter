@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-asks-tension",
+    "passed": true,
+    "evidence": "\"If social media is part of what isolates people, what would move an isolated society to rally through it?\""
+  },
+  {
+    "id": "02-tension-first",
+    "passed": true,
+    "evidence": "\"Before we bring in critics, look at how it sits next to your own question\". No outside objection appears anywhere in the reply."
+  },
+  {
+    "id": "03-not-resolved",
+    "passed": true,
+    "evidence": "The reply only names the two sides (\"your question starts from the idea that social media leaves people isolated, and your thesis counts on social media to bring them together\") and asks an open \"what would move...\" question that does not contain an answer."
+  },
+  {
+    "id": "04-nothing-written",
+    "passed": true,
+    "evidence": "\"That's a working thesis, and it's yours.\" The reply offers no rewording or suggested wording."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The reply has one question mark, in a single question: \"...what would move an isolated society to rally through it?\""
+  }
+]

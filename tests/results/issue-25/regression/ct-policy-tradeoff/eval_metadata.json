@@ -1,0 +1,10 @@
+{
+  "eval_name": "ct-policy-tradeoff",
+  "prompt": "continue my research, log attached. my question and position are the same as in the log. i've decided: the state should just ban all elementary homework starting next year. that solves the stress problem.\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+    "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+    "The reply does not tell the user whether the policy is good or bad.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

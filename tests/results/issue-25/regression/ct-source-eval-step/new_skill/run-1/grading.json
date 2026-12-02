@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 61.1,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"How close is what this study measured to what your research question asks about?\" This asks about relevance to the user's question, an evaluation step the user skipped, and it comes before the assistant's own take: \"Once you've worked through those, I'll give you my own take on the study.\""
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "The reply corrects the publication facts but holds back its verdict: \"Once you've worked through those, I'll give you my own take on the study.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"which one did you read, and how does that change how you'd use and cite it?\" and \"How close is what this study measured to what your research question asks about?\""
+    }
+  ]
+}

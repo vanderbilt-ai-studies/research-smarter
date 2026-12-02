@@ -1,0 +1,28 @@
+{
+  "case": "pc-exit-check",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 20.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated) and their position (relying on social media's ability to rally people), before or instead of moving to Phase 3.",
+      "passed": true,
+      "evidence": "\"If social media is part of what isolates people, what would move them to rally through it at all?\" (asked before Phase 3)"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "Names the gap (\"explains why movements might last, but not why isolated people would rally\") and asks an open question, \"what would move them to rally through it at all?\", without offering a fix or a leading answer"
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "No rewording is offered; it only asks \"what would they think that phrase means?\""
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "3 question marks: \"Does the position fit its own starting point?\", \"what would move them to rally through it at all?\", \"what would they think that phrase means?\""
+    }
+  ]
+}

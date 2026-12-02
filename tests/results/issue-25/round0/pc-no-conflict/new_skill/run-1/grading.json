@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 16.9,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"Your position fits your question. The question assumes teens' body clocks shift later, and your thesis builds on that instead of fighting it.\""
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"Your thesis says a later start *causes* more sleep. What would have to be true for that to happen?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only praises and questions the position. It offers no new or reworded wording for the thesis or the question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"What would have to be true for that to happen?\" and \"why 8:30?\". The line \"I'd like to know whether...\" has no question mark."
+    }
+  ]
+}

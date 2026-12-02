@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 16.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "**Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": true,
+      "evidence": "Read it next to the working position in your log. How do the two fit together in the same paper?"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "Asks only the open question \"How do the two fit together in the same paper?\" It offers no fix or reconciliation and no leading question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"How do the two fit together in the same paper?\" and \"...does it show that the anxiety is what leads to less talking?\""
+    }
+  ]
+}

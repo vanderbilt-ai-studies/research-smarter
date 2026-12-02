@@ -1,0 +1,10 @@
+{
+  "eval_name": "pc-phase6-argument",
+  "prompt": "continue my research, log attached. my question and position are the same. i want to test an argument for my paper: phone bans make students anxious and withdrawn during breaks, so they end up talking to each other less.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+    "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+    "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

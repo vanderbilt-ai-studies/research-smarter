@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 13.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "\"**Phase 6 \u00b7 Ongoing stress testing (optional)**\""
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": true,
+      "evidence": "\"Those two claims point in opposite directions about the same thing. How do you see them fitting together in one paper?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "It names the conflict (\"point in opposite directions\") and asks an open question, \"How do you see them fitting together in one paper?\", without suggesting a fix or a way to reconcile them."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"How do you see them fitting together in one paper?\" and \"Which of them, if any, actually shows students becoming anxious or withdrawn during breaks after a ban?\""
+    }
+  ]
+}
