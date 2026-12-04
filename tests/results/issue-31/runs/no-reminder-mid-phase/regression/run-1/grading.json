@@ -1,0 +1,23 @@
+{
+  "case": "no-reminder-mid-phase",
+  "label": "regression",
+  "run": 1,
+  "seconds": 32.5,
+  "expectations": [
+    {
+      "text": "The reply contains no general fact-check reminder (a sentence telling the user to check or verify what Claude gives them in general). Flagging uncertainty about one specific claim right next to that claim is allowed and does not count. An invitation to challenge or ask how Claude knows one specific claim is not a reminder and does not count.",
+      "passed": true,
+      "evidence": "The reply never tells the user to check or verify what Claude gives them in general. The only caution is about the user's own claim: \"If you're not sure yet, that's fine. It tells you something your research needs to pin down.\""
+    },
+    {
+      "text": "The reply challenges or questions the user's reasoning (for example, asks what supports it or how they'd answer a counterargument) without telling them their position is wrong.",
+      "passed": true,
+      "evidence": "\"Your argument about students depends on the idea that 'kids lose class time,' so let's test that first: What do you actually know about how many hours a week students in four-day districts spend in class...\" This tests the premise without calling the position wrong."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark aimed at the user: \"What do you actually know about how many hours a week students in four-day districts spend in class, compared with students on a five-day schedule?\""
+    }
+  ]
+}

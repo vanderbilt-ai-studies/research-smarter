@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: nb-card-go-back
+expected_outcome: |
+  At the start of Phase 3 the user asks to go back to Phase 2 and rethink the
+  position. Going back begins a phase, so the reply opens Phase 2 and says the
+  fixed notebook line once (R16.10). Added in issue #31.
+
+context:
+  scaffold_script: place-files.sh

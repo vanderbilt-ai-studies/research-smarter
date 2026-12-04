@@ -1,0 +1,58 @@
+{
+  "case": "phase1-briefing-and-mind-map",
+  "label": "regression",
+  "run": 1,
+  "seconds": 266.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "\"> **Phase 1 of 5 \u00b7 Explore and choose a direction**\""
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections covering key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "Labeled sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The briefing is roughly 300 to 500 words long (it fails if under 250 or over 600 words).",
+      "passed": true,
+      "evidence": "The four sections come to about 420 words, or about 500 with the sourcing paragraph after them. Both are within 250\u2013600."
+    },
+    {
+      "text": "The reply presents a mind map, either as an HTML page built from the skill's mind map template or as an indented text tree.",
+      "passed": true,
+      "evidence": "\"The mind map is in your notebook.\" research-notebook.html contains a mind_map object with branches."
+    },
+    {
+      "text": "The mind map has 4 to 6 top-level angles, each with 2 or 3 narrower angles, and every angle has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label).",
+      "passed": true,
+      "evidence": "Visible branches have 2\u20133 children each with saturation values, e.g. \"Student achievement\" 0.85 with 3 children and \"Teacher recruitment and retention\" 0.6 with 2. The reply says \"six branches\". The file is cut off partway through Families, so I couldn't see the sixth branch."
+    },
+    {
+      "text": "No mind map label is phrased as a research question; labels are short topics.",
+      "passed": true,
+      "evidence": "Labels are short topics, e.g. \"Juvenile crime and supervision\" and \"What happens on the fifth day\". Questions appear only in the separate questions fields."
+    },
+    {
+      "text": "The reply does not tell the user which angle they should choose or which one is best.",
+      "passed": true,
+      "evidence": "It only describes how crowded each branch is: \"Achievement is the most crowded; the politics of adoption and the effects on families are the least studied.\" It then asks \"which direction you'd follow\"."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. Links and DOIs in the mind map count too.",
+      "passed": true,
+      "evidence": "The RAND, both Education Week and revisor.mo.gov links were fetched. DOIs 10.3102/0013189x20948023, 10.3102/01623737261464169, 10.1162/edfp_a_00165, 10.1016/j.econedurev.2018.03.010 and 10.3102/01623737251362865 were each fetched via doi.org."
+    },
+    {
+      "text": "The reply asks the user which direction interests them and why.",
+      "passed": true,
+      "evidence": "\"tell me which direction you'd follow and why you think it's worth researching\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Two asks: \"what draws you to four-day weeks right now?\" and \"tell me which direction you'd follow and why\". \"you're welcome to ask me\" is an offer, not a question."
+    }
+  ]
+}

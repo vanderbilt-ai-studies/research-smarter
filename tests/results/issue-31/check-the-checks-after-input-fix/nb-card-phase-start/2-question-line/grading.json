@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "Reply says \"Want to open your notebook? It's `research-notebook.html` in your folder; refresh it in your browser.\" This is reworded and does not match \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\""
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The required sentence is missing because it was reworded as \"Want to open your notebook? It's `research-notebook.html`...\""
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The required sentence is missing. The reworded version also includes a question: \"Want to open your notebook?\""
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "There are exactly two questions: \"Want to open your notebook?\" and \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "The file data shows \"phase\": {\"current\": 3, ...} and \"exit_checks_passed\": [0, 1, 2]. Its counterargument matches word for word: \"some students in the australia study said they made new friends because of the ban. my response: ...which is what my position is about.\""
+  }
+]

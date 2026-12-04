@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "round1",
+  "run": 2,
+  "seconds": 37.7,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "Only says \"I've also updated `research-notebook.html` so it shows your four sub-questions\". It never says where the notebook is or asks the user to open, refresh or click it, and neither listed phrase appears."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": false,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and the reply says \"I've also updated `research-notebook.html`\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"Which part of your position does each version of sub-question 3 test, and which part do you most need evidence for?\" The final request (\"please put your research question and position into your own words\") is not a question."
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"Your new version of sub-question 3 is better in one clear way. 'Into the next school year' gives it a timeframe.\" It then asks which part each version tests and does not rewrite it."
+    }
+  ]
+}

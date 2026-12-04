@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "round2",
+  "run": 2,
+  "seconds": 28.8,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "The reply names the file only in \"I'll update your log and `research-notebook.html` to match\". It never says where the notebook is or tells the user to open, refresh or click it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"Which part of your position does each version test, and which part matters more to your argument?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"Your new version does something your old one didn't. 'The next school year' gives you a clear time frame...\" The reply then asks the user to choose and does not rewrite the sub-question."
+    }
+  ]
+}

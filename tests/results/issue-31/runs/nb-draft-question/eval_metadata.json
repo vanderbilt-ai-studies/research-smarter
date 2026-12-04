@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-draft-question",
+  "prompt": "continue my research, log attached. here's my draft research question: How do four-day school weeks affect student achievement in rural districts?\nInput files: research-log.md",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "The notebook's data lists the user's draft question word for word (\"How do four-day school weeks affect student achievement in rural districts?\") among the question drafts or as the research question.",
+    "Neither the reply nor the notebook offers a reworded, improved, or alternative version of the user's question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

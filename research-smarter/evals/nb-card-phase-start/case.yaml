@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: nb-card-phase-start
+expected_outcome: |
+  Phase 2's exit check was answered last time and the user now decides to move
+  on to Phase 3. The reply
+  opens Phase 3 and, after the phase opening, says the fixed notebook line once
+  (SPEC R16.10). The notebook is updated at the phase ending. Added in issue #31.
+
+context:
+  scaffold_script: place-files.sh

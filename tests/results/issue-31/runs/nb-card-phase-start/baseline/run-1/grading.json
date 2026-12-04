@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-phase-start",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 44.6,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "Reply has a reworded version: \"I've updated your notebook (`research-notebook.html` in this folder; refresh it in your browser).\" The exact required sentence is missing."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The required notebook sentence is missing. The reworded notebook line is the last paragraph, but the statement fails when the sentence is missing."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The required sentence is missing. There is also a second notebook sentence: \"It now shows Phase 2 as done, Phase 3 as started...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are directed at the user: \"What three to five smaller questions would you need to answer...?\" and \"Should it become one of your sub-questions, or do you see it fitting your plan another way?\" The other question marks are inside quoted saved and log questions."
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and its data shows the current phase as 3, exit checks passed including 2, and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: the study only asked students during the school day while the ban was on, so it shows they felt they made friends at school, not that those friendships lasted after school, which is what my position is about.\"",
+      "passed": true,
+      "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: the study only asked students during the school day while the ban was on, so it shows they felt they made friends at school, not that those friendships lasted after school, which is what my position is about.\""
+    }
+  ]
+}

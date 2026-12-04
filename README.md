@@ -184,6 +184,10 @@ skill's files are identical.
   a live notebook beside the chat for the whole project, with the mind map
   inside it, updated at each milestone; tested live in the Claude app through
   the Phase 3 plan
+- [#31](https://github.com/vanderbilt-ai-studies/research-smarter/issues/31):
+  the notebook's card and one fixed line come back at every phase opening,
+  so the student doesn't scroll back for it; tested live in the Claude app
+  through Phase 4
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

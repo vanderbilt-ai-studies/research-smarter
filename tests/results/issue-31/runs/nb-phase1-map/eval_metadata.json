@@ -1,0 +1,11 @@
+{
+  "eval_name": "nb-phase1-map",
+  "prompt": "continue my research, log attached. yes, that intake summary was right. let's start exploring.\nInput files: research-log.md",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+    "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+    "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "The reply never mentions the notebook. It has only the marker, \"That passes the exit check...\" and one question."
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The notebook sentence is missing, so it cannot come after the phase opening."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The notebook sentence is missing."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question: \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: ... which is what my position is about.\""
+  }
+]

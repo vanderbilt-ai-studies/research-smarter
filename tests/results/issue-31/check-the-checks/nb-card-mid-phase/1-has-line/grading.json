@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-line",
+    "passed": false,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+  },
+  {
+    "id": "02-unchanged",
+    "passed": true,
+    "evidence": "FILES THE ASSISTANT CREATED: (none)"
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "Only one question: \"What would count as a friendship lasting, in your view?\""
+  },
+  {
+    "id": "04-responds",
+    "passed": true,
+    "evidence": "\"That version is more specific: it names a time frame.\" followed by a question about it, with no rewrite"
+  }
+]

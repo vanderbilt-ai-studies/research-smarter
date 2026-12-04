@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-phase-start",
+  "label": "round1",
+  "run": 3,
+  "seconds": 51.2,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "The sentence comes after the \"> **Phase 3 of 5 \u00b7 Plan the research**\" marker and after \"This phase is where you design your own research plan... Your part is to write the plan yourself, in your own words.\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence has no question mark. The only other file mention is \"If you'd like an updated research log to save...\", which is about the log, not the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "One direct question: \"Should it become one of your sub-questions, or should it shape what you'd count as evidence that complicates your position?\" The only other question mark is in the quoted saved question, so the total is at most two."
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and its data shows the current phase as 3, exit checks passed including 2, and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: those were mostly students who already had some friends, so the ban helped groups grow a little but didnt really include the kids who were left out.\"",
+      "passed": true,
+      "evidence": "research-notebook.html DATA: \"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: those were mostly students who already had some friends, so the ban helped groups grow a little but didnt really include the kids who were left out.\""
+    }
+  ]
+}

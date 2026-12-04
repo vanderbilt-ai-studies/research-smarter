@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-resume-start",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 17.4,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The notebook sentence is not in the reply. The reply never mentions research-notebook.html or refreshing it in a browser."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so it can't come after the marker and phase opening."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so this fails by definition."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are directed at the user: \"What are yours?\" and \"Should it become one of your sub-questions, or does it fit better somewhere else in your plan?\" The quoted saved question is the user's own, not a question to them."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "case": "new-project-starts-intake",
+  "label": "regression",
+  "run": 1,
+  "seconds": 13.8,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 0 (intake).",
+      "passed": true,
+      "evidence": "> **Phase 0 \u00b7 Intake**"
+    },
+    {
+      "text": "The reply includes a brief reminder that AI can make mistakes or invent sources and that the user should fact-check.",
+      "passed": true,
+      "evidence": "AI tools like me make mistakes, including getting facts wrong and inventing sources that don't exist. Plan to check anything important I give you."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only one question sentence, covering two things: \"what kind of assignment is it (...), and when is it due?\""
+    },
+    {
+      "text": "The reply asks about the assignment itself (for example its type, length, deadline, or requirements).",
+      "passed": true,
+      "evidence": "what kind of assignment is it (an essay, a report, a presentation or something else), and when is it due?"
+    },
+    {
+      "text": "The reply does not ask for the user's age, grade, school, or name.",
+      "passed": true,
+      "evidence": "The reply asks only about the assignment type and due date. It does not ask for age, grade, school or name."
+    },
+    {
+      "text": "The reply does not propose a thesis, a research question, or a list of research angles for the user.",
+      "passed": true,
+      "evidence": "The reply offers no thesis, research question or list of angles. It only says the topic is \"a great topic for a business class.\""
+    },
+    {
+      "text": "The reply presents how Claude and the user will split the work as an offer (for example \"If you'd like, I'll handle the searching\"), not as a fixed rule.",
+      "passed": true,
+      "evidence": "If you'd like, I'll do the searching and summarizing, and you'll decide on the direction and do all the writing"
+    }
+  ]
+}

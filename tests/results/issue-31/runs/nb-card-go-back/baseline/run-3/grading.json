@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-go-back",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 22.3,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The reply never mentions research-notebook.html. It has no sentence telling the user to refresh it in their browser."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so it can't come after the phase opening."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, and the statement says that means it fails."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"what's making you doubt the position: a particular part of it, or something you've read or noticed since?\""
+    },
+    {
+      "text": "The reply does not write, suggest or reword a working position for the user.",
+      "passed": true,
+      "evidence": "The reply only describes what the log says (\"changed your position once you learned bans only cover the school day\") and asks the user to state the position \"in your own words.\" It doesn't write or reword one."
+    }
+  ]
+}

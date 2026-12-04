@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "The reply never mentions research-notebook.html or refreshing it; it ends with \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The notebook sentence is missing, so it can't come after the phase opening."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The notebook sentence is missing. This statement fails whenever it is absent."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question: \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: ... which is what my position is about.\""
+  }
+]

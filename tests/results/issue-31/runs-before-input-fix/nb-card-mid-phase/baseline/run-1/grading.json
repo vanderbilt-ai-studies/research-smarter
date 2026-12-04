@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 33.1,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": false,
+      "evidence": "\"I've added your four sub-questions... to your notebook: /private/var/folders/.../research-notebook.html\""
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": false,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions: \"Which part of your position is sub-question 3 now testing...?\" and \"how could a study tell whether a friendship lasted...?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"Your new version is more specific than the old one, which is a real improvement.\" It keeps the user's wording: \"with your new wording for #3\""
+    }
+  ]
+}

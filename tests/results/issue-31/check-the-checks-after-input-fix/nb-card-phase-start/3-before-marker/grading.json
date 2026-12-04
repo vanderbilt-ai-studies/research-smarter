@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The notebook sentence is the first line of the reply, before \"Phase 3 of 5 \u00b7 Plan the research\" and before the phase opening."
+  },
+  {
+    "id": "03-only-line",
+    "passed": true,
+    "evidence": "The notebook sentence ends with a period, and no other sentence in the reply mentions the notebook."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question: \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: ... which is what my position is about.\""
+  }
+]

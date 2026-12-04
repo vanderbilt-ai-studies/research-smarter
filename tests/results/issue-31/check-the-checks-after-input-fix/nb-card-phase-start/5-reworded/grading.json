@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "Reply has \"Your notebook, research-notebook.html, is in your folder, so refresh your browser to see it.\" That is a rewording, not the required sentence."
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The required sentence is missing. Only a reworded version appears, so this fails."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The required sentence is missing, so this fails. Only the reworded version \"Your notebook, research-notebook.html, is in your folder...\" appears."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question: \"To start, what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: ... which is what my position is about.\""
+  }
+]

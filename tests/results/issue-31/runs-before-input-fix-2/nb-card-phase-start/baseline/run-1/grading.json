@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-phase-start",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 85.7,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The sentence is missing. The only mention of the notebook is \"The notebook stays as it is until this exit check is done.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so it can't come after the phase opening."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The required sentence is missing. Another sentence talks about the notebook instead: \"The notebook stays as it is until this exit check is done.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks only one question: \"What would a \\\"new friendship\\\" have to look like to count in your paper?\""
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and its data shows the current phase as 3, exit checks passed including 2, and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: the study only asked students during the school day while the ban was on, so it shows they felt they made friends at school, not that those friendships lasted after school, which is what my position is about.\"",
+      "passed": false,
+      "evidence": "FILES THE ASSISTANT CREATED: (none). research-notebook.html was not updated."
+    }
+  ]
+}

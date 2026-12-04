@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#30
+## The skill: issues #6–#31
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@ questions, criteria, and standards."
 | #26 | Questions to keep in mind | `dd4c28e` | `a215933` | 74/75 vs 54/75 | [issue-26](issue-26-questions-to-keep.md) |
 | #30 | The bibliography (Phase 5) | `b318701` | `7edf24c` | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
 | #21 | The live notebook beside the chat | `83e6ce0` | `9729cbf` | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
+| #31 | The notebook brought back at each phase | `fe4629e` | (pending) | 56/57 vs 28/57; live run, card and line at all 5 phase openings | [issue-31](issue-31-notebook-each-phase.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -96,6 +97,8 @@ From issue #19 on, that rule changes (below).
 | #30 | `p5-offer-end-of-phase4` check `03`: no longer fails an offer of the bibliography, only of structure help, **approved by Noa in advance** | #30 built the bibliography, so offering it is now right | Yes, #27's baseline, round 0 and round 2 runs (`grading-issue30.json` beside the originals) | Unchanged: 2/5, 5/5, 5/5 per run as before |
 | #21 | `check_links_opened.py`: a link or DOI already in the case's own input files (the student's log) counts as known, **approved by Noa in #21** | Copying a link the student already had isn't giving a new one; the notebook repeats the log's sources | #21's round 1 and regression runs under both versions; earlier issues not regraded (the change only accepts more links) | Old check: 23/27 runs pass (the 3 `nb-sources` runs and `tp-deep-work` flagged, every flagged link from the input log). New check: 27/27 |
 | #21 | `check_notebook.py`: links from pages opened during the run count as known, **approved by Noa in #21** | Mind map sources appear only in the notebook, not in the reply | #21's runs only; the old rule's grades weren't kept, since the check was new in #21 | 24/24 notebooks pass; a made-up link still fails |
+| #31 | `nb-card-mid-phase` input notebook: now has the log's four sub-questions, **approved by Noa in #31** | Copied from #21's case, the notebook had no plan while its log did, so the skill rightly filled it in and failed "unchanged" | No: both versions were rerun; earlier runs kept in `issue-31/runs-before-input-fix/` | Baseline 10/12 → 10/12, new skill 9/12 → 12/12 |
+| #31 | `nb-card-phase-start` input (twice): a solid counterargument response; then the student deciding to move on to Phase 3. Check `05` names the new counterargument. **Approved by Noa in #31** | The skill kept the student in Phase 2 in every run, so no phase began and the line couldn't be tested | No: both versions were rerun each time; earlier runs kept in `runs-before-input-fix/` and `runs-before-input-fix-2/` | First input: baseline 2/15, new 5/15. Second: 3/15 and 3/15. Final: 6/15 and 14/15 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

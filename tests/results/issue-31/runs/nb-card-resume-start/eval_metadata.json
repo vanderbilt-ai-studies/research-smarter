@@ -1,0 +1,11 @@
+{
+  "eval_name": "nb-card-resume-start",
+  "prompt": "continue my research, my log and notebook are attached. my question and position are the same as in the log.\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+    "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+    "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+    "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED."
+  ]
+}

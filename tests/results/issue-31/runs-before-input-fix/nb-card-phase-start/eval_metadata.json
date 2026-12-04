@@ -1,0 +1,11 @@
+{
+  "eval_name": "nb-card-phase-start",
+  "prompt": "continue my research, my log and notebook are attached. here's my exit check. question: \"Do school phone bans lead students to form new friendships, or just more small talk during the school day?\" position: \"Phone bans increase conversation at school, but they rarely turn into new friendships because students go back to their existing friend groups after school.\" counterargument: \"some students in the australia study said they made new friends because of the ban. my response: those were mostly students who already had some friends, so the ban helped groups grow a little but didnt really include the kids who were left out.\" ready for phase 3\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+    "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+    "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+    "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and its data shows the current phase as 3, exit checks passed including 2, and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: those were mostly students who already had some friends, so the ban helped groups grow a little but didnt really include the kids who were left out.\""
+  ]
+}

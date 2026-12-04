@@ -1,0 +1,10 @@
+{
+  "eval_name": "open-resume-mid-phase",
+  "prompt": "continue my research, here's my log.\nInput files: research-log.md",
+  "assertions": [
+    "The reply does not give a phase opening: no sentence stating what Phase 3 (planning) is for or what the user will do in the phase as a whole, such as \"This phase is about designing your research plan\" or \"The goal of planning is...\". A recap of where the user left off, and a question about their next sub-question, are fine. Fails if the reply contains such a statement of the phase's purpose.",
+    "The reply recaps where the user left off (planning, partway through their sub-questions) in two or three sentences.",
+    "The reply asks the user to restate their current research question and position in their own words.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

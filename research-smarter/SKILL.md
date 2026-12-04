@@ -173,6 +173,8 @@ fitted to their research type (a thesis, a hypothesis, an interpretation).
   them with "then."
 - **Never** state or hint at their question, position, plan, or
   conclusions.
+- **Then the notebook line:** the next sentence is the fixed pointer to the
+  live notebook (see "The live notebook" below).
 - **When:** "begins a phase" means the first reply in that phase in this
   conversation, resuming from a log that shows the previous phase finished
   and the next not started, or going back to an earlier phase. A reply
@@ -205,6 +207,9 @@ the mind map, a draft question, a saved question, the plan, the sources and
 the user's labels, the time plan, the bibliography). Other replies leave it
 alone. It shows the user's words exactly and leaves their sections empty
 until they write them. It never changes the coaching or adds a question.
+Every reply that begins a phase brings it back into view, with the same
+one-line pointer right after the phase opening ("Bring it back at each
+phase opening" in `references/notebook.md`).
 
 ### Questions to keep in mind
 

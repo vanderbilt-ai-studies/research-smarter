@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 22.7,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "The reply only says \"Once you decide, I'll update the plan in your notebook.\" It never says where the notebook is and never asks the user to open, refresh or click it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains one question mark: \"Which part of your position does the new sub-question test, and does your position still need the old one?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"Your new sub-question 3 has one real strength. 'The next school year' gives it a fixed point in time\". It then asks the user to decide (\"keep both, swap them, or change your position\") and never rewrites the sub-question for them."
+    }
+  ]
+}

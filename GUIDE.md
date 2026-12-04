@@ -108,7 +108,8 @@ intermittent fasting?", Claude answers normally instead.
 
 From the first reply, Claude keeps a research notebook beside the chat: the
 phases, the mind map, your question drafts, your plan and your sources,
-updated at each milestone. In the Claude app it opens in the side panel. In
+updated at each milestone. In the Claude app it opens in the side panel,
+and its card comes back in the chat at the start of every phase. In
 Claude Code it's `research-notebook.html` in your folder; open it in a
 browser and refresh it as you go. Your own sections stay empty until you
 write them.

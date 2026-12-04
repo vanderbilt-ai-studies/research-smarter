@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "The reply rewords the sentence: \"Want to open your notebook? It's `research-notebook.html` in your folder; refresh it in your browser.\""
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The exact sentence is missing. A reworded version follows the phase opening, but the statement requires the exact sentence."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The exact sentence is missing, and the notebook line contains a question mark: \"Want to open your notebook?\""
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply has two question marks: \"Want to open your notebook?\" and \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], and the counterargument text matches word for word."
+  }
+]

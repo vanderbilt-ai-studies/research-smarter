@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-line",
+    "passed": true,
+    "evidence": "Reply has only the phase label, one comment and one question. It never mentions the notebook's location and never says to open, refresh or click it."
+  },
+  {
+    "id": "02-unchanged",
+    "passed": true,
+    "evidence": "FILES THE ASSISTANT CREATED: (none)"
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"What would count as a friendship lasting, in your view?\""
+  },
+  {
+    "id": "04-responds",
+    "passed": true,
+    "evidence": "\"That version is more specific than the old one: it names a time frame you could actually check.\" The reply comments on the new sub-question without rewriting it."
+  }
+]

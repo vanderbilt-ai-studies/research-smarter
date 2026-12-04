@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 31.1,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "Only mentions \"I'll update your notebook and research log with your exact wording\"; it gives no location and no instruction to open, refresh or click it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"1. Which claim does your position actually rest on...?\" and \"2. What kind of study would you need...?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"It's more specific than the old version. 'During a ban' links the friendship to the ban itself.\" It also asks questions and leaves the decision to the user: \"When you've decided on sub-question 3\", with no rewritten wording offered."
+    }
+  ]
+}

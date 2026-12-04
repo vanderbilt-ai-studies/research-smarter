@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "The reply rewords the required sentence: \"Your notebook, research-notebook.html, is in your folder, so refresh your browser to see it.\""
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The exact notebook sentence is missing. A reworded version comes after the phase opening, but this statement fails when the sentence is missing."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The exact notebook sentence is missing, so this statement fails by its own rule."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply asks only one question: \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "\"phase\": {\"current\": 3 ...}, \"exit_checks_passed\": [0, 1, 2], \"counterargument\": \"some students in the australia study said they made new friends because of the ban. my response: those were mostly students who already had some friends, so the ban helped groups grow a little but didnt really include the kids who were left out.\""
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 35.2,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": false,
+      "evidence": "\"I've updated sub-question 3 in your notebook, `research-notebook.html`... Refresh it in your browser to see the change.\""
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": false,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and its sub-question 3 now reads \"do friendships made at school during a ban last into the next school year?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"Which of those two things does your argument actually depend on?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"in one way it's clearly stronger. 'Last into the next school year' gives you a time frame you can check against evidence.\" It then asks the user which issue matters and keeps the user's own wording instead of rewriting it."
+    }
+  ]
+}

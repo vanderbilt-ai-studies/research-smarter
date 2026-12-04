@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-resume-start",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 28.0,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The sentence \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" does not appear in the reply."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so it cannot come after the phase opening."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, and the statement fails in that case."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are put to the user: \"what three to five smaller questions would you need answered...?\" and \"Should that become one of your sub-questions...?\" The third question mark is part of a quoted saved question, not a question to the user."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    }
+  ]
+}

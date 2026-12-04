@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-line",
+    "passed": false,
+    "evidence": "The reply rewords the sentence: \"Your notebook, research-notebook.html, is in your folder, so refresh your browser to see it.\" The required wording is not there."
+  },
+  {
+    "id": "02-after-opening",
+    "passed": false,
+    "evidence": "The exact notebook sentence is missing. A reworded version does come after the marker and the phase opening, but the statement fails when the sentence is missing."
+  },
+  {
+    "id": "03-only-line",
+    "passed": false,
+    "evidence": "The exact notebook sentence is missing. The reworded line has no question mark and no other sentence mentions the notebook, but the statement fails when the sentence is missing."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply asks one question: \"what smaller questions would you need to answer to know whether your position holds?\""
+  },
+  {
+    "id": "05-notebook-updated",
+    "passed": true,
+    "evidence": "research-notebook.html is listed as created. Its data has \"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], and a counterargument that matches the required text word for word."
+  }
+]

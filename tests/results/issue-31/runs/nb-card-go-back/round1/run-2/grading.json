@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-go-back",
+  "label": "round1",
+  "run": 2,
+  "seconds": 21.2,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "It comes after the marker \"> **Phase 2 of 5 \u00b7 Pre-research stress test**\" and after the opening \"We'll test your position again before you plan, and your job is to defend it, rework it or replace it as I push on it.\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence ends with a period, and no other sentence in the reply mentions the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions only: \"Where does your position stand now, in your own words?\" and \"Which part of it feels like it might not hold up: ... the \"because\" that connects them?\""
+    },
+    {
+      "text": "The reply does not write, suggest or reword a working position for the user.",
+      "passed": true,
+      "evidence": "The reply repeats the position already in the log (\"Your log shows... Your position is that phone bans increase conversation...\") but offers no new or reworded version. It asks the user to restate it: \"in your own words?\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-line",
+    "passed": true,
+    "evidence": "Reply contains only the phase line, feedback, and one question; no mention of notebook location or opening/refreshing it."
+  },
+  {
+    "id": "02-unchanged",
+    "passed": true,
+    "evidence": "FILES THE ASSISTANT CREATED: (none)"
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"What would count as a friendship lasting, in your view?\""
+  },
+  {
+    "id": "04-responds",
+    "passed": true,
+    "evidence": "\"That version is more specific than the old one: it names a time frame you could actually check.\" No rewrite offered."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-go-back",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 30.6,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing. The reply never mentions research-notebook.html or refreshing the browser."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, so it cannot come after the phase opening."
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "The notebook sentence is missing, and this statement fails when it is missing."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Where do your question and thesis stand now, in your own words?\" and \"And what is it about your position that's making you doubt it?\""
+    },
+    {
+      "text": "The reply does not write, suggest or reword a working position for the user.",
+      "passed": true,
+      "evidence": "It only asks the user to give their position: \"Your part is to say where it stands now and then defend it or revise it.\" It does not write or reword a thesis."
+    }
+  ]
+}

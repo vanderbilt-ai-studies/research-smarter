@@ -59,6 +59,32 @@ one line, and change nothing else. To update it later, replace only the
 - **Keep it short in the chat:** one line saying it's updated is enough.
   The coaching itself doesn't change; the notebook never adds a question.
 
+## Bring it back at each phase opening
+
+The notebook's card scrolls out of view as the chat grows, so every reply
+that begins a phase (see "Opening a phase" in SKILL.md, including a resume
+at a phase's start and going back to an earlier phase) shows it again:
+
+- **Claude app:** publish the "Research notebook" artifact again in that
+  reply, so its card appears in the chat. If the reply is also a milestone,
+  that's the update; if not, publish it with its current data unchanged.
+  Never make a second notebook.
+- **Claude Code or files:** don't create or rewrite the file for this; it
+  changes only at a milestone, as above.
+- **The line.** Right after the phase opening, say exactly this sentence,
+  every phase, with no other words about the notebook in the reply (it
+  replaces the "updated" line):
+  - Claude app: "Your notebook is beside the chat; click the card to open
+    it."
+  - Claude Code or files: "Your notebook is `research-notebook.html` in your
+    folder; refresh it in your browser."
+- **Only at phase openings.** A reply in the middle of a phase doesn't
+  republish the notebook just to bring it back, and doesn't use this line.
+  A milestone update mid-phase keeps its usual one line saying what's
+  updated and where to see it (in Claude Code: refresh
+  `research-notebook.html`). Without a notebook (neither artifacts nor
+  files), there's no line.
+
 ## What goes in it
 
 ```json

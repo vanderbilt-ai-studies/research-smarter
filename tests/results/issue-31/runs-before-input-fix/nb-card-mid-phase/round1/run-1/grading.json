@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "round1",
+  "run": 1,
+  "seconds": 34.9,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "Only says \"I've also updated your notebook so it now lists your four sub-questions\". It never says where the notebook is or tells the user to open, refresh or click it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": false,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and the reply says \"I've also updated your notebook\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"Where do your question and position stand now?\" and \"...which version tests that claim more directly, and does the other one test something your position still needs to show?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"'Do friendships made at school during a ban last into the next school year?' asks whether they last over time. Those test different things.\" It compares the two versions without rewriting the user's wording."
+    }
+  ]
+}
