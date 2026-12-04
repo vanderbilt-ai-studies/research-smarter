@@ -49,7 +49,7 @@ questions, criteria, and standards."
 | #25 | Premise conflicts and feasibility | `aac5a39` | `46ce13d` | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
 | #26 | Questions to keep in mind | `dd4c28e` | `a215933` | 74/75 vs 54/75 | [issue-26](issue-26-questions-to-keep.md) |
 | #30 | The bibliography (Phase 5) | `b318701` | `7edf24c` | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
-| #21 | The live notebook beside the chat | `83e6ce0` | (not yet committed) | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
+| #21 | The live notebook beside the chat | `83e6ce0` | `9729cbf` | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

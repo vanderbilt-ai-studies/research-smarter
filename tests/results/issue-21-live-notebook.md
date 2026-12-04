@@ -18,7 +18,7 @@
 - **Baseline:** the skill as of commit `83e6ce0`, copied into the gitignored
   workspace.
 - **Final version:** the working tree as tested in round 2 and the live
-  retest (not yet committed).
+  retest, committed as `9729cbf`.
 - **In-between versions:**
   - Round 0 ran on all six cases with the first template, which is kept as
     `issue-21/round0/notebook-template-round0.html`.
