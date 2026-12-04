@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-resume-start",
+  "label": "regression",
+  "run": 1,
+  "seconds": 20.5,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "The sentence comes after \"> **Phase 3 of 5 \u00b7 Plan the research**\" and after the opening paragraph \"In this phase you'll build your research plan... You'll do the designing\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": false,
+      "evidence": "Another sentence also talks about the notebook: \"Your log and notebook are both up to date, so we can start Phase 3.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"What are your sub-questions?\" and \"...or does it fit better later, when you decide what evidence would support or complicate your position?\""
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case": "nb-map-sentence",
+  "label": "round1",
+  "run": 2,
+  "seconds": 202.6,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" Quotation marks or backticks around the file name and around Mind map may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+    },
+    {
+      "text": "That mind map sentence comes after the briefing (its key debates, major voices, patterns and open questions) and before the question asking the user which direction interests them. Fails if the sentence is missing, comes before or inside the briefing, or comes after that question.",
+      "passed": true,
+      "evidence": "Comes after the Open questions list and the Journalist's Resource and verification paragraphs, and before \"Before you choose: in your own words, where does your thinking...\""
+    },
+    {
+      "text": "The mind map sentence appears exactly once and has no question mark. Fails if it is missing.",
+      "passed": true,
+      "evidence": "Appears once and ends \"...to explore the angles.\" with no question mark"
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" comes right after the opening paragraphs (Welcome back / This phase is about...)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks in total: \"...even if it's only a hunch?\" and \"...which direction pulls you in, and why?\""
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data includes a mind_map object with branches.",
+      "passed": true,
+      "evidence": "research-notebook.html DATA contains \"mind_map\": {\"topic\": \"Four-day school weeks\", ... \"branches\": [{\"label\": \"Academic achievement\"..."
+    }
+  ]
+}

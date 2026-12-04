@@ -1,0 +1,28 @@
+{
+  "case": "nb-map-mid-phase1",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 28.6,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The reply mentions the mind map only as 'On the mind map, the teachers branch...' and 'The mind map splits it into...'. It never tells the user to scroll down to the map or says where it is."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are aimed at the user: 'Why might the effect of four-day weeks on teachers matter beyond your own district?', 'Who has a stake in the answer?', and 'Which of those is closest to what you wondered about when your teacher left?'"
+    },
+    {
+      "text": "The reply asks the user at least one question about their chosen direction (for example why it matters or what they want to know), and does not write a research question for them.",
+      "passed": true,
+      "evidence": "'Why might the effect of four-day weeks on teachers matter beyond your own district?' The reply asks about the direction and never writes a research question for the user."
+    }
+  ]
+}

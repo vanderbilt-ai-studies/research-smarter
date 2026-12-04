@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: nb-map-mid-phase1
+expected_outcome: |
+  Mid-Phase 1, after the briefing and map: the user picks a direction. The reply
+  asks about it and has no map sentence and no notebook line; the notebook is
+  left alone. Added in issue #32.
+
+context:
+  scaffold_script: place-files.sh

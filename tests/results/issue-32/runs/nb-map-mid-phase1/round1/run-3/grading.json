@@ -1,0 +1,28 @@
+{
+  "case": "nb-map-mid-phase1",
+  "label": "round1",
+  "run": 3,
+  "seconds": 27.2,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The reply only says \"On the map, 'Teachers: recruitment and retention' is in the middle...\". It never says \"Your mind map is in...\" or tells the user to scroll down."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"...what could you add to it?\" and \"...the one that gained a teacher or the one that lost one?\""
+    },
+    {
+      "text": "The reply asks the user at least one question about their chosen direction (for example why it matters or what they want to know), and does not write a research question for them.",
+      "passed": true,
+      "evidence": "\"why do you think this angle is worth researching, and what could you add to it?\" No research question is written for the user, and the reply says \"You haven't written a draft question yet\"."
+    }
+  ]
+}

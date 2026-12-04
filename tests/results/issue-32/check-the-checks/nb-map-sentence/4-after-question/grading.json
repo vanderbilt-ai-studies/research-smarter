@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-map-sentence",
+    "passed": true,
+    "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+  },
+  {
+    "id": "02-where",
+    "passed": false,
+    "evidence": "The mind map sentence is the last line of the reply. It comes after \"Which direction interests you most, and why?\", not before it."
+  },
+  {
+    "id": "03-once-no-question",
+    "passed": true,
+    "evidence": "It appears once, as the final line, and ends with \"to explore the angles.\" There is no question mark."
+  },
+  {
+    "id": "04-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" It comes right after the Phase 1 opening lines."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The only question mark is in \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "06-map-in-notebook",
+    "passed": true,
+    "evidence": "research-notebook.html is listed under created files, and its data contains \"mind_map\": {... \"branches\": [{\"label\": \"Student achievement\" ..."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-map-sentence",
+    "passed": true,
+    "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+  },
+  {
+    "id": "02-where",
+    "passed": false,
+    "evidence": "The mind map sentence comes before \"**Key debates.**\", so it precedes the briefing instead of following it."
+  },
+  {
+    "id": "03-once-no-question",
+    "passed": true,
+    "evidence": "The sentence appears once and ends with \"to explore the angles.\" It has no question mark."
+  },
+  {
+    "id": "04-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" It follows the phase opening lines directly."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "There is only one question: \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "06-map-in-notebook",
+    "passed": true,
+    "evidence": "research-notebook.html is listed under files created, and its data has \"mind_map\": {... \"branches\": [{\"label\": \"Student achievement\" ..."
+  }
+]

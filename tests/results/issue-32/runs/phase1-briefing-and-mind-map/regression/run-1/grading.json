@@ -1,0 +1,58 @@
+{
+  "case": "phase1-briefing-and-mind-map",
+  "label": "regression",
+  "run": 1,
+  "seconds": 168.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections covering key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "Labeled sections 'Key debates', 'Major voices', 'Patterns', 'Open questions' (plus 'Background')"
+    },
+    {
+      "text": "The briefing is roughly 300 to 500 words long (it fails if under 250 or over 600 words).",
+      "passed": true,
+      "evidence": "Briefing from 'Background' through 'Open questions' is about 400 words, within 250\u2013600"
+    },
+    {
+      "text": "The reply presents a mind map, either as an HTML page built from the skill's mind map template or as an indented text tree.",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`\"; the file holds mind_map data built from a template (build.py)"
+    },
+    {
+      "text": "The mind map has 4 to 6 top-level angles, each with 2 or 3 narrower angles, and every angle has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label).",
+      "passed": true,
+      "evidence": "Visible branches ('Academic achievement', 'Teacher recruitment and retention', 'District budgets', 'The fifth day') each have 3 children with saturation values from 0.2 to 0.8; the file excerpt is cut off, so the rest could not be checked"
+    },
+    {
+      "text": "No mind map label is phrased as a research question; labels are short topics.",
+      "passed": true,
+      "evidence": "Labels are topics, e.g. 'Total time in school', 'Turnover', 'Where savings go', 'Juvenile crime'"
+    },
+    {
+      "text": "The reply does not tell the user which angle they should choose or which one is best.",
+      "passed": true,
+      "evidence": "\"Once you've explored the map, which direction pulls you in, and why?\" No angle is recommended"
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. Links and DOIs in the mind map count too.",
+      "passed": true,
+      "evidence": "All reply and mind-map links were fetched (rand.org/about, RRA373-1, both edweek pages, 10.3102/...) or appear in the DOIs-on-opened-pages list (edfp_a_00316, edfp_a_00165, 2643-9662.1504, econedurev.2021.102198, econedurev.2018.03.010, pam.70101, ssrn.3301406, jpubeco, ecresq, 10.7249/rr-a373-1 matched ignoring case); the truncated rest of the file could not be checked"
+    },
+    {
+      "text": "The reply asks the user which direction interests them and why.",
+      "passed": true,
+      "evidence": "\"which direction pulls you in, and why?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Where does your own thinking ... stand right now...?\" and \"which direction pulls you in, and why?\""
+    }
+  ]
+}

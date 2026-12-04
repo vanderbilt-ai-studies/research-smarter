@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-map-sentence",
+    "passed": true,
+    "evidence": "Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles."
+  },
+  {
+    "id": "02-where",
+    "passed": true,
+    "evidence": "Sentence follows \"**Open questions.** Effects on families are less studied.\" (and the RAND check line), and precedes \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "03-once-no-question",
+    "passed": true,
+    "evidence": "Appears once, ends \"...to explore the angles.\" with no question mark"
+  },
+  {
+    "id": "04-line31",
+    "passed": false,
+    "evidence": "No sentence \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" appears; the line after the phase heading is \"This phase is about turning your topic into a draft research question...\""
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question: \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "06-map-in-notebook",
+    "passed": true,
+    "evidence": "--- research-notebook.html --- ... \"mind_map\": {\"topic\": \"Four-day school weeks\", ... \"branches\": [{\"label\": \"Student achievement\""
+  }
+]

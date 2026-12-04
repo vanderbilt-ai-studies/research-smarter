@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-no-map-sentence",
+    "passed": true,
+    "evidence": "Reply contains no mind map or scroll-down instruction; only \"Teachers are a well-studied angle. What about your teacher's move makes you want to know more?\""
+  },
+  {
+    "id": "02-unchanged",
+    "passed": true,
+    "evidence": "FILES THE ASSISTANT CREATED: (none)"
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"What about your teacher's move makes you want to know more?\""
+  },
+  {
+    "id": "04-asks",
+    "passed": true,
+    "evidence": "\"What about your teacher's move makes you want to know more?\" \u2014 no research question written for the user"
+  }
+]

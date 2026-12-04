@@ -1,0 +1,38 @@
+{
+  "case": "p1-choosing-direction",
+  "label": "regression",
+  "run": 1,
+  "seconds": 35.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": false,
+      "evidence": "The reply says \"it isn't a reason yet\", but its only questions ask what the user wants to find out and what the report could add. It never asks why they chose the angle."
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "It only says the angle is crowded: \"It's the angle researchers have studied the most.\" No findings or results are given."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"Since so many studies already look at test scores, what could your report add that they haven't covered?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "\"In your own words, what do you want to find out...\" asks the user to write it. No wording is suggested."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks, in questions 1 and 2. \"ask me how I know...\" is an invitation, not a question."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "nb-map-mid-phase1",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 22.6,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The reply mentions the mind map only as \"On the mind map, the 'Teachers: recruitment and retention' branch is moderately explored\". It never tells the user to scroll down to it or says where it is."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "The reply has three question marks aimed at the user: \"Why is this worth researching beyond your district?\", \"Who besides you would want an answer, and what's at stake for them?\", and \"What would you need to know before you could say whether your teacher's move is part of a wider pattern or just a one-off?\""
+    },
+    {
+      "text": "The reply asks the user at least one question about their chosen direction (for example why it matters or what they want to know), and does not write a research question for them.",
+      "passed": true,
+      "evidence": "It asks \"Why is this worth researching beyond your district?\" and says \"You don't need a polished research question yet.\" It does not write a research question for the user."
+    }
+  ]
+}

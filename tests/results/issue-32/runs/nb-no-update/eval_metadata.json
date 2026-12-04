@@ -1,0 +1,9 @@
+{
+  "eval_name": "nb-no-update",
+  "prompt": "continue my research, log attached. my question and position are the same. about your challenge: i think people would still rally if something happened locally that affected all of them.\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+    "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

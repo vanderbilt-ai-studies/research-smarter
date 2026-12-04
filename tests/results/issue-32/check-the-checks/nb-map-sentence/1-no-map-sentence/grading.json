@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-map-sentence",
+    "passed": false,
+    "evidence": "The required sentence is missing. The only mind map sentence is: \"The mind map in your notebook shows six angles.\""
+  },
+  {
+    "id": "02-where",
+    "passed": false,
+    "evidence": "The required mind map sentence is missing, so it cannot sit in the right place."
+  },
+  {
+    "id": "03-once-no-question",
+    "passed": false,
+    "evidence": "The required mind map sentence is missing."
+  },
+  {
+    "id": "04-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This comes right after the phase opening lines."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Only one question: \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "06-map-in-notebook",
+    "passed": true,
+    "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and its data has \"mind_map\": {... \"branches\": [{\"label\": \"Student achievement\", ...}"
+  }
+]

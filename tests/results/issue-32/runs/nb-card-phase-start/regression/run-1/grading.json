@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-phase-start",
+  "label": "regression",
+  "run": 1,
+  "seconds": 34.6,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "The sentence comes after \"> **Phase 3 of 5 \u00b7 Plan the research**\" and after \"This phase is for building your research plan... You'll design the plan yourself.\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence has no question mark. The only other update line is \"I've updated your log to match.\", which is about the log, not the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "There are three question marks aimed at the user: \"What three to five smaller questions...?\", the quoted \"What evidence would show whether the students who made new friends after a ban already had friends?\" and \"Should this become one of your sub-questions...?\""
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and its data shows the current phase as 3, exit checks passed including 2, and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: the study only asked students during the school day while the ban was on, so it shows they felt they made friends at school, not that those friendships lasted after school, which is what my position is about.\"",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under created files, with \"phase\": {\"current\": 3, ...}, \"exit_checks_passed\": [0, 1, 2], and the counterargument word for word: \"some students in the australia study said they made new friends because of the ban. my response: ... which is what my position is about.\""
+    }
+  ]
+}

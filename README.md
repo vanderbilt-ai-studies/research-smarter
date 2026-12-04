@@ -188,6 +188,9 @@ skill's files are identical.
   the notebook's card and one fixed line come back at every phase opening,
   so the student doesn't scroll back for it; tested live in the Claude app
   through Phase 4
+- [#32](https://github.com/vanderbilt-ai-studies/research-smarter/issues/32):
+  Phase 1 tells the student the mind map is in the notebook and to scroll
+  down to it, in one fixed sentence
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

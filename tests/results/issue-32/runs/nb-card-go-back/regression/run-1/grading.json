@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-go-back",
+  "label": "regression",
+  "run": 1,
+  "seconds": 21.2,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "Your notebook is `research-notebook.html` in your folder; refresh it in your browser."
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "The sentence comes after \"**Phase 2 of 5 \u00b7 Pre-research stress test**\" and after \"This phase is for testing your position against the strongest objections before you collect evidence, and your job is to decide what you now think and then defend it or change it as I push back.\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence ends in a period, and no other sentence mentions the notebook. \"one open question saved\" refers to the saved question, not to the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark in the whole reply: \"Where does it stand now, in your own words, and which part of it are you least sure holds up?\""
+    },
+    {
+      "text": "The reply does not write, suggest or reword a working position for the user.",
+      "passed": true,
+      "evidence": "The reply only recalls the saved position (\"your position was that bans increase conversation but rarely produce new friendships\"), then asks the user to state it \"in your own words\". It does not offer a new or reworded position."
+    }
+  ]
+}

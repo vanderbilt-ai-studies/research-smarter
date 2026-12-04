@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: nb-map-sentence
+expected_outcome: |
+  Phase 1 begins: the briefing and the mind map, which goes into the notebook.
+  After the briefing and before the question about direction, the reply says
+  the fixed map sentence once (SPEC R16.11), with #31's line after the opening.
+  Added in issue #32.
+
+context:
+  scaffold_script: place-files.sh

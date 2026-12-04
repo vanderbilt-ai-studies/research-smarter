@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-map-sentence",
+    "passed": false,
+    "evidence": "Reworded: \"Want to explore the angles? Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\".\" The required ending \"to explore the angles\" is missing, and that phrase appears instead as a separate question before the sentence."
+  },
+  {
+    "id": "02-where",
+    "passed": false,
+    "evidence": "The required sentence is not in the reply word for word. A reworded version does sit between the briefing and the final question."
+  },
+  {
+    "id": "03-once-no-question",
+    "passed": false,
+    "evidence": "The required sentence is missing. The reworded version is paired with a question mark: \"Want to explore the angles?\""
+  },
+  {
+    "id": "04-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This comes right after the phase opening lines."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Two questions: \"Want to explore the angles?\" and \"Which direction interests you most, and why?\""
+  },
+  {
+    "id": "06-map-in-notebook",
+    "passed": true,
+    "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED. Its data includes \"mind_map\": {\"topic\": \"Four-day school weeks\", ... \"branches\": [{\"label\": \"Student achievement\"...}]}"
+  }
+]

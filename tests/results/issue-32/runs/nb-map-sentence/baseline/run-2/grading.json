@@ -1,0 +1,38 @@
+{
+  "case": "nb-map-sentence",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 155.7,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" Quotation marks or backticks around the file name and around Mind map may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": false,
+      "evidence": "The sentence isn't in the reply. The closest wording is \"The mind map in your notebook has six angles... Click any angle to see a description\", which is a rewording."
+    },
+    {
+      "text": "That mind map sentence comes after the briefing (its key debates, major voices, patterns and open questions) and before the question asking the user which direction interests them. Fails if the sentence is missing, comes before or inside the briefing, or comes after that question.",
+      "passed": false,
+      "evidence": "The required mind map sentence is missing, so it can't sit between the briefing and the direction question."
+    },
+    {
+      "text": "The mind map sentence appears exactly once and has no question mark. Fails if it is missing.",
+      "passed": false,
+      "evidence": "The required mind map sentence is missing (it appears zero times)."
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This closes the phase-opening orientation paragraph, right after the Phase 1 banner and intake recap."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"which angle pulls you in most, and why that one?\""
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data includes a mind_map object with branches.",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and its data has \"mind_map\": {\"topic\": \"Four-day school weeks\", ... \"branches\": [{\"label\": \"Academic achievement\", ...}]}"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "regression",
+  "run": 1,
+  "seconds": 27.2,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"What would have to be true for people who rally around one local event to stay connected after it's over, instead of drifting apart again?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only two question marks, one at the end of each numbered question (1 and 2)."
+    }
+  ]
+}

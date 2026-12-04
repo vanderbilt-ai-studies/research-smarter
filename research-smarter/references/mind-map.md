@@ -26,7 +26,10 @@ so the map looks and works the same every time. You only supply the data.
      with the object, change nothing else, and present it as an HTML
      artifact or as `mind-map.html` in the user's folder.
    - **No artifacts or files:** fall back to an indented text tree (see below).
-3. Ask the user to explore it, then tell you which direction they want to take
+3. In the notebook, say the fixed mind map sentence first ("The mind map
+   sentence" in `notebook.md`), so they know to open the notebook and scroll
+   down to it.
+4. Ask the user to explore it, then tell you which direction they want to take
    and why.
 
 ## Data format

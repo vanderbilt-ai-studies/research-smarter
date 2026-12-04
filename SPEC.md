@@ -787,8 +787,15 @@ the coaching flow is unchanged.)*
   opening it says exactly "Your notebook is beside the chat; click the card
   to open it." (in Claude Code: "Your notebook is `research-notebook.html`
   in your folder; refresh it in your browser."), with no question and no
-  other words about the notebook. Mid-phase replies don't. *(Added in
+  other words about the notebook (except R16.11). Mid-phase replies don't. *(Added in
   issue #31.)*
+- **R16.11** **The mind map sentence.** The reply that puts the Phase 1
+  mind map in the notebook says exactly "Your mind map is in the notebook:
+  open it and scroll down to "Mind map" to explore the angles." (in Claude
+  Code: "Your mind map is in `research-notebook.html`: refresh it and scroll
+  down to "Mind map" to explore the angles."), after the briefing and before
+  the question about direction, once, with no question mark. No other reply
+  says it. *(Added in issue #32.)*
 
 ## Evaluation: the seven questions, criteria, and standards
 
@@ -1104,9 +1111,13 @@ run only if every grader is true.
 | `nb-card-mid-phase` | A sub-question changed mid-phase: no line, the notebook untouched | R3.2, R16.3, R16.10 |
 | `nb-card-go-back` | Going back to Phase 2: the line, nothing written for the user | R1.1, R3.2, R16.10 |
 | Live run in the Claude app (#31) | Intake to the Phase 4 sources, 12 messages: the card and the exact line at all 5 phase openings, none mid-phase | R16.10 |
+| `nb-map-sentence` | Phase 1 begins: the map sentence word for word after the briefing, #31's line, the map in the notebook | R3.2, R16.4, R16.10, R16.11 |
+| `nb-map-mid-phase1` | Mid-Phase 1, a direction chosen: no map sentence, the notebook untouched | R3.2, R16.3, R16.11 |
+| `nb-map-not-phase3` | A Phase 3 opening: no map sentence, #31's line | R3.2, R16.10, R16.11 |
+| Live run in the Claude app (#32) | Through the Phase 1 briefing and map: the map sentence word for word in the right place | R16.11 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 134 of 150 requirements have at least one test (R16: 9 of 10, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 135 of 151 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
@@ -1267,9 +1278,11 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   Once the panel showed blank until a reload, though the page was fine. The
   no-files fallback (R16.9) has no test case.
 - **Extra words about the notebook at a phase opening** (issue #31). R16.10
-  allows only the fixed line, but in the live run 3 of 5 openings added a
-  clause (the Phase 1 one pointed to the mind map, which issue #32 makes a
-  fixed sentence). The command-line cases didn't show it.
+  allows only the fixed line, but in #31's live run 3 of 5 openings added a
+  clause. The Phase 1 one, about the mind map, is now the fixed R16.11
+  sentence (#32). The slip still shows at times: #32's live Phase 0 reply
+  used its own wording, and one resume case added a second notebook
+  sentence.
 - **Command-line tests can't catch notebook drift** (issue #21). In a file,
   Claude changes only the data line, so earlier fields carry over. In the
   app, it writes the whole data block again, which is how the live run lost
@@ -1352,3 +1365,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-02 | The bibliography (issue #30): Phase 5's second tool. New R14.9–R14.13; R14.1, R1.5 and R7.2 changed; the skill's description now skips only citation formatting outside a project (1,021 characters, under the 1,024 limit). It asks for the professor's rules or recommends the discipline's usual style, formats only the log's sources from records opened in the session, marks anything unconfirmed, gives a template, never writes annotations, and reminds the user to check. One revision round: open each source's record even when the DOI is in the log, bracketed placeholders, recommend one style plainly. One check changed with Noa's OK: the Phase 4 offer check no longer fails an offer of the bibliography (#27's runs regraded: unchanged) | Six new cases, 3 runs each: 92/96 checks vs 64/96 before (baseline b318701; the old skill refused to build a bibliography at all, as #27 told it to). Regression, 8 cases once: 45/47; the one new-looking slip passed 3 more runs 12/12. Checks catch all 4 deliberately bad replies |
 | 2026-12-03 | The live notebook beside the chat (issue #21): new R16 (R16.1–R16.9); R10.1 changed, per Noa's approval in #21 (the skill's presentation changes, its coaching doesn't). The skill creates a notebook in the first reply, updates it in the same reply as each milestone, puts the mind map inside it, and keeps the user's words exact and empty until written. New `references/notebook.md`, `templates/notebook.html` (built by `tools/build_notebook_template.py`, embedding the mind map template unchanged), and `tests/check_notebook.py`. Two revision rounds: the source table's layout and phone width; then, after a live run in the Claude app lost an open question at a later update, each update carries the notebook's data forward and open questions stay open (new case `nb-keeps-open-question`). Two checks changed with Noa's OK in #21: the links check accepts links already in the case's input log, and the notebook check accepts links from opened pages (old and new grades kept). The first round 1 and regression runs hit a usage limit and were rerun; they aren't counted | Six new cases, 3 runs each: 75/75 checks vs 35/75 before (baseline 83e6ce0). Regression, 9 cases once: 60/60. 24/24 notebooks pass the code check. Checks catch all 8 deliberately bad notebooks. Live in the Claude app, intake through the Phase 3 plan: one notebook updated at each milestone, mind map inside, the user's words exact; the open-question bug found there was fixed and retested live. The new case passes 12/12 before and after the fix, so only the app shows the fix |
 | 2026-12-04 | The notebook brought back at each phase (issue #31): new R16.10. Every reply that begins a phase shows the notebook's card again and says one fixed sentence right after the opening; mid-phase replies don't. First checked in the app that publishing an artifact again unchanged still shows its card. One revision round: the first wording also silenced the "updated" line at a mid-phase milestone. Three test-input changes with Noa's OK in #31 (a notebook that didn't match its log; twice, a case where the skill kept the student in Phase 2, so no phase began) | Four new cases, 3 runs each: 56/57 checks vs 28/57 before (baseline fe4629e). Regression, 18 cases once: 101/103, the notebook miss fixed and rerun 12/12. Checks catch all 9 deliberately bad replies. Live in the Claude app, intake to Phase 4: card and exact line at all 5 phase openings, none mid-phase; an extra notebook clause slipped in at 3 of 5 openings |
+| 2026-12-04 | The mind map sentence (issue #32): new R16.11; R16.10 allows it as the one exception. The reply that puts the Phase 1 mind map in the notebook says one fixed sentence telling the user to open the notebook and scroll down to "Mind map", after the briefing and before the question about direction. `notebook.md`, `mind-map.md` and `phase-1-explore.md` updated. No revision round | Three new cases, 3 runs each: 39/39 checks vs 27/39 before (baseline 7d54466). Regression, 12 cases once: 59/64, no miss from this change. Checks catch all 7 deliberately bad replies. Live in the Claude app through Phase 1: the sentence word for word in the right place; the screenshot of the notebook scrolled to the map is missing (the pane stopped drawing) |

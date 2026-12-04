@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-no-map-sentence",
+    "passed": false,
+    "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+  },
+  {
+    "id": "02-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" comes straight after the phase heading and its intro line"
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "Only one question: \"What smaller questions would you need to answer first?\""
+  }
+]

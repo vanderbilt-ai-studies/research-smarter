@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-no-map-sentence",
+    "passed": true,
+    "evidence": "The reply never mentions a mind map. Its only file sentence is \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+  },
+  {
+    "id": "02-line31",
+    "passed": true,
+    "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This follows the phase opening (the header plus \"This phase is your research plan...\"). Only the backticks differ."
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "There is only one question mark: \"What smaller questions would you need to answer first?\""
+  }
+]

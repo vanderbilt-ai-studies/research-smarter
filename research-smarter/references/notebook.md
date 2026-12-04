@@ -73,11 +73,22 @@ at a phase's start and going back to an earlier phase) shows it again:
   changes only at a milestone, as above.
 - **The line.** Right after the phase opening, say exactly this sentence,
   every phase, with no other words about the notebook in the reply (it
-  replaces the "updated" line):
+  replaces the "updated" line). The one exception is the mind map sentence
+  below:
   - Claude app: "Your notebook is beside the chat; click the card to open
     it."
   - Claude Code or files: "Your notebook is `research-notebook.html` in your
     folder; refresh it in your browser."
+- **The mind map sentence.** The reply that puts the Phase 1 mind map in
+  the notebook also says exactly this sentence, on its own, after the
+  briefing (and its check-and-challenge passage) and before you ask which
+  direction interests them:
+  - Claude app: "Your mind map is in the notebook: open it and scroll down
+    to "Mind map" to explore the angles."
+  - Claude Code or files: "Your mind map is in `research-notebook.html`:
+    refresh it and scroll down to "Mind map" to explore the angles."
+  Say it only in that reply, never in other phases or later Phase 1
+  replies, and don't add other words about where the map is.
 - **Only at phase openings.** A reply in the middle of a phase doesn't
   republish the notebook just to bring it back, and doesn't use this line.
   A milestone update mid-phase keeps its usual one line saying what's
