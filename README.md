@@ -22,7 +22,12 @@ The five decisions that shaped the project most, and where each one shows:
    skill, so the skill's coaching flow wouldn't change. Issues
    [#2](https://github.com/vanderbilt-ai-studies/research-smarter/issues/2)
    to [#5](https://github.com/vanderbilt-ai-studies/research-smarter/issues/5);
-   SPEC R10 and R11.
+   SPEC R10 and R11. Later I reversed part of this: in a full test the
+   side-panel visuals were the clearest part of the project, so the skill
+   now keeps a live notebook beside the chat. That changes how it presents
+   its work, not its coaching.
+   [#21](https://github.com/vanderbilt-ai-studies/research-smarter/issues/21);
+   SPEC R16.
 2. **The student sorts the sources, even in the deep dive.** I'd asked for
    sources grouped by sub-question. When that turned out to break R2.4
    (matching sources to sub-questions is the student's thinking), I kept
@@ -66,6 +71,8 @@ The five decisions that shaped the project most, and where each one shows:
      opened, with both sides on political topics
    - reminds students to fact-check, and invites them to challenge the AI
      itself
+   - keeps a live notebook beside the chat with the phases, the mind map,
+     the student's question drafts, the plan and the sources
    - at the end, recommends an AI-use disclosure and, on request, lists what
      the AI did and what the student did, so the student can write it
 2. **The Research Notebook** (`notebook/notebook.html`), a page published
@@ -173,6 +180,10 @@ skill's files are identical.
   Phase 5's second tool, the bibliography, from the sources in the log,
   never guessed and with no annotations written
   ([`7edf24c`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/7edf24c))
+- [#21](https://github.com/vanderbilt-ai-studies/research-smarter/issues/21):
+  a live notebook beside the chat for the whole project, with the mind map
+  inside it, updated at each milestone; tested live in the Claude app through
+  the Phase 3 plan
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

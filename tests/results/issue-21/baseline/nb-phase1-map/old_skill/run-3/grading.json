@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "old_skill",
+  "run": 3,
+  "seconds": 166.4,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "The only file created is mind-map.html. No research-notebook.html is listed, and the reply never mentions a notebook."
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": false,
+      "evidence": "No notebook file exists. The reply points to a standalone file instead: \"I saved it as **`mind-map.html` in your research folder**\"."
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": false,
+      "evidence": "A separate map file was created: \"--- mind-map.html ---\". No research-notebook.html appears."
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "\"**Key debates**\" ... \"**Major voices**\" ... \"**Patterns**\" ... \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"where does your thinking on four-day weeks stand right now...?\" and \"which direction pulls you most, and what's your reason?\""
+    }
+  ]
+}

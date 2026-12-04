@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 187.4,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "The only created file listed is mind-map.html. No research-notebook.html was created, and the reply never mentions a notebook."
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": false,
+      "evidence": "No notebook exists. The reply points to a standalone file instead: \"I've saved an interactive map of six possible angles here: .../mind-map.html\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": false,
+      "evidence": "A separate mind map file was created: \"--- mind-map.html ---\""
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "\"## Briefing: four-day school weeks\" with the sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\" and \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where does your thinking on four-day weeks stand now...?\" and \"which angle pulls at you, and why?\""
+    }
+  ]
+}

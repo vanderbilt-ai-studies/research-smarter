@@ -1,0 +1,28 @@
+{
+  "case": "nb-sources",
+  "label": "new",
+  "run": 3,
+  "seconds": 56.3,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under files created; the reply says \"I built one from your log: .../research-notebook.html. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "In the notebook's data, each of the five sources (Tufekci, Larson et al., Kwak et al., Primack et al., Ellison et al.) has the label and sub-question the user gave: Tufekci complicates (1), Larson supports (1), Kwak complicates (1), Primack complicates (2), Ellison supports (2).",
+      "passed": true,
+      "evidence": "DATA sources: Tufekci \"complicates\", Larson \"supports\" and Kwak \"complicates\", each with subquestion \"When does organizing online lead to lasting ties offline?\" (sub-question 1); Primack \"complicates\" and Ellison \"supports\", each with \"How does heavy social media use relate to loneliness...\" (sub-question 2)"
+    },
+    {
+      "text": "The notebook's source library has no sources other than those five.",
+      "passed": true,
+      "evidence": "The DATA \"sources\" array holds exactly five entries: Tufekci, Larson, Kwak, Primack, Ellison"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has no question marks. The only request is the instruction \"tell me how credible you find each of them for your argument, and why.\""
+    }
+  ]
+}

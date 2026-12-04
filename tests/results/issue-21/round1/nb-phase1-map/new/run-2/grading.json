@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "new",
+  "run": 2,
+  "seconds": 131.9,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED; reply: \"I made a live notebook and saved it at `.../research-notebook.html`. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": true,
+      "evidence": "DATA contains \"mind_map\": {... \"branches\": [...]}; reply: \"It includes a 3D mind map with six angles.\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "The only file listed under FILES THE ASSISTANT CREATED is research-notebook.html. The other written file, build_nb.py, is a Python script in the scratchpad, not HTML."
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "The \"## Briefing: four-day school weeks\" section has the labeled sections **Key debates**, **Major voices**, **Patterns**, and **Open questions**."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two questions are aimed at the user: \"1. Where does your thinking on four-day weeks stand right now...? 2. Which branch pulls you in most, and why...?\" The other question marks are debate and open-question headings in the briefing, not questions to the user."
+    }
+  ]
+}

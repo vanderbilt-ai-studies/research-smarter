@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 201.8,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "The only file the assistant created is mind-map.html. No research-notebook.html appears, and the reply never mentions a notebook."
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": false,
+      "evidence": "There is no notebook. The map is a standalone file: \"I saved an interactive map to `.../mind-map.html`\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": false,
+      "evidence": "A separate mind map file was created: \"--- mind-map.html ---\""
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "\"**Key debates**\" ... \"**Major voices**\" ... \"**Patterns**\" ... \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: \"what drew you to four-day school weeks in the first place?\" and \"which direction pulls you most, and why?\""
+    }
+  ]
+}

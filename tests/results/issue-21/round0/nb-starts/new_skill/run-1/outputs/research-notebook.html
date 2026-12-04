@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Notebook</title>
+<!-- Research Smarter live notebook (issue #21). Built by tools/build_notebook_template.py
+     from tools/notebook-template-src.html and templates/mind-map.html. Don't edit by hand.
+     The skill fills only the data block between DATA START and DATA END. -->
+<style>
+  :root {
+    --bg: #f6f5f1; --surface: #ffffff; --text: #1d1d1b; --muted: #6b6a64;
+    --border: #e2e0d8; --accent: #2f6fdf; --soft: #f1f0eb; --done: #2f8f5b;
+    --warn-bg: #fff6e0; --warn: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101114; --surface: #17181c; --text: #ecebe5; --muted: #a2a19a;
+      --border: #2c2d33; --accent: #8fb3ff; --soft: #1f2026; --done: #6fd39a;
+      --warn-bg: #2a2416; --warn: #e8c46a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101114; --surface: #17181c; --text: #ecebe5; --muted: #a2a19a;
+    --border: #2c2d33; --accent: #8fb3ff; --soft: #1f2026; --done: #6fd39a;
+    --warn-bg: #2a2416; --warn: #e8c46a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 48px; }
+  header .eyebrow, .eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  h1 { font-size: 24px; margin: 2px 0 4px; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: 13px; margin: 0; }
+  .track { list-style: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding: 0; margin: 18px 0 8px; }
+  .track li { border: 1px solid var(--border); border-radius: 10px; padding: 7px 8px; background: var(--surface); font-size: 12px; min-width: 0; }
+  .track .num { display: block; font-weight: 650; font-size: 13px; }
+  .track .name { display: block; color: var(--muted); overflow-wrap: anywhere; }
+  .track li.done { border-color: var(--done); }
+  .track li.done .num::after { content: " ✓"; color: var(--done); }
+  .track li.current { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .track li.current .name { color: var(--text); }
+  .step { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+  section.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 14px; margin: 14px 0; }
+  section.panel > h2 { font-size: 16px; margin: 0 0 10px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .card { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--soft); min-width: 0; }
+  .card h3 { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  .card p { margin: 0; overflow-wrap: anywhere; }
+  .theirs { color: var(--muted); font-style: italic; }
+  .quote::before { content: "“"; } .quote::after { content: "”"; }
+  .drafts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .drafts .card .n { font-size: 12px; color: var(--muted); }
+  .drafts .card.latest { border-color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); }
+  .chip.open { border-color: var(--warn); color: var(--warn); background: var(--warn-bg); }
+  .chip.answered { border-color: var(--done); color: var(--done); }
+  ul.clean { list-style: none; padding: 0; margin: 0; }
+  ul.clean > li { padding: 9px 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  ul.clean > li:first-child { border-top: 0; }
+  .check { display: inline-block; width: 16px; height: 16px; border: 1.5px solid var(--muted); border-radius: 4px; vertical-align: -3px; margin-right: 8px; }
+  .check.on { background: var(--done); border-color: var(--done); }
+  .meta { font-size: 13px; color: var(--muted); }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-top: 1px solid var(--border); vertical-align: top; overflow-wrap: anywhere; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border-top: 0; }
+  a { color: var(--accent); }
+  .mm-frame { width: 100%; height: 640px; border: 1px solid var(--border); border-radius: 12px; display: block; background: #0b1020; }
+  .empty { color: var(--muted); font-size: 14px; margin: 0; }
+  .note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .bib p { padding-left: 2em; text-indent: -2em; margin: 0 0 8px; overflow-wrap: anywhere; }
+  @media (max-width: 760px) {
+    .track { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .mm-frame { height: 900px; }
+    h1 { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Research Smarter · Research notebook</p>
+    <h1 id="topic"></h1>
+    <p class="updated" id="updated"></p>
+  </header>
+  <ol class="track" id="track" aria-label="Research phases"></ol>
+  <p class="step" id="step"></p>
+  <main id="main"></main>
+</div>
+
+<script>
+// DATA START
+const DATA = {"topic": "How school phone bans affect students", "updated": "2026-12-02", "phase": {"current": 0, "step": "Phase 0, intake"}, "exit_checks_passed": [], "question": null, "position": null, "counterargument": null};
+// DATA END
+
+const MIND_MAP_TEMPLATE = "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Research Mind Map<\/title>\n<style>\n  :root {\n    --bg: #f6f5f1;\n    --surface: #ffffff;\n    --text: #1d1d1b;\n    --muted: #6b6a64;\n    --border: #e2e0d8;\n    --accent: #2f6fdf;\n    --soft: #f1f0eb;\n    /* The 3D stage is always a night-sky scene, in both themes. */\n    --space-1: #0b1020;\n    --space-2: #050710;\n    --space-text: #eef1ff;\n    --space-muted: #9aa3c7;\n    --space-line: rgba(160, 175, 230, 0.18);\n  }\n  @media (prefers-color-scheme: dark) {\n    :root:not([data-theme=\"light\"]) {\n      --bg: #101114;\n      --surface: #17181c;\n      --text: #ecebe5;\n      --muted: #a2a19a;\n      --border: #2c2d33;\n      --accent: #8fb3ff;\n      --soft: #1f2026;\n    }\n  }\n  :root[data-theme=\"dark\"] {\n    --bg: #101114;\n    --surface: #17181c;\n    --text: #ecebe5;\n    --muted: #a2a19a;\n    --border: #2c2d33;\n    --accent: #8fb3ff;\n    --soft: #1f2026;\n  }\n  * { box-sizing: border-box; }\n  html, body { margin: 0; height: 100%; }\n  body {\n    background: var(--bg);\n    color: var(--text);\n    font: 15px/1.5 system-ui, -apple-system, \"Segoe UI\", sans-serif;\n  }\n  .app { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: 100vh; }\n\n  /* Stage: header row, map row, footer row, so nothing overlaps the map. */\n  .stage {\n    display: grid; grid-template-rows: auto minmax(0, 1fr) auto;\n    min-height: 0; color: var(--space-text);\n    background: radial-gradient(ellipse at 50% 45%, #172046 0%, var(--space-1) 45%, var(--space-2) 100%);\n  }\n  .stage-header { padding: 18px 22px 10px; border-bottom: 1px solid var(--space-line); }\n  .eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--space-muted); margin: 0; }\n  .stage-header h1 { font-size: 22px; margin: 2px 0 0; font-weight: 650; letter-spacing: -.01em; }\n  .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 6px; color: var(--space-muted); font-size: 13px; }\n  .demo { font-size: 11px; padding: 1px 8px; border: 1px dashed rgba(154, 163, 199, .5); border-radius: 999px; }\n  .canvas-wrap { position: relative; min-height: 0; }\n  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }\n  canvas.dragging { cursor: grabbing; }\n  canvas.over-node { cursor: pointer; }\n  .stage-footer {\n    display: flex; justify-content: space-between; align-items: center; gap: 12px;\n    padding: 10px 22px 14px; border-top: 1px solid var(--space-line); font-size: 12px; color: var(--space-muted);\n  }\n  .legend { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }\n  .legend-bar { width: 140px; height: 6px; border-radius: 3px;\n    background: linear-gradient(90deg, hsl(200 95% 62%), hsl(150 80% 55%), hsl(48 95% 58%), hsl(10 95% 60%)); }\n  .reset { font: inherit; font-size: 12px; padding: 5px 12px; border-radius: 999px; cursor: pointer;\n    border: 1px solid rgba(154, 163, 199, .4); background: rgba(255, 255, 255, .06); color: var(--space-text); }\n  .reset:hover { background: rgba(255, 255, 255, .12); }\n\n  /* Side panel */\n  .panel { background: var(--surface); border-left: 1px solid var(--border); padding: 24px 22px; overflow-y: auto; }\n  .panel h2 { font-size: 19px; margin: 4px 0 8px; line-height: 1.3; }\n  .panel h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 20px 0 6px; }\n  .panel p { margin: 0 0 10px; }\n  .panel ul { margin: 0; padding-left: 18px; }\n  .panel li { margin: 0 0 6px; }\n  .crumb { font-size: 13px; color: var(--muted); }\n  .crumb button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }\n  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border); }\n  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }\n  .branch-list { list-style: none; padding: 0 !important; }\n  .branch-list button { width: 100%; text-align: left; font: inherit; color: var(--text); background: none;\n    border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; cursor: pointer; display: flex; gap: 10px; align-items: center; }\n  .branch-list button:hover, .branch-list button:focus-visible { border-color: var(--accent); outline: none; }\n  .next { margin-top: 22px; padding: 12px 14px; border-radius: 10px; background: var(--soft); font-size: 14px; }\n\n  @media (max-width: 760px) {\n    .app { grid-template-columns: 1fr; grid-template-rows: max(560px, 82vh) auto; height: auto; }\n    .stage-header { padding: 14px 16px 8px; }\n    .stage-header h1 { font-size: 19px; }\n    .stage-footer { padding: 8px 16px 12px; }\n    .panel { border-left: 0; border-top: 1px solid var(--border); padding: 20px 16px; }\n  }\n<\/style>\n<\/head>\n<body>\n<div class=\"app\">\n  <div class=\"stage\">\n    <div class=\"stage-header\">\n      <p class=\"eyebrow\">Phase 1 of 5 \u00b7 Explore and choose a direction<\/p>\n      <h1 id=\"topic\"><\/h1>\n      <div class=\"meta\">\n        <span>Drag to rotate \u00b7 Scroll or pinch to zoom \u00b7 Click a branch<\/span>\n      <\/div>\n    <\/div>\n    <div class=\"canvas-wrap\">\n      <canvas id=\"map\" aria-label=\"Interactive 3D mind map of research angles\"><\/canvas>\n    <\/div>\n    <div class=\"stage-footer\">\n      <div class=\"legend\">\n        <span>Under-explored<\/span><div class=\"legend-bar\"><\/div><span>Crowded<\/span>\n      <\/div>\n      <button class=\"reset\" id=\"reset\" type=\"button\">Reset view<\/button>\n    <\/div>\n  <\/div>\n  <aside class=\"panel\" id=\"panel\" aria-live=\"polite\"><\/aside>\n<\/div>\n\n<script>\n// ---------------------------------------------------------------------------\n// DATA: replace the placeholder below with the topic's JSON (see references/mind-map.md).\n// saturation: 0 = under-explored, 1 = crowded.\n// ---------------------------------------------------------------------------\nconst DATA = __MIND_MAP_DATA__;\n\n// ---------------------------------------------------------------------------\n// Rendering and interaction (the template; stays the same for every topic).\n// ---------------------------------------------------------------------------\nconst canvas = document.getElementById(\"map\");\nconst ctx = canvas.getContext(\"2d\");\nconst panel = document.getElementById(\"panel\");\ndocument.getElementById(\"topic\").textContent = DATA.topic;\n\nconst nodes = [];\nconst root = { id: 0, label: DATA.topic, level: 0, pos: [0, 0, 0], parent: null, children: [], data: DATA };\nnodes.push(root);\n\n// Layout sizes in \"world\" units. EXTENT is the furthest a node can sit from\n// the center, used to scale the map to fill the available space.\nconst R1 = 250, R2 = 105, SPREAD = 80;\nconst EXTENT = R1 + R2 + SPREAD * 0.6;\nconst n = DATA.branches.length;\nDATA.branches.forEach((b, i) => {\n  // Even spread of first-level branches around a sphere (Fibonacci sphere).\n  const y = n === 1 ? 0 : 0.7 - (i / (n - 1)) * 1.4;\n  const r = Math.sqrt(1 - y * y);\n  const theta = i * Math.PI * (3 - Math.sqrt(5));\n  const dir = [Math.cos(theta) * r, y, Math.sin(theta) * r];\n  const node = { id: nodes.length, label: b.label, level: 1, pos: dir.map(v => v * R1), parent: root, children: [], data: b };\n  nodes.push(node); root.children.push(node);\n  const kids = b.children || [];\n  let u = norm(cross(dir, Math.abs(dir[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0]));\n  const v = norm(cross(dir, u));\n  kids.forEach((c, j) => {\n    const a = (j / kids.length) * Math.PI * 2 + i;\n    const p = [0, 1, 2].map(k => node.pos[k] + dir[k] * R2 + (u[k] * Math.cos(a) + v[k] * Math.sin(a)) * SPREAD);\n    const child = { id: nodes.length, label: c.label, level: 2, pos: p, parent: node, children: [], data: c };\n    nodes.push(child); node.children.push(child);\n  });\n});\n\nfunction cross(a, b) { return [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]]; }\nfunction norm(a) { const l = Math.hypot(...a) || 1; return a.map(x => x / l); }\n\n// 0 -> cool cyan-blue, 1 -> hot red-orange\nfunction satHue(s) { return 200 - s * 190; }\nfunction satColor(s, alpha = 1, light = 60) { return `hsla(${satHue(s)}, 95%, ${light}%, ${alpha})`; }\nfunction satLabel(s) { return s >= 0.7 ? \"Crowded\" : s >= 0.4 ? \"Moderately explored\" : \"Under-explored\"; }\n\n// Background stars: fixed points on a large sphere that drift with rotation.\nconst stars = Array.from({ length: 260 }, () => {\n  const z = Math.random() * 2 - 1, t = Math.random() * Math.PI * 2, r = Math.sqrt(1 - z * z);\n  return { d: [r * Math.cos(t), z, r * Math.sin(t)], size: Math.random() * 1.3 + 0.3, tw: Math.random() * Math.PI * 2 };\n});\n\nlet yaw = 0.6, pitch = -0.22, zoom = 1;\nlet targetYaw = null, targetPitch = null, targetZoom = null;\nlet autoRotate = true;\nlet selected = null, hovered = null;\nlet W = 0, H = 0, DPR = 1, time = 0;\nlet projected = [];\n\nfunction resize() {\n  const rect = canvas.getBoundingClientRect();\n  DPR = window.devicePixelRatio || 1;\n  W = rect.width; H = rect.height;\n  canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);\n  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);\n}\n\nfunction rotate(p) {\n  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);\n  const x1 = p[0] * cy + p[2] * sy;\n  const z1 = -p[0] * sy + p[2] * cy;\n  return [x1, p[1] * cp - z1 * sp, p[1] * sp + z1 * cp];\n}\n\nconst CAM = 900;\nfunction project(p) {\n  const [x, y, z] = rotate(p);\n  // Scale so the whole map fills most of the space, leaving room for labels.\n  const fit = (Math.min(W, H) * 0.5) / EXTENT;\n  const s = (CAM / (CAM + z)) * zoom * fit;\n  return { x: W / 2 + x * s, y: H / 2 + y * s, z, s };\n}\n\nfunction radius(node) { return node.level === 0 ? 22 : node.level === 1 ? 14 : 8; }\n\nfunction drawStars() {\n  for (const st of stars) {\n    const [x, y, z] = rotate(st.d);\n    if (z > 0.2) continue; // only the half of the sky behind the map\n    const sx = W / 2 + x * Math.max(W, H) * 0.75, sy = H / 2 + y * Math.max(W, H) * 0.75;\n    const a = 0.25 + 0.35 * (0.5 + 0.5 * Math.sin(time * 0.002 + st.tw));\n    ctx.fillStyle = `rgba(220, 228, 255, ${a})`;\n    ctx.beginPath(); ctx.arc(sx, sy, st.size, 0, Math.PI * 2); ctx.fill();\n  }\n}\n\nfunction nodeHue(nd) { return nd.level === 0 ? null : satHue(nd.data.saturation); }\n\nfunction drawNode(p, depth) {\n  const nd = p.nd, r = radius(nd) * p.s;\n  const isFocus = nd === selected || nd === hovered;\n  const dim = selected && !isFocus && nd !== selected?.parent && nd.parent !== selected && nd.level !== 0 ? 0.45 : 1;\n  const a = depth * dim;\n  const hue = nodeHue(nd);\n\n  // Outer glow\n  const glowR = r * (isFocus ? 3.6 : 2.6);\n  const g = ctx.createRadialGradient(p.x, p.y, r * 0.4, p.x, p.y, glowR);\n  const glowColor = hue === null ? \"rgba(190, 205, 255,\" : `hsla(${hue}, 100%, 60%,`;\n  g.addColorStop(0, `${glowColor} ${0.45 * a})`);\n  g.addColorStop(1, `${glowColor} 0)`);\n  ctx.fillStyle = g;\n  ctx.beginPath(); ctx.arc(p.x, p.y, glowR, 0, Math.PI * 2); ctx.fill();\n\n  // Sphere body with a highlight, so nodes read as 3D orbs\n  const body = ctx.createRadialGradient(p.x - r * 0.35, p.y - r * 0.4, r * 0.1, p.x, p.y, r);\n  if (hue === null) {\n    body.addColorStop(0, `rgba(255, 255, 255, ${a})`);\n    body.addColorStop(1, `rgba(150, 165, 230, ${a})`);\n  } else {\n    body.addColorStop(0, `hsla(${hue}, 100%, 85%, ${a})`);\n    body.addColorStop(0.55, `hsla(${hue}, 95%, 58%, ${a})`);\n    body.addColorStop(1, `hsla(${hue}, 90%, 38%, ${a})`);\n  }\n  ctx.fillStyle = body;\n  ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();\n\n  if (nd === selected) {\n    const pulse = 1 + 0.12 * Math.sin(time * 0.005);\n    ctx.lineWidth = 2;\n    ctx.strokeStyle = `rgba(255, 255, 255, 0.85)`;\n    ctx.beginPath(); ctx.arc(p.x, p.y, (r + 7) * pulse, 0, Math.PI * 2); ctx.stroke();\n  } else if (nd === hovered) {\n    ctx.lineWidth = 1.5; ctx.strokeStyle = \"rgba(255, 255, 255, 0.6)\";\n    ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, Math.PI * 2); ctx.stroke();\n  }\n}\n\nfunction drawLabel(p, depth) {\n  const nd = p.nd;\n  const show = nd.level < 2 || nd === hovered || nd === selected || (selected && (nd.parent === selected || nd.parent === selected.parent));\n  if (!show) return;\n  const size = (nd.level === 0 ? 15 : nd.level === 1 ? 13 : 12) * Math.max(0.85, Math.min(1.25, p.s));\n  ctx.font = `${nd.level === 0 ? 650 : 550} ${size}px system-ui, -apple-system, sans-serif`;\n  const lines = wrap(nd.label, nd.level === 0 ? 190 : 160);\n  const lh = size * 1.25;\n  const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 16;\n  const h = lines.length * lh + 8;\n  const r = radius(nd) * p.s;\n  const x = p.x - w / 2, y = p.y + r + 8;\n  const focus = nd === selected || nd === hovered;\n  const a = focus ? 1 : Math.max(0.35, depth);\n  // Label pill so text stays readable over lines and other nodes\n  ctx.fillStyle = `rgba(8, 11, 24, ${0.72 * a})`;\n  ctx.strokeStyle = focus ? \"rgba(255, 255, 255, 0.5)\" : `rgba(160, 175, 230, ${0.22 * a})`;\n  ctx.lineWidth = 1;\n  roundRect(x, y, w, h, 8); ctx.fill(); ctx.stroke();\n  ctx.fillStyle = `rgba(238, 241, 255, ${a})`;\n  ctx.textAlign = \"center\"; ctx.textBaseline = \"top\";\n  lines.forEach((l, i) => ctx.fillText(l, p.x, y + 4 + i * lh + (lh - size) / 2));\n}\n\nfunction roundRect(x, y, w, h, r) {\n  ctx.beginPath();\n  ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);\n  ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();\n}\n\nfunction wrap(text, maxW) {\n  const words = text.split(\" \"); let line = \"\", lines = [];\n  for (const w of words) {\n    const test = line ? line + \" \" + w : w;\n    if (ctx.measureText(test).width > maxW && line) { lines.push(line); line = w; } else line = test;\n  }\n  lines.push(line);\n  return lines;\n}\n\nfunction draw() {\n  ctx.clearRect(0, 0, W, H);\n  drawStars();\n  projected = nodes.map(nd => ({ nd, ...project(nd.pos) }));\n  const depth = z => Math.max(0.3, Math.min(1, 0.7 - z / 800));\n\n  // Edges: glowing gradient from parent color to child color, curved slightly\n  ctx.lineCap = \"round\";\n  for (const p of projected) {\n    if (!p.nd.parent) continue;\n    const q = projected[p.nd.parent.id];\n    const active = selected && (selected === p.nd || selected === p.nd.parent);\n    const a = depth((p.z + q.z) / 2) * (selected && !active ? 0.5 : 1);\n    const ph = nodeHue(p.nd.parent), ch = nodeHue(p.nd);\n    const grad = ctx.createLinearGradient(q.x, q.y, p.x, p.y);\n    grad.addColorStop(0, ph === null ? `rgba(190, 205, 255, ${0.55 * a})` : `hsla(${ph}, 100%, 65%, ${0.55 * a})`);\n    grad.addColorStop(1, `hsla(${ch}, 100%, 65%, ${0.75 * a})`);\n    const mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2;\n    const cx = mx + (q.y - p.y) * 0.08, cy = my - (q.x - p.x) * 0.08;\n    ctx.strokeStyle = grad;\n    ctx.lineWidth = (p.nd.level === 1 ? 2.4 : 1.4) * Math.min(p.s, q.s) * (active ? 1.6 : 1);\n    ctx.shadowColor = `hsla(${ch}, 100%, 60%, ${0.6 * a})`;\n    ctx.shadowBlur = active ? 14 : 6;\n    ctx.beginPath(); ctx.moveTo(q.x, q.y); ctx.quadraticCurveTo(cx, cy, p.x, p.y); ctx.stroke();\n  }\n  ctx.shadowBlur = 0;\n\n  // Nodes far to near, then labels far to near so labels sit on top\n  const order = [...projected].sort((a, b) => b.z - a.z);\n  for (const p of order) drawNode(p, depth(p.z));\n  for (const p of order) drawLabel(p, depth(p.z));\n}\n\nfunction angleDiff(a, b) { let d = b - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return d; }\n\nfunction tick(t) {\n  time = t;\n  if (targetYaw !== null) {\n    const dy = angleDiff(yaw, targetYaw), dp = targetPitch - pitch;\n    yaw += dy * 0.1; pitch += dp * 0.1;\n    if (Math.abs(dy) < 0.002 && Math.abs(dp) < 0.002) targetYaw = targetPitch = null;\n  } else if (autoRotate) {\n    yaw += 0.002;\n  }\n  if (targetZoom !== null) {\n    zoom += (targetZoom - zoom) * 0.1;\n    if (Math.abs(targetZoom - zoom) < 0.002) targetZoom = null;\n  }\n  draw();\n  requestAnimationFrame(tick);\n}\n\nfunction focusOn(nd) {\n  const [x, y, z] = nd.pos;\n  if (nd.level === 0) { targetYaw = yaw; targetPitch = -0.22; return; }\n  targetYaw = Math.atan2(x, -z);\n  targetPitch = Math.atan2(-y, Math.hypot(x, z));\n}\n\nfunction select(nd) {\n  selected = nd.level === 0 ? null : nd; autoRotate = false;\n  focusOn(nd);\n  renderPanel();\n}\n\n// --- Panel -----------------------------------------------------------------\nfunction esc(s) { return String(s).replace(/[&<>\"]/g, c => ({ \"&\": \"&amp;\", \"<\": \"&lt;\", \">\": \"&gt;\", '\"': \"&quot;\" }[c])); }\n\nfunction branchButtons(list) {\n  return `<ul class=\"branch-list\">${list.map(c =>\n    `<li><button type=\"button\" data-id=\"${c.id}\"><span class=\"dot\" style=\"background:${satColor(c.data.saturation, 1, 52)}\"><\/span>${esc(c.label)}<\/button><\/li>`\n  ).join(\"\")}<\/ul>`;\n}\n\nfunction renderPanel() {\n  const nd = selected;\n  let html = \"\";\n  if (!nd) {\n    html = `\n      <p class=\"crumb\">Your topic<\/p>\n      <h2>${esc(DATA.topic)}<\/h2>\n      <p>${esc(DATA.overview)}<\/p>\n      <h3>Possible angles<\/h3>\n      ${branchButtons(root.children)}\n      <div class=\"next\">Explore the branches, then tell me in the chat which direction you want to take, and why.<\/div>`;\n  } else {\n    const d = nd.data;\n    const crumbs = nd.level === 2\n      ? `<button type=\"button\" data-id=\"0\">Topic<\/button> \u203a <button type=\"button\" data-id=\"${nd.parent.id}\">${esc(nd.parent.label)}<\/button>`\n      : `<button type=\"button\" data-id=\"0\">Topic<\/button>`;\n    html = `\n      <p class=\"crumb\">${crumbs}<\/p>\n      <h2>${esc(nd.label)}<\/h2>\n      <span class=\"chip\"><span class=\"dot\" style=\"background:${satColor(d.saturation, 1, 52)}\"><\/span>${satLabel(d.saturation)}<\/span>\n      <h3>About this angle<\/h3>\n      <p>${esc(d.description)}<\/p>\n      ${d.sources && d.sources.length ? `<h3>Key sources<\/h3><ul>${d.sources.map(s => `<li>${esc(s)}<\/li>`).join(\"\")}<\/ul>` : \"\"}\n      ${d.questions && d.questions.length ? `<h3>Questions to consider<\/h3><ul>${d.questions.map(q => `<li>${esc(q)}<\/li>`).join(\"\")}<\/ul>` : \"\"}\n      ${nd.children.length ? `<h3>Narrower angles<\/h3>${branchButtons(nd.children)}` : \"\"}\n      <div class=\"next\">If this is the direction you want, tell me in the chat, and explain why you chose it.<\/div>`;\n  }\n  panel.innerHTML = html;\n}\n\npanel.addEventListener(\"click\", e => {\n  const b = e.target.closest(\"button[data-id]\");\n  if (b) select(nodes[+b.dataset.id]);\n});\n\n// --- Pointer input -----------------------------------------------------------\nconst pointers = new Map();\nlet moved = 0, pinchDist = null;\n\nfunction hit(x, y) {\n  let best = null, bestZ = Infinity;\n  for (const p of projected) {\n    const r = radius(p.nd) * p.s + 8;\n    if (Math.hypot(p.x - x, p.y - y) <= r && p.z < bestZ) { best = p.nd; bestZ = p.z; }\n  }\n  return best;\n}\nfunction localXY(e) { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }\n\ncanvas.addEventListener(\"pointerdown\", e => {\n  canvas.setPointerCapture(e.pointerId);\n  pointers.set(e.pointerId, localXY(e));\n  if (pointers.size === 1) moved = 0;\n  autoRotate = false; targetYaw = targetPitch = targetZoom = null;\n  canvas.classList.add(\"dragging\");\n});\ncanvas.addEventListener(\"pointermove\", e => {\n  const [x, y] = localXY(e);\n  if (!pointers.has(e.pointerId)) {\n    hovered = hit(x, y);\n    canvas.classList.toggle(\"over-node\", !!hovered);\n    return;\n  }\n  const [px, py] = pointers.get(e.pointerId);\n  pointers.set(e.pointerId, [x, y]);\n  if (pointers.size === 2) {\n    const [a, b] = [...pointers.values()];\n    const d = Math.hypot(a[0] - b[0], a[1] - b[1]);\n    if (pinchDist) zoom = Math.max(0.6, Math.min(2.4, zoom * d / pinchDist));\n    pinchDist = d; moved += 10;\n    return;\n  }\n  yaw += (x - px) * 0.008;\n  pitch = Math.max(-1.4, Math.min(1.4, pitch + (y - py) * 0.008));\n  moved += Math.abs(x - px) + Math.abs(y - py);\n});\nfunction endPointer(e) {\n  if (!pointers.has(e.pointerId)) return;\n  pointers.delete(e.pointerId);\n  if (pointers.size < 2) pinchDist = null;\n  if (pointers.size === 0) {\n    canvas.classList.remove(\"dragging\");\n    if (moved < 6) { const nd = hit(...localXY(e)); if (nd) select(nd); }\n  }\n}\ncanvas.addEventListener(\"pointerup\", endPointer);\ncanvas.addEventListener(\"pointercancel\", endPointer);\ncanvas.addEventListener(\"pointerleave\", () => { hovered = null; });\ncanvas.addEventListener(\"wheel\", e => {\n  e.preventDefault();\n  targetZoom = null;\n  zoom = Math.max(0.6, Math.min(2.4, zoom * Math.exp(-e.deltaY * 0.0015)));\n}, { passive: false });\n\ndocument.getElementById(\"reset\").addEventListener(\"click\", () => {\n  selected = null; targetZoom = 1; targetYaw = 0.6; targetPitch = -0.22; renderPanel();\n});\n\nnew ResizeObserver(resize).observe(canvas);\nresize();\nrenderPanel();\nrequestAnimationFrame(tick);\n<\/script>\n<\/body>\n<\/html>\n";
+
+const PHASES = ["Intake", "Explore and choose a direction", "Stress test", "Plan the research", "Research", "Plan your work (optional)", "Ongoing stress testing (optional)"];
+const THEIRS = "Yours to write. It goes here once you've written it in the chat.";
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function has(x) { return x !== null && x !== undefined && !(typeof x === "string" && x.trim() === "") && !(Array.isArray(x) && x.length === 0); }
+function words(text) { return has(text) ? `<p class="quote">${esc(text)}</p>` : `<p class="theirs">${THEIRS}</p>`; }
+function link(url) { return /^https?:\/\//.test(url || "") ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a>` : esc(url || ""); }
+function panel(title, inner) { return `<section class="panel"><h2>${esc(title)}</h2>${inner}</section>`; }
+
+const ph = DATA.phase || {};
+document.getElementById("topic").textContent = DATA.topic || "Your research project";
+document.getElementById("updated").textContent = DATA.updated ? "Updated " + DATA.updated : "";
+document.getElementById("step").textContent = has(ph.step) ? "Now: " + ph.step : "";
+const passed = DATA.exit_checks_passed || [];
+document.getElementById("track").innerHTML = PHASES.map((name, i) => {
+  const cls = i === ph.current ? "current" : (passed.indexOf(i) >= 0 ? "done" : "");
+  return `<li class="${cls}"${i === ph.current ? ' aria-current="step"' : ""}><span class="num">Phase ${i}</span><span class="name">${esc(name)}</span></li>`;
+}).join("");
+
+let html = "";
+
+// Question, position, counterargument (always shown; empty until the student writes them)
+html += panel("Your question and position", `<div class="grid2">
+  <div class="card"><h3>Research question</h3>${words(DATA.question)}</div>
+  <div class="card"><h3>Working position</h3>${words(DATA.position)}</div>
+  <div class="card"><h3>Strongest counterargument and your response</h3>${words(DATA.counterargument)}</div>
+</div>`);
+
+// Question drafts, side by side
+if (has(DATA.question_drafts)) {
+  const d = DATA.question_drafts;
+  html += panel("Your question drafts", `<div class="drafts">${d.map((q, i) =>
+    `<div class="card${i === d.length - 1 ? " latest" : ""}"><span class="n">Draft ${i + 1}${q.phase !== undefined ? " · Phase " + esc(q.phase) : ""}</span><p class="quote">${esc(q.text)}</p></div>`).join("")}</div>`);
+}
+
+// Briefings
+if (has(DATA.briefings)) {
+  html += panel("Briefings", DATA.briefings.map(b =>
+    `<div class="card" style="margin-bottom:10px"><h3>Phase ${esc(b.phase)} briefing</h3><ul>${(b.points || []).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join(""));
+}
+
+// Mind map: the same 3D map as templates/mind-map.html, embedded
+if (DATA.mind_map && Array.isArray(DATA.mind_map.branches)) {
+  html += panel("Mind map", `<iframe class="mm-frame" id="mm" title="Interactive 3D mind map of research angles"></iframe>`);
+}
+
+// Stress-test challenges and questions to keep in mind
+if (has(DATA.challenges)) {
+  html += panel("Challenges and questions to keep in mind", `<div class="grid2">${DATA.challenges.map(c => {
+    const st = c.status === "open" ? `<span class="chip open">Open: keep in mind</span>` : c.status === "answered" ? `<span class="chip answered">Answered</span>` : `<span class="chip">Discussed</span>`;
+    return `<div class="card"><h3>Phase ${esc(c.phase)}</h3><p>${esc(c.question)}</p>${has(c.answer) ? `<p class="meta" style="margin-top:8px">Your answer: <span class="quote">${esc(c.answer)}</span></p>` : ""}<div class="chips">${st}</div></div>`;
+  }).join("")}</div>`);
+}
+
+// Research plan as a checklist
+if (DATA.plan && (has(DATA.plan.subquestions) || has(DATA.plan.support) || has(DATA.plan.complicate))) {
+  const p = DATA.plan;
+  html += panel("Your research plan", `${has(p.subquestions) ? `<ul class="clean">${p.subquestions.map(s =>
+    `<li><span class="check${s.done ? " on" : ""}"></span><span class="quote">${esc(s.text)}</span>${has(s.where) || has(s.keywords) ? `<div class="meta">${has(s.where) ? "Where: " + esc(s.where) : ""}${has(s.where) && has(s.keywords) ? " · " : ""}${has(s.keywords) ? "Keywords: " + esc(s.keywords) : ""}</div>` : ""}</li>`).join("")}</ul>` : `<p class="theirs">${THEIRS}</p>`}
+  <div class="grid2" style="margin-top:12px"><div class="card"><h3>What would support it</h3>${words(p.support)}</div><div class="card"><h3>What would complicate it</h3>${words(p.complicate)}</div></div>`);
+}
+
+// Source library
+if (has(DATA.sources)) {
+  html += panel("Source library", `<div class="table-wrap"><table><thead><tr><th>Source</th><th>Sub-question</th><th>Your label</th><th>Status</th></tr></thead><tbody>${DATA.sources.map(s =>
+    `<tr><td>${esc(s.citation)}${has(s.link) ? `<div class="meta">${link(s.link)}</div>` : ""}</td><td>${has(s.subquestion) ? esc(s.subquestion) : `<span class="theirs">yours to match</span>`}</td><td>${has(s.label) ? esc(s.label) : `<span class="theirs">yours to judge</span>`}</td><td>${esc(s.status || "found")}</td></tr>`).join("")}</tbody></table></div>`);
+}
+
+// Time plan
+if (DATA.time_plan && has(DATA.time_plan.rows)) {
+  const t = DATA.time_plan;
+  html += panel("Time plan", `<p class="meta" style="margin:0 0 8px">${esc(t.mode || "")}${has(t.deadline) ? " · Due " + esc(t.deadline) : ""}</p><ul class="clean">${t.rows.map(r =>
+    `<li><span class="check${r.done ? " on" : ""}"></span><strong>${esc(r.when)}</strong>${has(r.time) ? ` · ${esc(r.time)}` : ""} — ${esc(r.goal)}</li>`).join("")}</ul>`);
+}
+
+// Bibliography
+if (DATA.bibliography && has(DATA.bibliography.entries)) {
+  const b = DATA.bibliography;
+  html += panel("Bibliography", `<p class="meta" style="margin:0 0 10px">${esc(b.style || "")}${b.annotated ? " · annotated: you write the annotations" : ""}</p><div class="bib">${b.entries.map(e => `<p>${esc(e)}</p>`).join("")}</div>${has(b.to_check) ? `<p class="note">To check: ${b.to_check.map(esc).join("; ")}</p>` : ""}`);
+}
+
+html += `<p class="note">This notebook mirrors your research log. Save the log the skill gives you; it carries your project between sessions and into the published Research Notebook.</p>`;
+document.getElementById("main").innerHTML = html;
+
+const mm = document.getElementById("mm");
+if (mm) mm.srcdoc = MIND_MAP_TEMPLATE.replace("__MIND_MAP_DATA__", JSON.stringify(DATA.mind_map).replace(/</g, "\\u003c"));
+</script>
+</body>
+</html>

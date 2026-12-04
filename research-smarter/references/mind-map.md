@@ -15,16 +15,18 @@ Use the ready-made template in `templates/mind-map.html`. Don't redesign it:
 the template handles the 3D view, rotation, zoom, colors, and the side panel,
 so the map looks and works the same every time. You only supply the data.
 
-1. Read `templates/mind-map.html`.
-2. Replace the single token `__MIND_MAP_DATA__` with a JSON object in the
-   format below. Change nothing else.
-3. Present it:
-   - **Claude.ai:** create an HTML artifact with the filled-in template.
-   - **Claude Code or another environment with files:** save it as
-     `mind-map.html` in the user's working folder and tell them to open it in
-     their browser.
+1. Write the map's data as a JSON object in the format below.
+2. Present it:
+   - **In the live notebook (the usual case):** put the object in the
+     notebook's `mind_map` field and update the notebook (`notebook.md`).
+     The notebook shows the same 3D map, so don't make a separate mind map
+     page.
+   - **If the notebook isn't available but artifacts or files are:** read
+     `templates/mind-map.html`, replace its single token `__MIND_MAP_DATA__`
+     with the object, change nothing else, and present it as an HTML
+     artifact or as `mind-map.html` in the user's folder.
    - **No artifacts or files:** fall back to an indented text tree (see below).
-4. Ask the user to explore it, then tell you which direction they want to take
+3. Ask the user to explore it, then tell you which direction they want to take
    and why.
 
 ## Data format

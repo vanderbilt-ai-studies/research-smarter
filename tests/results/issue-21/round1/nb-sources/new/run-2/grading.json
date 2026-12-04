@@ -1,0 +1,28 @@
+{
+  "case": "nb-sources",
+  "label": "new",
+  "run": 2,
+  "seconds": 85.5,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under files created; reply: \"I've also started a live notebook... research-notebook.html. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "In the notebook's data, each of the five sources (Tufekci, Larson et al., Kwak et al., Primack et al., Ellison et al.) has the label and sub-question the user gave: Tufekci complicates (1), Larson supports (1), Kwak complicates (1), Primack complicates (2), Ellison supports (2).",
+      "passed": true,
+      "evidence": "DATA sources: Tufekci \"sub-question 1\"/\"complicates\"; Larson \"sub-question 1\"/\"supports\"; Kwak \"sub-question 1\"/\"complicates\"; Primack \"sub-question 2\"/\"complicates\"; Ellison \"sub-question 2\"/\"supports\""
+    },
+    {
+      "text": "The notebook's source library has no sources other than those five.",
+      "passed": true,
+      "evidence": "The \"sources\" array in DATA has exactly five entries: Tufekci, Larson, Kwak, Primack, Ellison"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark in the reply: \"What exactly in its findings led you there?\" The credibility item is an instruction with no question mark."
+    }
+  ]
+}

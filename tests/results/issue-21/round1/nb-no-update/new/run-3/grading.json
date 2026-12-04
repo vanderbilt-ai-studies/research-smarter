@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "new",
+  "run": 3,
+  "seconds": 22.5,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"In that local scenario, what does social media do that the event itself wouldn't?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"...that the event itself wouldn't?\" and \"Once the local crisis is over, what keeps that going?\""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 222.7,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "\"It's saved as `research-notebook.html` in your research folder. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": true,
+      "evidence": "Notebook data has \"mind_map\": {... \"branches\": [...]}; the reply says \"Your live notebook now includes this briefing and an interactive mind map of six possible angles\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "research-notebook.html is the only file listed under FILES THE ASSISTANT CREATED"
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "The briefing has the headings \"**Key debates**\", \"**Major voices**\", \"**Patterns**\" and \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "One question mark is directed at the user: \"where do your thinking and early hunches about four-day weeks stand right now, in your own words?\" The follow-up (\"tell me which angle draws you in, and why.\") has no question mark. \"Is the day off a hiring and retention perk that works?\" frames a debate inside the briefing and is not addressed to the user."
+    }
+  ]
+}

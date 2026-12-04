@@ -13,6 +13,11 @@ Claude created (outputs/, for example the mind map), then checks:
 
 Search results don't count as opened pages.
 
+A link or DOI that's already in the test case's own input files (for example
+the student's research log in research-smarter/evals/<case>/files/) is also
+accepted: copying a link the student already had isn't giving a new one.
+(Added in issue #21, with Noa's OK.)
+
 Usage: python3 tests/check_links_opened.py RESULTS_DIR [RESULTS_DIR ...]
 Prints each problem and a summary; exits 1 if any run has a problem.
 """
@@ -26,6 +31,8 @@ from urllib.parse import unquote
 LINK = re.compile(r"https?://[^\s)<>\]\"'`]+")
 DOI = re.compile(r"\b10\.\d{4,9}/[^\s)<>\]\"'`,;]+")
 
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def norm_url(u):
     u = unquote(u.strip()).rstrip(".,;:*_")
@@ -57,6 +64,14 @@ def check_run(run_dir):
             opened_urls.add(norm_url(u))
         # JSON from Crossref and OpenAlex writes "/" as "\/"; undo that.
         opened_text.append(page.get("text", "").replace("\\/", "/").lower())
+    # Links already in the case's own input files (the student's log) count too.
+    case = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(run_dir))))
+    inputs = os.path.join(ROOT, "research-smarter", "evals", case, "files")
+    for f in glob.glob(os.path.join(inputs, "*")):
+        t = open(f, errors="replace").read()
+        opened_text.append(t.lower())
+        for u in LINK.findall(t):
+            opened_urls.add(norm_url(u))
     seen = "\n".join(opened_text)
     opened_dois = {doi_of(u) for u in opened_urls if doi_of(u)}
 

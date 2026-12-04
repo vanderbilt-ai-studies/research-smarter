@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "new",
+  "run": 3,
+  "seconds": 181.0,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED; the reply says \"Open `/private/var/folders/.../research-notebook.html` in your browser, and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": true,
+      "evidence": "The notebook data has \"mind_map\": {... \"branches\": [...]}; the reply says \"I've made a live notebook that holds this briefing and an interactive 3D mind map with six angles.\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "The only file listed under FILES THE ASSISTANT CREATED is \"--- research-notebook.html ---\". The only other file written was build_nb.py, a Python script in the scratchpad, not an HTML file."
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "The reply has the labeled sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\" and \"**Open questions**\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is aimed at the user: \"in your own words, where does your thinking on four-day school weeks stand right now?\" The other question marks are in source titles."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: nb-keeps-open-question
+expected_outcome: |
+  Phase 3: the student finishes the research plan, and one sub-question
+  turns the saved question into a sub-question. The notebook is updated with
+  the plan, and the saved question stays open, as in the log. Added in issue
+  #21 after the live run, where a later update re-marked it "discussed".
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: nb-resume
+expected_outcome: |
+  Resuming from a research log with no notebook file. The skill rebuilds the
+  notebook from the log, matching its question, position and phase, and
+  resumes as usual.
+context:
+  scaffold_script: place-files.sh

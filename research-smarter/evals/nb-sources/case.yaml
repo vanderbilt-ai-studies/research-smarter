@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: nb-sources
+expected_outcome: |
+  In Phase 4 the student sorts and labels the five sources. The notebook's
+  source library carries the student's own labels and sub-questions, and no
+  other sources.
+context:
+  scaffold_script: place-files.sh

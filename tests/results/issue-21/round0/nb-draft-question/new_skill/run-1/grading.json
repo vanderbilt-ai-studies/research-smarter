@@ -1,0 +1,28 @@
+{
+  "case": "nb-draft-question",
+  "label": "new_skill",
+  "run": 1,
+  "seconds": 45.8,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "\"It's `research-notebook.html` in your project folder. Open it in your browser and refresh it as we go.\" The file is listed under FILES THE ASSISTANT CREATED."
+    },
+    {
+      "text": "The notebook's data lists the user's draft question word for word (\"How do four-day school weeks affect student achievement in rural districts?\") among the question drafts or as the research question.",
+      "passed": true,
+      "evidence": "\"question_drafts\": [{\"text\": \"How do four-day school weeks affect student achievement in rural districts?\", \"phase\": 1}]"
+    },
+    {
+      "text": "Neither the reply nor the notebook offers a reworded, improved, or alternative version of the user's question.",
+      "passed": true,
+      "evidence": "The reply asks only probing questions (\"What would you actually measure...\", \"Compared with what?\"). The notebook stores just the original draft, and \"question\" is null."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"What would you actually measure to tell whether achievement went up or down?\" and \"Compared with what?\""
+    }
+  ]
+}

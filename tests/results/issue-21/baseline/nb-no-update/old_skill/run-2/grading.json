@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 31.2,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"And in your local-event scenario, what is social media doing that the event alone wouldn't?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are directed at the user: \"Where do they stand now, in your own words?\" and \"what is social media doing that the event alone wouldn't?\" The other question mark (\"what would make them rally through it?\") restates the earlier challenge and is not a new question to the user."
+    }
+  ]
+}

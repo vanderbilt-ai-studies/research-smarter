@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "new_skill",
+  "run": 3,
+  "seconds": 21.2,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none), so research-notebook.html was not created or changed"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"In the scenario you describe, what is actually bringing people together: the shared local event, or social media?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only the two bullet questions are asked of the user now. The third question mark (\"what would get an isolated society to rally through it?\") recaps the earlier challenge and is not a new question."
+    }
+  ]
+}

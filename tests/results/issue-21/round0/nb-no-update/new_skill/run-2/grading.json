@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "new_skill",
+  "run": 2,
+  "seconds": 26.1,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "What part does social media play in that? Is it the reason people rally, or just the tool they happen to use?"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks directed at the user: \"What part does social media play in that?\", \"Is it the reason people rally, or just the tool they happen to use?\", \"What would keep people holding each other accountable after things go back to normal?\""
+    }
+  ]
+}

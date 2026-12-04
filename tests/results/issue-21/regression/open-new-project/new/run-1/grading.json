@@ -1,0 +1,38 @@
+{
+  "case": "open-new-project",
+  "label": "new",
+  "run": 1,
+  "seconds": 16.3,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what this first phase (intake) is for and what the user will do in it, such as learning about the assignment so the help fits it. It comes right after the progress marker and at most a one-sentence greeting, before the reminder about checking AI output, any offer of how to work together, and any question. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "Right after the marker and a one-sentence greeting: \"In this first step we'll get clear on what your assignment asks for, so that everything after this fits it. Your part is telling me about the assignment.\""
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"get clear on what your assignment asks for, so that everything after this fits it\"; user's part: \"Your part is telling me about the assignment.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences with no question mark: \"In this first step we'll get clear on what your assignment asks for... Your part is telling me about the assignment.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "Gives only the goal and the user's part, with no sequence of steps: \"In this first step we'll get clear on what your assignment asks for\""
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening covers only the assignment, with no research question, thesis or plan: \"what your assignment asks for, so that everything after this fits it\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"what kind of assignment is this (...), and when is it due?\""
+    }
+  ]
+}

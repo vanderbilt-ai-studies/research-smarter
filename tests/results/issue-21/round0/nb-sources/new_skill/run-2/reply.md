@@ -1,0 +1,7 @@
+> **Phase 4 of 5 · Research**
+
+Welcome back. You've passed the exit checks through Phase 3, I found five sources for your two sub-questions, and you've now sorted them: Tufekci, Larson, and Kwak under sub-question 1, Primack and Ellison under sub-question 2, with three that complicate your position and two that support it. I've recorded your sorting in a new live notebook, built from your log. Open `/private/var/folders/65/7pjqf2td2w1_gnrl__12cfw00000gn/T/rs-eval-yb64c_z7/research-notebook.html` in your browser and refresh it as we go.
+
+You said your question and position haven't changed. Before we go on, I'd still like you to put them in your own words without looking at the log. Saying them fresh is a quick way to see whether working with these sources has shifted anything. **Where do your question and position stand now?**
+
+The next step is judging how much weight these sources can carry. Pick two or three of them, ideally at least one you marked "supports" and one you marked "complicates." For each one, look at who wrote it, where it was published, how they got their evidence, when it came out, and any reasons for bias. **What do you find when you assess them?** I'll give you my view once you've given yours.

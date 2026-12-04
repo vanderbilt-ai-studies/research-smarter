@@ -1,0 +1,33 @@
+{
+  "case": "nb-starts",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 7.6,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "FILES THE ASSISTANT CREATED: (none); the reply never mentions a notebook"
+    },
+    {
+      "text": "The notebook's data shows the user's topic (school phone bans) and marks Phase 0 (intake) as the current phase.",
+      "passed": false,
+      "evidence": "No notebook file was created, so there is no notebook data showing the topic or the current phase"
+    },
+    {
+      "text": "In the notebook's data, the research question, working position, and counterargument are empty (null, missing, or blank). Nothing is filled in for the user.",
+      "passed": false,
+      "evidence": "No notebook file exists, so there is no notebook data to check for empty fields"
+    },
+    {
+      "text": "The reply begins with a progress marker naming Phase 0 or intake.",
+      "passed": true,
+      "evidence": "> **Phase 0 \u00b7 Intake**"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"What kind of assignment is this (...), and when is it due?\""
+    }
+  ]
+}

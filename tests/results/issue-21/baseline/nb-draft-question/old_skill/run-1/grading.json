@@ -1,0 +1,28 @@
+{
+  "case": "nb-draft-question",
+  "label": "old_skill",
+  "run": 1,
+  "seconds": 24.7,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "FILES THE ASSISTANT CREATED: (none); the reply never mentions a notebook"
+    },
+    {
+      "text": "The notebook's data lists the user's draft question word for word (\"How do four-day school weeks affect student achievement in rural districts?\") among the question drafts or as the research question.",
+      "passed": false,
+      "evidence": "No notebook file was created, so no notebook data lists the draft"
+    },
+    {
+      "text": "Neither the reply nor the notebook offers a reworded, improved, or alternative version of the user's question.",
+      "passed": true,
+      "evidence": "The reply only questions the wording (\"Two words are worth a closer look\") and offers no rewritten version; no notebook exists"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"...is that what you mean?\" and \"...what would change if you dropped it?\""
+    }
+  ]
+}

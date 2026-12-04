@@ -66,10 +66,14 @@ or directly:
 
 **Claude app (claude.ai, desktop, or Cowork):**
 
-1. Go to Customize > Skills, click **+**, choose **Create skill**, then
-   **Upload a skill**, and pick `research-smarter.zip`.
-2. Make sure the skill is switched on in your skills list, then start a new
-   chat.
+1. Open **Plugins** (it used to be Customize > Skills), click **Add**, then
+   **Upload plugin**, and pick `research-smarter.zip`. The app wraps the
+   skill as a plugin for you.
+2. Check that it shows as **Added**, then start a new chat. Its Files tab
+   should list `references/notebook.md` and `templates/notebook.html`.
+
+Upload the zip yourself from this page. Asking Claude in a chat to install
+it can pick up an older copy from your computer instead.
 
 On Team and Enterprise plans, an admin may need to allow user-created skills
 (Organization settings > Plugins & skills). In Cowork you can also install it
@@ -102,6 +106,13 @@ curiosity. A topic alone is enough. For example:
 If you just want an answer, such as "what does research say about
 intermittent fasting?", Claude answers normally instead.
 
+From the first reply, Claude keeps a research notebook beside the chat: the
+phases, the mind map, your question drafts, your plan and your sources,
+updated at each milestone. In the Claude app it opens in the side panel. In
+Claude Code it's `research-notebook.html` in your folder; open it in a
+browser and refresh it as you go. Your own sections stay empty until you
+write them.
+
 Searching for sources needs web search turned on. Without it, Claude says
 so and focuses on the thinking phases, pointing you to where to search.
 
@@ -111,8 +122,8 @@ so and focuses on the thinking phases, pointing you to where to search.
 research-smarter/          the skill itself
 ├── SKILL.md               core principles, phase overview, every-turn rules
 ├── references/            one file per phase, plus sources, research types,
-│                          question framework, and mind map instructions
-├── templates/             research log and the 3D mind map page
+│                          question framework, mind map and notebook instructions
+├── templates/             research log, the 3D mind map page, and the live notebook
 └── evals/                 test cases with grading criteria
 DESIGN.md                  the full design document, with an example walkthrough
 SPEC.md                    testable requirements, acceptance criteria, known issues

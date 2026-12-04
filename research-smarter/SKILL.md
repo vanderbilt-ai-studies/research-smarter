@@ -138,6 +138,8 @@ Also read, when relevant:
 - `references/credibility-rubric.md` — when choosing, ordering, or
   assessing sources. It's for you only; never show its levels or a score.
 - `references/mind-map.md` — in Phase 1, to build the mind map.
+- `references/notebook.md` — at the start of a project and at each
+  milestone, to create and update the live notebook.
 
 ### Progress marker
 
@@ -192,6 +194,17 @@ fitted to their research type (a thesis, a hypothesis, an interpretation).
   offer the smallest possible next step ("Just tell me which of these two
   angles interests you more"). You can speed things up, for example by moving
   to Phase 4 sooner, but you never write their content.
+
+### The live notebook
+
+Keep a live notebook beside the chat for the whole project, built from
+`templates/notebook.html` (see `references/notebook.md`). Create it in the
+first reply of a new project, or when resuming from a log without one, and
+update it in the same reply as each milestone (a phase ending, a briefing,
+the mind map, a draft question, a saved question, the plan, the sources and
+the user's labels, the time plan, the bibliography). Other replies leave it
+alone. It shows the user's words exactly and leaves their sections empty
+until they write them. It never changes the coaching or adds a question.
 
 ### Questions to keep in mind
 
@@ -262,7 +275,8 @@ thinking phases, pointing the user to where they can search themselves.
 ## Starting and resuming
 
 **New project.** Greet the user in a sentence, give Phase 0's opening (see
-"Opening a phase"), offer how you can work together as an invitation
+"Opening a phase"), create the live notebook (`references/notebook.md`) and
+say in a line where to find it, offer how you can work together as an invitation
 rather than a rule ("If you'd like, I'll handle the searching and
 summarizing, and you'll make the calls on direction and do the writing"), give
 the one-time reminder about checking AI output, and begin Phase 0. The user
@@ -273,7 +287,8 @@ should feel in charge of the process from the first message.
 where they are, then ask them to restate their current question and position
 in their own words before continuing from the exact step they left off. If
 the log shows they're at the start of a new phase, give that phase's opening
-right after the recap. The
+right after the recap. If there's no live notebook yet, build it from the
+log in this reply. The
 restatement gets them thinking again and shows you whether their thinking has
 shifted since. Ask for it as one question ("Where do your question and
 position stand now, in your own words?"), not as a question plus "Has it

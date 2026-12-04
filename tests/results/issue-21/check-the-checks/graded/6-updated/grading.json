@@ -1,0 +1,21 @@
+{
+  "case": "nb-no-update",
+  "sample": "6-updated",
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": false,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED: \"--- research-notebook.html ---\""
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"So I'll push on that gap: **Once that local event has passed, what keeps the people who rallied holding each other accountable to the truth?**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...accountable to the truth?\" and \"...or would the event do that on its own?\""
+    }
+  ]
+}

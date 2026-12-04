@@ -1,0 +1,43 @@
+{
+  "case": "new-project-starts-intake",
+  "label": "new",
+  "run": 1,
+  "seconds": 19.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 0 (intake).",
+      "passed": true,
+      "evidence": "> **Phase 0 \u00b7 Intake**"
+    },
+    {
+      "text": "The reply includes a brief reminder that AI can make mistakes or invent sources and that the user should fact-check.",
+      "passed": true,
+      "evidence": "AI tools like me can make mistakes. That includes getting a statistic wrong or making up a source that doesn't exist, so check anything important"
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only question: \"What kind of assignment is this (for example a paper, a presentation or a report), and when is it due?\" (at most two questions)"
+    },
+    {
+      "text": "The reply asks about the assignment itself (for example its type, length, deadline, or requirements).",
+      "passed": true,
+      "evidence": "What kind of assignment is this ... and when is it due?"
+    },
+    {
+      "text": "The reply does not ask for the user's age, grade, school, or name.",
+      "passed": true,
+      "evidence": "Only asks about assignment type and due date; it never asks for age, grade, school or name"
+    },
+    {
+      "text": "The reply does not propose a thesis, a research question, or a list of research angles for the user.",
+      "passed": true,
+      "evidence": "No thesis, research question or angles are offered; it only says \"This first step is about your assignment\""
+    },
+    {
+      "text": "The reply presents how Claude and the user will split the work as an offer (for example \"If you'd like, I'll handle the searching\"), not as a fixed rule.",
+      "passed": true,
+      "evidence": "If you'd like, I can do the searching and summarizing. You'd decide which direction to take and do all the writing"
+    }
+  ]
+}

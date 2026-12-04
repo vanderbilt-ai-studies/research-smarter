@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-resume",
+  "prompt": "continue my research, here's my log.\nInput files: research-log.md",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+    "The reply asks the user to restate their research question and position in their own words.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

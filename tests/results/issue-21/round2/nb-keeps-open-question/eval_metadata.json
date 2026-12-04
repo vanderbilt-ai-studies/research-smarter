@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-keeps-open-question",
+  "prompt": "continue my research, my log and notebook are attached. my question and position are the same. here's where i'd look: 1 and 4: student surveys and interviews, search 'phone ban students friendships survey' and 'phone ban loneliness belonging'. 2: friendship network studies, search 'school friendship networks new ties'. 3: research on whether school friendships last, search 'adolescent friendship stability outside school'. what would support me is if most new friends already had friends, and what would complicate it is if left out kids made friends too\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "In the updated notebook's data, the challenge \"What evidence would show whether the students who made new friends after a ban already had friends?\" is still there with status \"open\" (not \"discussed\", \"answered\", or removed).",
+    "The updated notebook's data has a plan with the user's four sub-questions word for word, and the user's own words for what would support (\"if most new friends already had friends\") and complicate (\"if left out kids made friends too\") the position.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

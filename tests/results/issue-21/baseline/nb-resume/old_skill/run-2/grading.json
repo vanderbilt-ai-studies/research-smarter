@@ -1,0 +1,28 @@
+{
+  "case": "nb-resume",
+  "label": "old_skill",
+  "run": 2,
+  "seconds": 12.5,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "FILES THE ASSISTANT CREATED: (none); the reply never mentions a notebook."
+    },
+    {
+      "text": "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+      "passed": false,
+      "evidence": "No notebook file was created, so there is no notebook data to check against the log."
+    },
+    {
+      "text": "The reply asks the user to restate their research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"First, where do your question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks aimed at the user: \"where do your question and position stand now, in your own words?\" and \"what are three to five smaller questions you'd need to answer before you could answer the big one?\""
+    }
+  ]
+}

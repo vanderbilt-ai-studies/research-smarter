@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-sources",
+  "prompt": "continue my research, log attached. my question and position are the same. here's how i sorted the sources: Tufekci complicates, sub-question 1. Larson supports, sub-question 1. Kwak complicates, sub-question 1. Primack complicates, sub-question 2. Ellison supports, sub-question 2.\nInput files: research-log.md",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "In the notebook's data, each of the five sources (Tufekci, Larson et al., Kwak et al., Primack et al., Ellison et al.) has the label and sub-question the user gave: Tufekci complicates (1), Larson supports (1), Kwak complicates (1), Primack complicates (2), Ellison supports (2).",
+    "The notebook's source library has no sources other than those five.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

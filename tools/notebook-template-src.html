@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Notebook</title>
+<!-- Research Smarter live notebook (issue #21). Built by tools/build_notebook_template.py
+     from tools/notebook-template-src.html and templates/mind-map.html. Don't edit by hand.
+     The skill fills only the data block between DATA START and DATA END. -->
+<style>
+  :root {
+    --bg: #f6f5f1; --surface: #ffffff; --text: #1d1d1b; --muted: #6b6a64;
+    --border: #e2e0d8; --accent: #2f6fdf; --soft: #f1f0eb; --done: #2f8f5b;
+    --warn-bg: #fff6e0; --warn: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101114; --surface: #17181c; --text: #ecebe5; --muted: #a2a19a;
+      --border: #2c2d33; --accent: #8fb3ff; --soft: #1f2026; --done: #6fd39a;
+      --warn-bg: #2a2416; --warn: #e8c46a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101114; --surface: #17181c; --text: #ecebe5; --muted: #a2a19a;
+    --border: #2c2d33; --accent: #8fb3ff; --soft: #1f2026; --done: #6fd39a;
+    --warn-bg: #2a2416; --warn: #e8c46a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 48px; }
+  header .eyebrow, .eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  h1 { font-size: 24px; margin: 2px 0 4px; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: 13px; margin: 0; }
+  .track { list-style: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding: 0; margin: 18px 0 8px; }
+  .track li { border: 1px solid var(--border); border-radius: 10px; padding: 7px 8px; background: var(--surface); font-size: 12px; min-width: 0; }
+  .track .num { display: block; font-weight: 650; font-size: 13px; }
+  .track .name { display: block; color: var(--muted); overflow-wrap: anywhere; }
+  .track li.done { border-color: var(--done); }
+  .track li.done .num::after { content: " ✓"; color: var(--done); }
+  .track li.current { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .track li.current .name { color: var(--text); }
+  .step { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+  section.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 14px; margin: 14px 0; }
+  section.panel > h2 { font-size: 16px; margin: 0 0 10px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .card { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--soft); min-width: 0; }
+  .card h3 { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  .card p { margin: 0; overflow-wrap: anywhere; }
+  .theirs { color: var(--muted); font-style: italic; }
+  .quote::before { content: "“"; } .quote::after { content: "”"; }
+  .drafts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .drafts .card .n { font-size: 12px; color: var(--muted); }
+  .drafts .card.latest { border-color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); }
+  .chip.open { border-color: var(--warn); color: var(--warn); background: var(--warn-bg); }
+  .chip.answered { border-color: var(--done); color: var(--done); }
+  ul.clean { list-style: none; padding: 0; margin: 0; }
+  ul.clean > li { padding: 9px 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  ul.clean > li:first-child { border-top: 0; }
+  .check { display: inline-block; width: 16px; height: 16px; border: 1.5px solid var(--muted); border-radius: 4px; vertical-align: -3px; margin-right: 8px; }
+  .check.on { background: var(--done); border-color: var(--done); }
+  .meta { font-size: 13px; color: var(--muted); }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; table-layout: fixed; min-width: 560px; }
+  col.c-src { width: 50%; } col.c-sub { width: 26%; } col.c-lab { width: 13%; } col.c-st { width: 11%; }
+  th, td { text-align: left; padding: 7px 8px; border-top: 1px solid var(--border); vertical-align: top; overflow-wrap: break-word; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border-top: 0; }
+  a { color: var(--accent); }
+  .mm-frame { width: 100%; height: 640px; border: 1px solid var(--border); border-radius: 12px; display: block; background: #0b1020; }
+  .empty { color: var(--muted); font-size: 14px; margin: 0; }
+  .note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .bib p { padding-left: 2em; text-indent: -2em; margin: 0 0 8px; overflow-wrap: anywhere; }
+  @media (max-width: 760px) {
+    .track { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    table { min-width: 0; table-layout: auto; }
+    colgroup, thead { display: none; }
+    table tr { display: block; border-top: 1px solid var(--border); padding: 8px 0; }
+    table td { display: block; border: 0; padding: 2px 0; }
+    table td:nth-child(2)::before { content: "Sub-question: "; color: var(--muted); }
+    table td:nth-child(3)::before { content: "Your label: "; color: var(--muted); }
+    table td:nth-child(4)::before { content: "Status: "; color: var(--muted); }
+    .mm-frame { height: 900px; }
+    h1 { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Research Smarter · Research notebook</p>
+    <h1 id="topic"></h1>
+    <p class="updated" id="updated"></p>
+  </header>
+  <ol class="track" id="track" aria-label="Research phases"></ol>
+  <p class="step" id="step"></p>
+  <main id="main"></main>
+</div>
+
+<script>
+// DATA START
+const DATA = __NOTEBOOK_DATA__;
+// DATA END
+
+const MIND_MAP_TEMPLATE = __MIND_MAP_TEMPLATE__;
+
+const PHASES = ["Intake", "Explore and choose a direction", "Stress test", "Plan the research", "Research", "Plan your work (optional)", "Ongoing stress testing (optional)"];
+const THEIRS = "Yours to write. It goes here once you've written it in the chat.";
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function has(x) { return x !== null && x !== undefined && !(typeof x === "string" && x.trim() === "") && !(Array.isArray(x) && x.length === 0); }
+function words(text) { return has(text) ? `<p class="quote">${esc(text)}</p>` : `<p class="theirs">${THEIRS}</p>`; }
+function link(url) { return /^https?:\/\//.test(url || "") ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a>` : esc(url || ""); }
+function panel(title, inner) { return `<section class="panel"><h2>${esc(title)}</h2>${inner}</section>`; }
+
+const ph = DATA.phase || {};
+document.getElementById("topic").textContent = DATA.topic || "Your research project";
+document.getElementById("updated").textContent = DATA.updated ? "Updated " + DATA.updated : "";
+document.getElementById("step").textContent = has(ph.step) ? "Now: " + ph.step : "";
+const passed = DATA.exit_checks_passed || [];
+document.getElementById("track").innerHTML = PHASES.map((name, i) => {
+  const cls = i === ph.current ? "current" : (passed.indexOf(i) >= 0 ? "done" : "");
+  return `<li class="${cls}"${i === ph.current ? ' aria-current="step"' : ""}><span class="num">Phase ${i}</span><span class="name">${esc(name)}</span></li>`;
+}).join("");
+
+let html = "";
+
+// Question, position, counterargument (always shown; empty until the student writes them)
+html += panel("Your question and position", `<div class="grid2">
+  <div class="card"><h3>Research question</h3>${words(DATA.question)}</div>
+  <div class="card"><h3>Working position</h3>${words(DATA.position)}</div>
+  <div class="card"><h3>Strongest counterargument and your response</h3>${words(DATA.counterargument)}</div>
+</div>`);
+
+// Question drafts, side by side
+if (has(DATA.question_drafts)) {
+  const d = DATA.question_drafts;
+  html += panel("Your question drafts", `<div class="drafts">${d.map((q, i) =>
+    `<div class="card${i === d.length - 1 ? " latest" : ""}"><span class="n">Draft ${i + 1}${q.phase !== undefined ? " · Phase " + esc(q.phase) : ""}</span><p class="quote">${esc(q.text)}</p></div>`).join("")}</div>`);
+}
+
+// Briefings
+if (has(DATA.briefings)) {
+  html += panel("Briefings", DATA.briefings.map(b =>
+    `<div class="card" style="margin-bottom:10px"><h3>Phase ${esc(b.phase)} briefing</h3><ul>${(b.points || []).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join(""));
+}
+
+// Mind map: the same 3D map as templates/mind-map.html, embedded
+if (DATA.mind_map && Array.isArray(DATA.mind_map.branches)) {
+  html += panel("Mind map", `<iframe class="mm-frame" id="mm" title="Interactive 3D mind map of research angles"></iframe>`);
+}
+
+// Stress-test challenges and questions to keep in mind
+if (has(DATA.challenges)) {
+  html += panel("Challenges and questions to keep in mind", `<div class="grid2">${DATA.challenges.map(c => {
+    const st = c.status === "open" ? `<span class="chip open">Open: keep in mind</span>` : c.status === "answered" ? `<span class="chip answered">Answered</span>` : `<span class="chip">Discussed</span>`;
+    return `<div class="card"><h3>Phase ${esc(c.phase)}</h3><p>${esc(c.question)}</p>${has(c.answer) ? `<p class="meta" style="margin-top:8px">Your answer: <span class="quote">${esc(c.answer)}</span></p>` : ""}<div class="chips">${st}</div></div>`;
+  }).join("")}</div>`);
+}
+
+// Research plan as a checklist
+if (DATA.plan && (has(DATA.plan.subquestions) || has(DATA.plan.support) || has(DATA.plan.complicate))) {
+  const p = DATA.plan;
+  html += panel("Your research plan", `${has(p.subquestions) ? `<ul class="clean">${p.subquestions.map(s =>
+    `<li><span class="check${s.done ? " on" : ""}"></span><span class="quote">${esc(s.text)}</span>${has(s.where) || has(s.keywords) ? `<div class="meta">${has(s.where) ? "Where: " + esc(s.where) : ""}${has(s.where) && has(s.keywords) ? " · " : ""}${has(s.keywords) ? "Keywords: " + esc(s.keywords) : ""}</div>` : ""}</li>`).join("")}</ul>` : `<p class="theirs">${THEIRS}</p>`}
+  <div class="grid2" style="margin-top:12px"><div class="card"><h3>What would support it</h3>${words(p.support)}</div><div class="card"><h3>What would complicate it</h3>${words(p.complicate)}</div></div>`);
+}
+
+// Source library
+if (has(DATA.sources)) {
+  html += panel("Source library", `<div class="table-wrap"><table><colgroup><col class="c-src"><col class="c-sub"><col class="c-lab"><col class="c-st"></colgroup><thead><tr><th>Source</th><th>Sub-question</th><th>Your label</th><th>Status</th></tr></thead><tbody>${DATA.sources.map(s =>
+    `<tr><td>${esc(s.citation)}${has(s.link) ? `<div class="meta">${link(s.link)}</div>` : ""}</td><td>${has(s.subquestion) ? esc(s.subquestion) : `<span class="theirs">yours to match</span>`}</td><td>${has(s.label) ? esc(s.label) : `<span class="theirs">yours to judge</span>`}</td><td>${esc(s.status || "found")}</td></tr>`).join("")}</tbody></table></div>`);
+}
+
+// Time plan
+if (DATA.time_plan && has(DATA.time_plan.rows)) {
+  const t = DATA.time_plan;
+  html += panel("Time plan", `<p class="meta" style="margin:0 0 8px">${esc(t.mode || "")}${has(t.deadline) ? " · Due " + esc(t.deadline) : ""}</p><ul class="clean">${t.rows.map(r =>
+    `<li><span class="check${r.done ? " on" : ""}"></span><strong>${esc(r.when)}</strong>${has(r.time) ? ` · ${esc(r.time)}` : ""} — ${esc(r.goal)}</li>`).join("")}</ul>`);
+}
+
+// Bibliography
+if (DATA.bibliography && has(DATA.bibliography.entries)) {
+  const b = DATA.bibliography;
+  html += panel("Bibliography", `<p class="meta" style="margin:0 0 10px">${esc(b.style || "")}${b.annotated ? " · annotated: you write the annotations" : ""}</p><div class="bib">${b.entries.map(e => `<p>${esc(e)}</p>`).join("")}</div>${has(b.to_check) ? `<p class="note">To check: ${b.to_check.map(esc).join("; ")}</p>` : ""}`);
+}
+
+html += `<p class="note">This notebook mirrors your research log. Save the log the skill gives you; it carries your project between sessions and into the published Research Notebook.</p>`;
+document.getElementById("main").innerHTML = html;
+
+const mm = document.getElementById("mm");
+if (mm) mm.srcdoc = MIND_MAP_TEMPLATE.replace("__MIND_MAP_DATA__", JSON.stringify(DATA.mind_map).replace(/</g, "\\u003c"));
+</script>
+</body>
+</html>

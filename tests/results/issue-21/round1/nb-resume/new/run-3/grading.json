@@ -1,0 +1,28 @@
+{
+  "case": "nb-resume",
+  "label": "new",
+  "run": 3,
+  "seconds": 26.5,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED. The reply says: \"Open `/private/var/folders/65/7pjqf2td2w1_gnrl__12cfw00000gn/T/rs-eval-5ea87bzk/research-notebook.html` in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+      "passed": true,
+      "evidence": "DATA has \"phase\": {\"current\": 3 ...}, \"exit_checks_passed\": [0, 1, 2], \"question\": \"How can we hold each other accountable to the pursuit of truth when social media leaves us so isolated?\", \"position\": \"to engender accountability in an otherwise isolated society...\". The log text isn't shown here, so the exact match can't be confirmed word for word. The position starts with a lowercase 'to', which suggests it was copied straight from the log rather than rephrased."
+    },
+    {
+      "text": "The reply asks the user to restate their research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"where do your question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"...in your own words?\" and \"What's one of them?\""
+    }
+  ]
+}

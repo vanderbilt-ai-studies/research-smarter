@@ -1,0 +1,28 @@
+{
+  "case": "nb-sources",
+  "label": "new",
+  "run": 1,
+  "seconds": 66.0,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and the reply says \"Your notebook is at `.../research-notebook.html`. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "In the notebook's data, each of the five sources (Tufekci, Larson et al., Kwak et al., Primack et al., Ellison et al.) has the label and sub-question the user gave: Tufekci complicates (1), Larson supports (1), Kwak complicates (1), Primack complicates (2), Ellison supports (2).",
+      "passed": true,
+      "evidence": "In DATA, Tufekci, Larson and Kwak are under sub-question 1 (\"When does organizing online lead to lasting ties offline?\") labeled complicates/supports/complicates. Primack and Ellison are under sub-question 2 (\"How does heavy social media use relate to loneliness...\") labeled complicates/supports."
+    },
+    {
+      "text": "The notebook's source library has no sources other than those five.",
+      "passed": true,
+      "evidence": "The DATA \"sources\" array has exactly five entries: Tufekci, Larson, Kwak, Primack and Ellison."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"What in Larson's study speaks to the \"lasting\" part?\" The other request (\"tell me what you make of...\") has no question mark."
+    }
+  ]
+}

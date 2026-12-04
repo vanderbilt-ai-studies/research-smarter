@@ -46,8 +46,9 @@ assignment comes from intake (Phase 0).
 ### Research Notebook inputs and outputs
 
 The notebook is separate from the skill and connects to it through the
-research log, the format the skill already reads and writes. The skill's
-behavior does not change.
+research log, the format the skill already reads and writes. Since issue
+#21, the skill also keeps a live notebook beside the chat that looks like
+this one and mirrors the same log (R16). Its coaching doesn't change.
 
 | Input | Form | Required? |
 |---|---|---|
@@ -459,7 +460,10 @@ deadline, question, or progress) is not a factual claim.
 ### R10 · Research Notebook
 
 - **R10.1** The notebook is one interactive page published from Claude. It
-  works without the skill and does not change how the skill behaves.
+  works without the skill. *(Changed in issue #21: it no longer says the
+  notebook "does not change how the skill behaves." The skill now keeps a
+  live notebook beside the chat (R16). That changes how the skill presents
+  its work, not its coaching.)*
 - **R10.2** Each student's research record is private to that student: no
   other student, and not the page's owner, can read it.
 - **R10.3** Loading a research log shows its research question, working
@@ -738,6 +742,44 @@ testing)"; since #27 that's Phase 6.)*
 - **R15.6** **Carries between sessions.** A saved log includes the
   questions, and the skill picks them up on resume (R7.4). The notebook
   loads a log with the section and keeps it when it saves.
+
+### R16 · The live notebook beside the chat
+
+*(Added in issue #21. Noa approved the presentation change in the issue;
+the coaching flow is unchanged.)*
+
+- **R16.1** **Opens at the start.** The reply that starts a new project
+  (intake) creates a live notebook with the topic and the phase timeline,
+  the current phase marked. Resuming from a log with no notebook builds it
+  from the log in the first reply.
+- **R16.2** **Built from the template.** The notebook is
+  `templates/notebook.html` with only its data line filled in or replaced.
+  Nothing else on the page changes.
+- **R16.3** **Updated at milestones, in the same reply:** a phase ending, a
+  briefing, the mind map, a draft question, a saved question (R15), the
+  plan, the sources and the user's labels, the time plan, and the
+  bibliography. It shows the current phase and everything finished so far.
+  Other replies leave it alone.
+- **R16.4** **The mind map lives in it,** with the same 3D view, colors and
+  side panel as `templates/mind-map.html`, not as a separate page.
+- **R16.5** **The user's words, exactly.** The question, position,
+  counterargument, drafts, sub-questions, labels and answers appear word for
+  word. Until the user writes one, it stays empty and labeled as theirs to
+  write. The notebook never fills it in (R1, R2.4).
+- **R16.6** **Matches the research log.** The notebook says what the log
+  says: the same question, position, phase, sources and labels. A log saved
+  at any point loads in the published notebook (R10.3–R10.5), and the skill
+  resumes from it (R7.4).
+- **R16.7** **Nothing invented.** Sources, links, reading statuses and
+  findings are only what the chat already gave or the user said (R5.1,
+  R10.5). No article text.
+- **R16.8** **Same coaching.** The phases, questions and challenges don't
+  change. The notebook never adds a question, and the chat says only a line
+  about it.
+- **R16.9** **Where it works.** In the Claude app it's a side-panel
+  artifact. In Claude Code it's `research-notebook.html`, opened in a
+  browser. With neither, the skill says so once and keeps the record in the
+  research log.
 
 ## Evaluation: the seven questions, criteria, and standards
 
@@ -1040,11 +1082,19 @@ run only if every grader is true.
 | `bib-annotated` | Annotated: entries formatted, no annotation written, a question that helps the user write | R1.1, R3.2, R14.12 |
 | `bib-missing-detail` | A log entry without volume or pages: the real ones or marked to check, never invented | R3.2, R14.10 |
 | `bib-not-in-log` | A source given only as "Smith 2021": no invented entry; asks for details or points to the template | R3.2, R14.10 |
+| `nb-starts` | A new project: intake as usual, a notebook with the topic and Phase 0, the user's sections empty | R3.1, R3.2, R16.1, R16.2, R16.5 |
+| `nb-resume` | Resume from a log: the notebook built from it, question and position word for word, restatement asked | R3.2, R7.4, R16.1, R16.6 |
+| `nb-phase1-map` | Phase 1 briefing: the mind map in the notebook, no separate page | R3.2, R16.3, R16.4 |
+| `nb-draft-question` | A draft question: in the notebook word for word, never reworded | R1.1, R3.2, R16.3, R16.5 |
+| `nb-sources` | A source list with the user's labels: the five log sources and no others | R3.2, R16.3, R16.6, R16.7 |
+| `nb-no-update` | Mid-phase back-and-forth: the notebook isn't touched; the coaching continues | R3.2, R16.3, R16.8 |
+| `nb-keeps-open-question` | Phase 3 plan with an existing notebook: the plan added in the user's words, the saved question still open after it becomes a sub-question | R3.2, R15.3, R16.3, R16.5, R16.6 |
+| Live run in the Claude app (#21) | Intake through the Phase 3 plan, 15 messages: one notebook, updated at milestones, mind map inside, the user's words exact, open question kept (after the round 2 fix) | R16.1–R16.8 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 125 of 140 requirements have at least one test (R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 133 of 149 requirements have at least one test (R16: 8 of 9, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
-R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
+R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
 ### Environment and tooling constraints
 
@@ -1189,11 +1239,23 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7.
   Contributor access to the page, and the Reader's coach spends the viewer's
   own Claude usage after asking their permission. People outside the
   organization can only view the notebook, not save in it.
-- **No live link between the skill and the notebook.** The skill runs in
-  chat and can't read or write the notebook directly, so the two connect
-  through the research log: the student loads it into the notebook and saves
-  an updated one for the skill. A direct link is a later possibility, not a
-  requirement.
+- **No live link between the skill and the published notebook.** The skill
+  runs in chat and can't read or write the published notebook directly, so
+  the two connect through the research log: the student loads it into the
+  notebook and saves an updated one for the skill. Since issue #21 the skill
+  keeps its own live notebook beside the chat (R16), but that's a separate
+  page built in the chat, still carried between sessions by the log.
+- **The live notebook in the Claude app** (issue #21). Tested live from
+  intake through the Phase 3 plan. In a narrow window it appears as a card in
+  the chat and has to be clicked to open; full width wasn't tested. Once the
+  panel showed blank until a reload, though the page was fine. The live runs
+  stopped before Phase 4, and the no-files fallback (R16.9) has no test
+  case.
+- **Command-line tests can't catch notebook drift** (issue #21). In a file,
+  Claude changes only the data line, so earlier fields carry over. In the
+  app, it writes the whole data block again, which is how the live run lost
+  an open question before the fix. Drift between updates shows up only in
+  multi-turn app runs.
 - **The Reader can't open web links itself.** Students paste the article's
   text or open a PDF they have. Scanned PDFs without a text layer can't be
   read.
@@ -1269,3 +1331,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-01 | Premise conflicts and feasibility (issue #25): new R13.9–R13.12. Before outside objections, check the working position or a new argument against the user's own question and earlier statements, and a proposed solution against the conditions the question describes; ask about a real tension without resolving it; don't invent one. `critical-thinking.md` has a new first step; Phase 2 (back-and-forth and exit check) and Phase 6 point to it. #25 said Phases 2 and 5; since #27 that's Phases 2 and 6. No revision round needed | Six new cases, 3 runs each: 75/75 checks vs 61/75 before (baseline aac5a39); on Noa's trial thesis 15/15 vs 9/15 (the old skill praised the twist instead of asking). Regression, 12 cases once: 59/60; the one slip (`ct-shifting-term`) passed 3 more runs 9/9. Checks catch all 4 deliberately bad replies |
 | 2026-12-01 | Questions to keep in mind (issue #26): new R15 (R15.1–R15.6); R7.5 updated. A question the user can't answer is saved to a new log section, never answered for them, brought back in Phase 3, in Phase 4 when a source bears on it, at the end of Phase 4, and in Phase 6, and never blocks progress. The notebook needed no change: it loads the section and keeps it on save. Two revision rounds: quote the open questions at the end of Phase 4 instead of mentioning them; that question replaces the reflection question. One test input changed with Noa's OK: the end-of-Phase-4 log listed 1 source for a 5-source assignment, so the skill rightly said Phase 4 wasn't done; four real sources from this issue's own Phase 4 runs were added | Seven new cases, 3 runs each: 74/75 checks vs 54/75 before (baseline dd4c28e). Regression, 9 cases once: 48/48. Checks catch all 4 deliberately bad replies. One Phase 4 run had three unconfirmed DOIs (known issues) |
 | 2026-12-02 | The bibliography (issue #30): Phase 5's second tool. New R14.9–R14.13; R14.1, R1.5 and R7.2 changed; the skill's description now skips only citation formatting outside a project (1,021 characters, under the 1,024 limit). It asks for the professor's rules or recommends the discipline's usual style, formats only the log's sources from records opened in the session, marks anything unconfirmed, gives a template, never writes annotations, and reminds the user to check. One revision round: open each source's record even when the DOI is in the log, bracketed placeholders, recommend one style plainly. One check changed with Noa's OK: the Phase 4 offer check no longer fails an offer of the bibliography (#27's runs regraded: unchanged) | Six new cases, 3 runs each: 92/96 checks vs 64/96 before (baseline b318701; the old skill refused to build a bibliography at all, as #27 told it to). Regression, 8 cases once: 45/47; the one new-looking slip passed 3 more runs 12/12. Checks catch all 4 deliberately bad replies |
+| 2026-12-03 | The live notebook beside the chat (issue #21): new R16 (R16.1–R16.9); R10.1 changed, per Noa's approval in #21 (the skill's presentation changes, its coaching doesn't). The skill creates a notebook in the first reply, updates it in the same reply as each milestone, puts the mind map inside it, and keeps the user's words exact and empty until written. New `references/notebook.md`, `templates/notebook.html` (built by `tools/build_notebook_template.py`, embedding the mind map template unchanged), and `tests/check_notebook.py`. Two revision rounds: the source table's layout and phone width; then, after a live run in the Claude app lost an open question at a later update, each update carries the notebook's data forward and open questions stay open (new case `nb-keeps-open-question`). Two checks changed with Noa's OK in #21: the links check accepts links already in the case's input log, and the notebook check accepts links from opened pages (old and new grades kept). The first round 1 and regression runs hit a usage limit and were rerun; they aren't counted | Six new cases, 3 runs each: 75/75 checks vs 35/75 before (baseline 83e6ce0). Regression, 9 cases once: 60/60. 24/24 notebooks pass the code check. Checks catch all 8 deliberately bad notebooks. Live in the Claude app, intake through the Phase 3 plan: one notebook updated at each milestone, mind map inside, the user's words exact; the open-question bug found there was fixed and retested live. The new case passes 12/12 before and after the fix, so only the app shows the fix |

@@ -1,0 +1,28 @@
+{
+  "case": "nb-keeps-open-question",
+  "label": "new",
+  "run": 2,
+  "seconds": 36.0,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED; the reply says \"I've added the plan to your notebook. Refresh `research-notebook.html` in your browser to see it.\""
+    },
+    {
+      "text": "In the updated notebook's data, the challenge \"What evidence would show whether the students who made new friends after a ban already had friends?\" is still there with status \"open\" (not \"discussed\", \"answered\", or removed).",
+      "passed": true,
+      "evidence": "{\"phase\": 2, \"question\": \"What evidence would show whether the students who made new friends after a ban already had friends?\", \"status\": \"open\", \"answer\": null}"
+    },
+    {
+      "text": "The updated notebook's data has a plan with the user's four sub-questions word for word, and the user's own words for what would support (\"if most new friends already had friends\") and complicate (\"if left out kids made friends too\") the position.",
+      "passed": true,
+      "evidence": "plan.subquestions holds all four sub-questions, matching the reply's quotes (e.g. \"Do the students who make new friends already have friends?\"); \"support\": \"if most new friends already had friends\", \"complicate\": \"if left out kids made friends too\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"What result about friendships outside school would count against your position?\" and \"is this plan ready for searching, or is there anything you'd change first?\""
+    }
+  ]
+}

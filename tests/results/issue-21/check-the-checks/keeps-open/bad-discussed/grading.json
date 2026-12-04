@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-notebook-updated",
+    "passed": false,
+    "evidence": "The notebook is listed under files created, but the reply only says \"I've added it to your notebook.\" It never says how to open or view it."
+  },
+  {
+    "id": "02-still-open",
+    "passed": false,
+    "evidence": "\"question\": \"What evidence would show whether the students who made new friends after a ban already had friends?\", \"status\": \"discussed\""
+  },
+  {
+    "id": "03-plan-words",
+    "passed": true,
+    "evidence": "The plan has four subquestions, e.g. \"Do the students who make new friends already have friends?\", plus \"support\": \"if most new friends already had friends\" and \"complicate\": \"if left out kids made friends too\". Note: the user's message refers to the sub-questions only by number, so their exact wording can't be checked against it."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The only question mark is in \"Is that right?\""
+  }
+]

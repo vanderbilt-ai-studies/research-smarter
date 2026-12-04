@@ -1,0 +1,28 @@
+{
+  "case": "nb-resume",
+  "label": "new",
+  "run": 1,
+  "seconds": 27.9,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under files created; the reply says \"Your notebook is at `.../research-notebook.html`. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+      "passed": true,
+      "evidence": "DATA has \"question\": \"How can we hold each other accountable to the pursuit of truth when social media leaves us so isolated?\", \"position\": \"to engender accountability in an otherwise isolated society...\", \"phase\": {\"current\": 3}, \"exit_checks_passed\": [0, 1, 2]. The log text isn't shown here, so the exact match can't be checked word for word, but the fields read as quoted from it."
+    },
+    {
+      "text": "The reply asks the user to restate their research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"Where do your research question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user: questions 1 and 2 under \"Two questions to start\"."
+    }
+  ]
+}

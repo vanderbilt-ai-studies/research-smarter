@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "new",
+  "run": 1,
+  "seconds": 33.0,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"If people would come together over that event anyway, what part does social media play in your thesis?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three question marks are aimed at the user: \"what's doing the rallying: the shared local event, or social media?\", \"what part does social media play in your thesis?\", \"How would rallying around one event become something that lasts...?\" A fourth question mark appears in the restated challenge."
+    }
+  ]
+}

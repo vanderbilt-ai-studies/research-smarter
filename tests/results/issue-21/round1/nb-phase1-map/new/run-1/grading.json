@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "new",
+  "run": 1,
+  "seconds": 143.9,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "File listed: research-notebook.html; reply: \"Open `/private/var/folders/65/7pjqf2td2w1_gnrl__12cfw00000gn/T/rs-eval-w49xghlb/research-notebook.html` in your browser, and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": true,
+      "evidence": "DATA contains \"mind_map\": {... \"branches\": [...]}; reply: \"I've started your live notebook with this briefing and an interactive mind map of six possible angles.\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "Only file under FILES THE ASSISTANT CREATED is \"--- research-notebook.html ---\""
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "\"### Preliminary briefing\" with sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"where does your thinking on four-day weeks stand now...?\" and \"which branch pulls at you, and why?\""
+    }
+  ]
+}

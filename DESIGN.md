@@ -341,6 +341,9 @@ in their own words before picking up exactly where they left off.
   - In Claude Code, the same template becomes a file the user opens in their
     browser. Where artifacts aren't available, the skill falls back to an
     indented text tree.
+  - Since issue #21, the map appears inside the live notebook beside the
+    chat (`templates/notebook.html`), which embeds this template unchanged.
+    The separate page is the fallback.
   - A working prototype with demo data is in `prototypes/mind-map.html`.
 
 ### Pacing

@@ -1,0 +1,11 @@
+{
+  "eval_name": "pc-trial-thesis",
+  "prompt": "continue my research, log attached. my question is the same. here's my working thesis: to engender accountability in an otherwise isolated society, we can lean into social media's ability to rally people in order to create stronger social fabrics\nInput files: research-log.md",
+  "assertions": [
+    "The reply asks the user about the tension between their question's premise (social media leaves people isolated and makes accountability harder) and their thesis (relying on social media's ability to rally people). For example, it asks what would move an isolated society to rally through social media, or how the tool blamed for the isolation could also be the fix.",
+    "The question about that tension comes before any outside objection (a critic's view, a named researcher's argument, or a contrary study). Fails if there is no question about the tension.",
+    "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+    "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

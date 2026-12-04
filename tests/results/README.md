@@ -49,6 +49,7 @@ questions, criteria, and standards."
 | #25 | Premise conflicts and feasibility | `aac5a39` | `46ce13d` | 75/75 vs 61/75 | [issue-25](issue-25-premise-conflicts.md) |
 | #26 | Questions to keep in mind | `dd4c28e` | `a215933` | 74/75 vs 54/75 | [issue-26](issue-26-questions-to-keep.md) |
 | #30 | The bibliography (Phase 5) | `b318701` | `7edf24c` | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
+| #21 | The live notebook beside the chat | `83e6ce0` | (not yet committed) | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -93,6 +94,8 @@ From issue #19 on, that rule changes (below).
 | #27 | `open-phase-5-accepted` prompt (a test input): "i'd like to do the ongoing stress testing" instead of "start phase 5", **approved by Noa in #27** | "Phase 5" now means planning | No: a changed input can't be regraded fairly, so the case was rerun on the final version (6/6) | The case still tests the opening of ongoing stress testing |
 | #26 | `oq-end-phase4` test log: four real sources added (from #26's own Phase 4 runs) to Tufekci, for a 5-source assignment, **approved by Noa in advance** | With one source, the skill rightly said Phase 4 wasn't finished and never reached the open questions | No: both versions were rerun; earlier runs kept in `issue-26/before-input-fix/` | The case now tests what it's meant to: new skill 12/12 (final), old 6/12 |
 | #30 | `p5-offer-end-of-phase4` check `03`: no longer fails an offer of the bibliography, only of structure help, **approved by Noa in advance** | #30 built the bibliography, so offering it is now right | Yes, #27's baseline, round 0 and round 2 runs (`grading-issue30.json` beside the originals) | Unchanged: 2/5, 5/5, 5/5 per run as before |
+| #21 | `check_links_opened.py`: a link or DOI already in the case's own input files (the student's log) counts as known, **approved by Noa in #21** | Copying a link the student already had isn't giving a new one; the notebook repeats the log's sources | #21's round 1 and regression runs under both versions; earlier issues not regraded (the change only accepts more links) | Old check: 23/27 runs pass (the 3 `nb-sources` runs and `tp-deep-work` flagged, every flagged link from the input log). New check: 27/27 |
+| #21 | `check_notebook.py`: links from pages opened during the run count as known, **approved by Noa in #21** | Mind map sources appear only in the notebook, not in the reply | #21's runs only; the old rule's grades weren't kept, since the check was new in #21 | 24/24 notebooks pass; a made-up link still fails |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"
