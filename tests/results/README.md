@@ -51,7 +51,7 @@ questions, criteria, and standards."
 | #30 | The bibliography (Phase 5) | `b318701` | `7edf24c` | 92/96 vs 64/96 | [issue-30](issue-30-bibliography.md) |
 | #21 | The live notebook beside the chat | `83e6ce0` | `9729cbf` | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
 | #31 | The notebook brought back at each phase | `fe4629e` | `4d39653` | 56/57 vs 28/57; live run, card and line at all 5 phase openings | [issue-31](issue-31-notebook-each-phase.md) |
-| #32 | Phase 1 points to the mind map in the notebook | `7d54466` | (pending) | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
+| #32 | Phase 1 points to the mind map in the notebook | `7d54466` | `56cba24` | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

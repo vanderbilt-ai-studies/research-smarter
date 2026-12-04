@@ -19,8 +19,8 @@
 
 - **Baseline:** the skill as of commit `7d54466` (with #31), copied into the
   gitignored workspace.
-- **Final version:** round 1, the working tree, to be committed after Noa's
-  review. No revision round was needed.
+- **Final version:** round 1, committed as `56cba24`. No revision
+  round was needed.
 - **Raw output:** every reply, tool log, notebook and grade is in
   `tests/results/issue-32/runs/`, without the text of opened pages. Bad
   samples and their grades are in `issue-32/check-the-checks/`.
