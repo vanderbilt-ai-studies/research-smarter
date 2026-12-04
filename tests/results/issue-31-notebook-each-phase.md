@@ -19,8 +19,8 @@
 
 - **Baseline:** the skill as of commit `fe4629e`, copied into the gitignored
   workspace.
-- **Final version:** the working tree as tested in round 2, to be committed
-  after Noa's review.
+- **Final version:** the working tree as tested in round 2, committed as
+  `4d39653`.
 - **Round 1** had a first wording that said mid-phase replies don't "mention
   where it is." That also stopped the usual "updated, refresh it" line at a
   mid-phase milestone, which #21's `nb-keeps-open-question` check caught
