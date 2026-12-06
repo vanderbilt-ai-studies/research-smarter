@@ -1229,11 +1229,14 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   the skill listed three DOIs whose Crossref lookup had failed (its own
   command crashed), so they were never confirmed. It counts against C3.
 
-- **The published notebook still shows the old phase track** (issue #27).
-  `notebook/notebook.html` in the repo shows Phase 5 "Plan your work" and
-  Phase 6 "Ongoing," and maps old "ongoing" logs to Phase 6. The page
-  published on claude.ai hasn't been republished with it yet; that needs
-  Noa's OK.
+- **The published notebook showed the old phase track** (issue #27; fixed
+  2026-12-06 with Noa's OK). The page on claude.ai was republished with the
+  repo's two #27 edits only: Phase 5 "Plan your work" and Phase 6 "Ongoing"
+  in the track, and old "ongoing" logs mapped to Phase 6 (version
+  `1796588867-da97`). The page's own log code was checked on #28's outline
+  log (loads as Phase 5; saving keeps every line, outline included, and
+  changes only the date) and on a pre-#27 "Phase 5, ongoing" log (loads as
+  Phase 6). Not yet viewed signed in after the republish.
 - **On resume, "your view first" sometimes slips** (seen in issue #27). In
   `p6-old-log-resume`, both the old and the new skill gave their own view of
   an article before asking the user's in 2 of 3 first runs (R2.3). The
