@@ -52,6 +52,31 @@ Build option A as planned:
 
 The companion-skill fallback (option B) isn't needed.
 
-**Still to do:**
+**Still to do (as of 2026-11-18):**
 - Test the two open checks during the first real-user trial: a second
   person's privacy, and the signed-out or declined-permission message.
+
+## The two open checks (2026-12-06)
+
+- **A second person's privacy: accepted by Noa, not confirmed by stored
+  data.**
+  - A second person loaded a made-up "ZEBRA TEST" log and saw the green
+    "saved" message, which the page shows only after storage confirms the
+    write.
+  - But reading the published notebook's storage as its owner found 1
+    document in total: Noa's own record from 2026-11-18. The page was
+    shared with no one, and the feasibility page held only Noa's note too.
+    So the second person's save went to some other page, most likely their
+    own copy.
+  - Noa decided to accept the check and move on rather than rerun it on
+    the shared notebook. Privacy on the published notebook therefore rests
+    on the platform's documented rule (each viewer's `data/users/<id>/` is
+    private, even from the owner), plus the owner's view showing no one
+    else's data. It does not rest on a second account's record being
+    observed and hidden.
+- **The message when something is missing (R10.7): partly checked.**
+  - **Signed out:** opening the notebook's link in a browser not signed in
+    to Claude shows claude.ai's "Sign in to view this page." The notebook
+    never loads, so it can't break.
+  - **Not tried:** declining Claude's permission in the Reader, cancelling
+    a file save, and Viewer-only access. The page has a message for each.

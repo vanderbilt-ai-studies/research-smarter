@@ -1327,8 +1327,12 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   Not yet tested:
   - saving a reading card in the live notebook (version 8 fixed a bug where
     the page said "Saved" before storage confirmed)
-  - privacy against a second person's account
-  - the message shown when saving or Claude access is missing (R10.7)
+  - privacy against a second person's account: accepted by Noa on
+    2026-12-06 without a second record in the notebook's storage
+    (`notebook/results/feasibility.md`)
+  - the message shown when saving or Claude access is missing (R10.7),
+    apart from signed out (claude.ai's sign-in page; the notebook never
+    loads)
   - a trial with a real student
 
   The coach has one known failure in 15 test replies: a correction can quote

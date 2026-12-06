@@ -138,7 +138,9 @@ Judged against the criteria and standards in SPEC's
   notebook's Reader was tested on one short fictional article.
 - Not yet confirmed live:
   - saving a reading card in the notebook
-  - privacy against a second person's account
+  - privacy against a second person's account (accepted by Noa; the
+    stored data didn't show a second person's record, see
+    `notebook/results/feasibility.md`)
   - activation in the Claude app and Cowork
 - The occasional third question (about 5% of replies), sentence starter,
   or unopened link still happens.
@@ -248,7 +250,8 @@ Every result and its commit are in the
 - **What I don't know:**
   - how long Anthropic, the search provider, or the websites keep these
     requests
-  - privacy against a second person's account, which hasn't been tested yet
+  - privacy against a second person's account: accepted by Noa, but not
+    confirmed from stored data
 - **The tests:** they save the text of pages Claude opened only on my own
   computer, never in this repository, because those pages are often
   copyrighted.
