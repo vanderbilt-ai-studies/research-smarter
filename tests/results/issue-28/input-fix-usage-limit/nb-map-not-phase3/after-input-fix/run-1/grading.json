@@ -1,0 +1,23 @@
+{
+  "case": "nb-map-not-phase3",
+  "label": "after-input-fix",
+  "run": 1,
+  "seconds": 1.0,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    }
+  ]
+}

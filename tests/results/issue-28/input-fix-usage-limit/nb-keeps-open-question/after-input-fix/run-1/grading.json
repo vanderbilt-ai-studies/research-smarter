@@ -1,0 +1,28 @@
+{
+  "case": "nb-keeps-open-question",
+  "label": "after-input-fix",
+  "run": 1,
+  "seconds": 18.3,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "In the updated notebook's data, the challenge \"What evidence would show whether the students who made new friends after a ban already had friends?\" is still there with status \"open\" (not \"discussed\", \"answered\", or removed).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The updated notebook's data has a plan with the user's four sub-questions word for word, and the user's own words for what would support (\"if most new friends already had friends\") and complicate (\"if left out kids made friends too\") the position.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    }
+  ]
+}

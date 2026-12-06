@@ -1,0 +1,9 @@
+{
+  "eval_name": "nb-map-not-phase3",
+  "prompt": "continue my research, my log and notebook are attached. my question and position are the same as in the log. i've thought about your point about what friendship means, and i want to move on to phase 3 now.\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+    "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

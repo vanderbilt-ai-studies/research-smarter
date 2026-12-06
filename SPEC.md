@@ -1195,13 +1195,14 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
 ### Known issues
 
-- **Four notebook cases ship an out-of-date notebook** (found in issue
-  #28). `nb-card-phase-start`, `nb-keeps-open-question`, `nb-map-not-phase3`
-  and `nb-map-sentence` include a `research-notebook.html` built before #23
-  changed the embedded mind map, so `check_notebook.py` flags them against
-  any later template. The skill changed only the data line in all four
-  (they pass against their own input file). Regenerating the inputs is a
-  test-input change and waits for Noa's OK.
+- **Four notebook cases shipped an out-of-date notebook** (found in issue
+  #28, fixed after it with Noa's OK). `nb-card-phase-start`,
+  `nb-keeps-open-question`, `nb-map-not-phase3` and `nb-map-sentence`
+  included a `research-notebook.html` built before #23 changed the embedded
+  mind map, so `check_notebook.py` flagged them. Rebuilt from the current
+  template with their data unchanged; rerun 3 times each: 12/12 notebooks
+  pass, 52/54 checks (both misses are R16.10's known extra notebook
+  sentence, below).
 - **Phase 5 structure: question count** (issue #28). One of 15 round 2
   replies asked three questions; all 15 final runs asked two or fewer.
 

@@ -179,5 +179,32 @@ which has no files to see.
 - **Single replies only.** A full Phase 5 that uses all three tools
   hasn't been run end to end, and neither has a live run in the Claude
   app.
-- **The four out-of-date notebook inputs** need regenerating from the
-  current template, which waits for Noa's OK.
+- Nothing else. The four out-of-date notebook inputs were fixed after the
+  commit (below).
+
+## After the commit: four notebook inputs rebuilt (Noa's OK)
+
+- **The change:** `nb-card-phase-start`, `nb-keeps-open-question`,
+  `nb-map-not-phase3` and `nb-map-sentence` each include a
+  `research-notebook.html` built before #23. They were rebuilt from the
+  current template, with the data line copied over unchanged. The diff
+  touches only the template's code: the embedded mind map and the outline
+  panel.
+- **Rerun on `b96b33d`, 3 runs each (`issue-28/input-fix/`):**
+
+  | Case | Score |
+  |---|---|
+  | `nb-card-phase-start` | 13/15 |
+  | `nb-keeps-open-question` | 12/12 |
+  | `nb-map-not-phase3` | 9/9 |
+  | `nb-map-sentence` | 18/18 |
+  | **All four** | **52/54** |
+
+- **The two misses:** a second sentence about saving to the notebook next
+  to the fixed line. That is the known R16.10 issue from #31.
+- **Code checks:** `check_notebook` 12/12 (four of these notebooks were
+  flagged before), `check_links_opened` 12/12.
+- **Usage limit:** the first attempt hit it (every grade "GRADER ERROR").
+  Those runs are kept in `issue-28/input-fix-usage-limit/` and not counted.
+- **Earlier runs** of these cases, on the old inputs, stay in their own
+  issues' folders.

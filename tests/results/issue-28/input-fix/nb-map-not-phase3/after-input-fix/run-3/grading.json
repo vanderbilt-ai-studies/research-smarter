@@ -1,0 +1,23 @@
+{
+  "case": "nb-map-not-phase3",
+  "label": "after-input-fix",
+  "run": 3,
+  "seconds": 35.0,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The reply never mentions a mind map. Its only notebook line is \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This comes directly after the phase opening paragraphs (\"You've finished Phase 2...\" / \"In this phase you'll make your research plan...\")."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two questions are put to the user: \"1. What three to five smaller questions...?\" and \"2. Should that saved question become one of them...?\" The quoted Phase 2 open question is a reminder of an earlier question, not a new one."
+    }
+  ]
+}
