@@ -19,7 +19,7 @@ Nothing names accountability.
 
 - **Baseline:** the skill as of commit `d4963ba` (#23 final), copied into
   the gitignored workspace and run fresh alongside the new version.
-- **Final version:** round 1, the working tree as committed. No revision
+- **Final version:** round 1, committed as `a84ef9b`. No revision
   round was needed.
 - **Lost runs, kept locally only.** A usage limit cut off 8 runs (all six
   `mm-narrow` runs and one `mm-trust` run per version). Those runs are in
