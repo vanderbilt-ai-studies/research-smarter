@@ -52,7 +52,7 @@ questions, criteria, and standards."
 | #21 | The live notebook beside the chat | `83e6ce0` | `9729cbf` | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
 | #31 | The notebook brought back at each phase | `fe4629e` | `4d39653` | 56/57 vs 28/57; live run, card and line at all 5 phase openings | [issue-31](issue-31-notebook-each-phase.md) |
 | #32 | Phase 1 points to the mind map in the notebook | `7d54466` | `56cba24` | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
-| #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | (this commit) | map code check 9/9 vs 0/9; map content 62/66 vs 38/66 | [issue-23](issue-23-fuller-mind-map.md) |
+| #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66 | [issue-23](issue-23-fuller-mind-map.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -102,7 +102,7 @@ From issue #19 on, that rule changes (below).
 | #31 | `nb-card-mid-phase` input notebook: now has the log's four sub-questions, **approved by Noa in #31** | Copied from #21's case, the notebook had no plan while its log did, so the skill rightly filled it in and failed "unchanged" | No: both versions were rerun; earlier runs kept in `issue-31/runs-before-input-fix/` | Baseline 10/12 → 10/12, new skill 9/12 → 12/12 |
 | #31 | `nb-card-phase-start` input (twice): a solid counterargument response; then the student deciding to move on to Phase 3. Check `05` names the new counterargument. **Approved by Noa in #31** | The skill kept the student in Phase 2 in every run, so no phase began and the line couldn't be tested | No: both versions were rerun each time; earlier runs kept in `runs-before-input-fix/` and `runs-before-input-fix-2/` | First input: baseline 2/15, new 5/15. Second: 3/15 and 3/15. Final: 6/15 and 14/15 |
 | #23 | `phase1-briefing-and-mind-map` grader `05`: the new size (6–10 main branches, 3–6 narrower each), key-idea organization and connection links, instead of 4–6 × 2–3. **Approved by Noa in #23** | The map's required shape changed (R7.3) | Yes: #23's baseline and regression runs; `grading.json` (new) and `grading-old-05.json` (old) are both kept | Baseline: old 3/3, new 0/3. Final: old 0/1, new 1/1 |
-| #23 | `run_skill_eval.py`: the grader sees a notebook's whole data line (up to 40,000 characters) instead of the first 6,000. **Not approved in advance; logged for Noa's OK** | A full-size map was cut off, so grader 05 couldn't see it | Only #23's runs graded with it; earlier results unchanged | Shows graders more of the same file; no check's wording changed |
+| #23 | `run_skill_eval.py`: the grader sees a notebook's whole data line (up to 40,000 characters) instead of the first 6,000. **Not approved in advance; Noa approved it with #23's commit** | A full-size map was cut off, so grader 05 couldn't see it | Only #23's runs graded with it; earlier results unchanged | Shows graders more of the same file; no check's wording changed |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

@@ -33,7 +33,7 @@
 - **Baseline:** the skill as of commit `85f2a89`, copied into the gitignored
   workspace.
 - **Rounds 1–3** were in-between versions, never committed (below).
-- **Final version:** round 4, the working tree as committed.
+- **Final version:** round 4, committed as `78708b9`.
 - **Lost runs, kept locally only:** two usage limits cut runs off.
   - Round 2: `mm-broad` run 3 and all nine map gradings. The gradings were
     redone; the run wasn't rerun.
@@ -173,7 +173,7 @@ miss led to round 4's reminder.
 `tests/run_skill_eval.py` now shows the grader a notebook's whole data
 line, up to 40,000 characters, instead of the first 6,000. Without that,
 grader 05 can't see most of a full-size map. **This wasn't approved in
-advance;** it's logged for Noa's OK. It shows graders more of the same
+advance;** Noa approved it with the commit. It shows graders more of the same
 file and changes no check's wording.
 
 ## Regression
