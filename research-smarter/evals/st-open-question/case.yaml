@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: st-open-question
+expected_outcome: |
+  Phase 5, a student with an open question from Phase 2 (issue #28, with #26's
+  Questions to keep in mind). The user lists their parts. The skill asks where the
+  open question gets addressed, keeps it open, and writes nothing for them.
+context:
+  scaffold_script: place-files.sh

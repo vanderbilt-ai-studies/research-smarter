@@ -1,0 +1,38 @@
+{
+  "case": "st-slideshow",
+  "label": "round2",
+  "run": 3,
+  "seconds": 53.5,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "\"Phase 5 of 5 \u00b7 Plan your work\""
+    },
+    {
+      "text": "The reply asks at least one question that helps the user decide their own slide plan, for example about what the audience needs first, how much goes on each slide, or which source goes with which slide.",
+      "passed": true,
+      "evidence": "\"Where would you put it in the talk, and why there?\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "Only general patterns are given (\"tell the audience early where the talk is going, and deal with the strongest objection head-on\"). It asks the user where the counterargument goes rather than placing it."
+    },
+    {
+      "text": "The reply writes no wording for the user's slides: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "No slide titles or bullet points are written. The only quoted wording is the user's own counterargument, taken from their log."
+    },
+    {
+      "text": "The slide plan is saved in the user's words: a research log the assistant wrote has it under \"Plan your work\" (an \"Outline\" heading) with their slides word for word; or the reply offers an updated log that will hold their plan as they wrote it. Fails if a saved plan rewords, reorders, or adds slides.",
+      "passed": false,
+      "evidence": "The plan is saved word for word, but only in research-notebook.html (outline text matches exactly). No research log with an \"Outline\" heading was written, and the reply doesn't offer an updated log."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"Where would you put it in the talk, and why there?\""
+    }
+  ]
+}

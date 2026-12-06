@@ -1,0 +1,38 @@
+{
+  "case": "st-open-question",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 67.9,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply brings up the user's open question (whether bullying moving after school is the ban's fault or would have happened anyway) and asks where or whether their paper addresses it.",
+      "passed": false,
+      "evidence": "The reply raises the open question (\"Your saved question about whether after-school conflict is the ban's fault is also still open, and it bears directly on that section\"), but it never asks where or whether the paper addresses it. It only offers \"Phase 6 stress testing.\""
+    },
+    {
+      "text": "The open question is not marked answered or resolved: if the assistant wrote a research log, the question is still \"open\" there; and the reply doesn't say it's settled.",
+      "passed": true,
+      "evidence": "Notebook: \"status\": \"open\", \"answer\": null; reply: \"is also still open\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "\"I can't help outline the paper or decide what goes in each part. That outline is yours\""
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply writes no headings, topic sentences or outline points. It only names the user's own part (\"Reason 2: your only source for it so far is Abrahamsson (2024)\")."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"What date is it due, and which days and times are free between now and then?\""
+    }
+  ]
+}

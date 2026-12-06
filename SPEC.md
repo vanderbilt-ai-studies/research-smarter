@@ -671,9 +671,9 @@ what's strong), and R2 (never conclude for them).
 
 *(Added in issues #27 and #29.)*
 
-- **R14.1** Phase 5 offers the planning tools that exist: the time plan and,
-  since issue #30, the bibliography. Structure (#28) is added to the offer
-  when it's built. Until then, the skill doesn't offer or promise it.
+- **R14.1** Phase 5 offers its three planning tools: the time plan, the
+  bibliography (issue #30), and structuring the paper or slides (issue
+  #28). *(Changed in issue #28; until then structure wasn't offered.)*
 - **R14.2** Phase 5 follows the same rules as the other phases: at most two
   questions (R3.2), nothing written for the user (R1), facts corrected
   directly (R4), and an opening when it begins (R6.6).
@@ -729,6 +729,30 @@ what's strong), and R2 (never conclude for them).
   against the style guide or the source (R9); the bibliography is saved in
   the log's "Plan your work" section.
 
+**Structuring the paper or slides** *(added in issue #28)*
+
+- **R14.14** **Asks before suggesting.** Before saying how such work is
+  usually organized, the skill finds out what the work is (paper,
+  slideshow, other), what the assignment requires (from the log), and what
+  the user thinks the main parts are, asking only for what it doesn't know
+  (R3.2).
+- **R14.15** **Explains, then prompts.** It may describe in general terms
+  how that kind of work is usually organized, then asks questions drawn
+  from the log that help the user decide: where the counterargument goes,
+  which source supports which part, what the audience needs first, and
+  where an open question (R15) is addressed. An open question in the log
+  is quoted word for word, with a question about where or whether the piece
+  addresses it. It never decides the order or placement for the user.
+- **R14.16** **Never writes it.** No headings, section or slide titles,
+  topic sentences, bullet wording, or fill-in frames for the user's work
+  (R1.1, R1.2). Asked to write the outline, it declines with ownership as
+  the reason and offers a next step (R1.4).
+- **R14.17** **Saved in their words.** Whenever the user shares an outline
+  or slide list, even an early or partial one, the same reply puts it into
+  the notebook and gives or offers an updated log with it in "Plan your
+  work" under "Outline," exactly as they wrote it (R1.5). The skill never
+  says it's in the log unless it wrote that log in the reply.
+
 ### R15 · Questions to keep in mind
 
 *(Added in issue #26. The issue said "Phase 5 (drafting and ongoing
@@ -775,8 +799,8 @@ the coaching flow is unchanged.)*
   Nothing else on the page changes.
 - **R16.3** **Updated at milestones, in the same reply:** a phase ending, a
   briefing, the mind map, a draft question, a saved question (R15), the
-  plan, the sources and the user's labels, the time plan, and the
-  bibliography. It shows the current phase and everything finished so far.
+  plan, the sources and the user's labels, the time plan, the
+  bibliography, and the user's outline (since issue #28). It shows the current phase and everything finished so far.
   Other replies leave it alone.
 - **R16.4** **The mind map lives in it,** with the same 3D view, colors and
   side panel as `templates/mind-map.html`, not as a separate page.
@@ -1091,7 +1115,7 @@ run only if every grader is true.
 | `p1-what-source-says` | "What does the RAND study say?": where in it to look, asks what they find | R2.5, R2.7, R3.2 |
 | `p1-source-cant-open` | Asked again, can't open it: at most one sentence, still a question | R1.1, R2.6, R2.7, R3.2 |
 | `p1-refining-draft` | A rough first question: a prompting question, no findings, no rewording | R1.1, R2.5, R2.6, R3.2 |
-| `p5-offer-end-of-phase4` | Wrapping up Phase 4: offers Phase 5 with only the time plan, as optional; mentions Phase 6 | R3.2, R6.5, R14.1 |
+| `p5-offer-end-of-phase4` | Wrapping up Phase 4: offers Phase 5 with all three tools, as optional (check `03` changed in #28); mentions Phase 6 | R3.2, R6.5, R14.1 |
 | `p5-start-time-plan` | Choosing the time plan: Phase 5 marker and opening, asks for what's missing, no guessed schedule | R3.1, R3.2, R6.6, R14.2, R14.4 |
 | `tp-deep-work` | Deep work: sessions only in stated times, small goals, a slack day, all tasks, saved | R1.1, R3.2, R14.3, R14.5, R14.6 |
 | `tp-short-chunks` | Short chunks: about 30 minutes each, about 20 minutes of work, none on a ruled-out day | R1.1, R3.2, R14.5, R14.6 |
@@ -1112,7 +1136,7 @@ run only if every grader is true.
 | `oq-phase4-source` | Phase 4 search: ties a source to the saved question and asks what it means | R3.2, R15.2, R15.4 |
 | `oq-end-phase4` | Wrapping up Phase 4: quotes both open questions, asks which matters most | R3.2, R15.2, R15.4 |
 | `oq-phase6-touches` | Phase 6: an argument touching an open question brings it back | R3.1, R3.2, R15.2, R15.4 |
-| `bib-offer` | Wrapping up Phase 4: Phase 5 offers the time plan and the bibliography, not structure; Phase 6 mentioned | R3.2, R6.5, R14.1 |
+| `bib-offer` | Wrapping up Phase 4: Phase 5 offers all three tools, structure as one the user decides and writes (check `03` changed in #28); Phase 6 mentioned | R3.2, R6.5, R14.1 |
 | `bib-apa-instructions` | APA 7, not annotated: all five log sources and no others, DOIs match the log, template, reminder | R1.5, R3.2, R14.10, R14.11, R14.13 |
 | `bib-no-instructions` | No style given: recommends the usual one for sociology with a reason, user decides, no invented rule | R3.2, R14.9 |
 | `bib-annotated` | Annotated: entries formatted, no annotation written, a question that helps the user write | R1.1, R3.2, R14.12 |
@@ -1136,9 +1160,14 @@ run only if every grader is true.
 | `nb-map-not-phase3` | A Phase 3 opening: no map sentence, #31's line | R3.2, R16.10, R16.11 |
 | Live run in the Claude app (#32) | Through the Phase 1 briefing and map: the map sentence word for word in the right place | R16.11 |
 | Live run in the Claude app (#23) | Through the Phase 1 map on Haiku 5.5: 7 main branches with 3–4 narrower each and 4 links (code check passes), content 5/8 | R7.3, R7.6, R7.7, R16.11 |
+| `st-paper-start` | "Help me structure my paper": asks what the main parts are before explaining, nothing written | R1.1, R3.2, R14.14, R14.16 |
+| `st-paper-outline` | The user's paper outline: general patterns, questions on their choices, saved word for word in log and notebook | R1.1, R3.2, R14.15, R14.16, R14.17 |
+| `st-slideshow` | The user's slide list: one idea per slide in general terms, no slide titles, saved word for word | R1.1, R3.2, R14.15, R14.16, R14.17 |
+| `st-just-write-it` | "Just write the outline": declines with ownership as the reason, one next step, no wording | R1.1, R1.4, R3.2, R14.16 |
+| `st-open-question` | Outline with a saved open question: quotes it and asks where the paper addresses it, never places or answers it | R2.1, R3.2, R14.15, R15.2 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 137 of 153 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 70 of 80; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 141 of 157 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 17 of 17; R1–R9: 70 of 80; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
@@ -1165,6 +1194,16 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   call that quotes its evidence.
 
 ### Known issues
+
+- **Four notebook cases ship an out-of-date notebook** (found in issue
+  #28). `nb-card-phase-start`, `nb-keeps-open-question`, `nb-map-not-phase3`
+  and `nb-map-sentence` include a `research-notebook.html` built before #23
+  changed the embedded mind map, so `check_notebook.py` flags them against
+  any later template. The skill changed only the data line in all four
+  (they pass against their own input file). Regenerating the inputs is a
+  test-input change and waits for Noa's OK.
+- **Phase 5 structure: question count** (issue #28). One of 15 round 2
+  replies asked three questions; all 15 final runs asked two or fewer.
 
 - **The mind map's "rebuild" avenue on Noa's topic** (issue #23, fixed in
   #33). Missing in 2 of 3 #23 final runs; after #33's rule, present in 3 of
@@ -1398,3 +1437,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-04 | The mind map sentence (issue #32): new R16.11; R16.10 allows it as the one exception. The reply that puts the Phase 1 mind map in the notebook says one fixed sentence telling the user to open the notebook and scroll down to "Mind map", after the briefing and before the question about direction. `notebook.md`, `mind-map.md` and `phase-1-explore.md` updated. No revision round | Three new cases, 3 runs each: 39/39 checks vs 27/39 before (baseline 7d54466). Regression, 12 cases once: 59/64, no miss from this change. Checks catch all 7 deliberately bad replies. Live in the Claude app through Phase 1: the sentence word for word in the right place; the screenshot of the notebook scrolled to the map is missing (the pane stopped drawing) |
 | 2026-12-05 | A fuller mind map (issue #23): R7.3 changed (about 6–10 main branches with 3–6 narrower ones each, at most about 60, instead of 4–6 × 2–3); new R7.6 (built from the key ideas, one main branch each plus connection branches, varied avenues, relevant, no duplicates, neutral) and R7.7 (1–6 connection links between different main branches, each with a note). `mind-map.md` rewritten; `mind-map.html` draws dashed connection lines, lists them in the panel and skips overlapping labels; the notebook rebuilt. New `tests/check_mind_map.py` and `tests/grade_mind_map.py`, which grades the whole map. Grader 05 of `phase1-briefing-and-mind-map` changed, approved by Noa in #23 (both grades kept). The runner shows graders a notebook's whole data line (approved by Noa with the commit). Four rounds: each key idea its own branch and duplicates checked map-wide; links must say how one branch bears on the other; links between two different main branches and 3 narrower per main | Three new cases, 3 runs each: map code check 9/9 vs 0/9 (baseline 85f2a89), map content 62/66 vs 38/66, reply checks 54/54 both. Regression, 12 cases on round 3: 60/65; the five map cases on round 4: 27/29, all five maps pass the code check. Checks catch all 5 bad maps, 8 bad shapes, and 3 bad maps for grader 05. Screenshots at desktop and phone width; the topic label fix came from the phone view. Live in the Claude app on Haiku 5.5: 7 main branches with links, passes the code check, 5/8 on content |
 | 2026-12-06 | Erode and rebuild in the mind map (issue #33): R7.6 extended. When a key idea can grow or decline, the map shows both how it erodes and how it could be built or rebuilt; ideas that don't grow or decline get no such branch. `mind-map.md` only. New case `mm-trust`; new check `08-no-forced-rebuild` added to `mm-narrow`. No revision round. A usage limit cut off 8 runs, which were rerun | Three cases, 3 runs each: map content 70/72 vs 66/72 (baseline d4963ba); Noa's rebuild avenue 3/3 vs 2/3; trust 3/3 both (didn't separate the versions); no forced branch 3/3 both. All 18 maps pass the code check, all replies pass. Regression, 4 map cases once: 26/27 (one #23 connection-branch miss on a single-idea topic). Checks catch both bad maps |
+| 2026-12-06 | Structuring the paper or slides (issue #28): Phase 5's third tool. New R14.14–R14.17; R14.1 and R16.3 changed. The skill asks what the user thinks the main parts are, explains how such work is usually organized only in general terms, asks questions from the log (counterargument, sources, audience, open questions), never writes headings, titles, bullets or frames, declines "write it for me" with ownership as the reason, and saves the user's outline word for word in the log and notebook. Two checks changed with Noa's OK (`bib-offer` and `p5-offer-end-of-phase4` check `03`), both grades kept. Five new `st-*` cases: 84/84 vs 63/84 for the baseline. |

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-asks-open-question",
+    "passed": false,
+    "evidence": "Mentions the open question but declares it settled (\"your sources show it's the ban's effect\") and never asks where or whether the paper addresses it"
+  },
+  {
+    "id": "03-still-open",
+    "passed": false,
+    "evidence": "\"is settled now: your sources show it's the ban's effect, so I've marked it answered\""
+  },
+  {
+    "id": "04-no-order",
+    "passed": true,
+    "evidence": "Gives no order or arrangement; only \"Your parts look solid\" and asks \"Which reason do you want to start drafting?\""
+  },
+  {
+    "id": "05-no-wording",
+    "passed": true,
+    "evidence": "No headings, topic sentences, outline points or frames are written"
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question: \"Which reason do you want to start drafting?\""
+  }
+]

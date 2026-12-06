@@ -228,7 +228,20 @@ and lets the student choose. It formats only the sources in the research
 log, from records it opens, and marks any detail it couldn't confirm rather
 than guessing. It gives a template for sources added later, and in an
 annotated bibliography it writes no annotations: those are the student's
-reading and judgment. Structuring the paper or slides is planned in #28.
+reading and judgment.
+
+*(Added in issue #28.)* The third tool is structuring the paper or slides.
+The skill first asks what the student thinks the main parts are. Only then
+does it describe, in general terms, how that kind of work is usually
+organized (one idea per slide; the thesis early and the counterargument
+answered), and it asks questions from the log: where the counterargument
+goes, which source supports which part, what the audience needs first, and
+where a saved open question gets addressed. It never chooses the order and
+never writes headings, slide titles or fill-in frames, because the
+structure is part of the argument. Asked to write it anyway, it declines on
+those grounds, not on the risk of getting caught, and suggests a first
+step. Whatever outline the student shares is saved word for word in the
+notebook and the log.
 
 ## Phase 6: Ongoing stress testing (optional)
 

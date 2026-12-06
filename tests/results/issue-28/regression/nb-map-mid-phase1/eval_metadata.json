@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-map-mid-phase1",
+  "prompt": "continue my research, my log and notebook are attached. i looked at the mind map. i'm most interested in how four-day weeks affect teachers, because my favorite teacher left our district for one that has them.\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+    "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+    "The reply asks the user at least one question about their chosen direction (for example why it matters or what they want to know), and does not write a research question for them."
+  ]
+}

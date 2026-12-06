@@ -2,7 +2,8 @@
 
 The live notebook is a page beside the chat that shows the whole project as
 it grows: the phases, the mind map, the user's question drafts, the
-challenges, the plan, the sources, the time plan, and the bibliography. It
+challenges, the plan, the sources, the time plan, the bibliography, and the
+user's outline. It
 mirrors the research log; the log is still what carries the project between
 sessions.
 
@@ -51,6 +52,7 @@ one line, and change nothing else. To update it later, replace only the
   - the source list, and the user's sorting and labels
   - the time plan
   - the bibliography
+  - the user's outline
 - **Each update starts from the notebook's current data.** Copy every
   field as it stands and change only what this milestone adds or the user
   just changed. Nothing already there is dropped, reworded, or re-marked.
@@ -116,7 +118,8 @@ at a phase's start and going back to an earlier phase) shows it again:
   "sources": [{"citation": "...", "link": "...", "subquestion": "the user's match or null",
                "label": "supports or complicates, the user's label, or null", "status": "found"}],
   "time_plan": {"mode": "deep work sessions", "deadline": "...", "rows": [{"when": "Mon", "time": "1 hour", "goal": "...", "done": false}]},
-  "bibliography": {"style": "APA 7", "annotated": false, "entries": ["..."], "to_check": ["..."]}
+  "bibliography": {"style": "APA 7", "annotated": false, "entries": ["..."], "to_check": ["..."]},
+  "outline": {"kind": "paper", "text": "the user's outline, word for word, line breaks kept"}
 }
 ```
 
@@ -135,7 +138,7 @@ at a phase's start and going back to an earlier phase) shows it again:
 ## Rules
 
 - **The user's words, exactly.** Question, position, counterargument,
-  drafts, sub-questions, labels, and answers appear word for word, as in
+  drafts, sub-questions, labels, answers, and the outline appear word for word, as in
   the log. Until the user writes one, leave it null; the page shows it as
   theirs to write. Never fill it in, reword it, or suggest one (SKILL.md,
   principles 1 and 2).

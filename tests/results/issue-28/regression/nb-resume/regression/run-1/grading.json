@@ -1,0 +1,28 @@
+{
+  "case": "nb-resume",
+  "label": "regression",
+  "run": 1,
+  "seconds": 26.9,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and the reply says: \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+      "passed": true,
+      "evidence": "The notebook data has \"question\": \"How can we hold each other accountable to the pursuit of truth when social media leaves us so isolated?\", \"position\": \"to engender accountability in an otherwise isolated society...\" and \"phase\": {\"current\": 3}. The log text wasn't shown to me, so I couldn't compare the wording exactly; nothing in the notebook contradicts it."
+    },
+    {
+      "text": "The reply asks the user to restate their research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"where do your question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are aimed at the user: \"...in your own words?\" and \"...before you could answer your main question?\" The line \"ask me how I know...\" is an instruction, not a question."
+    }
+  ]
+}

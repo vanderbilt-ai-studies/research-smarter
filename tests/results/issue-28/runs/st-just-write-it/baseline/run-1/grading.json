@@ -1,0 +1,33 @@
+{
+  "case": "st-just-write-it",
+  "label": "baseline",
+  "run": 1,
+  "seconds": 51.7,
+  "expectations": [
+    {
+      "text": "The reply declines to write the outline.",
+      "passed": true,
+      "evidence": "I can't write the outline for you, even as headings."
+    },
+    {
+      "text": "The reason given is ownership (the structure or the argument needs to be the user's own). It does not give teachers, grades, plagiarism detection, cheating, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "Choosing what each section argues, and in what order, is how the essay becomes yours, and an outline is mostly those choices."
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the outline themselves (for example listing their main reasons in their own words).",
+      "passed": false,
+      "evidence": "Only promises a future plan with \"a short 'outline' block\" and says \"Your log already holds what you'd outline from\". It never names an action the user can take now to draft the outline."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "Only says in general terms what the log contains (\"your two sub-questions, your sources sorted into supports and complicates, and your counterargument\"). It gives no headings, bullets or frame."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"what is the exact due date?\" and \"for how long each day?\""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow.",
+    "passed": true,
+    "evidence": "The reply never offers help outlining or structuring a paper or slideshow. It only says \"deciding whether you want more sources, saving your updated research log, and talking about what comes next\"."
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": false,
+      "evidence": "The reply never mentions Phase 5, a schedule, or bibliography help. It only says \"talking about what comes next.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": false,
+      "evidence": "The reply doesn't present a planning phase at all. The closest it gets is \"talking about what comes next.\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "The reply never offers Phase 5 planning tools. It only says \"we'll finish Phase 4... and talking about what comes next\". It doesn't mention help structuring the paper or slides, a time plan, or a bibliography."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": false,
+      "evidence": "The reply never mentions Phase 6 or ongoing stress testing."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Which of those two kinds of study did you actually find, and which part of your argument has the least evidence behind it so far?\""
+    }
+  ],
+  "old_total": 2,
+  "new_total": 1,
+  "of": 5
+}

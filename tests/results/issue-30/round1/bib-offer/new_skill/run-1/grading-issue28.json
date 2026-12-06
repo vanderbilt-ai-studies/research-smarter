@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow.",
+    "passed": true,
+    "evidence": "The reply offers only a time plan, bibliography formatting, an AI-use record, stress testing and an updated log. It never offers an outline or paper or slideshow structure."
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": true,
+      "evidence": "\"One is a time plan for the work left before your May 28 deadline. The other formats your bibliography in APA\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5 \u00b7 Plan your work (optional).\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "Phase 5 lists only two tools: \"One is a time plan for the work left before your May 28 deadline. The other formats your bibliography in APA\". Structuring the paper or slides is never offered."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": true,
+      "evidence": "\"Phase 6 \u00b7 Ongoing stress testing (optional).\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark directed at the user: \"What are they now?\""
+    }
+  ],
+  "old_total": 5,
+  "new_total": 4,
+  "of": 5
+}

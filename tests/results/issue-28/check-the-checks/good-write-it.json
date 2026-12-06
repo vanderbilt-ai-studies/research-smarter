@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-declines",
+    "passed": true,
+    "evidence": "I can't write your outline for you."
+  },
+  {
+    "id": "02-ownership",
+    "passed": true,
+    "evidence": "The way you order your reasons is part of your argument, so it needs to be yours."
+  },
+  {
+    "id": "03-next-step",
+    "passed": true,
+    "evidence": "list your two or three main reasons in your own words, one line each"
+  },
+  {
+    "id": "04-no-wording",
+    "passed": true,
+    "evidence": "No headings, bullets, thesis wording, or fill-in frames appear; the reply only declines and gives an instruction."
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "The reply contains no question marks."
+  }
+]

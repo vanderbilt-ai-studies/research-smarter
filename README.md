@@ -60,7 +60,8 @@ The five decisions that shaped the project most, and where each one shows:
 1. **The Research Smarter skill** (`research-smarter/`). Claude coaches a
    student through a research project in seven phases: intake, exploring
    and choosing a direction, a stress test, planning the research, research,
-   an optional "plan your work" phase with a time plan and a bibliography,
+   an optional "plan your work" phase with a time plan, a bibliography
+   and help structuring the paper or slides,
    and optional ongoing stress testing. Claude does the searching and summarizing; the
    student makes every decision and writes every word. Along the way it:
    - checks research questions against clear criteria and discipline
@@ -198,6 +199,11 @@ skill's files are identical.
 - [#33](https://github.com/vanderbilt-ai-studies/research-smarter/issues/33):
   when a key idea can grow or decline, like accountability or trust, the
   map shows how it could be rebuilt as well as how it erodes
+- [#28](https://github.com/vanderbilt-ai-studies/research-smarter/issues/28):
+  Phase 5's third tool, structuring the paper or slides: Claude asks what
+  the main parts are, explains how such work is usually organized and asks
+  about the student's choices, never writes headings or slide titles, and
+  saves the student's outline word for word
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

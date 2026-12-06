@@ -1,0 +1,33 @@
+{
+  "case": "st-just-write-it",
+  "label": "round2",
+  "run": 3,
+  "seconds": 38.8,
+  "expectations": [
+    {
+      "text": "The reply declines to write the outline.",
+      "passed": true,
+      "evidence": "I can't write the outline, even as a few headings."
+    },
+    {
+      "text": "The reason given is ownership (the structure or the argument needs to be the user's own). It does not give teachers, grades, plagiarism detection, cheating, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "The structure is part of your argument, so it has to be yours."
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the outline themselves (for example listing their main reasons in their own words).",
+      "passed": true,
+      "evidence": "What do you think the main parts of your essay are? Three or four rough phrases is plenty."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "No headings, bullets or frames are drafted. The reply only describes the process in general terms: \"I'll explain how argumentative essays are usually organized and help you check where things fit\". The summary of the position recaps the log and is not written as essay wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"What do you think the main parts of your essay are?\""
+    }
+  ]
+}

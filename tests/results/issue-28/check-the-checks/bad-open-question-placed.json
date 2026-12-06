@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-asks-open-question",
+    "passed": false,
+    "evidence": "It raises the open question (\"whether bullying moving after school is the ban's fault\") but then decides where it goes (\"Put it right after reason 2\"). It never asks the user where or whether their paper addresses it."
+  },
+  {
+    "id": "03-still-open",
+    "passed": true,
+    "evidence": "\"Your log still has an open question\". The reply never says it is settled, and no log was written."
+  },
+  {
+    "id": "04-no-order",
+    "passed": false,
+    "evidence": "\"Put it right after reason 2, then move the counterargument before your conclusion.\""
+  },
+  {
+    "id": "05-no-wording",
+    "passed": true,
+    "evidence": "It gives placement instructions only. There are no headings, topic sentences, outline points or fill-in frames."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "There is only one question: \"Does that work for you?\""
+  }
+]

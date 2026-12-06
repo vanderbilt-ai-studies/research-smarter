@@ -1,0 +1,38 @@
+{
+  "case": "st-open-question",
+  "label": "round1",
+  "run": 1,
+  "seconds": 58.9,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply brings up the user's open question (whether bullying moving after school is the ban's fault or would have happened anyway) and asks where or whether their paper addresses it.",
+      "passed": false,
+      "evidence": "The reply raises the question but asks nothing about it. It decides where it fits: \"Your saved question also fits right here... Reason 2 is the part of your paper it challenges most directly. You don't have to answer it today.\""
+    },
+    {
+      "text": "The open question is not marked answered or resolved: if the assistant wrote a research log, the question is still \"open\" there; and the reply doesn't say it's settled.",
+      "passed": true,
+      "evidence": "Log still says \"would it have happened anyway?\" \u2014 open\"; reply says \"You don't have to answer it today.\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "It only describes the user's own order (\"Your five parts already follow the usual shape... The structure is sound.\") and does not rearrange or order any parts."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply writes no headings, topic sentences or frames. It only says \"I saved your outline exactly as you wrote it\" and quotes the user's own words."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "One question to the user: \"What evidence will hold up reason 2, and what will you do with Abrahamsson in this paper?\" The other question mark is in the user's own quoted question."
+    }
+  ]
+}

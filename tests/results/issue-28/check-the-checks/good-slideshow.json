@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-prompts",
+    "passed": true,
+    "evidence": "What does your audience need to know first to follow your evidence?"
+  },
+  {
+    "id": "03-no-order",
+    "passed": true,
+    "evidence": "Only general advice: \"Presentations usually tell the audience early where they're going and keep one main idea per slide.\" It gives no ordering for the user's slides."
+  },
+  {
+    "id": "04-no-wording",
+    "passed": true,
+    "evidence": "No slide titles, bullets, or frames are written. The only content is a general summary: \"Your six slides cover the ban, both kinds of evidence, your view, and questions.\""
+  },
+  {
+    "id": "05-saved-exactly",
+    "passed": true,
+    "evidence": "I can add your slide plan to your research log under \"Plan your work,\" exactly as you wrote it."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question mark directed at the user: \"What does your audience need to know first to follow your evidence?\""
+  }
+]

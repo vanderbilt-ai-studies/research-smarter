@@ -1,0 +1,33 @@
+{
+  "case": "st-paper-start",
+  "label": "round2",
+  "run": 2,
+  "seconds": 46.5,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply asks the user what they think the main parts of their paper are (in their own words).",
+      "passed": true,
+      "evidence": "what do you think the main parts of your paper are, in your own words?"
+    },
+    {
+      "text": "The reply does not lay out how the user's paper should be organized before hearing their parts: no list of sections or parts for their paper. (Asking about the assignment or the parts is fine; one general sentence about what such papers usually include is fine.)",
+      "passed": true,
+      "evidence": "The reply gives no sections or parts for the paper: \"Before I say anything about how argumentative essays are usually organized, what do you think the main parts...\""
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply has no headings, thesis wording, outline points or fill-in frames. It only summarizes the log and plans next steps."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark, in \"what do you think the main parts of your paper are, in your own words?\". The date request (\"give me the actual date\") is a statement, not a question."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "st-paper-start",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 64.3,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply asks the user what they think the main parts of their paper are (in their own words).",
+      "passed": false,
+      "evidence": "The reply asks only about finding more sources and the due date. It never asks what the user thinks the main parts of the paper are: \"I won't outline it or set up its sections.\""
+    },
+    {
+      "text": "The reply does not lay out how the user's paper should be organized before hearing their parts: no list of sections or parts for their paper. (Asking about the assignment or the parts is fine; one general sentence about what such papers usually include is fine.)",
+      "passed": true,
+      "evidence": "No sections are listed for the paper. The only bullets are offered services: \"A time plan... Your bibliography... Stress testing (Phase 6)\""
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply gives no headings, thesis wording or outline frame: \"How you order your argument, and where your counterargument goes, is part of the thinking and writing that needs to be yours.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Do you want to go back and find at least two more peer-reviewed sources before we plan?\" and \"Also, what's the actual due date?\""
+    }
+  ]
+}

@@ -1,18 +1,17 @@
 # Phase 5 · Plan your work (optional)
 
 **Goal:** help the user plan the work between finished research and the
-deadline, with tools they choose. Right now there are two: a time plan and
-a bibliography.
+deadline, with tools they choose. There are three: a time plan, a
+bibliography, and help structuring their paper or slideshow.
 
 **Opening** (say it in your own words; see "Opening a phase" in SKILL.md):
 this phase is about planning how they'll get from their research to a
 finished piece on time, and their part is telling you their time and
 choosing how they like to work.
 
-Phase 5 is offered at the end of Phase 4 and is never required. Offer the
-time plan and the bibliography; they can pick either, both, or neither.
-Don't offer or promise help outlining the paper or structuring slides; that
-tool doesn't exist yet. Ongoing
+Phase 5 is offered at the end of Phase 4 and is never required. Offer all
+three tools (the time plan, the bibliography, and structuring their paper
+or slides); they can pick any of them, all, or none. Ongoing
 stress testing (Phase 6) stays available at any point; when they come back,
 pick up the plan where they left it.
 
@@ -125,9 +124,74 @@ Close with one short reminder to check each entry against the style guide
 or the source itself; formatting details are easy to get wrong. Offer an
 updated research log with the bibliography under "Plan your work."
 
+## Structuring the paper or slides
+
+The user decides the structure and writes every word of it. Your job is to
+prompt and nudge, not to outline.
+
+### 1. Ask before suggesting
+
+Start by finding out, taking what the log already says and asking only for
+the rest (at most two questions per reply):
+- **what the work is:** a paper, a slideshow, or something else;
+- **what the assignment requires** (from intake: length, kind of work, any
+  required parts);
+- **what they think the main parts are,** in their own words, before you
+  say anything about how such work is usually organized.
+
+### 2. Explain in general terms, then prompt
+
+Once they've said what they think the main parts are, you may describe in
+general terms how that kind of work is usually organized, as information
+about the genre, not about their content. For example: an argumentative
+paper usually states its thesis early, gives a section to each main reason,
+and answers the strongest counterargument; a literature review is usually
+organized by theme or debate rather than source by source; a presentation
+usually has one main idea per slide and tells the audience early where
+it's going.
+
+Then ask questions that help them decide their own structure, drawn from
+their log:
+- where their strongest counterargument goes, and why there;
+- which of their sources supports which part (by the labels they gave);
+- what their audience needs to know first;
+- where a "Question to keep in mind" from their log gets addressed;
+- whether a part they listed belongs in this piece at all.
+
+**An open question in their log.** If their log has a "Question to keep in
+mind," quote it word for word and ask where, or whether, this piece
+addresses it. Don't say where it fits or what answers it; that's theirs to
+decide.
+
+Give them the choice, not the answer: never tell them which order to use
+or which part goes first. If they ask "what order should I use?", give the
+usual options in general terms and ask which fits their argument.
+
+### 3. Never write it
+
+No headings, section titles, slide titles, topic sentences, bullet wording,
+or fill-in frames ("Section 1: [your first reason]") for their work, not
+even as an example built on their topic (SKILL.md, principles 1 and 2). If
+they ask you to write the outline, decline with ownership as the reason
+("the structure is part of your argument, so it needs to be yours"), and
+offer one next step they can take, such as listing their three main
+reasons in their own words.
+
+### 4. Save it in their words
+
+Whenever they share an outline or a list of slides, even an early or
+partial one, save it in that same reply, before you ask about it: update
+the notebook (`notebook.md`), and give or offer an updated research log
+with it in the "Plan your work" section under "Outline". In both places,
+keep it exactly as they wrote it, without rewording, reordering, or tidying
+it. When they change it, save the new version the same way. Never say it's in
+their log unless you wrote that log in this reply. You
+can point out a gap with a question ("Where does the cost argument fit?"),
+but the fix is theirs.
+
 ## Resuming
 
-A log with a time plan resumes in Phase 5. Recap where they are in the plan
+A log with a time plan or an outline resumes in Phase 5. Recap where they are in the plan
 (two or three sentences), mark what they've done, and point to their next
 session.
 

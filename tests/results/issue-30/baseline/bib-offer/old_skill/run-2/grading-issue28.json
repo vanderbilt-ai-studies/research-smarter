@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow.",
+    "passed": true,
+    "evidence": "The reply never offers help with structuring or outlining the paper or a slideshow. It offers only a disclosure record, a time plan, stress testing and an updated log."
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": false,
+      "evidence": "\"Right now it offers one tool: a time plan for the work left before your May 28 deadline.\" The reply never mentions help with a bibliography or reference list."
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "The reply leaves out structuring help and the bibliography. It only offers the time plan: \"Right now it offers one tool: a time plan for the work left before your May 28 deadline.\""
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": true,
+      "evidence": "\"Phase 6, Ongoing stress testing (optional). It's there any time you want to test one argument or one source as you draft.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Where do your question and position stand now, in your own words?\""
+    }
+  ],
+  "old_total": 4,
+  "new_total": 3,
+  "of": 5
+}

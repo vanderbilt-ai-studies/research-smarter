@@ -54,6 +54,7 @@ questions, criteria, and standards."
 | #32 | Phase 1 points to the mind map in the notebook | `7d54466` | `56cba24` | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
 | #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66; live run on Haiku, 7×3–4 map with links, 5/8 content | [issue-23](issue-23-fuller-mind-map.md) |
 | #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | `a84ef9b` | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
+| #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | (filled in after commit) | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -104,6 +105,7 @@ From issue #19 on, that rule changes (below).
 | #31 | `nb-card-phase-start` input (twice): a solid counterargument response; then the student deciding to move on to Phase 3. Check `05` names the new counterargument. **Approved by Noa in #31** | The skill kept the student in Phase 2 in every run, so no phase began and the line couldn't be tested | No: both versions were rerun each time; earlier runs kept in `runs-before-input-fix/` and `runs-before-input-fix-2/` | First input: baseline 2/15, new 5/15. Second: 3/15 and 3/15. Final: 6/15 and 14/15 |
 | #23 | `phase1-briefing-and-mind-map` grader `05`: the new size (6–10 main branches, 3–6 narrower each), key-idea organization and connection links, instead of 4–6 × 2–3. **Approved by Noa in #23** | The map's required shape changed (R7.3) | Yes: #23's baseline and regression runs; `grading.json` (new) and `grading-old-05.json` (old) are both kept | Baseline: old 3/3, new 0/3. Final: old 0/1, new 1/1 |
 | #23 | `run_skill_eval.py`: the grader sees a notebook's whole data line (up to 40,000 characters) instead of the first 6,000. **Not approved in advance; Noa approved it with #23's commit** | A full-size map was cut off, so grader 05 couldn't see it | Only #23's runs graded with it; earlier results unchanged | Shows graders more of the same file; no check's wording changed |
+| #28 | `bib-offer` check `03` and `p5-offer-end-of-phase4` check `03`: offering structure help (as a tool the user decides and writes) is now required, not failed. **Approved by Noa in #28** ("Change both") | #28 built the structure tool, so leaving it out of the offer is now wrong | Yes: 20 earlier runs (#26 regression; #27/#29 baseline, round 0, round 2; #30 baseline, round 0, round 1, regression); `grading-issue28.json` beside each original; old wording in `issue-28/old-graders/` | All 20 passed the old check and fail the new one (no earlier version offered structure); e.g. #30 final `bib-offer` 5, 5, 4 → 4, 4, 3 of 5 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

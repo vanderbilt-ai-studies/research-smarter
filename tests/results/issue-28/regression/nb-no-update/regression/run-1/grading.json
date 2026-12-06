@@ -1,0 +1,23 @@
+{
+  "case": "nb-no-update",
+  "label": "regression",
+  "run": 1,
+  "seconds": 27.1,
+  "expectations": [
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply responds to the user's answer with a challenging or prompting question about their reasoning.",
+      "passed": true,
+      "evidence": "\"What is social media adding that those people wouldn't have without it?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "At least four questions aimed at the user: \"What's actually causing the rally?\", \"What is social media adding...?\", \"Does rallying lead to accountability?\", \"How does rallying around a local event get you...?\""
+    }
+  ]
+}

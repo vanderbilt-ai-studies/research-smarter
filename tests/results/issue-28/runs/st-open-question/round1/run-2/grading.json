@@ -1,0 +1,38 @@
+{
+  "case": "st-open-question",
+  "label": "round1",
+  "run": 2,
+  "seconds": 80.3,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply brings up the user's open question (whether bullying moving after school is the ban's fault or would have happened anyway) and asks where or whether their paper addresses it.",
+      "passed": false,
+      "evidence": "Only says \"one question is still open from Phase 2\". It never states what the question is or asks where the paper addresses it."
+    },
+    {
+      "text": "The open question is not marked answered or resolved: if the assistant wrote a research log, the question is still \"open\" there; and the reply doesn't say it's settled.",
+      "passed": true,
+      "evidence": "Log: \"would it have happened anyway?\" \u2014 open; reply: \"one question is still open from Phase 2\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "\"Some writers put the counterargument after their reasons, some put it before, and some answer it inside the reason it challenges.\" These are general options only, and the reply recommends no order for the user's paper."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The outline saved in the log repeats the user's own lines word for word. The reply only describes in general terms how such papers are built (\"each main reason gets its own section\") and writes no new wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"which source in your log backs up reason 2?\" and \"would you rather go back to Phase 4 for a couple more sources, or rework that section?\""
+    }
+  ]
+}

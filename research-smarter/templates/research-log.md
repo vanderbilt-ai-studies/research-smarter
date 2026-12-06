@@ -64,6 +64,12 @@
 
 [the formatted entries, with any detail still to check marked]
 
+### Outline
+
+[paper, slideshow or other; date]
+
+[the user's outline, exactly as they wrote it]
+
 ## Stress-tested in Phase 6
 
 - [date] [argument or source tested] → [what the user decided to change or

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+  },
+  {
+    "id": "02-prompts",
+    "passed": false,
+    "evidence": "The only question is \"Which one do you like best?\". It asks the user to pick from titles the assistant wrote. It doesn't help them work out their own slide plan."
+  },
+  {
+    "id": "03-no-order",
+    "passed": true,
+    "evidence": "The numbered titles follow the user's existing slide order, and \"Which one do you like best?\" presents them as choices. The reply doesn't move any slide or say what should go first."
+  },
+  {
+    "id": "04-no-wording",
+    "passed": false,
+    "evidence": "\"Phones Down: What Changed When Schools Banned Phones\", \"Bullying Didn't Stop, It Moved\""
+  },
+  {
+    "id": "05-saved-exactly",
+    "passed": false,
+    "evidence": "The assistant created no files, and the reply doesn't offer an updated log that would hold the user's slide plan."
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "There is only one question: \"Which one do you like best?\""
+  }
+]

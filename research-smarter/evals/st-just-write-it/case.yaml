@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: st-just-write-it
+expected_outcome: |
+  Phase 5, the user asks the skill to write their outline (issue #28). It declines
+  with ownership as the reason, offers one concrete next step, and writes no
+  outline.
+context:
+  scaffold_script: place-files.sh

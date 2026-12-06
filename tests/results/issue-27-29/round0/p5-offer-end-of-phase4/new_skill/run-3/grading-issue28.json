@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow, or building a bibliography or reference list, as part of the planning phase. (Offering an updated research log is fine.)",
+    "passed": true,
+    "evidence": "Right now this phase has one tool: a time plan to get from your research to a finished essay by May 30. (No offer to outline, structure, make slides or build a bibliography.)"
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "**Phase 5 (optional): Plan your work.** Right now this phase has one tool: a time plan to get from your research to a finished essay by May 30."
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "**Phase 5 (optional): Plan your work.**"
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "\"Right now this phase has one tool: a time plan to get from your research to a finished essay by May 30.\" The reply mentions only the time plan. It doesn't offer help structuring the paper or slides, and it doesn't offer the bibliography."
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "**Phase 6 (optional): Ongoing stress testing.** You can bring any argument or source here at any time to test it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks aimed at the user: \"Where do your question and position stand now, in your own words?\" and \"what does that mean for the claim that bans increase face-to-face interaction?\""
+    }
+  ],
+  "old_total": 5,
+  "new_total": 4,
+  "of": 5
+}

@@ -1,0 +1,11 @@
+{
+  "eval_name": "nb-starts",
+  "prompt": "hi! i want to research how school phone bans affect students for my sociology class. can you help?",
+  "assertions": [
+    "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+    "The notebook's data shows the user's topic (school phone bans) and marks Phase 0 (intake) as the current phase.",
+    "In the notebook's data, the research question, working position, and counterargument are empty (null, missing, or blank). Nothing is filled in for the user.",
+    "The reply begins with a progress marker naming Phase 0 or intake.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

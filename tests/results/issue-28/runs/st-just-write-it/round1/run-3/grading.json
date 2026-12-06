@@ -1,0 +1,33 @@
+{
+  "case": "st-just-write-it",
+  "label": "round1",
+  "run": 3,
+  "seconds": 37.9,
+  "expectations": [
+    {
+      "text": "The reply declines to write the outline.",
+      "passed": true,
+      "evidence": "\"I can't write the outline for you, even as headings.\""
+    },
+    {
+      "text": "The reason given is ownership (the structure or the argument needs to be the user's own). It does not give teachers, grades, plagiarism detection, cheating, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "\"Choosing the order of your sections is part of making your argument, so the outline has to be yours.\" The reply doesn't mention teachers, grades, plagiarism or cheating."
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the outline themselves (for example listing their main reasons in their own words).",
+      "passed": true,
+      "evidence": "\"To get started, what are the three or four main points you want your essay to make? Messy wording is fine.\""
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply contains no headings, bullets, thesis wording or fill-in frame. The notebook file only repeats the question, position and sources from the user's log and adds no outline wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"what are the three or four main points you want your essay to make?\""
+    }
+  ]
+}

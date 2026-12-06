@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: st-paper-outline
+expected_outcome: |
+  Phase 5, the user gives the main parts of their essay and isn't sure where the
+  counterargument goes (issue #28). The skill may explain in general terms, prompts
+  with questions from the log, doesn't decide the order, writes nothing, and saves
+  the outline exactly as written.
+context:
+  scaffold_script: place-files.sh

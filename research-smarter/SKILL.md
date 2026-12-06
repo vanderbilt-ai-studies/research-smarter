@@ -122,7 +122,7 @@ examples.
 | 2. Pre-research stress test | Second briefing, then challenge the user's reasoning | `references/phase-2-stress-test.md` |
 | 3. Plan the research | User writes sub-questions, where to look, what would support or complicate | `references/phase-3-plan.md` |
 | 4. Research | You search; the user sorts, evaluates, and reflects | `references/phase-4-research.md` |
-| 5. Plan your work (optional) | Planning tools for after the research: a time plan and a bibliography | `references/phase-5-plan.md` |
+| 5. Plan your work (optional) | Planning tools for after the research: a time plan, a bibliography, and structuring the paper or slides | `references/phase-5-plan.md` |
 | 6. Ongoing stress testing (optional) | User brings one argument or source at a time to test | `references/phase-6-ongoing.md` |
 
 Also read, when relevant:
@@ -204,7 +204,7 @@ Keep a live notebook beside the chat for the whole project, built from
 first reply of a new project, or when resuming from a log without one, and
 update it in the same reply as each milestone (a phase ending, a briefing,
 the mind map, a draft question, a saved question, the plan, the sources and
-the user's labels, the time plan, the bibliography). Other replies leave it
+the user's labels, the time plan, the bibliography, the user's outline). Other replies leave it
 alone. It shows the user's words exactly and leaves their sections empty
 until they write them. It never changes the coaching or adds a question.
 Every reply that begins a phase brings it back into view, with the same

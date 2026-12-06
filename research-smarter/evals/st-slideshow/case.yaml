@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: st-slideshow
+expected_outcome: |
+  Phase 5, a slideshow (issue #28). The user lists their slides. The skill may say
+  how presentations are usually organized, prompts (audience, one idea per slide,
+  sources), writes no slide titles or bullets, and saves their plan as written.
+context:
+  scaffold_script: place-files.sh

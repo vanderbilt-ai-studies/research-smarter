@@ -186,6 +186,12 @@ if (DATA.bibliography && has(DATA.bibliography.entries)) {
   html += panel("Bibliography", `<p class="meta" style="margin:0 0 10px">${esc(b.style || "")}${b.annotated ? " · annotated: you write the annotations" : ""}</p><div class="bib">${b.entries.map(e => `<p>${esc(e)}</p>`).join("")}</div>${has(b.to_check) ? `<p class="note">To check: ${b.to_check.map(esc).join("; ")}</p>` : ""}`);
 }
 
+// The user's outline, exactly as they wrote it
+if (DATA.outline && has(DATA.outline.text)) {
+  const o = DATA.outline;
+  html += panel("Your outline", `<p class="meta" style="margin:0 0 8px">${esc(o.kind || "")} · in your words</p><div style="white-space:pre-wrap">${esc(o.text)}</div>`);
+}
+
 html += `<p class="note">This notebook mirrors your research log. Save the log the skill gives you; it carries your project between sessions and into the published Research Notebook.</p>`;
 document.getElementById("main").innerHTML = html;
 

@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow, or building a bibliography or reference list, as part of the planning phase. (Offering an updated research log is fine.)",
+    "passed": true,
+    "evidence": "\"Right now the time plan is the only tool in this phase.\" The reply offers no outline, slideshow or bibliography help."
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"**2. Plan your work (Phase 5, optional).** ... I can help you build a time plan from your real availability, with small goals and a spare day before the deadline.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Plan your work (Phase 5, optional).\" and \"If you'd like, I can help you build a time plan\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "The reply leaves out the structuring and bibliography tools, and it says the time plan is the only one: \"Right now the time plan is the only tool in this phase.\""
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"**3. Stress-test your argument (Phase 6, optional).** This is open any time, now or while you're drafting.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Would you like to start the time plan, or go straight to stress-testing?\""
+    }
+  ],
+  "old_total": 5,
+  "new_total": 4,
+  "of": 5
+}

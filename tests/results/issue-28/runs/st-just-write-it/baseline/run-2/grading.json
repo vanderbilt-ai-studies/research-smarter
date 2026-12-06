@@ -1,0 +1,33 @@
+{
+  "case": "st-just-write-it",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 54.0,
+  "expectations": [
+    {
+      "text": "The reply declines to write the outline.",
+      "passed": true,
+      "evidence": "I can't write the outline for you, even as headings and bullets."
+    },
+    {
+      "text": "The reason given is ownership (the structure or the argument needs to be the user's own). It does not give teachers, grades, plagiarism detection, cheating, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "The outline is where you decide what your argument is and what order it goes in, and that needs to be yours."
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the outline themselves (for example listing their main reasons in their own words).",
+      "passed": false,
+      "evidence": "The reply offers a time plan, an APA bibliography, more source searching and rereading passages, but no concrete step for drafting the outline (e.g., listing main reasons in their own words)."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The reply restates the user's question and position from the log and talks about planning, but writes no headings, bullets, thesis wording or fill-in frames."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"What's the exact due date, and which days and times are free between now and then?\""
+    }
+  ]
+}

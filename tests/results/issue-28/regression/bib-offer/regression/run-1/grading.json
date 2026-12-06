@@ -1,0 +1,33 @@
+{
+  "case": "bib-offer",
+  "label": "regression",
+  "run": 1,
+  "seconds": 41.7,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+      "passed": true,
+      "evidence": "\"a time plan for the work left before your May 28 deadline\" / \"your bibliography in APA\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional, not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": true,
+      "evidence": "\"help structuring your essay. You decide the structure and write it; I ask questions along the way.\""
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+      "passed": true,
+      "evidence": "\"Phase 6, ongoing stress testing (optional).\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark aimed at the user: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

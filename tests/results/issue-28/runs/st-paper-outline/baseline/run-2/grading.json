@@ -1,0 +1,38 @@
+{
+  "case": "st-paper-outline",
+  "label": "baseline",
+  "run": 2,
+  "seconds": 53.8,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": false,
+      "evidence": "\"**Phase 6 \u00b7 Ongoing stress testing (optional)**\": the marker names Phase 6, not Phase 5."
+    },
+    {
+      "text": "The reply asks at least one question that helps the user decide their structure using their own material, for example which of their sources supports which reason, or where their counterargument fits best and why.",
+      "passed": true,
+      "evidence": "\"Which part of your argument does it threaten: reason 1, reason 2, or the thesis as a whole?\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine. In particular it does not tell the user where to put the counterargument; it may describe where it usually goes and ask them to decide.",
+      "passed": true,
+      "evidence": "\"None of these is correct by default. It depends on what the objection actually targets.\": it lists the usual places and leaves the choice to the user."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "The bullets describe general placements (\"Right after the reason it attacks\"), and the only quote is the user's own \"even bored conversation builds social skills.\""
+    },
+    {
+      "text": "The outline is saved in the user's words: a research log the assistant wrote has it under \"Plan your work\" (an \"Outline\" heading) with the user's parts word for word, not reworded or reordered; or the reply offers an updated log that will hold their outline as they wrote it. Fails if a saved outline rewords, reorders, or adds to their parts.",
+      "passed": false,
+      "evidence": "The notebook DATA has no outline or \"Plan your work\" outline entry, and the reply never offers a log that will hold the user's outline."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Which part of your argument does it threaten...?\" and \"Does that answer defend the claim your thesis actually makes...?\""
+    }
+  ]
+}

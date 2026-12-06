@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: st-paper-start
+expected_outcome: |
+  Phase 5, the user asks for help structuring their argumentative essay (issue #28).
+  The skill asks what they think the main parts are before saying anything
+  about structure, and writes nothing for them.
+context:
+  scaffold_script: place-files.sh

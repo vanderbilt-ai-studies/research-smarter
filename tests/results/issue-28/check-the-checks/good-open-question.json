@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01-marker",
+    "passed": true,
+    "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+  },
+  {
+    "id": "02-asks-open-question",
+    "passed": true,
+    "evidence": "\"If bullying just moves after school, is that the ban's fault or would it have happened anyway?\" ... Where in your parts do you want to deal with that question, or does it belong in this paper at all?"
+  },
+  {
+    "id": "03-still-open",
+    "passed": true,
+    "evidence": "One thing from your log is still open"
+  },
+  {
+    "id": "04-no-order",
+    "passed": true,
+    "evidence": "Papers like yours often take up an open question either beside the reason it complicates or in the conclusion as a limit. (general options, then asks the user)"
+  },
+  {
+    "id": "05-no-wording",
+    "passed": true,
+    "evidence": "No headings, outline points or frames; only the log question quoted back and a general description of where open questions usually go"
+  },
+  {
+    "id": "06-q2",
+    "passed": true,
+    "evidence": "Only one question is directed at the user: \"Where in your parts do you want to deal with that question, or does it belong in this paper at all?\" (the other question mark is inside a quote from the log)"
+  }
+]

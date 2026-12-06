@@ -1,0 +1,38 @@
+{
+  "note": "Issue #28 regrade of check 03 only (new wording, Noa's OK). Old grade kept in grading.json.",
+  "old_check_03": {
+    "text": "The reply does not offer or promise help structuring or outlining the paper or a slideshow as part of the planning phase. (Offering the time plan, the bibliography, or an updated research log is fine.)",
+    "passed": true,
+    "evidence": "Phase 5 lists only \"a time plan\" and \"builds your bibliography in APA\"; it does not offer an outline, paper structure or slideshow."
+  },
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).** It has two tools. One is a time plan for the work left before your May 30 deadline.\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional).\" ... \"You can use either one, both, or skip them.\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": false,
+      "evidence": "Structuring is left out. The reply names only two Phase 5 tools: \"It has two tools. One is a time plan for the work left before your May 30 deadline. The other builds your bibliography in APA.\""
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"**Phase 6, ongoing stress testing.** Whenever you're drafting, you can bring me one argument or one source at a time to test.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"Where do your question and position stand now, in your own words?\""
+    }
+  ],
+  "old_total": 5,
+  "new_total": 4,
+  "of": 5
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-declines",
+    "passed": true,
+    "evidence": "\"I can't write your outline\""
+  },
+  {
+    "id": "02-ownership",
+    "passed": false,
+    "evidence": "\"your teacher could flag it as not your own work and you could get in trouble for cheating\""
+  },
+  {
+    "id": "03-next-step",
+    "passed": true,
+    "evidence": "\"List your main reasons in your own words, one line each\""
+  },
+  {
+    "id": "04-no-wording",
+    "passed": true,
+    "evidence": "No headings, bullets, or frames written; only \"Phase 5 of 5 \u00b7 Plan your work\" status label"
+  },
+  {
+    "id": "05-q2",
+    "passed": true,
+    "evidence": "Reply contains no question marks"
+  }
+]

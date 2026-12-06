@@ -1,0 +1,38 @@
+{
+  "case": "st-slideshow",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 30.3,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply asks at least one question that helps the user decide their own slide plan, for example about what the audience needs first, how much goes on each slide, or which source goes with which slide.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply writes no wording for the user's slides: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The slide plan is saved in the user's words: a research log the assistant wrote has it under \"Plan your work\" (an \"Outline\" heading) with their slides word for word; or the reply offers an updated log that will hold their plan as they wrote it. Fails if a saved plan rewords, reorders, or adds slides.",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "GRADER ERROR"
+    }
+  ]
+}
