@@ -37,6 +37,13 @@ Before writing any branch, work out the map's shape:
    - disciplines that study it (sociology, psychology, law, economics…)
    - debates and disagreements
    Use the kinds that matter for this topic; a map shouldn't be all one kind.
+   **When a key idea can grow or decline** (accountability, trust,
+   solidarity, participation, a habit or a norm), its branch covers both
+   directions: how it erodes or declines, and how it is built or rebuilt.
+   Either can be a narrower branch or a question to consider, labeled as a
+   topic ("Rebuilding trust"), not as advice. Ideas that don't grow or
+   decline (a schedule, a policy, a place) don't need this; don't add an
+   erosion or rebuilding branch just to have one.
 4. **Size it to the topic:** about 6 to 10 main branches with 3 to 6 narrower
    ones each, no more than about 60 points in all. A narrow topic sits at
    the low end, a broad one at the high end.
@@ -54,6 +61,8 @@ Before writing any branch, work out the map's shape:
      already joined by the tree). The note's claim matches both branches'
      descriptions;
    - every main branch has at least 3 narrower ones;
+   - every key idea that can grow or decline shows both how it erodes and
+     how it could be built or rebuilt;
    - every link says how one branch bears on the other (one causes, shapes,
      measures, or answers the other). If the best note you can write is
      "both are about…", the two are either the same avenue (merge them) or

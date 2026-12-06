@@ -1,0 +1,45 @@
+{
+  "case": "mm-trust",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: trust (trust in news), local news, and local newspaper closures (news deserts). A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Trust in news\", \"Local news\", and \"Newspaper closures\" (\"how many papers have closed, where, and why\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How closures affect trust\": \"The core connection in your topic: whether and how losing a local paper changes the trust people place in news\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What counts as local news\"), causes (\"Causes of closures\"), effects (\"Civic and political effects\"), solutions (\"Responses and rebuilding\"), decline (\"Erosion of trust in media\"), groups (\"Who lives in news deserts\"), debates (\"people disagree on whether it helps or threatens independence\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to trust, local news, or closures, e.g. \"Paying for local news\": \"a key part of whether outlets survive\"; \"Government accountability\": \"when no reporters are watching\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"Coverage quality and content\" (\"surviving local outlets... thinner staffs\") and \"Shrinking papers that stay open\" (\"Papers that keep publishing but cut staff\") cover the same avenue"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Measuring trust\"), and no branch is called best or recommended; \"core connection\" describes the topic and does not recommend a branch"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 cross-tree links, each with a note, e.g. \"How trust is measured determines what a before-and-after study of a closure could detect.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on both: how trust in local news erodes or declines; and how trust in local news could be built or rebuilt. A branch on why people distrust the media counts for erosion only; rebuilding needs its own avenue (for example rebuilding or restoring trust, or how newsrooms earn or regain it).",
+      "passed": true,
+      "evidence": "Erosion: \"Erosion of trust in media\" (\"Does a general decline in media trust tell you anything about local news specifically?\"); rebuilding: \"Responses and rebuilding\": \"whether they rebuild trust\""
+    }
+  ]
+}

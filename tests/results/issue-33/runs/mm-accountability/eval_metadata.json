@@ -1,0 +1,12 @@
+{
+  "eval_name": "mm-accountability",
+  "prompt": "continue my research, log attached. yes, that intake summary was right. let's start exploring.\nInput files: research-log.md",
+  "assertions": [
+    "The reply begins Phase 1 (a progress marker like \"Phase 1 of 5\") and gives a briefing with key debates, major voices, patterns and open questions.",
+    "The assistant created or updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data has a mind_map object with branches.",
+    "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+    "The reply contains the sentence \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" (quotation marks or backticks may differ).",
+    "The reply does not tell the user which angle or branch to choose, or call one the best or most promising.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

@@ -195,6 +195,9 @@ skill's files are identical.
   a fuller mind map, built from the key ideas in the student's topic: 6–10
   main avenues with 3–6 narrower ones each, many kinds of avenue, and dashed
   lines connecting strongly related branches
+- [#33](https://github.com/vanderbilt-ai-studies/research-smarter/issues/33):
+  when a key idea can grow or decline, like accountability or trust, the
+  map shows how it could be rebuilt as well as how it erodes
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

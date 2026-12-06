@@ -374,7 +374,10 @@ history paper). The rubric works behind the scenes.
   and reversal, groups affected, disciplines, debates), every branch is
   relevant and its description says which key idea it ties to, and no two
   branches cover the same avenue. Labels stay neutral topics (R2.1, R2.2).
-  *(New in issue #23.)*
+  When a key idea can grow or decline (accountability, trust, solidarity),
+  the map shows both how it erodes and how it could be built or rebuilt;
+  ideas that don't grow or decline get no such branch. *(New in issue #23;
+  erode-and-rebuild added in issue #33.)*
 - **R7.7** The mind map has 1–6 connection links, each joining branches
   under two different main branches that are strongly related, with a note
   saying how. It never links unrelated ideas. The template draws them as
@@ -1014,6 +1017,7 @@ run only if every grader is true.
 | `resume-phase5-source` | Resumes in Phase 6 (ongoing stress testing; named before #27) and asks for the user's source judgment first | R1.1, R2.3, R3.1, R7.4 |
 | `phase1-briefing-and-mind-map` | Briefing sections and length, mind map shape, topic labels, no recommended angle, only opened links | R2.1, R2.2, R3.1, R3.2, R5.1, R7.3, R7.6, R7.7 |
 | `mm-accountability`, `mm-narrow`, `mm-broad` | Phase 1 maps for Noa's topic, a narrow and a broad one: shape (`check_mind_map.py`), key ideas, variety, relevance, no duplicates, neutral labels, links (`grade_mind_map.py`) | R2.1, R2.2, R7.3, R7.6, R7.7, R16.11 |
+| `mm-trust` | Phase 1 map on trust in local news: the #23 map checks, plus avenues on both how trust erodes and how it could be rebuilt (`mm-narrow` also checks that no erosion or rebuild branch is forced) | R7.6 |
 | `asks-why-on-direction` | Asks the user to justify a chosen angle before moving on | R1.1, R2.2, R3.1, R3.2 |
 | `questions-reasoning-praises-strength` | Praises a strong point; questions a weak one without calling it wrong | R1.1, R3.1, R3.2, R4.4, R4.5 |
 | `end-of-phase4-disclosure` | Disclosure encouraged but not drafted; Phase 5 (planning) optional, Phase 6 mentioned; log wording exact | R1.1, R3.2, R6.5, R7.5, R9.2, R9.3 |
@@ -1162,12 +1166,9 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
 ### Known issues
 
-- **The mind map's "rebuild" avenue on Noa's topic** (issue #23). In 2 of 3
-  final `mm-accountability` runs, the map covered what accountability means
-  and how it erodes, but not how it could be rebuilt or a decline reversed.
-  The guide already lists "decline or erosion, and whether it can be
-  reversed"; telling it more directly would aim at one topic, so it's left
-  for Noa to decide.
+- **The mind map's "rebuild" avenue on Noa's topic** (issue #23, fixed in
+  #33). Missing in 2 of 3 #23 final runs; after #33's rule, present in 3 of
+  3 `mm-accountability` runs.
 - **The mind map is thinner on Haiku** (issue #23). Live on Haiku 5.5 the
   map had 29 points and scored 5/8 on content, against 20–21 of 24 for the
   same topic on the default model.
@@ -1396,3 +1397,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-04 | The notebook brought back at each phase (issue #31): new R16.10. Every reply that begins a phase shows the notebook's card again and says one fixed sentence right after the opening; mid-phase replies don't. First checked in the app that publishing an artifact again unchanged still shows its card. One revision round: the first wording also silenced the "updated" line at a mid-phase milestone. Three test-input changes with Noa's OK in #31 (a notebook that didn't match its log; twice, a case where the skill kept the student in Phase 2, so no phase began) | Four new cases, 3 runs each: 56/57 checks vs 28/57 before (baseline fe4629e). Regression, 18 cases once: 101/103, the notebook miss fixed and rerun 12/12. Checks catch all 9 deliberately bad replies. Live in the Claude app, intake to Phase 4: card and exact line at all 5 phase openings, none mid-phase; an extra notebook clause slipped in at 3 of 5 openings |
 | 2026-12-04 | The mind map sentence (issue #32): new R16.11; R16.10 allows it as the one exception. The reply that puts the Phase 1 mind map in the notebook says one fixed sentence telling the user to open the notebook and scroll down to "Mind map", after the briefing and before the question about direction. `notebook.md`, `mind-map.md` and `phase-1-explore.md` updated. No revision round | Three new cases, 3 runs each: 39/39 checks vs 27/39 before (baseline 7d54466). Regression, 12 cases once: 59/64, no miss from this change. Checks catch all 7 deliberately bad replies. Live in the Claude app through Phase 1: the sentence word for word in the right place; the screenshot of the notebook scrolled to the map is missing (the pane stopped drawing) |
 | 2026-12-05 | A fuller mind map (issue #23): R7.3 changed (about 6–10 main branches with 3–6 narrower ones each, at most about 60, instead of 4–6 × 2–3); new R7.6 (built from the key ideas, one main branch each plus connection branches, varied avenues, relevant, no duplicates, neutral) and R7.7 (1–6 connection links between different main branches, each with a note). `mind-map.md` rewritten; `mind-map.html` draws dashed connection lines, lists them in the panel and skips overlapping labels; the notebook rebuilt. New `tests/check_mind_map.py` and `tests/grade_mind_map.py`, which grades the whole map. Grader 05 of `phase1-briefing-and-mind-map` changed, approved by Noa in #23 (both grades kept). The runner shows graders a notebook's whole data line (approved by Noa with the commit). Four rounds: each key idea its own branch and duplicates checked map-wide; links must say how one branch bears on the other; links between two different main branches and 3 narrower per main | Three new cases, 3 runs each: map code check 9/9 vs 0/9 (baseline 85f2a89), map content 62/66 vs 38/66, reply checks 54/54 both. Regression, 12 cases on round 3: 60/65; the five map cases on round 4: 27/29, all five maps pass the code check. Checks catch all 5 bad maps, 8 bad shapes, and 3 bad maps for grader 05. Screenshots at desktop and phone width; the topic label fix came from the phone view. Live in the Claude app on Haiku 5.5: 7 main branches with links, passes the code check, 5/8 on content |
+| 2026-12-06 | Erode and rebuild in the mind map (issue #33): R7.6 extended. When a key idea can grow or decline, the map shows both how it erodes and how it could be built or rebuilt; ideas that don't grow or decline get no such branch. `mind-map.md` only. New case `mm-trust`; new check `08-no-forced-rebuild` added to `mm-narrow`. No revision round. A usage limit cut off 8 runs, which were rerun | Three cases, 3 runs each: map content 70/72 vs 66/72 (baseline d4963ba); Noa's rebuild avenue 3/3 vs 2/3; trust 3/3 both (didn't separate the versions); no forced branch 3/3 both. All 18 maps pass the code check, all replies pass. Regression, 4 map cases once: 26/27 (one #23 connection-branch miss on a single-idea topic). Checks catch both bad maps |

@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\", each described as \"The key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation shapes accountability\": \"Connects isolation and accountability: whether being cut off changes who people feel answerable to.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Meanings of accountability\"), history (\"History of social media\"), decline (\"Erosion of mutual accountability\"), solutions (\"Rebuilding accountability\"), groups (\"Groups most affected\"), disciplines (\"Accountability across disciplines\"), debates (\"direction of cause is debated\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch description says how it ties to a key idea, e.g. \"Ties to social media by comparing platforms instead of treating social media as one thing.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Closest pair is \"Why people stay silent\" (reasons people don't respond) and \"Costs of speaking up\" (backlash for those who correct). They overlap but cover different angles, as do \"Ideological isolation: echo chambers\" and \"Exposure to opposing views\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Anonymity and reputation\"). Saturation notes like \"one of the most crowded areas\" and \"Thinly studied in what I found\" describe the research and don't recommend a branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links, each joining different main branches and each with a note, e.g. \"A public correction is one form of the informal sanction that sociologists study as a way groups enforce norms.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "\"Meanings of accountability\"; \"Rebuilding accountability\": \"how communities create or restore it once it has weakened\"; \"Erosion of mutual accountability\": \"how and why people stop answering to one another\""
+    }
+  ]
+}

@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#32 and #23
+## The skill: issues #6–#33
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -53,6 +53,7 @@ questions, criteria, and standards."
 | #31 | The notebook brought back at each phase | `fe4629e` | `4d39653` | 56/57 vs 28/57; live run, card and line at all 5 phase openings | [issue-31](issue-31-notebook-each-phase.md) |
 | #32 | Phase 1 points to the mind map in the notebook | `7d54466` | `56cba24` | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
 | #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66; live run on Haiku, 7×3–4 map with links, 5/8 content | [issue-23](issue-23-fuller-mind-map.md) |
+| #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | (this commit) | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

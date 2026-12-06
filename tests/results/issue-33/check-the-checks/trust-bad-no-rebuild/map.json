@@ -1,0 +1,222 @@
+{
+ "topic": "Trust in local news as newspapers close",
+ "overview": "Neutral overview.",
+ "branches": [
+  {
+   "label": "Trust in news",
+   "saturation": 0.8,
+   "description": "The key idea of trust: what it means for audiences to trust journalism.",
+   "questions": [
+    "What does it mean to trust a news source?"
+   ],
+   "children": [
+    {
+     "label": "Measuring trust",
+     "saturation": 0.7,
+     "description": "Ties to trust: how surveys define and measure it.",
+     "questions": [
+      "What do trust surveys actually ask?"
+     ]
+    },
+    {
+     "label": "Erosion of trust in news",
+     "saturation": 0.8,
+     "description": "Ties to trust: research on how and why trust in news has declined.",
+     "questions": [
+      "What drives a decline in trust?"
+     ]
+    },
+    {
+     "label": "Partisan distrust",
+     "saturation": 0.7,
+     "description": "Ties to trust: how party identity shapes distrust.",
+     "questions": [
+      "Does partisanship explain distrust?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Local news",
+   "saturation": 0.6,
+   "description": "The key idea of local news: outlets covering a town or region.",
+   "questions": [
+    "What makes news 'local'?"
+   ],
+   "children": [
+    {
+     "label": "Business models",
+     "saturation": 0.7,
+     "description": "Ties to local news: how local outlets pay for reporting.",
+     "questions": [
+      "Who pays for local news?"
+     ]
+    },
+    {
+     "label": "Nonprofit newsrooms",
+     "saturation": 0.4,
+     "description": "Ties to local news: a newer funding model.",
+     "questions": [
+      "How do nonprofits differ from papers?"
+     ]
+    },
+    {
+     "label": "Local TV and radio",
+     "saturation": 0.4,
+     "description": "Ties to local news: broadcast outlets as local sources.",
+     "questions": [
+      "How does broadcast fill gaps?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Newspaper closures",
+   "saturation": 0.7,
+   "description": "The key idea of closures: papers shutting or cutting staff.",
+   "questions": [
+    "Why do papers close?"
+   ],
+   "children": [
+    {
+     "label": "News deserts",
+     "saturation": 0.7,
+     "description": "Ties to closures: places with no local outlet.",
+     "questions": [
+      "What happens where no paper exists?"
+     ]
+    },
+    {
+     "label": "Ghost newspapers",
+     "saturation": 0.3,
+     "description": "Ties to closures: papers that survive with little reporting.",
+     "questions": [
+      "Is a ghost paper still local news?"
+     ]
+    },
+    {
+     "label": "History of decline",
+     "saturation": 0.6,
+     "description": "Ties to closures: the long fall in newspaper revenue.",
+     "questions": [
+      "When did the decline begin?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "How closures affect trust",
+   "saturation": 0.4,
+   "description": "Connects closures and trust: what happens to trust when a local paper goes.",
+   "questions": [
+    "Do people trust national news less or more after a closure?"
+   ],
+   "children": [
+    {
+     "label": "Turning to national outlets",
+     "saturation": 0.4,
+     "description": "Ties closures to trust: audiences shift sources.",
+     "questions": [
+      "What replaces the local paper?"
+     ]
+    },
+    {
+     "label": "Social media as local source",
+     "saturation": 0.5,
+     "description": "Ties closures to trust: local Facebook groups and rumors.",
+     "questions": [
+      "How reliable are local groups?"
+     ]
+    },
+    {
+     "label": "Civic effects",
+     "saturation": 0.6,
+     "description": "Ties closures to trust: voting and engagement after closures.",
+     "questions": [
+      "Does civic life change?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Disciplines",
+   "saturation": 0.5,
+   "description": "Fields that study trust and local news.",
+   "questions": [
+    "Which field fits your assignment?"
+   ],
+   "children": [
+    {
+     "label": "Journalism studies",
+     "saturation": 0.6,
+     "description": "Ties to local news: newsroom practice.",
+     "questions": [
+      "What do journalists say?"
+     ]
+    },
+    {
+     "label": "Communication studies",
+     "saturation": 0.6,
+     "description": "Ties to trust: how communication researchers study how audiences judge a source's credibility.",
+     "questions": [
+      "How do audiences decide a source is credible?"
+     ]
+    },
+    {
+     "label": "Economics of media",
+     "saturation": 0.5,
+     "description": "Ties to closures: market forces.",
+     "questions": [
+      "What market forces matter?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Groups affected",
+   "saturation": 0.4,
+   "description": "Who is affected by closures and trust.",
+   "questions": [
+    "Who loses most?"
+   ],
+   "children": [
+    {
+     "label": "Rural communities",
+     "saturation": 0.5,
+     "description": "Ties to closures: rural news deserts.",
+     "questions": [
+      "Why are rural areas hit hard?"
+     ]
+    },
+    {
+     "label": "Older readers",
+     "saturation": 0.3,
+     "description": "Ties to trust: print loyalty.",
+     "questions": [
+      "Do older readers trust differently?"
+     ]
+    },
+    {
+     "label": "Local officials",
+     "saturation": 0.3,
+     "description": "Ties to local news: less scrutiny.",
+     "questions": [
+      "What changes without a watchdog?"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "News deserts",
+   "to": "Social media as local source",
+   "note": "Where no paper exists, local social media groups often become the main source."
+  },
+  {
+   "from": "Erosion of trust in news",
+   "to": "Turning to national outlets",
+   "note": "Losing a local paper may push readers to national outlets they trust less."
+  }
+ ]
+}

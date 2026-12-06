@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\", each described as \"The key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation weakens accountability\": \"whether being cut off, socially or informationally, removes the people who would check our claims\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Meanings of accountability\"), effects (\"How isolation weakens accountability\"), solutions (\"Rebuilding shared truth-seeking\"), decline (\"Losing local and offline checks\"), groups (\"Groups most affected\"), disciplines (\"Disciplines and debates\"), debates (\"Methods disagreement\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to a key idea, e.g. \"Differences across platforms\" (social media), \"Communication research\": \"where most echo chamber and correction studies are published\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"Social epistemology\": \"philosophical field that studies knowledge as something produced and checked by communities\" overlaps \"Philosophy of knowledge\": \"Conceptual work on trust, testimony, and epistemic responsibility\" (which also repeats \"Trust and testimony\")"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Tone and backfire\"); questions ask the student, e.g. \"Which level of accountability fits a sociology essay best, and why?\", and nothing recommends a branch"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "5 cross-branch links, each with a note, e.g. \"Social norms and sanctions\" \u2192 \"Reluctance and social cost\": \"Group norms set how costly it feels to correct someone in public.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "\"Meanings of accountability\"; \"What would a community that holds members accountable look like?\"; \"How isolation weakens accountability\" plus \"Rebuilding shared truth-seeking\": \"proposed ways to restore accountability to truth\""
+    }
+  ]
+}

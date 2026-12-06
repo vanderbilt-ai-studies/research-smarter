@@ -1,0 +1,45 @@
+{
+  "case": "mm-narrow",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: later school start times, sleep, and high school athletes. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Later school start times\" (\"The start-time idea on its own\"), \"Adolescent sleep\" (\"The sleep idea on its own\"), \"High school athletes\" (\"The athlete idea on its own\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Start times and adolescent sleep\": \"Where the start-time and sleep ideas meet: what happens to teens' sleep when schools start later.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What counts as a 'later' start\"), causes (\"Biology of the adolescent body clock\"), effects (\"Size of the sleep gain\"), solutions/change (\"Policy recommendations and state laws\"), reversal (\"Bedtimes shifting later\"... \"shrinking the gain\"), groups affected (\"Who benefits and who doesn't\"), debates (\"Correlation vs causation in injury studies\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "\"Students with jobs or long commutes\": \"Students whose evenings are already full outside school and sport.\" The description doesn't say how this ties to start times or sleep. Only its question does."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Similar-sounding branches cover different ground, e.g. \"Study quality and design\" (start-time studies) vs \"Correlation vs causation in injury studies\" (injury research)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Costs, buses, and logistics\"), and no text calls any branch best or recommends one"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links across branches, each with a note, e.g. \"Later dismissal and later practices\" \u2192 \"Bedtimes shifting later\": \"Later practices are one possible cause of later bedtimes\""
+    },
+    {
+      "text": "The map has no branch that exists only to cover an idea eroding, declining, or being rebuilt or restored when that idea doesn't really grow or decline in this topic (for example \"Erosion of school start times\" or \"Rebuilding athletes' sleep\"). Branches on effects such as sleep loss, sleep debt, or declining performance are fine, and so are branches on changing or reforming start times.",
+      "passed": true,
+      "evidence": "No erosion or rebuilding branches. \"Whether the gain lasts\" is about an effect lasting over time, which is allowed."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: mm-trust
+expected_outcome: |
+  Phase 1 on trust in local news as local newspapers close (issue #33). Trust
+  is an idea that can erode and be rebuilt, so the map shows both directions,
+  plus the #23 checks (key ideas, connections, variety, links). Added in #33.
+
+context:
+  scaffold_script: place-files.sh

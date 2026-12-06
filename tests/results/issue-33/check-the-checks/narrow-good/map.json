@@ -1,0 +1,383 @@
+{
+ "topic": "Later school start times and sleep for high school athletes",
+ "overview": "Research on later school start times and on adolescent sleep is large; research on high school athletes' sleep is smaller, and work joining start times to athletes specifically is thin. Most evidence is observational, and much of it relies on self-reported sleep.",
+ "branches": [
+  {
+   "label": "Later school start times",
+   "saturation": 0.7,
+   "description": "The start-time idea on its own: why schools consider shifting the bell, and what changing it involves.",
+   "sources": [
+    "Marx et al. (2017), Cochrane systematic review of later school start times: https://www.cochrane.org/evidence/CD009467_later-school-start-times-supporting-education-health-and-well-being-high-school-students",
+    "American Academy of Pediatrics policy statement, School Start Times for Adolescents (2014); found in search results, I couldn't open it"
+   ],
+   "questions": [
+    "What counts as a 'later' start, and later than what?"
+   ],
+   "children": [
+    {
+     "label": "Biology of the adolescent body clock",
+     "saturation": 0.8,
+     "description": "Ties start times to the shift in sleep timing that happens in adolescence, which is the usual rationale for later starts.",
+     "questions": [
+      "How settled is the biology compared with the policy debate built on it?"
+     ]
+    },
+    {
+     "label": "Policy recommendations and state laws",
+     "saturation": 0.55,
+     "description": "How medical organizations and some states have pushed for later starts.",
+     "questions": [
+      "Who is making the case for later starts, and on what evidence?"
+     ]
+    },
+    {
+     "label": "Costs, buses, and logistics",
+     "saturation": 0.4,
+     "description": "The practical side of moving start times: transportation, budgets, and staffing.",
+     "questions": [
+      "Which practical barriers show up most often in districts that decided not to change?"
+     ]
+    },
+    {
+     "label": "Academic outcomes of later starts",
+     "saturation": 0.6,
+     "description": "Whether later starts change attendance, tardiness, or grades for students in general.",
+     "questions": [
+      "How would academic outcomes for athletes differ from those for other students, if at all?"
+     ]
+    },
+    {
+     "label": "Family and community views",
+     "saturation": 0.3,
+     "description": "How parents, students, and communities react to start-time changes.",
+     "questions": [
+      "Whose views get measured in start-time decisions, and whose are left out?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Adolescent sleep",
+   "saturation": 0.9,
+   "description": "The sleep idea on its own: how much teens sleep, what shapes it, and how it is measured.",
+   "questions": [
+    "Which aspect of sleep matters most for your topic: how long, how well, or when?"
+   ],
+   "children": [
+    {
+     "label": "How much sleep teens need and get",
+     "saturation": 0.85,
+     "description": "Recommended amounts and how far typical teen sleep falls short.",
+     "questions": [
+      "Where do the recommended hours come from?"
+     ]
+    },
+    {
+     "label": "Measuring sleep: self-report vs devices",
+     "saturation": 0.5,
+     "description": "Questionnaires and sleep diaries versus wrist or body-worn devices, and how the choice affects findings.",
+     "questions": [
+      "How might self-reported sleep differ from device-measured sleep in a busy athlete?"
+     ]
+    },
+    {
+     "label": "Weekend catch-up and social jet lag",
+     "saturation": 0.5,
+     "description": "The gap between school-night and weekend sleep timing.",
+     "questions": [
+      "What does a big weekday-weekend gap tell a researcher?"
+     ]
+    },
+    {
+     "label": "Sleep, mood, and mental health",
+     "saturation": 0.8,
+     "description": "Links between sleep and depression, anxiety, and stress in teens.",
+     "questions": [
+      "How does this crowded area connect to athletes, if it does?"
+     ]
+    },
+    {
+     "label": "Screens, caffeine, and bedtime habits",
+     "saturation": 0.7,
+     "description": "Behaviors that push bedtimes later regardless of school schedules.",
+     "questions": [
+      "How would a study separate bedtime habits from start-time effects?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "High school athletes",
+   "saturation": 0.45,
+   "description": "The athlete idea on its own: what makes student-athletes' days, demands, and sleep different from other students'.",
+   "sources": [
+    "Larson et al. (2026), Frontiers in Sports and Active Living, sleep schedules across training days in 33 adolescent athletes: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1731173/full"
+   ],
+   "questions": [
+    "What makes a high school athlete a distinct group for sleep research?"
+   ],
+   "children": [
+    {
+     "label": "Training load and practice timing",
+     "saturation": 0.4,
+     "description": "How much athletes train and when in the day it happens.",
+     "questions": [
+      "How would you find out when practices actually happen?"
+     ]
+    },
+    {
+     "label": "Competition nights and travel",
+     "saturation": 0.25,
+     "description": "Late games and travel as a source of irregular sleep for athletes.",
+     "questions": [
+      "How often do game nights fall on school nights during a season?"
+     ]
+    },
+    {
+     "label": "Differences by sport and season",
+     "saturation": 0.2,
+     "description": "Whether sleep patterns vary across sports, seasons, or in-season and off-season.",
+     "questions": [
+      "Would a study of one sport tell you about athletes in general?"
+     ]
+    },
+    {
+     "label": "Sex differences among athletes",
+     "saturation": 0.25,
+     "description": "Whether male and female athletes differ in sleep, schedules, or injury patterns.",
+     "questions": [
+      "What would you need to know before comparing groups here?"
+     ]
+    },
+    {
+     "label": "Balancing academics and sport",
+     "saturation": 0.3,
+     "description": "How homework and training compete for the same evening hours.",
+     "questions": [
+      "Where does homework fit in an athlete's evening?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Start times and adolescent sleep",
+   "saturation": 0.75,
+   "description": "Where the start-time and sleep ideas meet: what happens to teens' sleep when schools start later.",
+   "sources": [
+    "Widome et al. (2020), JAMA Pediatrics, five Minnesota high schools: https://jamanetwork.com/journals/jamapediatrics/fullarticle/2765038",
+    "Minges and Redeker (2016), Sleep Medicine Reviews, systematic review of experimental studies; found in search results, I couldn't open it"
+   ],
+   "questions": [
+    "What would convince you that a sleep gain came from the start-time change itself?"
+   ],
+   "children": [
+    {
+     "label": "Size of the sleep gain",
+     "saturation": 0.7,
+     "description": "How many extra minutes students sleep after a delay, across different studies.",
+     "questions": [
+      "How big would a gain need to be to matter for health or performance?"
+     ]
+    },
+    {
+     "label": "Whether the gain lasts",
+     "saturation": 0.4,
+     "description": "Whether extra sleep holds up a year or more after the change.",
+     "questions": [
+      "What would a short follow-up miss?"
+     ]
+    },
+    {
+     "label": "Bedtimes shifting later",
+     "saturation": 0.45,
+     "description": "Whether students go to bed later after a delay, shrinking the gain.",
+     "questions": [
+      "What might push bedtimes later after a schedule change?"
+     ]
+    },
+    {
+     "label": "Study quality and design",
+     "saturation": 0.5,
+     "description": "How few randomized studies exist and what observational designs can and can't show.",
+     "questions": [
+      "Why might randomizing start times be hard to do?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sleep and athletic injury",
+   "saturation": 0.45,
+   "description": "Where sleep meets athletes: whether short or poor sleep is linked to sports injuries in adolescents.",
+   "sources": [
+    "Milewski et al. (2014), Journal of Pediatric Orthopedics, survey of 112 adolescent athletes (PubMed ID 25028798; details confirmed in Europe PMC's database record, journal page not opened)",
+    "Gao et al. (2019), systematic review and meta-analysis, Orthopaedic Journal of Sports Medicine supplement: https://pmc.ncbi.nlm.nih.gov/articles/PMC6446394"
+   ],
+   "questions": [
+    "What would it take to show sleep causes injuries rather than just goes along with them?"
+   ],
+   "children": [
+    {
+     "label": "Chronic short sleep and injury risk",
+     "saturation": 0.45,
+     "description": "Studies comparing injury rates in athletes who usually sleep less versus more.",
+     "questions": [
+      "What else might differ between athletes who sleep more and less?"
+     ]
+    },
+    {
+     "label": "Concussion recovery and sleep",
+     "saturation": 0.35,
+     "description": "Sleep as a factor in how young athletes recover after concussion.",
+     "questions": [
+      "Is sleep a cause, a symptom, or both here?"
+     ]
+    },
+    {
+     "label": "Correlation vs causation in injury studies",
+     "saturation": 0.3,
+     "description": "The limits of survey-based and retrospective injury research.",
+     "questions": [
+      "Which study design would answer the causal question best?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sleep and athletic performance",
+   "saturation": 0.55,
+   "description": "Where sleep meets athletes: how sleep relates to speed, accuracy, reaction time, and recovery.",
+   "questions": [
+    "Are performance studies on adults or college athletes a fair stand-in for high schoolers?"
+   ],
+   "children": [
+    {
+     "label": "Reaction time, accuracy, and speed",
+     "saturation": 0.5,
+     "description": "Measured skills that studies link to sleep amount.",
+     "questions": [
+      "Which performance measure would matter most in your sport of interest?"
+     ]
+    },
+    {
+     "label": "Sleep extension studies",
+     "saturation": 0.4,
+     "description": "Studies that ask athletes to sleep more and track changes, mostly in older athletes.",
+     "questions": [
+      "What would change if these were done with high schoolers?"
+     ]
+    },
+    {
+     "label": "Recovery and fatigue",
+     "saturation": 0.45,
+     "description": "Sleep as part of recovery between training sessions.",
+     "questions": [
+      "How is 'recovery' measured in these studies?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Start times and the sports schedule",
+   "saturation": 0.15,
+   "description": "Where start times meet athletes: what a later bell does to practices, games, and athletes' evenings.",
+   "sources": [
+    "Reports from districts, coaches, and athletic associations on schedule changes (mostly news and practitioner pieces, not studies)",
+    "National Federation of State High School Associations story on later class times and activity schedules; found in search results, I couldn't open it"
+   ],
+   "questions": [
+    "What kind of evidence exists here, and what kind is missing?"
+   ],
+   "children": [
+    {
+     "label": "Later dismissal and later practices",
+     "saturation": 0.15,
+     "description": "Whether a later end to the school day pushes practices and games into the evening.",
+     "questions": [
+      "How could you find out what actually happened to practice times after a change?"
+     ]
+    },
+    {
+     "label": "Early-morning practices as a workaround",
+     "saturation": 0.1,
+     "description": "Teams moving practice before school to avoid late evenings.",
+     "questions": [
+      "What would early practice mean for the sleep a later start was meant to add?"
+     ]
+    },
+    {
+     "label": "Missed class time for away games",
+     "saturation": 0.15,
+     "description": "Athletes leaving class early for travel when the day ends later.",
+     "questions": [
+      "Who tracks this, and where would the records be?"
+     ]
+    },
+    {
+     "label": "Coaches' and athletic directors' views",
+     "saturation": 0.15,
+     "description": "How the people running athletics see start-time changes.",
+     "questions": [
+      "How would you treat opinions as evidence in a literature review?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Who benefits and who doesn't",
+   "saturation": 0.25,
+   "description": "Ties all three ideas to equity: whether later starts and their effects on sleep land differently for different athletes and students.",
+   "questions": [
+    "Which groups of athletes are missing from the studies you've seen so far?"
+   ],
+   "children": [
+    {
+     "label": "Students with jobs or long commutes",
+     "saturation": 0.2,
+     "description": "Students whose evenings are already full outside school and sport.",
+     "questions": [
+      "How would a later day interact with other commitments?"
+     ]
+    },
+    {
+     "label": "Rural and urban districts",
+     "saturation": 0.2,
+     "description": "Whether travel distances and resources change how start times play out.",
+     "questions": [
+      "Where were most of the studies you've seen done?"
+     ]
+    },
+    {
+     "label": "Lower-income students",
+     "saturation": 0.3,
+     "description": "Whether family income shapes sleep and schedule effects.",
+     "questions": [
+      "What might a study need to measure to see income effects?"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Later dismissal and later practices",
+   "to": "Bedtimes shifting later",
+   "note": "Later practices are one possible cause of later bedtimes, which would shrink a start-time sleep gain."
+  },
+  {
+   "from": "Measuring sleep: self-report vs devices",
+   "to": "Correlation vs causation in injury studies",
+   "note": "How sleep is measured shapes how confidently injury studies can tie sleep to injury."
+  },
+  {
+   "from": "Competition nights and travel",
+   "to": "Size of the sleep gain",
+   "note": "Sleep lost on game nights bears on whether athletes see the same weekly gain as other students."
+  },
+  {
+   "from": "Biology of the adolescent body clock",
+   "to": "Early-morning practices as a workaround",
+   "note": "The adolescent shift in sleep timing is the reason early practices could cut sleep the way early classes do."
+  }
+ ]
+}
