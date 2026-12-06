@@ -20,7 +20,7 @@
 
 - **Baseline:** the skill as of commit `2195747`, copied to
   `research-smarter-workspace/issue-28/baseline-skill/`.
-- **Final version:** committed as `(filled in after commit)`.
+- **Final version:** committed as `b96b33d`.
 - **In-between versions:**
   - **Round 1:** the full change, run on all five cases.
   - **Round 2:** an open question in the log is quoted and the user is

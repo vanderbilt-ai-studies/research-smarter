@@ -204,6 +204,7 @@ skill's files are identical.
   the main parts are, explains how such work is usually organized and asks
   about the student's choices, never writes headings or slide titles, and
   saves the student's outline word for word
+  ([`b96b33d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/b96b33d))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).
