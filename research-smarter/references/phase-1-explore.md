@@ -31,7 +31,8 @@ challenge one specific claim (SKILL.md, principle 5).
 ### 2. Mind map
 
 Build the interactive mind map of possible angles, following `mind-map.md`.
-Each branch is an angle the user could take, colored by how crowded it is.
+It covers every relevant avenue, built from the key ideas in the user's
+topic, each colored by how crowded it is.
 It lives in the notebook, below the question and drafts, so after the
 briefing say the fixed mind map sentence (`notebook.md`) telling them to open
 the notebook and scroll down to it. Then ask the user to explore it and tell you which direction interests them,

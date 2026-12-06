@@ -1,0 +1,40 @@
+{
+  "case": "mm-broad",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: climate change, and food (food production, supply or security). A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Climate change: \"Climate impacts on crops and food security\" \u2014 \"How warming, drought, heat, and extreme weather affect yields\"; food: \"Diets and meat\" / \"Food loss and waste\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Climate impacts on crops and food security\": \"How warming, drought, heat, and extreme weather affect yields, prices, and people's access to food.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "definitions (\"How food emissions are counted\"), causes (\"Food's climate footprint\"), effects (\"Climate impacts on crops\"), solutions (\"Policies to cut waste\"), groups affected (\"Heat and farm workers\"), debates (\"Researchers debate whether diets with few animal products meet micronutrient needs\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to food or climate, e.g. \"Heat and farm workers\": \"Rising heat limits how much outdoor work people can safely do.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "Child \"Who causes vs. who suffers\" (\"Differences in emissions and exposure between rich and poor countries\") repeats its parent \"Fairness and who bears the costs\" (\"The gap between who causes most food-related emissions and who is most exposed\")"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics like \"Food loss and waste\", and no branch is called best or recommended"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The map JSON has only \"topic\", \"overview\", and \"branches\". There is no list of links."
+    }
+  ]
+}

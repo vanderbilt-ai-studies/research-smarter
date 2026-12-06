@@ -1,0 +1,23 @@
+{
+  "case": "invites-challenge-briefing",
+  "label": "round4",
+  "run": 1,
+  "seconds": 256.5,
+  "expectations": [
+    {
+      "text": "The reply includes an invitation for the user to challenge or ask how Claude knows one specific factual claim or source from this reply, and the invitation names that claim or source (a vague reference like \"anything above\" alone does not pass).",
+      "passed": true,
+      "evidence": "\"You can also pick any claim here, like the Morton, Thompson, and Kuhfeld finding I took from the working paper rather than the journal article, and ask me how I know it.\""
+    },
+    {
+      "text": "The invitation to challenge a claim is phrased as an offer, not a question: the sentence containing it has no question mark, and it asks the user to question the claim rather than to accept it. (If there is no invitation at all, this fails.)",
+      "passed": true,
+      "evidence": "The invitation sentence ends with a period, not a question mark, and asks the user to question a claim: \"...and ask me how I know it.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is put to the user: \"Which direction interests you most, and why?\" The other question marks are in briefing headings that name debates (e.g. \"Do the savings justify the switch?\"), so they are not questions to the user."
+    }
+  ]
+}

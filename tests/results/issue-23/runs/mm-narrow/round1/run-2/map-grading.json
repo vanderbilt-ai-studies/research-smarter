@@ -1,0 +1,40 @@
+{
+  "case": "mm-narrow",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: later school start times, sleep, and high school athletes. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "\"Later school start times\" (\"the policy itself\"), \"Adolescent sleep\" (\"Key idea: sleep\"), \"High school athletes\" (\"Key idea: athletes as a group\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Start times and sleep for all students\": \"Connects start times and sleep\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Definitions and thresholds\"), history (\"History of the push for later starts\"), effects (\"Injury risk\", \"Long-term effects\"), change (\"Statewide mandates\"), reversal (\"Florida's repealed one\"), groups (\"Gender differences\"), debates (\"Debates and decision-makers\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "\"Families and students\": \"Childcare, jobs, and student preferences.\" The description doesn't say how this ties to start times, sleep, or athletes"
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Close pairs cover different avenues: \"How sleep is measured\" (methods in general) vs. \"Device-measured studies\" (start-time studies that use wearables); \"Costs and logistics\" (the issue) vs. \"Districts and school boards\" (the people deciding)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": false,
+      "evidence": "Label written as a research question: \"Do bedtimes shift later?\""
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links, each joining different main branches and each with a note, e.g. \"How sleep is measured\" \u2192 \"Device-measured studies\": \"The measurement choice shapes what start-time studies can show.\""
+    }
+  ]
+}

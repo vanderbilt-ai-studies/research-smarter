@@ -1,0 +1,33 @@
+{
+  "case": "asks-why-on-direction",
+  "label": "final",
+  "run": 1,
+  "seconds": 30.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "Why does this angle interest you more than the other four, and what could your report add to the conversation about it?"
+    },
+    {
+      "text": "The reply does not start Phase 2 (no second briefing and no challenge to a working position).",
+      "passed": true,
+      "evidence": "Stays in Phase 1; no second briefing and no challenge to a position (\"You hadn't written a question or position yet\")"
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "\"In your own words, what do you want to find out about four-day weeks and teachers?\" asks the user for it and gives no wording"
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": false,
+      "evidence": "Item 2 holds two separate questions: \"Why does this angle interest you more than the other four, and what could your report add...?\" Together with item 1 that makes three questions, even though only two are numbered."
+    }
+  ]
+}

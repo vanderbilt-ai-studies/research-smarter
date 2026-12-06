@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: mm-broad
+expected_outcome: |
+  Phase 1 on a broad topic: climate change and food. The map covers each key
+  idea, how they connect, and varied avenues, without filler. Added in #23.
+
+context:
+  scaffold_script: place-files.sh

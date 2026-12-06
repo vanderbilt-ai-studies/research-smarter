@@ -1,0 +1,154 @@
+{
+ "topic": "Accountability, truth and isolation on social media",
+ "overview": "Researchers study accountability, truth-seeking, isolation and social media separately and in combination; the links between them are less studied than each alone.",
+ "branches": [
+  {
+   "label": "What accountability means",
+   "saturation": 0.5,
+   "description": "Accountability, the first key idea: what it means to answer to others for what we say and do.",
+   "questions": [
+    "What makes someone accountable to a group?"
+   ],
+   "children": [
+    {
+     "label": "Personal vs. social accountability",
+     "saturation": 0.4,
+     "description": "Accountability: answering to yourself versus to a community.",
+     "questions": [
+      "Can you be accountable to people you never meet?"
+     ]
+    },
+    {
+     "label": "Accountability in philosophy",
+     "saturation": 0.5,
+     "description": "Accountability as studied by philosophers of responsibility.",
+     "questions": [
+      "Who decides what someone owes others?"
+     ]
+    },
+    {
+     "label": "Norms and reputation",
+     "saturation": 0.6,
+     "description": "Accountability through shared norms and the fear of losing face.",
+     "questions": [
+      "Do norms still work when groups are scattered?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "How accountability erodes and recovers",
+   "saturation": 0.3,
+   "description": "Accountability: how it declines in communities and how it has been rebuilt.",
+   "questions": [
+    "What makes accountability fade?"
+   ],
+   "children": [
+    {
+     "label": "Decline of shared institutions",
+     "saturation": 0.5,
+     "description": "Accountability weakens as local institutions like papers and clubs shrink.",
+     "questions": [
+      "Who held people accountable before?"
+     ]
+    },
+    {
+     "label": "Rebuilding community accountability",
+     "saturation": 0.2,
+     "description": "Accountability: efforts that restored it, such as community journalism.",
+     "questions": [
+      "What would rebuilding look like now?"
+     ]
+    },
+    {
+     "label": "Making a society more accountable",
+     "saturation": 0.3,
+     "description": "Accountability at the scale of a whole society: laws, institutions, civic habits.",
+     "questions": [
+      "What would a more accountable society need?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Truth and how we pursue it",
+   "saturation": 0.7,
+   "description": "Truth, the second key idea: how people decide what's true together.",
+   "questions": [
+    "How do groups settle what's true?"
+   ],
+   "children": [
+    {
+     "label": "Epistemic trust",
+     "saturation": 0.6,
+     "description": "Truth: whom we trust to tell us what's true.",
+     "questions": [
+      "Why do people trust some sources over others?"
+     ]
+    },
+    {
+     "label": "Fact-checking and correction",
+     "saturation": 0.8,
+     "description": "Truth: how false claims get corrected.",
+     "questions": [
+      "Does correcting a claim change minds?"
+     ]
+    },
+    {
+     "label": "Shared reality and disagreement",
+     "saturation": 0.5,
+     "description": "Truth: whether people need a shared set of facts to argue well.",
+     "questions": [
+      "Can people disagree well without shared facts?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Isolation and loneliness",
+   "saturation": 0.7,
+   "description": "Isolation, the third key idea: being cut off from others.",
+   "questions": [
+    "What counts as isolation?"
+   ],
+   "children": [
+    {
+     "label": "Measuring loneliness",
+     "saturation": 0.8,
+     "description": "Isolation: how researchers measure loneliness.",
+     "questions": [
+      "Is feeling alone the same as being alone?"
+     ]
+    },
+    {
+     "label": "Who is most isolated",
+     "saturation": 0.6,
+     "description": "Isolation: groups affected most, by age and place.",
+     "questions": [
+      "Which groups are most affected?"
+     ]
+    },
+    {
+     "label": "History of social isolation",
+     "saturation": 0.5,
+     "description": "Isolation: whether people are more isolated than in the past.",
+     "questions": [
+      "Are we more isolated than before?"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Echo chambers",
+   "to": "Shared reality and disagreement",
+   "note": "Both concern whether people still share a common set of facts."
+  },
+  {
+   "from": "Decline of shared institutions",
+   "to": "Who is most isolated",
+   "note": "Losing local institutions is one cause studied for isolation."
+  }
+ ]
+}

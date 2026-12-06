@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability as a social process\", \"The pursuit of truth\", \"Social media platforms\", \"Isolation and loneliness\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Echo chambers and filter bubbles\": \"Connects social media and isolation: whether platforms cut people off from opposing views.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "definitions: \"Meanings of accountability\"; effects: \"Isolation's effect on truth-seeking\"; solutions: \"Rebuilding shared spaces\"; decline: \"Weakening offline communities\"; groups: \"Groups most affected by isolation\"; debates: \"Post-truth debates\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to a key idea, e.g. \"Accountability: ...\", \"Isolation: ...\", \"Connects accountability and social media: ...\"; no off-topic branch"
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"Algorithms and feeds\" asks \"How much of what people see is chosen by the algorithm versus by themselves?\", which is the same avenue as \"Self-selection versus algorithms\". The link note confirms it: \"Both examine how much of what users see is chosen by feed ranking.\""
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Content moderation\"). The overview only says some work is \"thinner and more scattered\" and recommends no branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "5 links, each joining branches under different main branches with a note, e.g. \"Norms and informal sanctions\" \u2192 \"Call-out and cancel culture\": \"Both concern how groups enforce norms through approval, shame, and exclusion\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "meaning: \"Meanings of accountability\"; becoming more accountable: \"What would a space that holds people accountable to truth need to have?\"; decline and reversal: \"Weakening offline communities\" (\"Did offline communities ever hold people accountable to truth\") and \"Rebuilding shared spaces\""
+    }
+  ]
+}

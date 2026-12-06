@@ -191,6 +191,10 @@ skill's files are identical.
 - [#32](https://github.com/vanderbilt-ai-studies/research-smarter/issues/32):
   Phase 1 tells the student the mind map is in the notebook and to scroll
   down to it, in one fixed sentence
+- [#23](https://github.com/vanderbilt-ai-studies/research-smarter/issues/23):
+  a fuller mind map, built from the key ideas in the student's topic: 6–10
+  main avenues with 3–6 narrower ones each, many kinds of avenue, and dashed
+  lines connecting strongly related branches
 
 Every result and its commit are in the
 [results index](tests/results/README.md).

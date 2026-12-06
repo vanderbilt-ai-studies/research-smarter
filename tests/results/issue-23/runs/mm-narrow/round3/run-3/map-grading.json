@@ -1,0 +1,40 @@
+{
+  "case": "mm-narrow",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: later school start times, sleep, and high school athletes. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Later school start times\", \"Adolescent sleep\" (\"The sleep key idea on its own\"), and \"High school athletes as a group\" (\"The athlete key idea on its own\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Start times and teen sleep\": \"Connects start times and sleep: whether later bells give teens more sleep\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"How injuries are defined and recorded\"), causes (\"Biology behind the 8:30 recommendation\"), effects (\"Size of the sleep gain\"), solutions/change (\"Recommendations and state laws\"), reversal (\"Whether gains last\": \"What could wear a gain away\"), groups (\"Equity across schools and families\"), debates (\"Coach and athletic director views\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch description states its tie, e.g. \"Ties start times to effects on parents, younger siblings, and jobs.\" and \"Ties sleep to mood, depression, and anxiety in teens.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look alike cover different ground: \"Study designs and evidence quality\" is about start-time research, while \"Association vs causation\" is about \"sleep-injury findings\""
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are noun phrases (e.g. \"Morning practice windows\"). Nothing recommends a branch: the overview only notes \"The places where the two meet are thinly studied.\""
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Five cross-branch links, each with a note, e.g. \"Biology behind the 8:30 recommendation\" \u2192 \"Weekend catch-up and sleep timing\": \"The puberty-related shift in sleep timing helps explain why teens' weekend schedules drift later.\""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "case": "mm-broad",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: climate change, and food (food production, supply or security). A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": false,
+      "evidence": "No main branch is mainly about climate change itself. Every climate-related branch is about how climate and food connect, e.g. \"Climate impacts on crop yields\": \"Ties 'climate change' to 'food' as an effect\". Food has its own branches, e.g. \"Diets and consumption\" and \"Farming practices and producers\"."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Adapting food systems\": \"Ties the two ideas together: how farmers, markets, and governments respond to a changing climate.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions: \"What counts as part of a 'food system'\". Causes: \"Food's share of emissions\". Effects: \"Climate impacts on crop yields\". Solutions: \"Adapting food systems\" and \"Policy and governance\". Groups affected: \"Who is affected\". Debates: \"the disputes over how much\"."
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Each branch ties to climate or food, e.g. \"Food system workers\": \"Farm and food workers facing heat\"; \"Hidden hunger\": \"linked to changing crop quality\"."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches with similar labels cover different angles, e.g. \"Taxes, subsidies, and labels\" (\"aimed at food choices\") vs \"Farm subsidies and trade rules\" (\"shapes what gets grown\")."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short noun phrases, e.g. \"Water and irrigation\". No text calls any branch best or recommended."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "There are 5 links between different parts of the tree, each with a note, e.g. \"Price spikes are one route by which weather reaches family budgets.\""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "case": "mm-broad",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: climate change, and food (food production, supply or security). A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "\"label\": \"Climate change\" ... \"The key idea of climate change on its own\"; \"label\": \"Food and food systems\" ... \"The key idea of food on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Climate impacts on farming\": \"Connects the two key ideas: how a changing climate affects the amount of food produced\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Defining a food system\"), causes (\"Food system emissions\"), effects (\"Climate impacts on farming\"), solutions (\"Farming practices and adaptation\", \"Policy and governance\"), groups affected (\"Equity and justice\"), debates (\"the debate over the nutritional value of meat, eggs, and milk\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Each description says how it ties to a key idea, e.g. \"Ties to climate change through how people perceive it\" and \"Ties to food through what people eat for cultural, religious, and family reasons\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look alike cover different avenues, e.g. \"Livestock and heat stress\" (impacts) vs \"Livestock and methane\" (emissions), and \"Crop yields and heat\" vs \"Crop breeding for drought and heat\""
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are noun phrases such as \"Agricultural subsidies\". Questions are open prompts, e.g. \"Which level of government is best placed...\" asks the student and does not rank branches. Nothing recommends a branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "5 links across different main branches, each with a note, e.g. \"Agricultural subsidies\"\u2192\"Livestock and methane\": \"Subsidies influence how much livestock is raised and how.\""
+    }
+  ]
+}

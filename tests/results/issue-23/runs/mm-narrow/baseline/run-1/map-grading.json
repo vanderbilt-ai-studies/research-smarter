@@ -1,0 +1,40 @@
+{
+  "case": "mm-narrow",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: later school start times, sleep, and high school athletes. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Start times: \"Trade-offs of changing start times\"; sleep: \"Start times and sleep duration\" (\"whether students sleep more\"); athletes: \"Athletes' schedules and sleep\" (\"How practice, competition, and travel timing shape when athletes sleep\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Start-time changes and athletes\": \"Studies looking specifically at athletes when a school's start time changes.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Effects (\"Sleep loss and sports injury\"), causes (\"Late training and competition can push bedtimes later\"), solutions/change (\"Start-time changes and athletes\"), groups affected (\"Family and work schedules\"), debates (\"Trade-offs of changing start times\"), reversal (\"Whether the gains last\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "\"Transportation and budgets\": \"Bus schedules are often cited as the main obstacle.\" The description doesn't tie this to start times, sleep or athletes, and the map itself asks \"Is this relevant to athletes' sleep, or a separate issue?\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"Measured vs. self-reported sleep\" (\"measured by devices or reported by students\") overlaps with \"How injuries and sleep are recorded\" (\"surveys, athletic trainer records, or devices\")"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics such as \"Concussion and recovery\". \"The most studied angle\" describes the research and doesn't recommend a branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The map has no links list. The JSON contains only \"topic\", \"overview\" and \"branches\"."
+    }
+  ]
+}

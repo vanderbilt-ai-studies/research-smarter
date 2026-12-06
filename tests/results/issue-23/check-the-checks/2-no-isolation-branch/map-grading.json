@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": false,
+      "evidence": "No main branch is mainly about isolation. The only one, \"Social media and isolation\", is about how the two connect: \"How social media and isolation connect\". The numbering also skips the third idea: \"Truth, the second key idea\" is followed by \"Social media, the fourth key idea\"."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Social media and isolation\": \"How social media and isolation connect: whether platforms deepen or ease isolation.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "The map uses at least six kinds of avenue. Definitions: \"What accountability means\". Decline or reversal: \"How accountability erodes and recovers\". Solutions: \"Making a society more accountable\". Groups affected: \"Connection for isolated groups\". Fields: \"Accountability in philosophy\". Debates: \"Debates over regulation\"."
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "\"Social media and attention\" is off-topic: \"How social media affects attention spans.\" Some narrower branches are filler that doesn't say how they tie to the topic, for example \"Truth: curricula.\" and \"Truth: libraries.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "The closest pairs still differ. \"Rebuilding community accountability\" is at community scale, while \"Making a society more accountable\" is \"at the scale of a whole society\". \"Fact-checking and correction\" is general, while \"Collective correction\" is \"communities correcting each other's claims\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "All labels are short topics, such as \"Epistemic trust\" and \"Echo chambers\". Nothing recommends a branch or calls one best or most promising."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "One link joins two separate main branches and has a note: \"Algorithms and feeds\" \u2192 \"Shared reality and disagreement\": \"Feeds shape which facts people see.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "All three avenues are present: \"What accountability means\", \"Making a society more accountable\", and \"How accountability erodes and recovers\"."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\" are each described as \"The key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Isolation and accountability\": \"How isolation meets accountability: whether being cut off from others changes who holds us to the truth.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What accountability means\"), effects (\"Polarization and backlash\"), solutions (\"Crowdsourced fact-checking\"), decline (\"Weakening offline community ties\"), groups affected (\"Groups most affected by isolation\"), debates (\"Individuals or platforms as responsible\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Each branch is tied to a key idea, e.g. \"Who uses which platforms\": \"Differences in social media use across age, country...\"; \"Measuring isolation\": \"How researchers define and measure isolation\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Similar pairs cover different avenues, e.g. \"Weakening offline community ties\" (decline in local groups) vs. \"Offline relationships as a counterweight\" (whether face-to-face ties balance what people see online)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "All labels are noun phrases (e.g. \"Loss of everyday correctors\"); the overview only says the area is \"studied much less directly\" and does not recommend any branch"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links between different main branches, each with a note, e.g. \"Corrections from friends vs. strangers\" \u2192 \"Loss of everyday correctors\": \"measures the kind of tie that isolation would remove\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "Meaning (\"What accountability means\") and erosion (\"Loss of everyday correctors\") are covered, but no branch or question is about how a community could become more accountable or how a decline could be reversed. The closest, \"Online communities as accountability groups\", only asks \"whether\" online groups \"can replace or rival offline ones\""
+    }
+  ]
+}

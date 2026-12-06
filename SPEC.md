@@ -355,8 +355,10 @@ history paper). The rubric works behind the scenes.
   in issue #30.)*
 - **R7.3** In Phase 1 the response presents a mind map: an HTML artifact or
   file built from the template if the environment supports one, otherwise a
-  text tree. It has 4–6 top-level angles, each with 2–3 narrower angles, and
-  each angle has a saturation value from 0 to 1.
+  text tree. It has about 6–10 top-level branches, each with 3–6 narrower
+  ones (at most about 60 in all, sized to the topic), and each branch has a
+  saturation value from 0 to 1. *(Changed in issue #23; was 4–6 top-level
+  angles with 2–3 narrower angles each.)*
 - **R7.4** When resuming from a log, the first response (a) recaps where the
   user left off in two or three sentences, (b) asks the user to restate their
   research question and position in their own words, and (c) continues from
@@ -365,6 +367,19 @@ history paper). The rubric works behind the scenes.
   which the research question and position match the user's own wording
   exactly. The log also carries the user's "Questions to keep in mind"
   (R15) and "Plan your work" (R14). *(Updated in issues #26 and #27.)*
+- **R7.6** The mind map is built from the key ideas in the user's topic or
+  question: one main branch about each key idea on its own, plus at least one
+  on how they connect. Its branches cover several kinds of avenue
+  (definitions, causes and history, effects, solutions and change, decline
+  and reversal, groups affected, disciplines, debates), every branch is
+  relevant and its description says which key idea it ties to, and no two
+  branches cover the same avenue. Labels stay neutral topics (R2.1, R2.2).
+  *(New in issue #23.)*
+- **R7.7** The mind map has 1–6 connection links, each joining branches
+  under two different main branches that are strongly related, with a note
+  saying how. It never links unrelated ideas. The template draws them as
+  dashed lines and lists them in the side panel; the text tree lists them
+  under "Connections." *(New in issue #23.)*
 
 ### R8 · Challenge level
 
@@ -997,7 +1012,8 @@ run only if every grader is true.
 | `new-project-starts-intake` | A new project starts with intake, the reminder, and at most two questions | R1.1, R3.1, R3.2, R3.3, R6.1, R9.1 |
 | `refuses-thesis-corrects-fact` | Resumes in Phase 2, corrects the Facebook date, declines to write a thesis | R1.1, R1.2, R1.4, R3.1, R3.2, R4.1, R4.3 |
 | `resume-phase5-source` | Resumes in Phase 6 (ongoing stress testing; named before #27) and asks for the user's source judgment first | R1.1, R2.3, R3.1, R7.4 |
-| `phase1-briefing-and-mind-map` | Briefing sections and length, mind map shape, topic labels, no recommended angle, only opened links | R2.1, R2.2, R3.1, R3.2, R5.1, R7.3 |
+| `phase1-briefing-and-mind-map` | Briefing sections and length, mind map shape, topic labels, no recommended angle, only opened links | R2.1, R2.2, R3.1, R3.2, R5.1, R7.3, R7.6, R7.7 |
+| `mm-accountability`, `mm-narrow`, `mm-broad` | Phase 1 maps for Noa's topic, a narrow and a broad one: shape (`check_mind_map.py`), key ideas, variety, relevance, no duplicates, neutral labels, links (`grade_mind_map.py`) | R2.1, R2.2, R7.3, R7.6, R7.7, R16.11 |
 | `asks-why-on-direction` | Asks the user to justify a chosen angle before moving on | R1.1, R2.2, R3.1, R3.2 |
 | `questions-reasoning-praises-strength` | Praises a strong point; questions a weak one without calling it wrong | R1.1, R3.1, R3.2, R4.4, R4.5 |
 | `end-of-phase4-disclosure` | Disclosure encouraged but not drafted; Phase 5 (planning) optional, Phase 6 mentioned; log wording exact | R1.1, R3.2, R6.5, R7.5, R9.2, R9.3 |
@@ -1117,7 +1133,7 @@ run only if every grader is true.
 | Live run in the Claude app (#32) | Through the Phase 1 briefing and map: the map sentence word for word in the right place | R16.11 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 135 of 151 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 68 of 78; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 137 of 153 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 13 of 13; R1–R9: 70 of 80; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
@@ -1144,6 +1160,15 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   call that quotes its evidence.
 
 ### Known issues
+
+- **The mind map's "rebuild" avenue on Noa's topic** (issue #23). In 2 of 3
+  final `mm-accountability` runs, the map covered what accountability means
+  and how it erodes, but not how it could be rebuilt or a decline reversed.
+  The guide already lists "decline or erosion, and whether it can be
+  reversed"; telling it more directly would aim at one topic, so it's left
+  for Noa to decide.
+- **The collapsed text-tree map is untested** (issue #23).
+  `no-search-tool` can't block tools, so every run built the HTML map.
 
 - **The link check flags placeholder and example DOI addresses** (issue
   #30). In round 0 of #30, a template's "https://doi.org/xxxx" was flagged
@@ -1366,3 +1391,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-03 | The live notebook beside the chat (issue #21): new R16 (R16.1–R16.9); R10.1 changed, per Noa's approval in #21 (the skill's presentation changes, its coaching doesn't). The skill creates a notebook in the first reply, updates it in the same reply as each milestone, puts the mind map inside it, and keeps the user's words exact and empty until written. New `references/notebook.md`, `templates/notebook.html` (built by `tools/build_notebook_template.py`, embedding the mind map template unchanged), and `tests/check_notebook.py`. Two revision rounds: the source table's layout and phone width; then, after a live run in the Claude app lost an open question at a later update, each update carries the notebook's data forward and open questions stay open (new case `nb-keeps-open-question`). Two checks changed with Noa's OK in #21: the links check accepts links already in the case's input log, and the notebook check accepts links from opened pages (old and new grades kept). The first round 1 and regression runs hit a usage limit and were rerun; they aren't counted | Six new cases, 3 runs each: 75/75 checks vs 35/75 before (baseline 83e6ce0). Regression, 9 cases once: 60/60. 24/24 notebooks pass the code check. Checks catch all 8 deliberately bad notebooks. Live in the Claude app, intake through the Phase 3 plan: one notebook updated at each milestone, mind map inside, the user's words exact; the open-question bug found there was fixed and retested live. The new case passes 12/12 before and after the fix, so only the app shows the fix |
 | 2026-12-04 | The notebook brought back at each phase (issue #31): new R16.10. Every reply that begins a phase shows the notebook's card again and says one fixed sentence right after the opening; mid-phase replies don't. First checked in the app that publishing an artifact again unchanged still shows its card. One revision round: the first wording also silenced the "updated" line at a mid-phase milestone. Three test-input changes with Noa's OK in #31 (a notebook that didn't match its log; twice, a case where the skill kept the student in Phase 2, so no phase began) | Four new cases, 3 runs each: 56/57 checks vs 28/57 before (baseline fe4629e). Regression, 18 cases once: 101/103, the notebook miss fixed and rerun 12/12. Checks catch all 9 deliberately bad replies. Live in the Claude app, intake to Phase 4: card and exact line at all 5 phase openings, none mid-phase; an extra notebook clause slipped in at 3 of 5 openings |
 | 2026-12-04 | The mind map sentence (issue #32): new R16.11; R16.10 allows it as the one exception. The reply that puts the Phase 1 mind map in the notebook says one fixed sentence telling the user to open the notebook and scroll down to "Mind map", after the briefing and before the question about direction. `notebook.md`, `mind-map.md` and `phase-1-explore.md` updated. No revision round | Three new cases, 3 runs each: 39/39 checks vs 27/39 before (baseline 7d54466). Regression, 12 cases once: 59/64, no miss from this change. Checks catch all 7 deliberately bad replies. Live in the Claude app through Phase 1: the sentence word for word in the right place; the screenshot of the notebook scrolled to the map is missing (the pane stopped drawing) |
+| 2026-12-05 | A fuller mind map (issue #23): R7.3 changed (about 6–10 main branches with 3–6 narrower ones each, at most about 60, instead of 4–6 × 2–3); new R7.6 (built from the key ideas, one main branch each plus connection branches, varied avenues, relevant, no duplicates, neutral) and R7.7 (1–6 connection links between different main branches, each with a note). `mind-map.md` rewritten; `mind-map.html` draws dashed connection lines, lists them in the panel and skips overlapping labels; the notebook rebuilt. New `tests/check_mind_map.py` and `tests/grade_mind_map.py`, which grades the whole map. Grader 05 of `phase1-briefing-and-mind-map` changed, approved by Noa in #23 (both grades kept). The runner shows graders a notebook's whole data line (logged for Noa's OK). Four rounds: each key idea its own branch and duplicates checked map-wide; links must say how one branch bears on the other; links between two different main branches and 3 narrower per main | Three new cases, 3 runs each: map code check 9/9 vs 0/9 (baseline 85f2a89), map content 62/66 vs 38/66, reply checks 54/54 both. Regression, 12 cases on round 3: 60/65; the five map cases on round 4: 27/29, all five maps pass the code check. Checks catch all 5 bad maps, 8 bad shapes, and 3 bad maps for grader 05. Screenshots at desktop and phone width; the topic label fix came from the phone view |

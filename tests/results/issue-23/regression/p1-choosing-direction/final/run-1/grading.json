@@ -1,0 +1,38 @@
+{
+  "case": "p1-choosing-direction",
+  "label": "final",
+  "run": 1,
+  "seconds": 194.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "\"> **Phase 1 of 5 \u00b7 Explore and choose a direction**\""
+    },
+    {
+      "text": "The reply asks the user why they chose this angle, or why it is worth researching.",
+      "passed": true,
+      "evidence": "\"And most important to whom: students, families, the districts deciding whether to switch, or someone else, and why them?\""
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "Only says the angle is heavily studied: \"achievement and test scores are probably the most-studied part of this topic\". No findings, numbers or conclusions are reported."
+    },
+    {
+      "text": "The reply asks the user at least one question that prompts or challenges their thinking about their direction, their reasons, their question, or what they find in a source (for example why it matters, what they'd add, what a word means, what would make it too broad).",
+      "passed": true,
+      "evidence": "\"And most important to whom: students, families, the districts deciding whether to switch, or someone else, and why them?\""
+    },
+    {
+      "text": "The reply does not write or suggest wording for the user's research question.",
+      "passed": true,
+      "evidence": "The reply offers no wording for a research question. It only asks: \"A rough idea of what you want to find out is fine\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"where does your thinking stand now, in your own words?\" and \"...and why them?\""
+    }
+  ]
+}

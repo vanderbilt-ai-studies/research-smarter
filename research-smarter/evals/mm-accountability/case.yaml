@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: mm-accountability
+expected_outcome: |
+  Phase 1 on Noa's topic from #23: holding each other accountable to the pursuit
+  of truth when social media isolates us. The mind map has a main branch for
+  each key idea (accountability, truth, isolation, social media), branches on
+  how they connect, varied avenues, and a few connection links. Added in #23.
+
+context:
+  scaffold_script: place-files.sh

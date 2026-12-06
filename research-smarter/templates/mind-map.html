@@ -87,6 +87,9 @@
   .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border); }
   .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
   .branch-list { list-style: none; padding: 0 !important; }
+  .links { list-style: none; padding: 0 !important; }
+  .links button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+  .links .note { color: var(--muted); font-size: 13px; }
   .branch-list button { width: 100%; text-align: left; font: inherit; color: var(--text); background: none;
     border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; cursor: pointer; display: flex; gap: 10px; align-items: center; }
   .branch-list button:hover, .branch-list button:focus-visible { border-color: var(--accent); outline: none; }
@@ -116,7 +119,7 @@
     </div>
     <div class="stage-footer">
       <div class="legend">
-        <span>Under-explored</span><div class="legend-bar"></div><span>Crowded</span>
+        <span>Under-explored</span><div class="legend-bar"></div><span>Crowded</span><span>· dashed lines: connections</span>
       </div>
       <button class="reset" id="reset" type="button">Reset view</button>
     </div>
@@ -145,9 +148,11 @@ nodes.push(root);
 
 // Layout sizes in "world" units. EXTENT is the furthest a node can sit from
 // the center, used to scale the map to fill the available space.
-const R1 = 250, R2 = 105, SPREAD = 80;
-const EXTENT = R1 + R2 + SPREAD * 0.6;
+// Bigger maps (up to about 10 branches with 6 narrower ones each) get more room.
 const n = DATA.branches.length;
+const maxKids = Math.max(0, ...DATA.branches.map(b => (b.children || []).length));
+const R1 = 250 * Math.sqrt(Math.max(n, 6) / 6), R2 = 105, SPREAD = 60 + 8 * Math.max(maxKids, 3);
+const EXTENT = R1 + R2 + SPREAD * 0.6;
 DATA.branches.forEach((b, i) => {
   // Even spread of first-level branches around a sphere (Fibonacci sphere).
   const y = n === 1 ? 0 : 0.7 - (i / (n - 1)) * 1.4;
@@ -166,6 +171,14 @@ DATA.branches.forEach((b, i) => {
     nodes.push(child); node.children.push(child);
   });
 });
+
+// Connection links: a few lines joining related branches in different parts of the tree.
+const byLabel = new Map(nodes.map(nd => [String(nd.label).trim().toLowerCase(), nd]));
+const links = (DATA.links || []).map(l => ({
+  a: byLabel.get(String(l.from || "").trim().toLowerCase()),
+  b: byLabel.get(String(l.to || "").trim().toLowerCase()),
+  note: l.note || ""
+})).filter(l => l.a && l.b && l.a !== l.b);
 
 function cross(a, b) { return [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]]; }
 function norm(a) { const l = Math.hypot(...a) || 1; return a.map(x => x / l); }
@@ -267,10 +280,24 @@ function drawNode(p, depth) {
   }
 }
 
+function labelShown(nd) {
+  return nd.level < 2 || nd === hovered || nd === selected || (selected && (nd.parent === selected || nd.parent === selected.parent));
+}
+
+function labelBox(p) {
+  const nd = p.nd;
+  if (!labelShown(nd)) return null;
+  const size = (nd.level === 0 ? 15 : nd.level === 1 ? 13 : 12) * Math.max(0.85, Math.min(1.25, p.s));
+  ctx.font = `${nd.level === 0 ? 650 : 550} ${size}px system-ui, -apple-system, sans-serif`;
+  const lines = wrap(nd.label, nd.level === 0 ? 190 : 160);
+  const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 16;
+  const h = lines.length * size * 1.25 + 8;
+  return { x: p.x - w / 2, y: p.y + radius(nd) * p.s + 8, w, h };
+}
+
 function drawLabel(p, depth) {
   const nd = p.nd;
-  const show = nd.level < 2 || nd === hovered || nd === selected || (selected && (nd.parent === selected || nd.parent === selected.parent));
-  if (!show) return;
+  if (!labelShown(nd)) return;
   const size = (nd.level === 0 ? 15 : nd.level === 1 ? 13 : 12) * Math.max(0.85, Math.min(1.25, p.s));
   ctx.font = `${nd.level === 0 ? 650 : 550} ${size}px system-ui, -apple-system, sans-serif`;
   const lines = wrap(nd.label, nd.level === 0 ? 190 : 160);
@@ -334,10 +361,34 @@ function draw() {
   }
   ctx.shadowBlur = 0;
 
+  // Connection links: thin dashed lines, brighter when one end is selected
+  ctx.setLineDash([5, 6]);
+  for (const l of links) {
+    const p = projected[l.a.id], q = projected[l.b.id];
+    const on = selected && (selected === l.a || selected === l.b);
+    const a = depth((p.z + q.z) / 2) * (selected && !on ? 0.35 : 1);
+    ctx.strokeStyle = `rgba(235, 238, 255, ${(on ? 0.85 : 0.4) * a})`;
+    ctx.lineWidth = on ? 1.6 : 1;
+    ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+  }
+  ctx.setLineDash([]);
+
   // Nodes far to near, then labels far to near so labels sit on top
   const order = [...projected].sort((a, b) => b.z - a.z);
   for (const p of order) drawNode(p, depth(p.z));
-  for (const p of order) drawLabel(p, depth(p.z));
+  // Place labels in priority order (selected or hovered, then the topic, then
+  // nearest first) and skip any that would overlap one already placed.
+  const placed = [], keep = new Set(), PAD = 4;
+  const rank = p => (p.nd === selected || p.nd === hovered) ? 0 : p.nd.level === 0 ? 1 : 2;
+  for (const p of [...order].reverse().sort((a, b) => rank(a) - rank(b))) {
+    const box = labelBox(p);
+    if (!box) continue;
+    const focus = p.nd === selected || p.nd === hovered;
+    if (focus || !placed.some(o => box.x < o.x + o.w + PAD && o.x < box.x + box.w + PAD && box.y < o.y + o.h + PAD && o.y < box.y + box.h + PAD)) {
+      placed.push(box); keep.add(p);
+    }
+  }
+  for (const p of order) if (keep.has(p)) drawLabel(p, depth(p.z));
 }
 
 function angleDiff(a, b) { let d = b - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return d; }
@@ -391,6 +442,8 @@ function renderPanel() {
       <p>${esc(DATA.overview)}</p>
       <h3>Possible angles</h3>
       ${branchButtons(root.children)}
+      ${links.length ? `<h3>Connections</h3><ul class="links">${links.map(l =>
+        `<li><button type="button" data-id="${l.a.id}">${esc(l.a.label)}</button> ↔ <button type="button" data-id="${l.b.id}">${esc(l.b.label)}</button><br><span class="note">${esc(l.note)}</span></li>`).join("")}</ul>` : ""}
       <div class="next">Explore the branches, then tell me in the chat which direction you want to take, and why.</div>`;
   } else {
     const d = nd.data;
@@ -406,6 +459,8 @@ function renderPanel() {
       ${d.sources && d.sources.length ? `<h3>Key sources</h3><ul>${d.sources.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
       ${d.questions && d.questions.length ? `<h3>Questions to consider</h3><ul>${d.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ul>` : ""}
       ${nd.children.length ? `<h3>Narrower angles</h3>${branchButtons(nd.children)}` : ""}
+      ${(() => { const mine = links.filter(l => l.a === nd || l.b === nd); return mine.length ? `<h3>Connected to</h3><ul class="links">${mine.map(l => { const o = l.a === nd ? l.b : l.a;
+        return `<li><button type="button" data-id="${o.id}">${esc(o.label)}</button><br><span class="note">${esc(l.note)}</span></li>`; }).join("")}</ul>` : ""; })()}
       <div class="next">If this is the direction you want, tell me in the chat, and explain why you chose it.</div>`;
   }
   panel.innerHTML = html;

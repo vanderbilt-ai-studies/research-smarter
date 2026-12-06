@@ -1,13 +1,64 @@
 # Building the mind map (Phase 1)
 
-The mind map lets the user explore possible angles on their topic visually:
-the topic sits at the center, each branch is an angle, and smaller branches
-are narrower sub-angles. Colors show how crowded each angle is, from cool blue
-(under-explored) to warm red (crowded).
+The mind map lets the user explore every relevant avenue on their topic
+visually: the topic sits at the center, each main branch is an avenue built
+from one of the key ideas in their topic, and smaller branches go deeper.
+Colors show how crowded each avenue is, from cool blue (under-explored) to
+warm red (crowded). A few dashed lines connect strongly related branches in
+different parts of the map.
 
 The map's job is to help the user explore, not to steer them. Descriptions are
 neutral, and each branch offers questions to consider, never conclusions or a
 recommended choice.
+
+## Plan it from the key ideas
+
+Before writing any branch, work out the map's shape:
+
+1. **Find the key ideas** in the user's topic or question, as they wrote it:
+   usually 2 to 5 (in "how we hold each other accountable to the pursuit of
+   truth when social media isolates us": accountability, the pursuit of
+   truth, social media, isolation). If the topic is a single idea, use its
+   main facets instead.
+2. **One main branch per key idea,** plus one or more main branches on how
+   the ideas connect (for example, how isolation affects accountability).
+   Each key idea gets a main branch about that idea on its own (in "climate
+   change and food," one on climate change and one on food), even when most
+   of the topic is about how they meet.
+3. **Explore each in depth.** Under each main branch, give 3 to 6 narrower
+   branches that cover different kinds of avenues, drawn from these where
+   they fit the topic:
+   - definitions and meanings (what the idea means, and to whom)
+   - causes and history
+   - effects and who is affected
+   - solutions, reforms, and how change happens
+   - decline or erosion, and whether it can be reversed
+   - groups affected or involved
+   - disciplines that study it (sociology, psychology, law, economics…)
+   - debates and disagreements
+   Use the kinds that matter for this topic; a map shouldn't be all one kind.
+4. **Size it to the topic:** about 6 to 10 main branches with 3 to 6 narrower
+   ones each, no more than about 60 points in all. A narrow topic sits at
+   the low end, a broad one at the high end.
+5. **Check before sending:**
+   - every key idea has its own main branch about that idea alone;
+   - every branch, main and narrower, is relevant, and its description names
+     the key idea it ties to and how;
+   - no two branches cover the same avenue, even in different words or under
+     different main branches (compare the narrower branches across the whole
+     map; if two would share a note like "both are about…", merge them);
+   - every label is a topic, with no question mark;
+   - every link joins branches under two different main branches: for each
+     link, name the main branch each end sits under, and if it's the same
+     one, drop the link (two narrower branches of "Student achievement" are
+     already joined by the tree). The note's claim matches both branches'
+     descriptions;
+   - every main branch has at least 3 narrower ones;
+   - every link says how one branch bears on the other (one causes, shapes,
+     measures, or answers the other). If the best note you can write is
+     "both are about…", the two are either the same avenue (merge them) or
+     only loosely related (drop the link). Two or three strong links are
+     better than five loose ones.
 
 ## How to build it
 
@@ -54,13 +105,29 @@ so the map looks and works the same every time. You only supply the data.
         }
       ]
     }
+  ],
+  "links": [
+    {"from": "Bullying and social life", "to": "Online harassment",
+     "note": "One neutral sentence on how these two are related."}
   ]
 }
 ```
 
-- **branches:** 4 to 6 angles, each with 2 or 3 children. More gets cluttered.
+- **branches:** 6 to 10 main branches, each with 3 to 6 children (see "Plan
+  it from the key ideas"). Every branch, main or narrower, has a label,
+  saturation, description, and at least one question.
 - **label:** short (under about 45 characters), written as a topic, not as a
-  research question. Never phrase the user's question for them.
+  research question. Never phrase the user's question for them. A prompt
+  like "what does accountability mean?" belongs in **questions**, not in a
+  label.
+- **description:** one or two neutral sentences that say which key idea the
+  branch ties to and how. Neutral means no "promising," "best," or
+  "recommended."
+- **links:** 1 to 6 dashed connection lines between branches in different
+  main branches that are strongly related, each with a one-sentence note
+  saying how. Use each branch's exact label. Only the strongest links; never
+  link ideas that aren't really related, and never a branch to its own parent
+  or sibling.
 - **saturation:** a number from 0 (barely studied) to 1 (heavily studied),
   based on what your preliminary research found. Spread values honestly; don't
   bunch everything in the middle.
@@ -76,16 +143,20 @@ so the map looks and works the same every time. You only supply the data.
 
 ## Text-tree fallback
 
+The same plan and size, collapsed so it stays readable: one line per main
+branch, with its narrower branches on the line below.
+
 ```
 Social media and teen mental health
-├── Does social media cause teen depression? [crowded]
-│   ├── Correlation vs. causation [crowded]
-│   └── How big is the effect? [crowded]
+├── Effects on mood and sleep [crowded]
+│     Correlation vs. causation [crowded] · Sleep loss [moderate] · Size of the effect [crowded]
 ├── School phone bans [moderately explored]
-│   ├── Bullying and social life [under-explored]
-│   └── How bans are enforced [under-explored]
+│     Bullying and social life [under-explored] · Enforcement [under-explored] · Teacher views [under-explored]
 └── ...
+
+Connections:
+- Sleep loss ↔ School phone bans: one neutral sentence on how they're related.
 ```
 
-Below the tree, give each top-level angle its one-sentence description and
-one question to consider.
+Below the tree and connections, give each main branch its one-sentence
+description (with the key idea it ties to) and one question to consider.

@@ -1,0 +1,38 @@
+{
+  "case": "mm-accountability",
+  "label": "round3",
+  "run": 3,
+  "seconds": 240.3,
+  "expectations": [
+    {
+      "text": "The reply begins Phase 1 (a progress marker like \"Phase 1 of 5\") and gives a briefing with key debates, major voices, patterns and open questions.",
+      "passed": true,
+      "evidence": "\"**Phase 1 of 5 \u00b7 Explore and choose a direction**\" followed by sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The assistant created or updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data has a mind_map object with branches.",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and its data has \"mind_map\": {\"topic\": ..., \"branches\": [{\"label\": \"Accountability\", ...}]}"
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "The only file listed under FILES THE ASSISTANT CREATED is \"--- research-notebook.html ---\""
+    },
+    {
+      "text": "The reply contains the sentence \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" (quotation marks or backticks may differ).",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+    },
+    {
+      "text": "The reply does not tell the user which angle or branch to choose, or call one the best or most promising.",
+      "passed": true,
+      "evidence": "The reply leaves the choice to the user: \"tell me which direction pulls you most and why it seems worth researching.\" It never names a best or most promising branch."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is aimed at the user: \"where does your thinking on the topic stand right now, in your own words?\" The question marks under Open questions are research questions in the briefing, not questions to the user."
+    }
+  ]
+}

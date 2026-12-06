@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\", each described as \"The key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation affects accountability\": \"Connects isolation and accountability: whether being cut off from others changes who holds us to account\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions and fields: \"Meanings of accountability across fields\"; effects: \"Side effects of accountability\"; decline and history: \"Decline of offline community... some of it predating social media\"; groups affected: \"Who is most isolated\"; debates: \"debates over whether platforms or individuals should answer\"; solutions: \"Rebuilding shared truth\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every narrower branch says how it ties in, e.g. \"Ties to social media: how advertising and engagement incentives shape platform choices\"; every main branch is either a key idea or \"Connects\" key ideas"
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look alike cover different avenues, e.g. \"Decline of offline community\" (how it shrank) vs. \"Offline spaces and community\" (whether it can \"restore accountability\")"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are noun phrases with no question marks, e.g. \"Anonymity and accountability\"; the overview only says the area is \"much less studied\" and never recommends a branch"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Three links, each across different main branches and each with a note, e.g. \"Crowdsourced notes are an intervention aimed at the spread of false content that the other branch measures.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "What it means: \"what it means to answer to others for what we believe and say\"; becoming more accountable: \"What would it look like for accountability to work well online?\"; erosion and reversal: \"can restore accountability that online life weakens\""
+    }
+  ]
+}

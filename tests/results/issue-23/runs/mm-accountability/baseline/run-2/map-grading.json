@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "\"Accountability as a social norm\"; \"How falsehood spreads\" (\"how false and true information travel\"); \"Social media and feeling isolated\"; \"Do echo chambers exist?\" (\"whether people mostly see views like their own online\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Social media and feeling isolated\": \"links between social media use and loneliness or perceived isolation\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions: \"what would you need to define before using the term?\"; causes: \"Algorithms vs. personal choice\"; effects: \"Exposure to the other side\"; solutions: \"Crowd-sourced correction\"; debates: \"A large, divided literature\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Each branch's description ties to social media, isolation, truth/falsehood, or correction, e.g. \"Research outside the US\": \"most studies use US users and a few big platforms\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Similar-looking pairs are separate avenues: \"Algorithms vs. personal choice\" (what narrows a feed) vs. \"Platform vs. user responsibility\" (who corrects)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": false,
+      "evidence": "Some labels are questions: \"Do echo chambers exist?\", \"Which comes first?\""
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The map has no list of connection links. The JSON contains only topic, overview and branches."
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "The meaning of accountability is covered (\"What does holding someone accountable to the truth actually look like, day to day?\"), but no branch or question covers accountability eroding or declining, or how that could be reversed."
+    }
+  ]
+}

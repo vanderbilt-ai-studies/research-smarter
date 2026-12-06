@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\", each described as \"about the key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Isolation and accountability\": \"Connects isolation and accountability: how fewer or weaker ties might change whether anyone holds us to account\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "definitions: \"Meanings of epistemic accountability\"; causes: \"Direction of the isolation link\"; solutions: \"Correction on platforms\"; decline/reversal: \"Decline of offline community... whether it can be reversed\"; groups: \"Groups most affected\"; debates: \"Post-truth debates\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every description states its tie, e.g. \"Research access to platform data\": \"Ties to social media through debates over who controls the data researchers need\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Similar branches cover different angles: \"Standing to call someone out\" asks who has the \"right or credibility\" to challenge, while \"Close ties versus weak ties\" compares \"how close friends and loose acquaintances influence each other's beliefs\". Borderline because their questions overlap."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Anonymity and distance\"), and no text recommends a branch or calls one best"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links across different branches, each with a note, e.g. \"Recommendation algorithms\" \u2192 \"Measuring echo chambers\": \"Feed algorithms are one proposed cause of echo chambers...\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "The map covers what accountability means (\"Meanings of epistemic accountability\"), how it erodes (\"Losing the people who challenge us\") and ways to improve it (\"Correction on platforms\"). Nothing addresses reversing that erosion; the only reversal avenue is about offline community: \"whether it can be reversed\""
+    }
+  ]
+}

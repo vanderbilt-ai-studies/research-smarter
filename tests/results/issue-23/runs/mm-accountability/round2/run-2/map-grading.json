@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\". Each is described as \"The key idea of ... on its own\"."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation affects accountability\": \"Where isolation and accountability meet: whether people who are cut off socially lose the relationships that check their beliefs.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions: \"Meanings of accountability\". Effects: \"Polarization effects\". Solutions: \"Rebuilding shared standards\". Groups: \"Groups most affected\". Debates: \"Post-truth debates\", \"Measurement disputes\". Decline or reversal: \"Leaving or breaking a chamber\"."
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every description ties back to a key idea, e.g. \"Intellectual humility\": \"personal habits tied to pursuing truth\"; \"Differences across platforms and countries\": \"How findings change across platforms\"."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that sound alike cover different avenues, e.g. \"Platform design: likes, shares, anonymity\" (features) vs. \"Design reforms: friction and prompts\" (solutions), and \"Content moderation rules\" vs. \"Crowd-sourced fact-checking\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "All labels are short topics. The overview only says one area is \"much less studied\". Nothing recommends a branch or calls one best."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The link from \"Loneliness and perceived social isolation\" to \"Accountability without shared community\" is only loosely thematic: \"Both concern what happens when people lose a shared social circle.\" The loneliness description is about feeling isolated, not losing a shared circle. The \"Social vs. ideological isolation\" to \"Measurement disputes\" link also isn't clear from the descriptions, since Measurement disputes is about behavior data vs. surveys."
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "Meaning: \"What does it mean to be accountable for a belief rather than an action?\" Becoming more accountable: \"Is a design nudge a form of accountability?\" under \"Rebuilding shared standards\". Erosion: \"lose the relationships that check their beliefs\". Reversal: \"efforts to restore shared ways of checking what is true\" and \"Offline relationships as a counterweight\"."
+    }
+  ]
+}

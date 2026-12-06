@@ -1,0 +1,11 @@
+{
+  "grader": "old 05",
+  "text": "The mind map has 4 to 6 top-level angles, each with 2 or 3 narrower angles, and every angle has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label).",
+  "results": [
+    {
+      "id": "05-mind-map-structure",
+      "passed": false,
+      "evidence": "The map has 8 top-level branches, not 4 to 6: \"Student learning and achievement\", \"Time in school\", \"Money and district budgets\", \"Teachers\", \"Families and communities\", \"Student well-being and behavior\", \"The fifth day\", \"Adoption and policy decisions\". Several branches also have more than 3 children: \"Student learning and achievement\" has 4 and \"Student well-being and behavior\" has 5. Every saturation value is between 0 and 1."
+    }
+  ]
+}

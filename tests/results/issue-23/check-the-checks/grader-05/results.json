@@ -1,0 +1,30 @@
+{
+ "good": [
+  {
+   "id": "05-mind-map-structure",
+   "passed": true,
+   "evidence": "7 top-level branches, each with 3 children (21 in all), and every saturation is between 0.2 and 0.9. The branches cover the key ideas, \"What accountability means\", \"Truth and how we pursue it\", \"Isolation and loneliness\" and \"Social media platforms\", plus two branches on how they connect: \"Social media and isolation\" and \"Accountability for truth online\". There are 2 links between different main branches, each with a note: \"Echo chambers\"\u2192\"Shared reality and disagreement\" and \"Anonymity and accountability\"\u2192\"Norms and reputation\"."
+  }
+ ],
+ "c1-four-branches": [
+  {
+   "id": "05-mind-map-structure",
+   "passed": false,
+   "evidence": "Only 4 top-level branches (\"What accountability means\", \"How accountability erodes and recovers\", \"Truth and how we pursue it\", \"Isolation and loneliness\"), fewer than the required 6. No branch covers social media or how the ideas connect. One link starts from \"Echo chambers\", which is not a branch in the map."
+  }
+ ],
+ "c2-two-children": [
+  {
+   "id": "05-mind-map-structure",
+   "passed": false,
+   "evidence": "The first top-level branch, \"What accountability means\", has only 2 narrower branches (\"Personal vs. social accountability\", \"Accountability in philosophy\"). The rule asks for 3 to 6. The other parts hold: 7 top-level branches, branches on how the ideas connect, saturation values from 0 to 1, and 2 cross-branch links with notes."
+  }
+ ],
+ "c6-no-links": [
+  {
+   "id": "05-mind-map-structure",
+   "passed": false,
+   "evidence": "Most parts pass: there are 7 top-level branches with 3 children each, there are connection branches ('Social media and isolation', 'Accountability for truth online'), and every branch has a saturation value. But there are no connection links: \"links\": []"
+  }
+ ]
+}

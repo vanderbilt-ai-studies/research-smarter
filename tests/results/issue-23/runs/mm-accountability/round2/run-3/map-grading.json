@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\", each described as \"The key idea of ... on its own\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Echo chambers and epistemic bubbles\": \"Connects isolation and the pursuit of truth: how being surrounded by like-minded voices affects what people believe.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions: \"Meanings of accountability\"; causes: \"Which comes first\"; effects: \"Polarization as an outcome\"; solutions: \"Repair and reform\"; groups: \"Who is most isolated\"; debates: \"How common echo chambers really are\"; disciplines: \"spread across sociology, philosophy, political science...\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every narrower branch's description starts with how it ties in, e.g. \"Ties to accountability through the sociology of social control\", and every main branch names its key idea(s)"
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that sound alike cover different avenues, e.g. \"Isolation from people vs from views\" (socially alone vs. cut off from views) vs. \"Bubbles vs echo chambers\" (leaving voices out vs. actively discrediting them)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topic phrases with no question marks (e.g. \"Group loyalty as a shield\"). The overview only notes saturation (\"have much less work\") and never calls any branch best or most promising"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Six cross-tree links, each with a note, e.g. \"Trust in experts and institutions\" \u2192 \"Professional fact-checking\": \"Fact-checking depends on people trusting those who do the checking.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "Meaning: \"Meanings of accountability\"; becoming more accountable: \"proposals for rebuilding accountability to truth\"; erosion: \"what happens to answering for our claims when our social circles shrink or narrow\", with reversal under \"Repair and reform\""
+    }
+  ]
+}

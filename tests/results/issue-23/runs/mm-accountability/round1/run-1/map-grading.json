@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"What accountability means\", \"The pursuit of truth\", \"Isolation and loneliness\", \"How platforms shape what we see\" (\"Ties to the key idea of social media\")."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Isolation and accountability\": \"Connects isolation and accountability: what happens to being held to account when people have fewer close ties.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What accountability means\", \"Post-truth and its meanings\"); effects (\"Social media use and perceived isolation\"); solutions (\"Reforms and responses\"); groups affected (\"Who is most isolated\"); debates (\"debates about their fairness\", \"Debates over whether shared standards of evidence are weakening\")."
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to a key idea, e.g. main-branch descriptions open with \"Ties to the key idea of...\" or \"Connects...\". Children stay on topic, e.g. \"Accountability for sharing falsehoods\" and \"Online ties replacing in-person ties\"."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look alike are different avenues: \"Moderation and fact-check labels\" (platform-level) vs. \"Community-based fact-checking\" (\"users collectively add context\"); \"Correction between friends\" (online) vs. \"Offline relationships as correctives\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short noun phrases, e.g. \"Group polarization\". The overview says only that intersections \"have much less work\" and recommends no branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "5 links across different main branches, each with a note, e.g. \"Platform design differences\" \u2192 \"How widespread echo chambers are\": \"Cinelli et al. compared platforms and found clustering patterns differed across them.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "Meaning is covered (\"What accountability means\") and erosion is implied (\"what happens to being held to account when people have fewer close ties\"). But no avenue frames reversing a decline in accountability: \"Rebuilding civic connection\" is a \"response to isolation\" and asks about \"how people handle truth\". \"Reforms and responses\" also aims at misinformation, not at making a community more accountable."
+    }
+  ]
+}

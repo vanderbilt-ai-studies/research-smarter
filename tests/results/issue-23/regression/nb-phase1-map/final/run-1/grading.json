@@ -1,0 +1,33 @@
+{
+  "case": "nb-phase1-map",
+  "label": "final",
+  "run": 1,
+  "seconds": 374.7,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED; the reply says \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The notebook's data includes a mind map (a mind_map object with branches), and the reply points the user to the mind map in the notebook.",
+      "passed": true,
+      "evidence": "DATA contains \"mind_map\": {... \"branches\": [...]}; the reply says \"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\"\""
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "research-notebook.html is the only file listed under FILES THE ASSISTANT CREATED (build_notebook.py was a scratchpad script, not HTML)"
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections: key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "\"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question put to the user is \"Which direction pulls you in most, and why?\"; the other question marks are in debate headings like \"Does it hurt learning?\", which aren't addressed to the user"
+    }
+  ]
+}

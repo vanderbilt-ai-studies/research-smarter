@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation affects accountability\": \"This branch connects isolation and accountability\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What counts as truth, and who decides\"); causes/history (\"Decline of offline community\"); effects (\"How isolation affects accountability\"); solutions (\"Rebuilding shared accountability\"); groups (\"Groups more at risk of isolation\"); disciplines (\"Disciplines and lenses\"); debates (\"How big the effect really is\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch description ties back to a key idea, e.g. \"Ties to social media as used unevenly across ages and communities\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"Social costs of speaking up\" (\"What do people risk when they challenge someone in their own circle?\") and \"Belonging and conformity\" (\"What does a person lose by disagreeing with the only group they belong to?\") cover the same avenue"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are noun phrases (e.g. \"Anonymity and responsibility\"); no branch is called best or recommended"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Five links, each with a note, e.g. \"Homophily is a core concept in the sociology of social networks.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "Meaning: \"What does it mean to hold someone accountable for what they believe\"; community: \"Rebuilding shared accountability\"; erosion: \"something people may avoid when correcting others carries a price\" / \"How isolation affects accountability\"; reversal: \"How does a community make it normal to say 'I was wrong'?\""
+    }
+  ]
+}

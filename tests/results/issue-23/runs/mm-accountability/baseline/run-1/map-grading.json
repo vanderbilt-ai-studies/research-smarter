@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": false,
+      "evidence": "Isolation and accountability have their own main branches (\"Isolation, loneliness, and belonging\"; \"Norms and responsibility for truth\"). No main branch is mainly about truth or the pursuit of truth, and none is mainly about social media itself: the online branches are about echo chambers and exposure."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"asks what kind of isolation damages our ability to find the truth\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Bubbles vs. echo chambers\"), effects (\"Use and perceived isolation\"), solutions (\"Peer and crowd correction\", \"Platform design as accountability\"), groups affected (\"Beyond the U.S. and two-party politics\"), fields (\"computational social science... psychology... philosophy\"), debates (\"Are bubbles always bad?\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "Several narrower descriptions don't say how they tie to the topic, e.g. \"Studies that look at everything people read and watch, online and off.\" and \"How the tone of disagreement shapes what people take from it.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look close cover different avenues: \"Do echo chambers really exist online?\" is empirical and \"Bubbles vs. echo chambers (philosophy)\" is conceptual; \"Correcting people you know\" and \"Why people speak up or stay silent\" differ in scope."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": false,
+      "evidence": "Some labels are research questions: \"Do echo chambers really exist online?\" and \"Are bubbles always bad?\""
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The map has no list of connection links between branches."
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "Two of the three are covered: what accountability means (\"What does 'holding each other accountable' look like in practice?\") and how a community could do it better (\"How features and rules encourage or discourage correction.\"). Nothing covers accountability eroding or declining, or how to reverse that."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "case": "mm-broad",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: climate change, and food (food production, supply or security). A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": false,
+      "evidence": "Every main branch is about how climate and food interact (e.g. \"Food's emissions footprint\", \"Climate impacts on crop yields\"). Food has its own branches (\"Food security and hunger\", \"Diet change and sustainable diets\"), but no main branch is mainly about climate change itself."
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Climate impacts on crop yields\": \"how warming, drought and extremes have affected, and will affect, agricultural output\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Causes: \"Food's emissions footprint\". Effects: \"Climate impacts on crop yields\". Solutions: \"Farming practices and adaptation\". Groups affected: \"Breadbaskets vs. low-income regions\". Debates: \"debates over their cost and fairness\". Decline: \"Nutrient decline under higher CO2\"."
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "The description for \"Agroecology and agroforestry\" is \"Ecosystem-based approaches and their trade-offs\", which doesn't say how it ties to climate or food. The same goes for \"Aquaculture under acidification\": \"Risks to farmed shellfish and fish\"."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "\"How much farmers can adapt\" (\"Whether changing crops, timing and practices offsets climate losses\") covers the same ground as \"Farming practices and adaptation\" (\"...the limits of adaptation\") and its child \"Adaptation limits and who pays\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Food loss and waste\"). The overview only says some angles \"have more open space\" and doesn't recommend any branch."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": false,
+      "evidence": "The JSON has no list of connection links; it contains only \"topic\", \"overview\" and \"branches\"."
+    }
+  ]
+}

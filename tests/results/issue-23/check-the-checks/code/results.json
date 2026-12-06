@@ -1,0 +1,27 @@
+{
+ "c1-four-branches": [
+  "4 main branches (want 6-10)",
+  "link names a branch that isn't in the map: 'Echo chambers' -> 'Shared reality and disagreement'"
+ ],
+ "c2-two-children": [
+  "'What accountability means' has 2 narrower branches (want 3-6)"
+ ],
+ "c3-question-label": [
+  "label is a question: 'How does accountability erode?'"
+ ],
+ "c4-link-missing": [
+  "link names a branch that isn't in the map: 'Echo chambers' -> 'Made-up branch'"
+ ],
+ "c5-link-inside": [
+  "link stays inside one main branch: 'Echo chambers' -> 'Social media and isolation'"
+ ],
+ "c6-no-links": [
+  "0 connection links (want 1-6)"
+ ],
+ "c7-bad-saturation": [
+  "'Epistemic trust' saturation 1.4 not between 0 and 1"
+ ],
+ "c8-dup-label": [
+  "duplicate labels: epistemic trust"
+ ]
+}

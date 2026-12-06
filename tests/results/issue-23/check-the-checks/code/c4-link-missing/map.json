@@ -1,0 +1,251 @@
+{
+ "topic": "Accountability, truth and isolation on social media",
+ "overview": "Researchers study accountability, truth-seeking, isolation and social media separately and in combination; the links between them are less studied than each alone.",
+ "branches": [
+  {
+   "label": "What accountability means",
+   "saturation": 0.5,
+   "description": "Accountability, the first key idea: what it means to answer to others for what we say and do.",
+   "questions": [
+    "What makes someone accountable to a group?"
+   ],
+   "children": [
+    {
+     "label": "Personal vs. social accountability",
+     "saturation": 0.4,
+     "description": "Accountability: answering to yourself versus to a community.",
+     "questions": [
+      "Can you be accountable to people you never meet?"
+     ]
+    },
+    {
+     "label": "Accountability in philosophy",
+     "saturation": 0.5,
+     "description": "Accountability as studied by philosophers of responsibility.",
+     "questions": [
+      "Who decides what someone owes others?"
+     ]
+    },
+    {
+     "label": "Norms and reputation",
+     "saturation": 0.6,
+     "description": "Accountability through shared norms and the fear of losing face.",
+     "questions": [
+      "Do norms still work when groups are scattered?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "How accountability erodes and recovers",
+   "saturation": 0.3,
+   "description": "Accountability: how it declines in communities and how it has been rebuilt.",
+   "questions": [
+    "What makes accountability fade?"
+   ],
+   "children": [
+    {
+     "label": "Decline of shared institutions",
+     "saturation": 0.5,
+     "description": "Accountability weakens as local institutions like papers and clubs shrink.",
+     "questions": [
+      "Who held people accountable before?"
+     ]
+    },
+    {
+     "label": "Rebuilding community accountability",
+     "saturation": 0.2,
+     "description": "Accountability: efforts that restored it, such as community journalism.",
+     "questions": [
+      "What would rebuilding look like now?"
+     ]
+    },
+    {
+     "label": "Making a society more accountable",
+     "saturation": 0.3,
+     "description": "Accountability at the scale of a whole society: laws, institutions, civic habits.",
+     "questions": [
+      "What would a more accountable society need?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Truth and how we pursue it",
+   "saturation": 0.7,
+   "description": "Truth, the second key idea: how people decide what's true together.",
+   "questions": [
+    "How do groups settle what's true?"
+   ],
+   "children": [
+    {
+     "label": "Epistemic trust",
+     "saturation": 0.6,
+     "description": "Truth: whom we trust to tell us what's true.",
+     "questions": [
+      "Why do people trust some sources over others?"
+     ]
+    },
+    {
+     "label": "Fact-checking and correction",
+     "saturation": 0.8,
+     "description": "Truth: how false claims get corrected.",
+     "questions": [
+      "Does correcting a claim change minds?"
+     ]
+    },
+    {
+     "label": "Shared reality and disagreement",
+     "saturation": 0.5,
+     "description": "Truth: whether people need a shared set of facts to argue well.",
+     "questions": [
+      "Can people disagree well without shared facts?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Isolation and loneliness",
+   "saturation": 0.7,
+   "description": "Isolation, the third key idea: being cut off from others.",
+   "questions": [
+    "What counts as isolation?"
+   ],
+   "children": [
+    {
+     "label": "Measuring loneliness",
+     "saturation": 0.8,
+     "description": "Isolation: how researchers measure loneliness.",
+     "questions": [
+      "Is feeling alone the same as being alone?"
+     ]
+    },
+    {
+     "label": "Who is most isolated",
+     "saturation": 0.6,
+     "description": "Isolation: groups affected most, by age and place.",
+     "questions": [
+      "Which groups are most affected?"
+     ]
+    },
+    {
+     "label": "History of social isolation",
+     "saturation": 0.5,
+     "description": "Isolation: whether people are more isolated than in the past.",
+     "questions": [
+      "Are we more isolated than before?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Social media platforms",
+   "saturation": 0.9,
+   "description": "Social media, the fourth key idea: how platforms shape what people see.",
+   "questions": [
+    "What do platforms reward?"
+   ],
+   "children": [
+    {
+     "label": "Algorithms and feeds",
+     "saturation": 0.9,
+     "description": "Social media: how feeds choose what people see.",
+     "questions": [
+      "Who decides what shows up in a feed?"
+     ]
+    },
+    {
+     "label": "Online communities",
+     "saturation": 0.6,
+     "description": "Social media: groups that form online.",
+     "questions": [
+      "Can an online group be a real community?"
+     ]
+    },
+    {
+     "label": "Platform rules and moderation",
+     "saturation": 0.7,
+     "description": "Social media: rules platforms set and enforce.",
+     "questions": [
+      "Who should enforce truth online?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Social media and isolation",
+   "saturation": 0.7,
+   "description": "How social media and isolation connect: whether platforms deepen or ease isolation.",
+   "questions": [
+    "Does social media isolate people or connect them?"
+   ],
+   "children": [
+    {
+     "label": "Displacement of face-to-face time",
+     "saturation": 0.7,
+     "description": "Connection: time online replacing time with others.",
+     "questions": [
+      "What gets replaced?"
+     ]
+    },
+    {
+     "label": "Connection for isolated groups",
+     "saturation": 0.4,
+     "description": "Connection: platforms as a lifeline for isolated people.",
+     "questions": [
+      "Who does social media help?"
+     ]
+    },
+    {
+     "label": "Echo chambers",
+     "saturation": 0.8,
+     "description": "Connection: isolation from other views, not only other people.",
+     "questions": [
+      "Is isolation from ideas a kind of isolation?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Accountability for truth online",
+   "saturation": 0.4,
+   "description": "How accountability and truth connect on social media: who answers for false claims.",
+   "questions": [
+    "Who should answer for a false post?"
+   ],
+   "children": [
+    {
+     "label": "Anonymity and accountability",
+     "saturation": 0.5,
+     "description": "Connection: whether anonymity weakens accountability for truth.",
+     "questions": [
+      "Does a real name change what people post?"
+     ]
+    },
+    {
+     "label": "Collective correction",
+     "saturation": 0.3,
+     "description": "Connection: communities correcting each other's claims.",
+     "questions": [
+      "Can users hold each other accountable?"
+     ]
+    },
+    {
+     "label": "Debates over regulation",
+     "saturation": 0.6,
+     "description": "Connection: debates over laws making platforms accountable for falsehoods.",
+     "questions": [
+      "Who should be accountable: users or platforms?"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Echo chambers",
+   "to": "Made-up branch",
+   "note": "x"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability, the first key idea\"; \"Truth, the second key idea\"; \"Isolation, the third key idea\"; \"Social media, the fourth key idea\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Social media and isolation\": \"How social media and isolation connect: whether platforms deepen or ease isolation.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What accountability means\"), history (\"History of social isolation\"), decline/reversal (\"How accountability erodes and recovers\"), solutions (\"Making a society more accountable\"), groups (\"Who is most isolated\"), disciplines (\"Accountability in philosophy\"), debates (\"Debates over regulation\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every description names a key idea and says how the branch ties to it, e.g. \"Isolation: how researchers measure loneliness.\" and \"Accountability as studied by philosophers of responsibility.\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Closest pair is \"Rebuilding community accountability\" (\"efforts that restored it, such as community journalism\") vs \"Making a society more accountable\" (\"at the scale of a whole society: laws, institutions, civic habits\"), but they differ in scale and in focus (restoring vs building)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics (e.g. \"Epistemic trust\", \"Echo chambers\"); overview only notes \"the links between them are less studied than each alone\" and recommends no branch"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Two cross-tree links with notes: Echo chambers\u2194Shared reality (\"whether people still share a common set of facts\"); Anonymity\u2194Norms and reputation (\"anonymity removes that risk\")"
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "\"What accountability means\"; \"Making a society more accountable\"; \"How accountability erodes and recovers\" (\"how it declines in communities and how it has been rebuilt\")"
+    }
+  ]
+}

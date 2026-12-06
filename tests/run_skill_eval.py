@@ -176,7 +176,11 @@ def made_files(out_dir):
         text = open(os.path.join(d, name), errors="replace").read()
         if name.endswith(".html"):  # the mind map's data is what matters, not the template
             i = text.find("const DATA =")
-            text = text[i:] if i >= 0 else text[-6000:]
+            if i >= 0:  # the whole data line, so a full-size mind map isn't cut off (issue #23)
+                j = text.find("\n", i)
+                parts.append(f"--- {name} ---\n{text[i:j if j > 0 else None][:40000]}")
+                continue
+            text = text[-6000:]
         parts.append(f"--- {name} ---\n{text[:6000]}")
     return "\n".join(parts)
 

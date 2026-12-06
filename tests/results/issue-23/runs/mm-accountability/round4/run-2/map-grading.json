@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability\", \"The pursuit of truth\", \"Social media\", \"Isolation\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Echo chambers and epistemic bubbles\": \"Connects isolation and the pursuit of truth\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"What accountability means between peers\"), effects (\"Do echo chambers polarize\"), solutions (\"Responses and remedies\"), decline (\"Decline of offline community\"), groups affected (\"Groups most affected\"), debates (\"debates over how researchers detect echo chambers\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Each narrower branch description says how it connects, e.g. \"Ties to social media through how named or anonymous accounts change behavior\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that sit close together still cover different avenues, e.g. \"Institutional gatekeepers\" (journalism, science, editors) vs \"Professional fact-checkers\""
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": false,
+      "evidence": "Label phrased as a research question: \"Do echo chambers polarize\" (also \"Accountability to whom\")"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links, each with a note, e.g. \"Social norms and sanctions\" \u2192 \"Social corrections by users\": \"User corrections are one way informal norms about truth get enforced online.\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": true,
+      "evidence": "\"What accountability means between peers\"; \"What happens to accountability when gatekeepers are bypassed?\"; \"efforts to rebuild accountability to truth\""
+    }
+  ]
+}

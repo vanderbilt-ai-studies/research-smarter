@@ -1,0 +1,40 @@
+{
+  "case": "mm-narrow",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: later school start times, sleep, and high school athletes. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches \"School start times\" (\"The key idea of start times on their own\"), \"Adolescent sleep\" (\"The key idea of sleep on its own\"), and \"High school athletes\" (\"The key idea of athletes as a group\")"
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"Start times and athletes' sleep\": \"Connects start times and athletes directly: whether a later bell actually changes how much athletes sleep.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions: \"What counts as a 'later' start\"; causes/history: \"Why schools start early\"; effects: \"Effects beyond sleep\"; groups: \"Gender and athlete sleep\"; debates: \"Correlation and causation\"; change: \"Natural experiments in districts\""
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": true,
+      "evidence": "Every branch ties to start times, sleep, or athletes, e.g. \"Travel and away games\": \"Late returns from away games and missed class time\"; \"Effects beyond sleep\": \"Outcomes ... studied alongside start times\""
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": true,
+      "evidence": "Branches that look alike cover different avenues, e.g. \"Why schools start early\" (buses, staffing, budgets) vs \"Athletics as an obstacle to change\" (sports scheduling as the reason districts give)"
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": false,
+      "evidence": "Label \"Do athletes keep the extra sleep\" is worded as a research question, not a short topic"
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "Three links, each with a note joining different main branches, e.g. \"Circadian shift in puberty\" \u2192 \"Morning versus evening performance\": \"The adolescent body-clock shift helps explain why time of day may affect teen athletes' performance.\""
+    }
+  ]
+}
