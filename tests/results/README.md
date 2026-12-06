@@ -52,7 +52,7 @@ questions, criteria, and standards."
 | #21 | The live notebook beside the chat | `83e6ce0` | `9729cbf` | 75/75 vs 35/75; live run through Phase 3 | [issue-21](issue-21-live-notebook.md) |
 | #31 | The notebook brought back at each phase | `fe4629e` | `4d39653` | 56/57 vs 28/57; live run, card and line at all 5 phase openings | [issue-31](issue-31-notebook-each-phase.md) |
 | #32 | Phase 1 points to the mind map in the notebook | `7d54466` | `56cba24` | 39/39 vs 27/39; live run, the sentence in place | [issue-32](issue-32-map-sentence.md) |
-| #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66 | [issue-23](issue-23-fuller-mind-map.md) |
+| #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66; live run on Haiku, 7×3–4 map with links, 5/8 content | [issue-23](issue-23-fuller-mind-map.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared

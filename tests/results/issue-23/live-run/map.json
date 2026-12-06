@@ -1,0 +1,277 @@
+{
+ "topic": "Accountability, truth, and isolation on social media",
+ "overview": "The topic joins four key ideas: accountability, the pursuit of truth, social media, and isolation. In this first search, echo-chamber research looks heavily studied, while how people hold each other to the truth looks less mapped.",
+ "branches": [
+  {
+   "label": "Echo chambers and filter bubbles",
+   "saturation": 0.9,
+   "description": "Ties social media to isolation from opposing views, the main concept behind the isolation idea.",
+   "questions": [
+    "What would you need to see to believe an echo chamber exists?"
+   ],
+   "sources": [
+    "Systematic review of 129 studies (Hartmann et al., 2024; preprint, not yet peer reviewed)"
+   ],
+   "children": [
+    {
+     "label": "Evidence for and against echo chambers",
+     "saturation": 0.85,
+     "description": "Reviews report mixed results, which depend on the method used.",
+     "questions": [
+      "Which kinds of evidence would you trust most, and why?"
+     ]
+    },
+    {
+     "label": "Definitions and measurement",
+     "saturation": 0.7,
+     "description": "Studies define and measure the concept differently.",
+     "questions": [
+      "How would you tell an echo chamber from a group that simply agrees?"
+     ]
+    },
+    {
+     "label": "Homophily and polarization",
+     "saturation": 0.75,
+     "description": "Links the tendency to befriend similar people to wider political or social division.",
+     "questions": [
+      "Does choosing like-minded contacts matter for the pursuit of truth?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Social media platforms",
+   "saturation": 0.8,
+   "description": "Ties social media to the mechanisms that shape what people see and share.",
+   "questions": [
+    "Which feature of a platform do you think matters most for what people believe?"
+   ],
+   "children": [
+    {
+     "label": "Algorithmic recommendation",
+     "saturation": 0.75,
+     "description": "Covers how feeds are ranked and what that does to exposure.",
+     "questions": [
+      "What would a platform have to change to expose people to other views?"
+     ]
+    },
+    {
+     "label": "Misinformation spread",
+     "saturation": 0.8,
+     "description": "Covers how false claims move through networks.",
+     "questions": [
+      "What makes a false claim spread faster than a correction?"
+     ]
+    },
+    {
+     "label": "Content moderation and policy",
+     "saturation": 0.7,
+     "description": "Covers who decides what stays up, and the political debate over it.",
+     "questions": [
+      "Who should be responsible for moderating what people see?"
+     ]
+    },
+    {
+     "label": "Engagement incentives",
+     "saturation": 0.5,
+     "description": "Covers how platforms reward attention and what that does to discussion.",
+     "questions": [
+      "How do incentives shape the kinds of posts people write?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Social isolation and loneliness",
+   "saturation": 0.6,
+   "description": "Ties social media to the isolation part of the topic.",
+   "questions": [
+    "Does isolation mean fewer contacts, or fewer people who would correct you?"
+   ],
+   "children": [
+    {
+     "label": "Loneliness and social isolation",
+     "saturation": 0.65,
+     "description": "Covers how and whether social media use relates to loneliness.",
+     "questions": [
+      "How would you separate being alone from being isolated?"
+     ]
+    },
+    {
+     "label": "Weak and strong ties",
+     "saturation": 0.4,
+     "description": "Covers how different kinds of relationships support or limit information flow.",
+     "questions": [
+      "Which kind of tie is most likely to tell you when you're wrong?"
+     ]
+    },
+    {
+     "label": "Online ties and networked individualism",
+     "saturation": 0.45,
+     "description": "Covers how people build communities through many loose, online connections.",
+     "questions": [
+      "Can a network of loose connections hold someone accountable?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Accountability in social life",
+   "saturation": 0.3,
+   "description": "Ties to the accountability part of the topic.",
+   "questions": [
+    "What does being held accountable for a claim look like in everyday life?"
+   ],
+   "children": [
+    {
+     "label": "Peer correction and sanctions",
+     "saturation": 0.25,
+     "description": "Covers how groups correct members who break shared expectations.",
+     "questions": [
+      "What happens to someone who is corrected by people they trust?"
+     ]
+    },
+    {
+     "label": "Who holds whom to account",
+     "saturation": 0.2,
+     "description": "Covers who has the standing to challenge others' claims.",
+     "questions": [
+      "Who should have the right to question a friend's claims?"
+     ]
+    },
+    {
+     "label": "Accountability without institutions",
+     "saturation": 0.3,
+     "description": "Covers accountability that comes from peers rather than formal bodies.",
+     "questions": [
+      "Can accountability work without a formal authority?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "The pursuit of truth",
+   "saturation": 0.4,
+   "description": "Ties to the truth part of the topic.",
+   "questions": [
+    "What does it take for a group to agree on what is true?"
+   ],
+   "children": [
+    {
+     "label": "Shared standards of evidence",
+     "saturation": 0.35,
+     "description": "Covers how communities agree on what counts as evidence.",
+     "questions": [
+      "What standards would your own community accept?"
+     ]
+    },
+    {
+     "label": "Fact-checking and correction",
+     "saturation": 0.5,
+     "description": "Covers how false claims are corrected and whether corrections reach people.",
+     "questions": [
+      "Who gets corrected, and who ignores the correction?"
+     ]
+    },
+    {
+     "label": "Trust in experts and sources",
+     "saturation": 0.4,
+     "description": "Covers whose judgment people accept as authoritative.",
+     "questions": [
+      "Whose judgment do you trust when you can't check a claim yourself?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Durkheim and social solidarity",
+   "saturation": 0.35,
+   "description": "Ties to the solidarity idea from class, which links shared norms to social bonds.",
+   "questions": [
+    "How might Durkheim's idea of solidarity apply to online groups?"
+   ],
+   "children": [
+    {
+     "label": "Mechanical and organic solidarity",
+     "saturation": 0.3,
+     "description": "Covers Durkheim's two kinds of social bonds.",
+     "questions": [
+      "Which kind of solidarity do you think online groups show?"
+     ]
+    },
+    {
+     "label": "Anomie and social disconnection",
+     "saturation": 0.4,
+     "description": "Covers Durkheim's account of weakened norms and disorientation.",
+     "questions": [
+      "What does anomie look like in a feed?"
+     ]
+    },
+    {
+     "label": "Moral integration through shared norms",
+     "saturation": 0.25,
+     "description": "Covers how shared norms hold a society together.",
+     "questions": [
+      "What norms would you expect a community to share about truth?"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "How isolation affects accountability",
+   "saturation": 0.2,
+   "description": "Ties isolation to accountability, the connection the topic is about.",
+   "questions": [
+    "If the people around you change, what happens to the people who correct you?"
+   ],
+   "children": [
+    {
+     "label": "Community as a source of correction",
+     "saturation": 0.2,
+     "description": "Covers the idea that close communities check each other's claims.",
+     "questions": [
+      "What did the correction you last received depend on?"
+     ]
+    },
+    {
+     "label": "Moral panic about lost community",
+     "saturation": 0.45,
+     "description": "Covers the argument that worries about lost community may be overstated.",
+     "questions": [
+      "Is social media causing a loss of community, or changing it?"
+     ]
+    },
+    {
+     "label": "Shared norms and verification",
+     "saturation": 0.15,
+     "description": "Covers how shared norms make verification easier.",
+     "questions": [
+      "How could shared norms make a claim easier to check?"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Algorithmic recommendation",
+   "to": "Evidence for and against echo chambers",
+   "note": "Recommendation algorithms are one proposed mechanism behind echo-chamber claims, and the evidence on that link is disputed."
+  },
+  {
+   "from": "Anomie and social disconnection",
+   "to": "Loneliness and social isolation",
+   "note": "Durkheim's anomie describes disconnection from social bonds, a related idea to loneliness."
+  },
+  {
+   "from": "Peer correction and sanctions",
+   "to": "Moral integration through shared norms",
+   "note": "Durkheim's shared norms are one source of the expectations that peer correction enforces."
+  },
+  {
+   "from": "Fact-checking and correction",
+   "to": "Misinformation spread",
+   "note": "Correction efforts are one response to how misinformation spreads."
+  }
+ ]
+}

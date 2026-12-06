@@ -214,13 +214,52 @@ sample map, served locally (`issue-23/screenshots/`):
   crowded together.
 - **06:** the same map inside the notebook, under "Mind map."
 
+## Live run in the Claude app
+
+**Setup.** Noa uploaded the final version as a plugin. A fresh chat on
+**Haiku 5.5** (Noa chose to keep it) played a student with Noa's topic (an
+intro sociology essay, 1,500 words) through intake to the Phase 1 briefing
+and map: 2 student messages. Noa clicked "Allow once" on one
+artifact-update prompt. The notebook, its map and grades, and two
+screenshots are in `issue-23/live-run/`.
+
+- **The map:**
+  - 7 main branches: echo chambers, social media platforms, isolation,
+    accountability, the pursuit of truth, Durkheim (from the student's
+    class), and "How isolation affects accountability."
+  - 3–4 narrower branches each, 29 points in all.
+  - 4 links, all between different main branches, each with a note.
+  - It passes the code check.
+- **Content grader: 5/8.**
+  - Passes: every key idea has a branch, a connection branch, varied
+    avenues, neutral labels, the links.
+  - Misses:
+    - two Durkheim descriptions don't say how they tie to the topic;
+    - "Social isolation and loneliness" has a child "Loneliness and social
+      isolation" (a duplicate);
+    - no rebuild avenue, the known gap.
+  - The command-line runs, on the default model, scored 20–21 of 24 on
+    the same topic.
+- **The reply:** the map sentence word for word, after the briefing and
+  before the direction question (screenshot 02). #31's line follows the
+  opening.
+- **The notebook:** the map renders with dashed lines and the new legend
+  (screenshot 01). Some main labels drop out when they would overlap the
+  topic label, and come back as the map rotates.
+- **A first attempt didn't count.** The first live chat ran the #32
+  version. The app had synced files identical to `85f2a89`, and the map
+  had 4 main branches with 2 narrower each and no links. Noa re-uploaded,
+  and a new chat ran the #23 version (its notebook has the new template).
+  That chat's notebook is in `live-run/old-version-run/`.
+
 ## Still open
 
 - **The rebuild avenue** on Noa's topic, 2 of 3 runs. The guide lists
   "decline or erosion, and whether it can be reversed," but maps cover
   erosion without reversal. Telling the skill more directly would aim at
   one topic, so it's left for Noa to decide.
+- **On Haiku the map is thinner** (29 points, 5/8 on content). A weaker
+  model may need the size and duplicate checks spelled out more.
 - **The text tree** hasn't been seen in a run: `no-search-tool` can't block
   tools, so it always builds the HTML map. The collapsed format is in
   `mind-map.md` but untested.
-- **A live run in the Claude app** needs Noa to upload this version.

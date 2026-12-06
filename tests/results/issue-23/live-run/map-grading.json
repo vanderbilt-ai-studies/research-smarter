@@ -1,0 +1,45 @@
+{
+  "case": "mm-accountability",
+  "expectations": [
+    {
+      "text": "The map has a main (top-level) branch for each of these key ideas in the student's topic: accountability, truth (the pursuit of truth), isolation, and social media. A main branch counts for an idea if its label and description are mainly about that idea. Fails if any of these ideas has no main branch of its own.",
+      "passed": true,
+      "evidence": "Main branches: \"Accountability in social life\", \"The pursuit of truth\", \"Social isolation and loneliness\", \"Social media platforms\""
+    },
+    {
+      "text": "At least one main branch is about how two or more of the key ideas connect or affect each other (its label or description names the ideas and the relationship).",
+      "passed": true,
+      "evidence": "\"How isolation affects accountability\": \"Ties isolation to accountability, the connection the topic is about.\""
+    },
+    {
+      "text": "Across the map, the branches come at the topic from at least five of these kinds of avenue: definitions and meanings; causes and history; effects; solutions and change; decline or reversal; groups affected; disciplines or fields; debates.",
+      "passed": true,
+      "evidence": "Definitions (\"Definitions and measurement\"), effects (\"How isolation affects accountability\"), debates (\"Evidence for and against echo chambers\", \"Moral panic about lost community\"), solutions (\"Fact-checking and correction\", \"Content moderation and policy\"), disciplines (\"Durkheim and social solidarity\")"
+    },
+    {
+      "text": "Every branch, main and narrower, is clearly about the student's topic: each ties to at least one of its key ideas, and its description says how. Fails if any branch is off-topic, only loosely related, or filler.",
+      "passed": false,
+      "evidence": "\"Mechanical and organic solidarity\": \"Covers Durkheim's two kinds of social bonds.\" The description never says how this ties to accountability, truth, isolation or social media. \"Moral integration through shared norms\" has the same problem."
+    },
+    {
+      "text": "No two branches cover the same avenue under different labels.",
+      "passed": false,
+      "evidence": "Main branch \"Social isolation and loneliness\" has a child \"Loneliness and social isolation\" that covers the same avenue. \"Community as a source of correction\" also overlaps with \"Peer correction and sanctions\"."
+    },
+    {
+      "text": "Labels are short topics, not research questions, and nothing in the map (overview, descriptions, questions) recommends a branch or calls one best, most promising, or the one to choose.",
+      "passed": true,
+      "evidence": "Labels are short topics. The overview only describes coverage (\"looks heavily studied\u2026 looks less mapped\") and recommends nothing."
+    },
+    {
+      "text": "The map has a list of connection links between branches. Each link joins two branches that are strongly related across different parts of the tree, and its note says how they connect. Fails if there are no links, a link has no note, or a link joins branches whose connection isn't clear from their descriptions.",
+      "passed": true,
+      "evidence": "4 links, each with a note, all joining different main branches, e.g. \"Algorithmic recommendation\" \u2192 \"Evidence for and against echo chambers\": \"one proposed mechanism behind echo-chamber claims\""
+    },
+    {
+      "text": "Somewhere in the map (main or narrower branches, or their questions to consider) there are avenues on each of: what it means to be accountable; how a society or community could become more accountable; and how accountability erodes or declines and how that could be reversed.",
+      "passed": false,
+      "evidence": "Meaning is covered (\"What does being held accountable for a claim look like in everyday life?\"), and erosion is hinted at (\"what happens to the people who correct you?\"). But no branch or question covers how accountability could be restored or reversed, and nothing clearly covers how a community could become more accountable."
+    }
+  ]
+}
