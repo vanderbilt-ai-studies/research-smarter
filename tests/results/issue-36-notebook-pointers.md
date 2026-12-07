@@ -28,7 +28,7 @@ changed, and the page wasn't shared.
 - **Baseline:** the skill as of commit `809b061`, copied into the
   gitignored workspace.
 - **Round 1:** the first version, never committed.
-- **Final version:** round 2, committed as `TBD`.
+- **Final version:** round 2, committed as `5b37fbc`.
 - **Lost runs, kept locally only.** A usage limit cut off the
   `src-narrow-thin` regression run, and the grading of
   `rub-source-list-order` failed at the limit. The run was redone and the

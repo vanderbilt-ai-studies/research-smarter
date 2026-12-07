@@ -55,7 +55,7 @@ questions, criteria, and standards."
 | #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66; live run on Haiku, 7×3–4 map with links, 5/8 content | [issue-23](issue-23-fuller-mind-map.md) |
 | #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | `a84ef9b` | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
-| #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `TBD` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
+| #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `5b37fbc` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
