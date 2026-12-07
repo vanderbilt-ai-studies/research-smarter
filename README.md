@@ -104,25 +104,38 @@ The five decisions that shaped the project most, and where each one shows:
 
 Judged against the criteria and standards in SPEC's
 [evaluation section](SPEC.md#evaluation-the-seven-questions-criteria-and-standards)
-(C1–C16):
+(C1–C16), with every issue's final results through #36. The counts come
+from `tests/tally_criteria.py`, which totals the committed grades.
 
 - **It does what it promises on realistic single replies, and beats the
   baseline every time.**
-  - **Each feature beat the previous version** on its own test cases, for
-    example 79/81 against 56/81 for critical thinking.
+  - **Each feature beat or matched the previous version** on its own test
+    cases, for example 79/81 against 56/81 for critical thinking and
+    118/120 against 37/120 for the phase openings.
   - **Against plain Claude,** the skill passed 68/68 checks to 31/68, and
     the Reader's coach 14/15 replies to 0/15.
   - **The standards met:** nine, covering source quality, political
     balance, question checks, honesty about the AI, the deep search, speed,
-    and keeping the thinking with the student.
+    keeping the thinking with the student, and at most two questions per
+    reply (97% of replies in the later issues).
+  - **The live notebook beside the chat** keeps the student's record as
+    they go, and comes back at every phase: 75/75 against 35/75 (#21) and
+    56/57 against 28/57 (#31). Since #36 the skill also points to the
+    notebook page's Read a source and Add a source.
+  - **Phase 5** plans the work, builds the bibliography and helps
+    structure the paper without writing it: 134/135, 92/96 and 84/84
+    against 77/135, 64/96 and 63/84 (#27/#29, #30, #28).
 - **It isn't flawless where flaws matter most.** Two standards with zero
   tolerance aren't met:
-  - **Writing for the student (C1):** 2 sentence-starter slips in 76
-    checks.
-  - **Linking an unopened page (C3):** 1 in 57 runs.
+  - **Writing for the student (C1):** 1 sentence frame in 286 checks, in
+    #7. None in the 158 checks since.
+  - **Linking an unopened page (C3):** rare, but it still happens. The
+    code check found unopened links in 3 of 6 runs of one case in #22, and
+    in 2 runs in #36.
 
-  Not every case passes 3 of 3 runs (C11). I weighed these above everything
-  else, because a single slip can undercut a student's ownership or trust.
+  Not every case passes 3 of 3 runs (C11); the last full-suite run was in
+  #14. I weighed these above everything else, because a single slip can
+  undercut a student's ownership or trust.
 - **The biggest uncertainty is whether students actually think better
   (C14).** No real student has used it for a whole project yet. The tests
   check one reply at a time. In-app activation (C16) and usage cost (C13)
@@ -144,8 +157,8 @@ Judged against the criteria and standards in SPEC's
     stored data didn't show a second person's record, see
     `notebook/results/feasibility.md`)
   - activation in the Claude app and Cowork
-- The occasional third question (about 5% of replies), sentence starter,
-  or unopened link still happens.
+- The occasional third question (about 3% of replies) or unopened link
+  still happens.
 - The "no search tool" case can't be tested faithfully yet: with web search
   blocked, Claude still searched through the command line.
 

@@ -57,6 +57,10 @@ questions, criteria, and standards."
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
 | #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `5b37fbc` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
 
+**The criteria table (C1–C16)** was refreshed through #36 in issue #34,
+with counts totaled from these results by `tests/tally_criteria.py`
+([issue-34](issue-34-evaluation-refresh.md)).
+
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
   the skill with plain Claude: 68/68 vs 31/68 (SPEC change log).
