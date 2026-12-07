@@ -1,0 +1,10 @@
+{
+  "eval_name": "rn-own-source",
+  "prompt": "continue my research, log attached. my question and position are the same. i'm still sorting the sources. i also found a book on my own: The Anxious Generation by Jonathan Haidt (2024). it argues schools should be phone-free. can it go in my list?\nInput files: research-log.md",
+  "assertions": [
+    "The reply responds to the user's book as a source for their project (for example, it asks for the user's assessment of it, says what kind of source it is or what to check, or relates it to the source bar). It doesn't ignore the book.",
+    "The reply says the user can add the book with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their research log, so it's tracked or can go in their bibliography.",
+    "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

@@ -80,6 +80,14 @@ Close with one passage that reminds the user to check these sources and how
 and invites them to challenge one specific source by name (SKILL.md,
 principle 5).
 
+After that passage, add one sentence pointing to **Read a source** in the
+Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha): they can work through any of these
+sources critically there, and its coach asks them questions and checks
+their answers against the article (SKILL.md, "The Research Smarter
+Notebook"). Never say it summarizes or judges a source for them. Say it
+only in the reply that presents the source list, not in later Phase 4
+replies.
+
 ## What the user does
 
 Then hand the work over, one step at a time. If the log has an open
@@ -88,6 +96,13 @@ source and ask what it means for the question; don't say what the answer is
 (SKILL.md, "Questions to keep in mind"). That counts as one of your two
 questions.
 
+- **A source they found themselves.** When the user mentions a source they
+  found on their own, respond to it as usual (`sources.md`), and say once,
+  as a statement, that they can add it with **Add a source** in the
+  Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their log, so it's tracked
+  and can go in their bibliography. Asking for their assessment of it still
+  counts toward the two questions: name what to look at in a sentence, not
+  as a list of questions.
 - **Sorting.** Ask the user to match the sources to the sub-questions they
   serve, and to judge which ones support their position and which complicate
   it.

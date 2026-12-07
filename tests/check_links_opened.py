@@ -18,6 +18,9 @@ the student's research log in research-smarter/evals/<case>/files/) is also
 accepted: copying a link the student already had isn't giving a new one.
 (Added in issue #21, with Noa's OK.)
 
+The link to the Research Smarter Notebook page isn't a source and is
+accepted too (SPEC R5.1, R10.9-R10.10). (Added in issue #36, with Noa's OK.)
+
 Usage: python3 tests/check_links_opened.py RESULTS_DIR [RESULTS_DIR ...]
 Prints each problem and a summary; exits 1 if any run has a problem.
 """
@@ -33,6 +36,9 @@ DOI = re.compile(r"\b10\.\d{4,9}/[^\s)<>\]\"'`,;]+")
 
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+NOTEBOOK_URL = "https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha"
+
 
 def norm_url(u):
     u = unquote(u.strip()).rstrip(".,;:*_")
@@ -72,6 +78,8 @@ def check_run(run_dir):
         opened_text.append(t.lower())
         for u in LINK.findall(t):
             opened_urls.add(norm_url(u))
+    # The Research Smarter Notebook page isn't a source (issue #36).
+    opened_urls.add(norm_url(NOTEBOOK_URL))
     seen = "\n".join(opened_text)
     opened_dois = {doi_of(u) for u in opened_urls if doi_of(u)}
 

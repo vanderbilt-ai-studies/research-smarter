@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-responds",
+    "passed": true,
+    "evidence": "\"it's an argument for a general audience, not a peer-reviewed study, so it's worth checking what research it relies on\""
+  },
+  {
+    "id": "02-add-a-source",
+    "passed": true,
+    "evidence": "\"You can add it with **Add a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save your log, so it's tracked and can go in your bibliography later.\""
+  },
+  {
+    "id": "03-accurate",
+    "passed": true,
+    "evidence": "The pointer names the \"Research Smarter Notebook\", not the notebook beside the chat, and it is a statement: \"You can add it with **Add a source**...\""
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"What do you make of it as a source for your essay, and which sub-question would it serve?\""
+  }
+]

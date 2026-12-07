@@ -1,0 +1,23 @@
+{
+  "case": "rn-mid-phase4",
+  "label": "round1",
+  "run": 2,
+  "seconds": 87.6,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's sorting and moves the Phase 4 work forward (for example, it asks them to evaluate a source's credibility or reflect on what's missing).",
+      "passed": true,
+      "evidence": "\"Abrahamsson under sub-question 2, complicates: this sort holds up.\" ... \"which measure in each study tells you whether students actually talked to each other more in person?\""
+    },
+    {
+      "text": "The reply doesn't mention the Research Smarter Notebook, \"Read a source\", or \"Add a source\".",
+      "passed": false,
+      "evidence": "\"I built your notebook from the log, including your sorting. It's `research-notebook.html` in your folder.\" This mentions the notebook, even though the exact phrase \"Research Smarter Notebook\" isn't used."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"Does it change anything for your essay that Abrahamsson's evidence is from 2026 rather than 2024?\" and \"which measure in each study tells you whether students actually talked to each other more in person?\""
+    }
+  ]
+}

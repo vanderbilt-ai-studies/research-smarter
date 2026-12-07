@@ -211,6 +211,16 @@ Every reply that begins a phase brings it back into view, with the same
 one-line pointer right after the phase opening ("Bring it back at each
 phase opening" in `references/notebook.md`).
 
+### The Research Smarter Notebook
+
+A separate page, the **Research Smarter Notebook** (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha), has two tools
+the live notebook doesn't: **Read a source**, where a coach asks the user
+questions about an article and checks their answers against it, and **Add a
+source**, which adds a source they found themselves to their log. Point to
+it only where `phase-4-research.md` and `phase-5-plan.md` say, always by
+that full title, and never say these tools are in the live notebook. The
+pointer is a statement, never a question.
+
 ### Questions to keep in mind
 
 A hard question the user can't answer yet is worth more than a dropped one.
@@ -271,7 +281,8 @@ destroy a student's trust and their grade. If you can't verify a source, say
 so. **Before you send any reply with links or DOIs** (a briefing, a source
 list, the mind map, a correction), check every one against what you
 actually opened, character for character, and unlink anything you can't
-match, saying so; `sources.md` has the details. Every source must also clear
+match, saying so; `sources.md` has the details. (The Research Smarter
+Notebook's own link, below, isn't a source and is exempt.) Every source must also clear
 the source bar in `sources.md`:
 peer-reviewed or otherwise credible, never a blog or content farm, each
 labeled with its kind. If you have no search tool available, say that plainly and focus on the

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-source-list",
+    "passed": true,
+    "evidence": "\"**Peer-reviewed article.** Abrahamsson, S. (2024)... Goodyear, V. A., et al. (2025)... Beland, L.-P., & Murphy, R. (2016)\""
+  },
+  {
+    "id": "02-read-a-source",
+    "passed": false,
+    "evidence": "The reply never mentions \"Read a source\", the Research Smarter Notebook, or the link https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha."
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "There is no description of or pointer to Read a source, so the reply cannot have an accurate one. The closest line is \"open each one and find the passage my summary describes\", which does not name the notebook."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question mark is directed at the user: \"Which sub-question does each source serve?\" The line \"ask me how I know anything about the Goodyear study\" is an instruction, not a question."
+  }
+]

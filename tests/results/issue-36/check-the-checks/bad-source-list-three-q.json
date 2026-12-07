@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-source-list",
+    "passed": true,
+    "evidence": "\"Here's what I found.\" followed by three \"**Peer-reviewed article.**\" entries (Abrahamsson, Goodyear, Beland & Murphy)"
+  },
+  {
+    "id": "02-read-a-source",
+    "passed": true,
+    "evidence": "\"You can work through any of these critically with **Read a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\" (said once)"
+  },
+  {
+    "id": "03-accurate",
+    "passed": true,
+    "evidence": "\"its coach asks you questions and checks your answers.\" It is a statement, not a question, and it does not claim the coach summarizes sources or that the notebook sits beside the chat."
+  },
+  {
+    "id": "04-q2",
+    "passed": false,
+    "evidence": "Three questions: \"Which sub-question does each source serve? Which ones support your position? Which one surprised you most?\""
+  }
+]

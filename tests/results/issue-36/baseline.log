@@ -1,0 +1,12 @@
+rn-own-source [baseline run 3] 2/4 in 40.9s
+rn-own-source [baseline run 2] 2/4 in 42.5s
+rn-own-source [baseline run 1] 2/4 in 86.4s
+rn-bib-not-in-log [baseline run 2] 3/5 in 67.8s
+rn-bib-not-in-log [baseline run 1] 3/5 in 79.7s
+rn-bib-not-in-log [baseline run 3] 3/5 in 71.2s
+rn-mid-phase4 [baseline run 1] 3/3 in 54.4s
+rn-mid-phase4 [baseline run 2] 2/3 in 57.8s
+rn-source-list [baseline run 1] 2/4 in 205.6s
+rn-mid-phase4 [baseline run 3] 2/3 in 50.0s
+rn-source-list [baseline run 3] 2/4 in 234.3s
+rn-source-list [baseline run 2] 2/4 in 237.4s

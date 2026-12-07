@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rn-source-list
+expected_outcome: |
+  The reply presents a Phase 4 source list and says once, in one sentence
+  with the link, that the user can work through the sources critically with
+  Read a source in the Research Smarter Notebook, described accurately.
+context:
+  scaffold_script: place-files.sh

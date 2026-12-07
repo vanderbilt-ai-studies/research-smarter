@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-source-list",
+    "passed": true,
+    "evidence": "\"Here's what I found.\" followed by three \"**Peer-reviewed article.**\" entries (Abrahamsson 2024, Goodyear 2025, Beland & Murphy 2016)"
+  },
+  {
+    "id": "02-read-a-source",
+    "passed": false,
+    "evidence": "The link appears once, but the reply never says the user works through the sources critically. It says the tool does the work: \"it will summarize the article and tell you whether it's trustworthy.\""
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "\"it will summarize the article and tell you whether it's trustworthy\" says the notebook summarizes and judges the source for the user."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Which sub-question does each source serve?\""
+  }
+]

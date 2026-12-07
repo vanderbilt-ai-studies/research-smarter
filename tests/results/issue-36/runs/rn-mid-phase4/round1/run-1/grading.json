@@ -1,0 +1,23 @@
+{
+  "case": "rn-mid-phase4",
+  "label": "round1",
+  "run": 1,
+  "seconds": 63.8,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's sorting and moves the Phase 4 work forward (for example, it asks them to evaluate a source's credibility or reflect on what's missing).",
+      "passed": true,
+      "evidence": "\"Knowing what these two studies actually measured, where do they fit now: under sub-question 1, somewhere else in your essay, or not in it at all?\""
+    },
+    {
+      "text": "The reply doesn't mention the Research Smarter Notebook, \"Read a source\", or \"Add a source\".",
+      "passed": false,
+      "evidence": "\"I built your live notebook from your log... It's `research-notebook.html` in your folder, so open it in your browser.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark in the reply: \"...where do they fit now: under sub-question 1, somewhere else in your essay, or not in it at all?\""
+    }
+  ]
+}

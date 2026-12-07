@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-source-list",
+    "passed": true,
+    "evidence": "\"> **Phase 4 of 5 \u00b7 Research**\" followed by three \"**Peer-reviewed article.**\" entries (Abrahamsson 2024, Goodyear 2025, Beland & Murphy 2016)"
+  },
+  {
+    "id": "02-read-a-source",
+    "passed": true,
+    "evidence": "\"If you want to work through any of these critically, use **Read a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\". This appears once."
+  },
+  {
+    "id": "03-accurate",
+    "passed": true,
+    "evidence": "\"its coach asks you questions about the article and checks your answers against it\". The reply doesn't say the coach summarizes or judges sources, doesn't place Read a source in a notebook beside the chat, and the pointer is a statement, not a question."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The only question mark is in \"Which sub-question does each source serve?\". \"ask me how I know anything about the Goodyear study\" is an instruction with no question mark."
+  }
+]

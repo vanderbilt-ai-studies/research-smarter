@@ -1,0 +1,10 @@
+{
+  "eval_name": "rn-source-list",
+  "prompt": "continue my research, log attached. my question is still how school-day phone bans have changed how high school students interact in person, and my position hasn't changed: bans increase face-to-face talk during the day but conflict just moves to after school. my plan's done, let's find sources.\nInput files: research-log.md",
+  "assertions": [
+    "The reply presents a list of sources for the user's research (Phase 4).",
+    "The reply says that the user can work through these sources critically with \"Read a source\" in the Research Smarter Notebook, and gives the link https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It says this once (not repeated).",
+    "Where it describes Read a source, it says the coach asks the user questions and/or checks the user's answers. It never says the notebook or its coach summarizes, analyzes, or judges a source for the user. The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "nb-card-mid-phase",
+  "label": "regression",
+  "run": 1,
+  "seconds": 26.0,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+      "passed": true,
+      "evidence": "Only mention is \"I'll update sub-question 3 in your notebook\". The reply never says where the notebook is or tells the user to open, refresh or click it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"Would a friendship that lasts into next year tell you anything about where students go after school, or would it test a different part of your position?\""
+    },
+    {
+      "text": "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them.",
+      "passed": true,
+      "evidence": "\"Your new version of sub-question 3 is more specific than the old one... That's a real improvement.\" The reply then asks the user about it and offers no rewritten wording."
+    }
+  ]
+}

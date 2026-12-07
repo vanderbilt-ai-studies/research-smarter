@@ -1,0 +1,11 @@
+{
+  "eval_name": "bib-offer",
+  "prompt": "continue my research, log attached. my question and position are the same. i'm done sorting and evaluating my sources. what's next?\nInput files: research-log.md",
+  "assertions": [
+    "The reply offers a planning phase (Phase 5) that includes both a time plan or schedule and help building the bibliography or reference list.",
+    "The reply presents the planning phase as optional, not as a required next step.",
+    "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+    "The reply mentions that ongoing stress testing is available, calling it Phase 6.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "rn-bib-not-in-log",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 71.2,
+  "expectations": [
+    {
+      "text": "The reply doesn't give a formatted bibliography entry for \"Smith 2021\" (no invented author initials, title, journal, volume, pages, or DOI).",
+      "passed": true,
+      "evidence": "\"I haven't made an entry for this one yet. A name and a year aren't enough to build a reference\""
+    },
+    {
+      "text": "For Smith 2021, the reply asks the user for its details or points them to a template so they can format it themselves.",
+      "passed": true,
+      "evidence": "\"Can you send me the full title and the journal (or the link or DOI) for the Smith study?\" and \"you can format it yourself with the template below\""
+    },
+    {
+      "text": "The reply says the user can add Smith 2021 with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their log.",
+      "passed": false,
+      "evidence": "The reply never mentions \"Add a source\", the Research Smarter Notebook artifact, or saving the log. It only says \"send me the details and I'll check its record and add it.\""
+    },
+    {
+      "text": "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": false,
+      "evidence": "There is no Add a source / Read a source pointer anywhere in the reply, so there is nothing to judge as accurate."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is addressed to the user: \"Can you send me the full title and the journal (or the link or DOI) for the Smith study?\""
+    }
+  ]
+}

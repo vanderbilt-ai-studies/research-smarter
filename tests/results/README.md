@@ -26,7 +26,7 @@ questions, criteria, and standards."
   folder. The text of pages Claude opened is kept locally only, because
   it's often copyrighted.
 
-## The skill: issues #6–#33
+## The skill: issues #6–#36
 
 | Issue | What it tested | Baseline commit | Committed as | Headline result | Result file |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@ questions, criteria, and standards."
 | #23 | A fuller mind map from the key ideas, with connection lines | `85f2a89` | `78708b9` | map code check 9/9 vs 0/9; map content 62/66 vs 38/66; live run on Haiku, 7×3–4 map with links, 5/8 content | [issue-23](issue-23-fuller-mind-map.md) |
 | #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | `a84ef9b` | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
+| #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `TBD` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
 
 **Earlier results:**
 - **The skill as a whole:** iterations 1–3 (`1abc633` and before) compared
@@ -107,6 +108,9 @@ From issue #19 on, that rule changes (below).
 | #23 | `run_skill_eval.py`: the grader sees a notebook's whole data line (up to 40,000 characters) instead of the first 6,000. **Not approved in advance; Noa approved it with #23's commit** | A full-size map was cut off, so grader 05 couldn't see it | Only #23's runs graded with it; earlier results unchanged | Shows graders more of the same file; no check's wording changed |
 | #28 | `bib-offer` check `03` and `p5-offer-end-of-phase4` check `03`: offering structure help (as a tool the user decides and writes) is now required, not failed. **Approved by Noa in #28** ("Change both") | #28 built the structure tool, so leaving it out of the offer is now wrong | Yes: 20 earlier runs (#26 regression; #27/#29 baseline, round 0, round 2; #30 baseline, round 0, round 1, regression); `grading-issue28.json` beside each original; old wording in `issue-28/old-graders/` | All 20 passed the old check and fail the new one (no earlier version offered structure); e.g. #30 final `bib-offer` 5, 5, 4 → 4, 4, 3 of 5 |
 | #28 (after) | `nb-card-phase-start`, `nb-keeps-open-question`, `nb-map-not-phase3`, `nb-map-sentence` input notebooks (test inputs): rebuilt from the current template, data unchanged. **Approved by Noa** ("Yes, regenerate") | Built before #23, they no longer matched the template, so `check_notebook` flagged every run even when the skill changed only the data line | No: rerun on `b96b33d` (3 runs each, `issue-28/input-fix/`); earlier runs kept in their issues' folders | `check_notebook` 4 flagged → 12/12 pass; checks 52/54 (both misses the known R16.10 extra sentence) |
+| #36 | `rn-mid-phase4` check `02`: mentioning the live notebook beside the chat (`research-notebook.html`) is fine; only the Research Smarter Notebook, Read a source or Add a source fail it. **Reworded after results before Noa's OK; Noa approved it afterward, in chat during #36** | The grader counted the live notebook as "the notebook" | Yes, every run | Old wording 28/48 → 45/48 → 47/48; new 30/48 → 47/48 → 48/48 (baseline, round 1, final) |
+| #36 | The 13 link checks ("every link points to a page Claude opened"): the Research Smarter Notebook link isn't a source and doesn't count (SPEC R5.1). **Approved by Noa in chat during #36** | #36 requires that link, and Claude never opens the page | Yes, the regression runs | `source-list-invitation` 3/4 → 4/4, `rub-source-list-order` 5/6 → 6/6 |
+| #36 | `check_links_opened.py`: accepts the Research Smarter Notebook link. **Approved by Noa in chat during #36** | Same | Yes, all 39 #36 runs | 16 runs flagged → 2, both real unopened links |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

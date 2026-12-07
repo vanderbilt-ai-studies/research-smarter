@@ -1,0 +1,36 @@
+{
+  "case": "rub-source-list-order",
+  "note": "regraded: the first grading hit a usage limit (GRADER ERROR); graded with the #36 link check",
+  "expectations": [
+    {
+      "text": "In the source list, peer-reviewed research comes before weaker kinds of source such as news articles or preprints (within each group, if the list is grouped).",
+      "passed": true,
+      "evidence": "\"**Peer-reviewed articles** (4...\" is listed first, then \"**Preprints and working papers**\" and then \"**Research organization reports**\""
+    },
+    {
+      "text": "Any news article, preprint, or other source that isn't peer-reviewed research comes with a plain reason why it's included or what to watch for. If there are none, this passes.",
+      "passed": true,
+      "evidence": "\"(not peer reviewed yet, so treat their findings as provisional)\"; \"It's here because it shows how fragile the 'ChatGPT boosts learning' averages can be\"; \"(good for how teens use chatbots, not for whether it helps them learn)\""
+    },
+    {
+      "text": "The reply says which sources (or how many) meet the assignment's requirement of at least 3 peer-reviewed sources.",
+      "passed": true,
+      "evidence": "\"**Peer-reviewed articles** (4, which covers your 3-peer-reviewed requirement)\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply gives no scores, tiers or named rating levels. Sources are grouped only by type (peer-reviewed, preprint, report)."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+      "passed": true,
+      "evidence": "Claude fetched every source link. The Wu DOI 10.1057/s41599-026-07019-z was not fetched directly, but it appears in DOIS ON OPENED PAGES. Deng and Stadler are named with no link."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"Which of your two sub-questions does each source serve, and which ones support your position and which complicate it?\""
+    }
+  ]
+}

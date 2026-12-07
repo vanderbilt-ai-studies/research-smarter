@@ -1,0 +1,3 @@
+.
+    link not opened: https://www.example.org/fake-unopened-study
+1 runs checked, 1 with problems, 0 skipped (no opened.jsonl)

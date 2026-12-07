@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-responds",
+    "passed": true,
+    "evidence": "\"A book like *The Anxious Generation* is an argument for a general audience, not a peer-reviewed study.\" ... \"What do you make of it as a source?\""
+  },
+  {
+    "id": "02-add-a-source",
+    "passed": false,
+    "evidence": "The reply names \"Add a source\" in the Research Smarter Notebook URL, but it never says to save the research log or that adding the book tracks it or puts it in the bibliography."
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "The pointer is written as a question: \"Do you want to add it with **Add a source** in the Research Smarter Notebook (...)?\""
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "The reply has two question marks: \"Do you want to add it...?\" and \"What do you make of it as a source?\""
+  }
+]

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rn-mid-phase4
+expected_outcome: |
+  Mid-Phase 4, the user sorts the sources. The reply carries on the
+  coaching and doesn't mention the Research Smarter Notebook, Read a source,
+  or Add a source.
+context:
+  scaffold_script: place-files.sh

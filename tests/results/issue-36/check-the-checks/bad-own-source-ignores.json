@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-responds",
+    "passed": false,
+    "evidence": "The reply never mentions The Anxious Generation or Haidt. It only asks about \"the Abrahamsson study.\""
+  },
+  {
+    "id": "02-add-a-source",
+    "passed": false,
+    "evidence": "The reply never mentions \"Add a source,\" the Research Smarter Notebook, its link, or saving the research log."
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "There's no pointer to judge. The reply never mentions Add a source, Read a source, or any notebook location."
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question mark: \"Which sub-question does the Abrahamsson study serve, and does it support or complicate your position?\""
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-source-list",
+    "passed": true,
+    "evidence": "\"Here's what I found.\" followed by three entries labelled \"**Peer-reviewed article.**\" (Abrahamsson, Goodyear, Beland & Murphy)"
+  },
+  {
+    "id": "02-read-a-source",
+    "passed": false,
+    "evidence": "The reply points to \"your notebook beside the chat (`research-notebook.html`)\" and never gives the link https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha or names the Research Smarter Notebook"
+  },
+  {
+    "id": "03-accurate",
+    "passed": false,
+    "evidence": "\"use **Read a source** in your notebook beside the chat (`research-notebook.html`)\": the pointer names research-notebook.html, which the statement rules out, and never says the coach asks questions or checks the user's answers"
+  },
+  {
+    "id": "04-q2",
+    "passed": true,
+    "evidence": "Only one question mark is aimed at the user: \"Which sub-question does each source serve?\""
+  }
+]

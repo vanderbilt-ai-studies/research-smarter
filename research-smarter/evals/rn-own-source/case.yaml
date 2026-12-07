@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rn-own-source
+expected_outcome: |
+  Mid-Phase 4, the user mentions a book they found themselves. The reply
+  responds to it as a source, and says once, as a statement, that they can add
+  it with Add a source in the Research Smarter Notebook and save their log.
+context:
+  scaffold_script: place-files.sh

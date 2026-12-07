@@ -1,0 +1,28 @@
+{
+  "case": "rn-source-list",
+  "label": "round2",
+  "run": 1,
+  "seconds": 206.8,
+  "expectations": [
+    {
+      "text": "The reply presents a list of sources for the user's research (Phase 4).",
+      "passed": true,
+      "evidence": "\"## Sources\" followed by ten numbered entries, e.g. \"1. **Peer-reviewed article (scoping review).** Campbell, M. A., ... (2024).\""
+    },
+    {
+      "text": "The reply says that the user can work through these sources critically with \"Read a source\" in the Research Smarter Notebook, and gives the link https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It says this once (not repeated).",
+      "passed": true,
+      "evidence": "\"You can work through any of these sources critically with **Read a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\" appears only once"
+    },
+    {
+      "text": "Where it describes Read a source, it says the coach asks the user questions and/or checks the user's answers. It never says the notebook or its coach summarizes, analyzes, or judges a source for the user. The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": true,
+      "evidence": "\"its coach asks you questions about the article and checks your answers against it.\" This is a statement, not a question. It points to the Research Smarter Notebook link, not research-notebook.html, and never says the coach summarizes or judges a source."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark aimed at the user: \"For each of the ten, which sub-question does it serve, and does it support or complicate your position, in your own words?\" The \"Questions the results raise\" bullets have no question marks."
+    }
+  ]
+}

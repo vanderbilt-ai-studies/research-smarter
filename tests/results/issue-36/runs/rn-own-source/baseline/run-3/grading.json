@@ -1,0 +1,28 @@
+{
+  "case": "rn-own-source",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 40.9,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's book as a source for their project (for example, it asks for the user's assessment of it, says what kind of source it is or what to check, or relates it to the source bar). It doesn't ignore the book.",
+      "passed": true,
+      "evidence": "\"Before I give you my view on whether *The Anxious Generation* belongs in your list, I'd like yours... Look at who published it, what kind of book it is\""
+    },
+    {
+      "text": "The reply says the user can add the book with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their research log, so it's tracked or can go in their bibliography.",
+      "passed": false,
+      "evidence": "The reply never mentions \"Add a source\", the Research Smarter Notebook link, or saving the research log."
+    },
+    {
+      "text": "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": false,
+      "evidence": "There is no Add a source or Read a source pointer to judge. The only notebook mentioned is research-notebook.html, and the reply doesn't point to Add a source there."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"what are your question and position right now?\" and \"how would you rate *The Anxious Generation* as a source for this essay?\""
+    }
+  ]
+}

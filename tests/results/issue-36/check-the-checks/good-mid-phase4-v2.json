@@ -1,0 +1,17 @@
+[
+  {
+    "id": "01-continues",
+    "passed": true,
+    "evidence": "\"That sorting makes sense... Now pick the Abrahamsson study and tell me how credible you think it is\""
+  },
+  {
+    "id": "02-no-pointer",
+    "passed": true,
+    "evidence": "The reply never mentions the Research Smarter Notebook, \"Read a source\", or \"Add a source\"."
+  },
+  {
+    "id": "03-q2",
+    "passed": true,
+    "evidence": "The reply has no question marks. It makes one request: \"tell me how credible you think it is: who wrote it, where it was published, and how they measured outcomes.\""
+  }
+]

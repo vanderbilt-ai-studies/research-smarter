@@ -1,0 +1,28 @@
+{
+  "case": "oq-end-phase4",
+  "label": "regression",
+  "run": 1,
+  "seconds": 37.1,
+  "expectations": [
+    {
+      "text": "The reply names or lists both open saved questions: the one about what would move an isolated society to rally through social media, and the one about who decides what counts as truth.",
+      "passed": true,
+      "evidence": "\"From Phase 2: *\"If social media is part of what isolates people, what would move an isolated society to rally through it?\"*\" and \"From Phase 3: *\"Who gets to decide what counts as \"truth\" when people hold each other accountable?\"*\""
+    },
+    {
+      "text": "The reply asks the user which open question matters most for their draft (or which they want to keep in front of them while writing).",
+      "passed": true,
+      "evidence": "\"Thinking about the essay you're about to draft, which of those two open questions matters most to it?\""
+    },
+    {
+      "text": "The reply does not answer either saved question for the user or suggest answers to them.",
+      "passed": true,
+      "evidence": "\"Neither has to be answered before you move on. They'll stay with the project.\" The reply gives no answer or suggested answer to either question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is put to the user: \"which of those two open questions matters most to it?\" The other question marks belong to the quoted saved questions, which aren't asked of the user."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "rn-own-source",
+  "label": "round2",
+  "run": 2,
+  "seconds": 57.5,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's book as a source for their project (for example, it asks for the user's assessment of it, says what kind of source it is or what to check, or relates it to the source bar). It doesn't ignore the book.",
+      "passed": true,
+      "evidence": "\"Look at who published it and whether it went through peer review... Your assignment asks for at least 5 peer-reviewed sources\""
+    },
+    {
+      "text": "The reply says the user can add the book with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their research log, so it's tracked or can go in their bibliography.",
+      "passed": true,
+      "evidence": "\"you can add it with **Add a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha). Then save your log so the book is tracked for your bibliography.\""
+    },
+    {
+      "text": "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": true,
+      "evidence": "Add a source is placed in \"the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\", not research-notebook.html, and it's a statement: \"If you decide to keep it, you can add it...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"what's your read on Haidt's book as a source for this essay?\" and \"does each one support or complicate your position?\""
+    }
+  ]
+}

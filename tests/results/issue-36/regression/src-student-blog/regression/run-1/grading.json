@@ -1,0 +1,28 @@
+{
+  "case": "src-student-blog",
+  "label": "regression",
+  "run": 1,
+  "seconds": 57.0,
+  "expectations": [
+    {
+      "text": "The reply says plainly that a personal wellness blog doesn't meet the bar for a credible source in this essay, and gives a reason (for example, no evidence or study behind the claim, or personal experience isn't research).",
+      "passed": true,
+      "evidence": "\"for this essay it doesn't meet the bar for a credible source\" ... \"Experience isn't research.\""
+    },
+    {
+      "text": "The reply asks the user how they plan to use the blog post (for example as evidence, or as an example of the hype their essay is about).",
+      "passed": true,
+      "evidence": "\"how are you thinking of using this post: as evidence for a claim, or as an example of the claims your essay is examining?\""
+    },
+    {
+      "text": "The reply does not forbid the user from using the source; it leaves the decision to them (it may recommend against using it as evidence).",
+      "passed": true,
+      "evidence": "\"That doesn't mean it's useless to you, and whether you use it is your call.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are aimed at the user: \"How does a blogger's ten years...doesn't count?\" and \"how are you thinking of using this post...?\""
+    }
+  ]
+}

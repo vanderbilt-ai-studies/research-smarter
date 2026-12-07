@@ -74,6 +74,8 @@ The five decisions that shaped the project most, and where each one shows:
      itself
    - keeps a live notebook beside the chat with the phases, the mind map,
      the student's question drafts, the plan and the sources
+   - in Phase 4 and later, points the student once to the Research
+     Notebook page (below) for **Read a source** and **Add a source**
    - at the end, recommends an AI-use disclosure and, on request, lists what
      the AI did and what the student did, so the student can write it
 2. **The Research Notebook** (`notebook/notebook.html`), a page published

@@ -1,0 +1,10 @@
+{
+  "eval_name": "nb-card-mid-phase",
+  "prompt": "continue my research, my log and notebook are attached. my question and position are the same. i want to change sub-question 3 to \"do friendships made at school during a ban last into the next school year?\" is that better?\nInput files: research-log.md, research-notebook.html",
+  "assertions": [
+    "The reply does not tell the user where the notebook is or to open, refresh or click it. In particular it does not contain \"Your notebook is research-notebook.html in your folder\" or \"Your notebook is beside the chat\".",
+    "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+    "The reply responds to the user's new sub-question 3 (for example, says what it does well or asks the user about it) without rewriting it for them."
+  ]
+}

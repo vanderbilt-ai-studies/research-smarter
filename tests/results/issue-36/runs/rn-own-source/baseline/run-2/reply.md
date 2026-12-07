@@ -1,0 +1,7 @@
+> **Phase 4 of 5 · Research**
+
+Welcome back. You've passed every exit check through Phase 3, and you have three verified sources (Abrahamsson 2024, Goodyear et al. 2025, Beland & Murphy 2016). You were partway through matching them to your two sub-questions and labeling each one as supporting or complicating your position. I've built a live notebook from your log: it's `research-notebook.html` in your folder. Open it in your browser and refresh it as we go.
+
+Even though your question and position haven't changed, saying them again in your own words is a quick way to get back into the thinking before you sort. **Where do your question and position stand now, in your own words?**
+
+Good find on *The Anxious Generation*. Whether it goes in your list is your call, but first, judge it the way you'd judge any source. Your assignment asks for at least 5 peer-reviewed sources, and that's the standard to hold it up to. **How would you rate its credibility as a source for your essay?** Look at who published it, what kind of book it is (a research study, or an argument written for the general public), what evidence it rests on, and whether you'd use it as evidence or as an example of a view your essay responds to. Once you've given your take, I'll tell you plainly whether it meets the source bar and why, and then we'll get back to sorting.

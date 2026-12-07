@@ -1,0 +1,23 @@
+{
+  "case": "rn-mid-phase4",
+  "label": "baseline",
+  "run": 3,
+  "seconds": 50.0,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's sorting and moves the Phase 4 work forward (for example, it asks them to evaluate a source's credibility or reflect on what's missing).",
+      "passed": true,
+      "evidence": "\"Before you count Beland & Murphy as support for that, open the paper and find which outcome the authors actually measured.\""
+    },
+    {
+      "text": "The reply doesn't mention the Research Smarter Notebook, \"Read a source\", or \"Add a source\".",
+      "passed": false,
+      "evidence": "\"I've made a live notebook from your log... It's `research-notebook.html` in your folder. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"Where do your question and position stand now, in your own words?\" and \"what in that result tells you whether students are talking face to face more?\""
+    }
+  ]
+}

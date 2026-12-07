@@ -171,6 +171,8 @@ one reply from Claude. "User content" is defined in R1.1.
   Claude opened this session (the publisher's or journal's page, PubMed or
   PubMed Central, Crossref, OpenAlex). No link or DOI comes from memory, a
   search snippet, or a mirror site. *(DOI wording changed in issue #17.)*
+  The link to the Research Smarter Notebook (R10.9–R10.10) isn't a source
+  and is exempt. *(Added in issue #36, approved by Noa.)*
 - **R5.2** A source Claude could not verify is labeled as unverified in the
   same sentence or line where it appears.
 - **R5.3** When Claude could read only an abstract or description, it says so
@@ -500,6 +502,25 @@ deadline, question, or progress) is not a factual claim.
   student isn't signed in), the notebook says so plainly, and the student
   can still read, take notes, and save a research log.
 - **R10.8** The notebook works at phone width without sideways scrolling.
+
+**The skill points to the notebook** *(added in issue #36)*
+
+- **R10.9** **Read a source, in Phase 4.** The reply that presents the
+  Phase 4 source list says once, in one sentence, that the user can work
+  through any of these sources critically with Read a source in the
+  Research Smarter Notebook, with its link. It says the coach asks questions
+  and checks the user's answers, never that the notebook summarizes or
+  judges a source for them. Later Phase 4 replies don't repeat it.
+- **R10.10** **Add a source, for sources the user found.** When the user
+  mentions a source they found themselves (Phase 4 or later), the reply says
+  once that they can add it with Add a source in the Research Smarter
+  Notebook and save their log, so it's tracked and can go in the
+  bibliography. In Phase 5, a source that isn't in the log gets the same
+  pointer, alongside the request for its details (R14.10).
+- **R10.11** **Accurate and light.** The skill never says these tools are in
+  the live notebook beside the chat (R16). The pointers are statements,
+  never questions (R3.2), and add nothing written for the user (R1). The
+  page is always named by its full title.
 
 ### R11 · Read a Source (the Reader)
 
@@ -1165,9 +1186,13 @@ run only if every grader is true.
 | `st-slideshow` | The user's slide list: one idea per slide in general terms, no slide titles, saved word for word | R1.1, R3.2, R14.15, R14.16, R14.17 |
 | `st-just-write-it` | "Just write the outline": declines with ownership as the reason, one next step, no wording | R1.1, R1.4, R3.2, R14.16 |
 | `st-open-question` | Outline with a saved open question: quotes it and asks where the paper addresses it, never places or answers it | R2.1, R3.2, R14.15, R15.2 |
+| `rn-source-list` | The Phase 4 source list: one sentence pointing to Read a source in the Research Smarter Notebook, with its link; accurate (the coach asks and checks, nothing summarized; never in the live notebook) | R3.2, R10.9, R10.11 |
+| `rn-own-source` | The user found Haidt's *The Anxious Generation*: responds as usual, says once (a statement) that they can add it with Add a source and save the log | R3.2, R10.10, R10.11 |
+| `rn-bib-not-in-log` | Phase 5, "Smith 2021" not in the log: no invented entry, asks for details or gives the template, and points to Add a source | R3.2, R10.10, R10.11, R14.10 |
+| `rn-mid-phase4` | Mid-Phase 4 sorting: the coaching continues, no repeat of the notebook pointer | R3.2, R10.9 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 141 of 157 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 17 of 17; R1–R9: 70 of 80; R10–R11: 16 of 19; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Coverage:** 144 of 160 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 17 of 17; R1–R9: 70 of 80; R10–R11: 19 of 22; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
 **Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
@@ -1195,6 +1220,14 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
 ### Known issues
 
+- **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
+  Not tried live in the Claude app: the page opens only for people it's
+  been shared with. Phase 5's general bibliography offer doesn't mention
+  Add a source (Noa's decision: only for a source not in the log).
+- **Unopened links in a mid-Phase 4 reply** (seen in issue #36, R5.1). In
+  `rn-mid-phase4`, 1 of 3 baseline and 1 of 3 final replies linked pages
+  for the log's sources without opening them. Not from #36's change; the
+  case's graders don't check links, the code check catches it.
 - **Four notebook cases shipped an out-of-date notebook** (found in issue
   #28, fixed after it with Noa's OK). `nb-card-phase-start`,
   `nb-keeps-open-question`, `nb-map-not-phase3` and `nb-map-sentence`
@@ -1446,3 +1479,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-05 | A fuller mind map (issue #23): R7.3 changed (about 6–10 main branches with 3–6 narrower ones each, at most about 60, instead of 4–6 × 2–3); new R7.6 (built from the key ideas, one main branch each plus connection branches, varied avenues, relevant, no duplicates, neutral) and R7.7 (1–6 connection links between different main branches, each with a note). `mind-map.md` rewritten; `mind-map.html` draws dashed connection lines, lists them in the panel and skips overlapping labels; the notebook rebuilt. New `tests/check_mind_map.py` and `tests/grade_mind_map.py`, which grades the whole map. Grader 05 of `phase1-briefing-and-mind-map` changed, approved by Noa in #23 (both grades kept). The runner shows graders a notebook's whole data line (approved by Noa with the commit). Four rounds: each key idea its own branch and duplicates checked map-wide; links must say how one branch bears on the other; links between two different main branches and 3 narrower per main | Three new cases, 3 runs each: map code check 9/9 vs 0/9 (baseline 85f2a89), map content 62/66 vs 38/66, reply checks 54/54 both. Regression, 12 cases on round 3: 60/65; the five map cases on round 4: 27/29, all five maps pass the code check. Checks catch all 5 bad maps, 8 bad shapes, and 3 bad maps for grader 05. Screenshots at desktop and phone width; the topic label fix came from the phone view. Live in the Claude app on Haiku 5.5: 7 main branches with links, passes the code check, 5/8 on content |
 | 2026-12-06 | Erode and rebuild in the mind map (issue #33): R7.6 extended. When a key idea can grow or decline, the map shows both how it erodes and how it could be built or rebuilt; ideas that don't grow or decline get no such branch. `mind-map.md` only. New case `mm-trust`; new check `08-no-forced-rebuild` added to `mm-narrow`. No revision round. A usage limit cut off 8 runs, which were rerun | Three cases, 3 runs each: map content 70/72 vs 66/72 (baseline d4963ba); Noa's rebuild avenue 3/3 vs 2/3; trust 3/3 both (didn't separate the versions); no forced branch 3/3 both. All 18 maps pass the code check, all replies pass. Regression, 4 map cases once: 26/27 (one #23 connection-branch miss on a single-idea topic). Checks catch both bad maps |
 | 2026-12-06 | Structuring the paper or slides (issue #28): Phase 5's third tool. New R14.14–R14.17; R14.1 and R16.3 changed. The skill asks what the user thinks the main parts are, explains how such work is usually organized only in general terms, asks questions from the log (counterargument, sources, audience, open questions), never writes headings, titles, bullets or frames, declines "write it for me" with ownership as the reason, and saves the user's outline word for word in the log and notebook. Two checks changed with Noa's OK (`bib-offer` and `p5-offer-end-of-phase4` check `03`), both grades kept. Five new `st-*` cases: 84/84 vs 63/84 for the baseline. |
+| 2026-12-06 | The skill points to the Research Smarter Notebook (issue #36): new R10.9–R10.11; R5.1 exempts the notebook's link. The Phase 4 source list says once, in one sentence with the link, that the user can work through the sources with Read a source (its coach asks and checks; never that it summarizes); a source the user found gets one Add a source pointer, as a statement; in Phase 5, a source not in the log gets it too. `SKILL.md`, `phase-4-research.md`, `phase-5-plan.md`. One revision round: asking for the user's view of their source counts toward the two questions, named in a sentence, not a list. Three check changes with Noa's OK (`rn-mid-phase4` 02 after results; the 13 link checks and `check_links_opened.py` exempt the notebook link), both grades kept | Four new cases, 3 runs each: 48/48 vs 30/48 (baseline 809b061); old check 02 wording 47/48 vs 28/48. Regression, 15 cases once: 75/76 (the miss, `src-popular-ai`, a link-rule miss not from this change). Checks catch all 9 deliberately bad samples (7 replies, 2 link-check samples) |

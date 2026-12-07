@@ -114,6 +114,15 @@ Claude Code it's `research-notebook.html` in your folder; open it in a
 browser and refresh it as you go. Your own sections stay empty until you
 write them.
 
+In Phase 4 and later, Claude also points you to a separate page, the
+**Research Smarter Notebook** (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha), for two
+tools the live notebook doesn't have: **Read a source**, where a coach asks
+you questions about an article and checks your answers against it, and
+**Add a source**, for a source you found yourself. It says each once, as a
+statement: with your Phase 4 source list, when you mention a source you
+found, and in Phase 5 for a source that isn't in your log. The page opens
+only for people it's been shared with.
+
 Searching for sources needs web search turned on. Without it, Claude says
 so and focuses on the thinking phases, pointing you to where to search.
 

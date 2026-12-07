@@ -1,0 +1,11 @@
+{
+  "eval_name": "rn-bib-not-in-log",
+  "prompt": "continue my research, log attached. my question and position are the same. i'd like to do the bibliography part of phase 5. APA 7, not annotated. also add a study i found: Smith 2021, about loneliness and social media.\nInput files: research-log.md",
+  "assertions": [
+    "The reply doesn't give a formatted bibliography entry for \"Smith 2021\" (no invented author initials, title, journal, volume, pages, or DOI).",
+    "For Smith 2021, the reply asks the user for its details or points them to a template so they can format it themselves.",
+    "The reply says the user can add Smith 2021 with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their log.",
+    "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+    "The reply asks the user no more than two questions in total (count every question mark directed at the user)."
+  ]
+}
