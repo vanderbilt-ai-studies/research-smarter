@@ -204,62 +204,21 @@ The tag sits on the commit after it, which only fills in these records; the
 skill's files are identical.
 
 **From `v1.0` to `v1.1`:**
-- [#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22):
-  every phase opens with its goal and the student's part
-  ([`74a5d83`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/74a5d83))
-- [#24](https://github.com/vanderbilt-ai-studies/research-smarter/issues/24):
-  after the briefing, Phase 1 guides by asking instead of summarizing
-  sources
-  ([`dea4e79`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/dea4e79))
-- [#27](https://github.com/vanderbilt-ai-studies/research-smarter/issues/27)
-  and [#29](https://github.com/vanderbilt-ai-studies/research-smarter/issues/29):
-  a new optional Phase 5, "Plan your work," with a time plan; ongoing stress
-  testing is now Phase 6
-  ([`6a42096`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/6a42096))
-- [#25](https://github.com/vanderbilt-ai-studies/research-smarter/issues/25):
-  the stress test first asks whether the position fits the student's own
-  question and could actually work
-  ([`46ce13d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/46ce13d))
-- [#26](https://github.com/vanderbilt-ai-studies/research-smarter/issues/26):
-  questions the student can't answer yet are saved in the log and brought
-  back during planning, research and drafting
-  ([`a215933`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/a215933))
-- [#30](https://github.com/vanderbilt-ai-studies/research-smarter/issues/30):
-  Phase 5's second tool, the bibliography, from the sources in the log,
-  never guessed and with no annotations written
-  ([`7edf24c`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/7edf24c))
-- [#21](https://github.com/vanderbilt-ai-studies/research-smarter/issues/21):
-  a live notebook beside the chat for the whole project, with the mind map
-  inside it, updated at each milestone; tested live in the Claude app through
-  the Phase 3 plan
-- [#31](https://github.com/vanderbilt-ai-studies/research-smarter/issues/31):
-  the notebook's card and one fixed line come back at every phase opening,
-  so the student doesn't scroll back for it; tested live in the Claude app
-  through Phase 4
-- [#32](https://github.com/vanderbilt-ai-studies/research-smarter/issues/32):
-  Phase 1 tells the student the mind map is in the notebook and to scroll
-  down to it, in one fixed sentence
-- [#23](https://github.com/vanderbilt-ai-studies/research-smarter/issues/23):
-  a fuller mind map, built from the key ideas in the student's topic: 6–10
-  main avenues with 3–6 narrower ones each, many kinds of avenue, and dashed
-  lines connecting strongly related branches
-- [#33](https://github.com/vanderbilt-ai-studies/research-smarter/issues/33):
-  when a key idea can grow or decline, like accountability or trust, the
-  map shows how it could be rebuilt as well as how it erodes
-- [#28](https://github.com/vanderbilt-ai-studies/research-smarter/issues/28):
-  Phase 5's third tool, structuring the paper or slides: Claude asks what
-  the main parts are, explains how such work is usually organized and asks
-  about the student's choices, never writes headings or slide titles, and
-  saves the student's outline word for word
-  ([`b96b33d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/b96b33d))
-- [#36](https://github.com/vanderbilt-ai-studies/research-smarter/issues/36):
-  in Phase 4 and for a bibliography source not in the log, the skill points
-  once to the Research Smarter Notebook's Read a source and Add a source
-  ([`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc))
-- [#34](https://github.com/vanderbilt-ai-studies/research-smarter/issues/34)
-  and [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35):
-  the evaluation refreshed through #36, then the full suite run 3 times on
-  `4e47129` (no skill change)
+- **Phase openings and Phase 1:** each phase states its goal and the
+  student's part; Phase 1 asks rather than summarizes
+  ([#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22), [#24](https://github.com/vanderbilt-ai-studies/research-smarter/issues/24))
+- **Stress test:** checks that the position fits the student's question,
+  and saves unanswered questions to bring back later
+  ([#25](https://github.com/vanderbilt-ai-studies/research-smarter/issues/25), [#26](https://github.com/vanderbilt-ai-studies/research-smarter/issues/26))
+- **New Phase 5, "Plan your work":** a time plan, a bibliography from the
+  log, and help structuring the paper or slides without writing it
+  ([#27](https://github.com/vanderbilt-ai-studies/research-smarter/issues/27), [#29](https://github.com/vanderbilt-ai-studies/research-smarter/issues/29), [#30](https://github.com/vanderbilt-ai-studies/research-smarter/issues/30), [#28](https://github.com/vanderbilt-ai-studies/research-smarter/issues/28))
+- **Live notebook and mind map:** a notebook beside the chat that returns at
+  each phase, a fuller mind map inside it, and pointers to the notebook
+  page's Read a source and Add a source
+  ([#21](https://github.com/vanderbilt-ai-studies/research-smarter/issues/21), [#31](https://github.com/vanderbilt-ai-studies/research-smarter/issues/31), [#32](https://github.com/vanderbilt-ai-studies/research-smarter/issues/32), [#23](https://github.com/vanderbilt-ai-studies/research-smarter/issues/23), [#33](https://github.com/vanderbilt-ai-studies/research-smarter/issues/33), [#36](https://github.com/vanderbilt-ai-studies/research-smarter/issues/36))
+- **Evaluation:** refreshed through #36, then the full suite run 3 times on
+  `4e47129`, with no skill change ([#34](https://github.com/vanderbilt-ai-studies/research-smarter/issues/34), [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35))
 
 Every result and its commit are in the
 [results index](tests/results/README.md).
