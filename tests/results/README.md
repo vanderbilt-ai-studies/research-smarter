@@ -70,6 +70,32 @@ with counts totaled from these results by `tests/tally_criteria.py`
   [`notebook/results/`](../../notebook/results/), committed as `aa72a56`
   (#1), `0a9be4e` (#2), `3d403e5` (#3), `db34a7e` (#4) and `d26053d` (#5).
 
+## How each loop stopped
+
+*(Written on 2026-12-08, after the work. The rubric asks that an issue
+directing a loop say when to stop. These 11 issues didn't: #21–#25,
+#27–#30, #32 and #36. Their issues weren't edited afterward. This table
+records, from each result file, how the loop actually ended.)*
+
+Every loop ran revision rounds against the issue's acceptance criteria,
+then stopped when Noa approved the commit. Where criteria weren't fully met,
+the result file's "Still open" section lists what was left.
+
+| Issue | Rounds (final in bold) | Final result | How it ended | Left open |
+|---|---|---|---|---|
+| #21 | 0, 1, **2** (after a live run) | 75/75 vs 35/75 | Every check passed; round 2 fixed what the live run in the app found (data carried forward, open questions kept open) | [Still open](issue-21-live-notebook.md#still-open): no-files fallback untested; live run stopped at Phase 3 |
+| #22 | 0, **1** | 118/120 vs 37/120 | Round 1 raised round 0's 104/120; 2 misses remained and were accepted | [Still open](issue-22-phase-openings.md#still-open) |
+| #23 | 1, 2, 3, **4** | map code 9/9; map content 62/66 vs 38/66 | Four rounds, each fixing the last round's misses; stopped with 4 content misses and a thinner map on Haiku | [Still open](issue-23-fuller-mind-map.md#still-open) |
+| #24 | 0, **1**, 2 | 79/81 vs 68/81 | Round 2 scored lower and was dropped; round 1 kept | [Still open](issue-24-phase1-prompting.md#still-open) |
+| #25 | **0** | 75/75 vs 61/75 | Round 0 passed every check; no revision needed | [Still open](issue-25-premise-conflicts.md#still-open): single replies only |
+| #27/#29 | 0, 1, **2** | 134/135 vs 77/135 | Rounds 1–2 fixed round 0's misses on the cases they touched; 1 miss remained | [Still open](issue-27-29-plan-your-work.md#still-open) |
+| #28 | 1, 2, **3** | 84/84 vs 63/84 | Every check passed after round 3 | [Still open](issue-28-structure.md#still-open): single replies only |
+| #30 | 0, **1** | 92/96 vs 64/96 | Round 1 fixed the unopened records; 4 misses remained and were accepted | [Still open](issue-30-bibliography.md#still-open) |
+| #32 | **1** | 39/39 vs 27/39 | Every check passed in the first round | [Still open](issue-32-map-sentence.md#still-open) |
+| #36 | 1, **2** | 48/48 vs 30/48 | Round 2 fixed round 1's one miss; every check passed | [Still open](issue-36-notebook-pointers.md#still-open) |
+
+Issues #35 and #37–#45 name their stopping points.
+
 ## Changes to the checks
 
 The same Claude session that improved the skill also wrote and sometimes
