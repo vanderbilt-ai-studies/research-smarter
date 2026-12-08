@@ -56,13 +56,16 @@ time, and you decide when to move on.
 
 ## Installing
 
-**Download:** get the latest version from the
-[Releases page](https://github.com/Noa-Essner/research-smarter/releases/latest),
-or directly:
-[research-smarter.zip](https://github.com/Noa-Essner/research-smarter/releases/latest/download/research-smarter.zip)
-(skill) or
-[research-smarter-plugin.zip](https://github.com/Noa-Essner/research-smarter/releases/latest/download/research-smarter-plugin.zip)
-(Cowork plugin).
+**Build the zip:** clone or download this repository, then run this in its
+folder. It packs the skill and leaves out the test cases:
+
+```bash
+zip -r research-smarter.zip research-smarter -x "research-smarter/evals/*" "*.DS_Store"
+```
+
+The latest tested version is tag
+[`v1.1`](https://github.com/vanderbilt-ai-studies/research-smarter/tree/v1.1);
+check it out first (`git checkout v1.1`) to build exactly that version.
 
 **Claude app (claude.ai, desktop, or Cowork):**
 
@@ -72,19 +75,12 @@ or directly:
 2. Check that it shows as **Added**, then start a new chat. Its Files tab
    should list `references/notebook.md` and `templates/notebook.html`.
 
-Upload the zip yourself from this page. Asking Claude in a chat to install
-it can pick up an older copy from your computer instead.
+Upload the zip yourself. Asking Claude in a chat to install it can pick up
+an older copy from your computer instead. To update, upload the new zip in
+place of the old one.
 
 On Team and Enterprise plans, an admin may need to allow user-created skills
-(Organization settings > Plugins & skills). In Cowork you can also install it
-as a plugin: Customize > Plugins > Add > Upload plugin. A plugin zip holds
-`.claude-plugin/plugin.json` and the skill under `skills/research-smarter/`.
-
-To build the zip from this repo, leaving out the test cases:
-
-```bash
-zip -r research-smarter.zip research-smarter -x "research-smarter/evals/*" "*.DS_Store"
-```
+(Organization settings > Plugins & skills).
 
 **Claude Code:** copy the folder into your skills directory.
 
