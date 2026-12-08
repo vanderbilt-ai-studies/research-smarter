@@ -117,7 +117,8 @@ you questions about an article and checks your answers against it, and
 **Add a source**, for a source you found yourself. It says each once, as a
 statement: with your Phase 4 source list, when you mention a source you
 found, and in Phase 5 for a source that isn't in your log. The page opens
-only for people it's been shared with.
+for everyone in the Vanderbilt organization; people outside it can't open
+it.
 
 Searching for sources needs web search turned on. Without it, Claude says
 so and focuses on the thinking phases, pointing you to where to search.

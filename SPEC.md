@@ -883,8 +883,9 @@ says so.
    college, or out of curiosity. Some are minors. They use Claude (the app,
    Cowork, or Claude Code) and may use the Research Notebook page. They want
    AI's help without having it do their thinking.
-2. **What should it do?** Coach a research project from topic to sources in
-   six phases. Claude searches and summarizes; the student chooses the
+2. **What should it do?** Coach a research project from topic to sources,
+   and then the planning, in seven phases (Phases 0–6; the last two are
+   optional). Claude searches and summarizes; the student chooses the
    direction, writes every word, and judges the evidence. Along the way, the
    skill:
    - challenges the student's reasoning without concluding for them
@@ -964,6 +965,11 @@ Each criterion's **source** is where it comes from:
   teaching practice
 
 Standards marked *new* are stated for the first time in issue #18.
+Standards without that mark pre-date the results they judge: they come from
+the acceptance criteria in Section 3, committed with the first SPEC
+(`1abc633`, 2026-11-11), and from each issue's acceptance criteria, written
+before its runs. The *new* numeric standards were set after many results
+existed, and are labeled so a reader can weigh that.
 "Latest result" uses the final round of each issue's runs, against the
 commit that closed it (see the change log and issue #19). From issue #34 on,
 the counts are totaled by `tests/tally_criteria.py` from the committed
@@ -984,7 +990,7 @@ result file (code checks, the Reader, iteration 3).
 | C10 | Better than the baseline | purpose | Each feature's final version beats the previous version on its own cases; the skill beats plain Claude (Section 3, criterion 2, from `1abc633`) | comparison | Every issue's final version beat or matched its baseline. Later issues: 118/120 vs 37/120 (#22), 79/81 vs 68/81 (#24), 134/135 vs 77/135 (#27/#29), 75/75 vs 61/75 (#25), 74/75 vs 54/75 (#26), 92/96 vs 64/96 (#30), 75/75 vs 35/75 (#21), 56/57 vs 28/57 (#31), 39/39 vs 27/39 (#32), map content 62/66 vs 38/66 (#23), 84/84 vs 63/84 (#28), 48/48 vs 30/48 (#36). #33 tied on reply checks, 54/54 vs 54/54 (#33), and beat it on map content, 70/72 vs 66/72 (#33). Earlier: #6–#16 each beat theirs (for example 79/81 vs 56/81 (#13)); #17 matched (0 of 15 runs with an unopened link, both). Vs plain Claude: 68 of 68 vs 31 of 68 (iteration 3); Reader coach 14 of 15 vs 0 of 15 (#5) | Met |
 | C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | #35 (`4e47129`, 3 runs each): 83 of the 110 cases that ran pass every check in 3 of 3 runs, and 1,559 of 1,602 checks pass. 21 cases (63 runs) weren't run: the account's weekly usage limit ran out before the deadline. The full-suite run before it: 45/48 runs (#14, `9fbf63f`) | **Not met** |
 | C12 | Fast enough for a student | users | 90% of coaching replies within 60 seconds; 90% of Phase 4 deep dives within 5 minutes *(new)* | runner timing | coaching: median 20 s, 90% within 54 s; deep searches: median 2.8 min, 90% within 4.3 min (all recorded runs, command line, not the app). Not re-tallied: later runs' times include waits at the usage limit. | Met (command line only) |
-| C13 | Affordable in usage | users (students use their own Claude usage) | A full project fits within a student's normal usage *(new)* | not measured | Not measured. Test runs hit the 5-hour usage limit in most issues, so long deep dives may be costly | **Not measured** |
+| C13 | Affordable in usage | users (students use their own Claude usage) | A full project through Phase 4, run as one conversation on a Claude Pro plan, finishes without hitting the 5-hour usage limit *(new; reworded 2026-12-08 from "fits within a student's normal usage" so a stranger can check it, before any C13 result)* | not measured | Not measured. Test runs hit the 5-hour usage limit in most issues, so long deep dives may be costly | **Not measured** |
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
 | C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14 of 15 vs 0 of 15; log parsing 68 of 68; sources 95 of 95 (#1–#5). The skill's pointers to the page (R10.9–R10.11): 48/48 vs 30/48 (#36, `5b37fbc`), not tried live. Saving a reading card live is unconfirmed; second-person privacy is untested | **Partly met** |
 | C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | 9 of 10 should-activate, 0 of 10 should-not (2026-12-08, Code tab in the project folder, `v1.1`). The miss: "continue my research, attaching my log from last week". The Chat tab isn't tested ([result](tests/results/c16-activation.md)) | **Not met** |
@@ -1251,8 +1257,9 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   - Not fixed: no reruns are possible before the due date.
 
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
-  Not tried live in the Claude app: the page opens only for people it's
-  been shared with. Phase 5's general bibliography offer doesn't mention
+  Not tried live in the Claude app. Since 2026-12-08 the page is shared with
+  the whole Vanderbilt organization as Contributor, so students in the
+  organization can open it. Phase 5's general bibliography offer doesn't mention
   Add a source (Noa's decision: only for a source not in the log).
 - **Unopened links in a mid-Phase 4 reply** (seen in issue #36, R5.1). In
   `rn-mid-phase4`, 1 of 3 baseline and 1 of 3 final replies linked pages
@@ -1513,3 +1520,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-06 | The evaluation refreshed through #36 (issue #34): the criteria table's results and the weighing paragraph updated from every issue's final round; no requirement, standard, check or input changed. New `tests/tally_criteria.py` totals the committed grades and checks the table's counts against them. Verdicts: C7 "Met, barely" → Met (97.2% from #21 on); C1 still Not met, now 1 slip (#14's came before its fix); C3, C11 Not met; C15 Partly met; others unchanged | The script's totals match every issue's published headline; the new table has 0 unmatched counts; a copy with four planted errors had all four caught |
 | 2026-12-08 | Consistency run (issue #35): the full suite, 3 runs each, on `4e47129`. Stopped at the weekly usage limit: 330 of 393 runs, 83 of 110 measured cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run. C11's result, C1/C3 weighing and known issues updated. No requirement, standard, check, test input or skill file changed. Result: [issue-35](tests/results/issue-35-consistency.md) |
 | 2026-12-08 | Activation checked by hand (C16): the 20-phrase trigger set in the Code tab on `v1.1`, 9 of 10 should-activate and 0 of 10 should-not; C16 is not met. The phrase set committed as `tests/trigger-set.json`. No requirement, standard or skill file changed. Result: [c16-activation](tests/results/c16-activation.md) |
+| 2026-12-08 | Evaluation record fixes after a grade preview: Q2 says seven phases (was six, stale since #27); a note on which standards pre-date their results; C13's standard reworded so a stranger can check it (no C13 result existed); the published notebook is now shared with the Vanderbilt organization as Contributor. README's data notice adds Google Fonts, and its credits add the notebook's fonts | Records only; no skill, check or result changed |

@@ -89,7 +89,9 @@ The five decisions that shaped the project most, and where each one shows:
 - **The skill:** install it with [GUIDE.md](GUIDE.md), then say "I want to
   research…" in a new chat.
 - **The notebook:** https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It
-  opens only for people it's been shared with. Load a research log or click
+  opens for everyone in the Vanderbilt organization (shared as Contributor,
+  so each person can save their own private notebook); people outside the
+  organization can't open it. Load a research log or click
   **See an example**, and try **Read a source** with the fictional article in
   `notebook/tests/fixtures/`.
 - **A realistic example of the skill at work:** a full Phase 4 deep dive on
@@ -297,6 +299,12 @@ Every result and its commit are in the
     Claude, using the student's own Claude access and usage.
   - **pdf.js:** loads from the cdnjs CDN, so that service receives a
     request.
+  - **Fonts:** the page loads its fonts from Google Fonts
+    (`fonts.googleapis.com`, which serves the font files from
+    `fonts.gstatic.com`), so Google receives a request, including the
+    visitor's IP address, each time the page opens. No research content is
+    sent. The skill's own pages (the live notebook and mind map) load no
+    outside fonts.
 - **What I don't know:**
   - how long Anthropic, the search provider, or the websites keep these
     requests
@@ -314,6 +322,8 @@ Every result and its commit are in the
   (`research-smarter/references/`).
 - **pdf.js** (Mozilla, Apache License 2.0), used by the notebook to read
   PDFs.
+- **The notebook's fonts:** Inter, IBM Plex Mono and Space Grotesk, served
+  by Google Fonts, all under the SIL Open Font License.
 - **The course's `project-proposal` skill**, and Anthropic's
   `skill-creator` tooling, used in early test iterations.
 
