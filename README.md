@@ -147,8 +147,11 @@ from `tests/tally_criteria.py`, which totals the committed grades.
   on.
 - **The biggest uncertainty is whether students actually think better
   (C14).** No real student has used it for a whole project yet. The tests
-  check one reply at a time. In-app activation (C16) and usage cost (C13)
-  haven't been checked either. So the evidence shows the skill follows its
+  check one reply at a time. Usage cost (C13) hasn't been checked either.
+  Activation (C16) was checked once by hand in the app's Code tab: 9 of 10
+  research requests started the skill and 0 of 10 other requests did. The
+  miss was a returning student's "continue my research"
+  ([result](tests/results/c16-activation.md)). So the evidence shows the skill follows its
   rules, not yet that it changes how students learn.
 - **The grader is also Claude,** and the same session that improved the
   skill wrote its checks. Every check is tested against deliberately bad
@@ -165,7 +168,8 @@ from `tests/tally_criteria.py`, which totals the committed grades.
   - privacy against a second person's account (accepted by Noa; the
     stored data didn't show a second person's record, see
     `notebook/results/feasibility.md`)
-  - activation in the Claude app and Cowork
+  - activation in the Chat tab and Cowork (the Code tab was checked: 9 of 10
+    and 0 of 10)
 - The occasional third question (about 3% of replies) or unopened link
   still happens.
 - The last consistency run (#35) stopped at my weekly usage limit with 21

@@ -987,7 +987,7 @@ result file (code checks, the Reader, iteration 3).
 | C13 | Affordable in usage | users (students use their own Claude usage) | A full project fits within a student's normal usage *(new)* | not measured | Not measured. Test runs hit the 5-hour usage limit in most issues, so long deep dives may be costly | **Not measured** |
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
 | C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14 of 15 vs 0 of 15; log parsing 68 of 68; sources 95 of 95 (#1–#5). The skill's pointers to the page (R10.9–R10.11): 48/48 vs 30/48 (#36, `5b37fbc`), not tried live. Saving a reading card live is unconfirmed; second-person privacy is untested | **Partly met** |
-| C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | Not checked by hand | **Not tested** |
+| C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | 9 of 10 should-activate, 0 of 10 should-not (2026-12-08, Code tab in the project folder, `v1.1`). The miss: "continue my research, attaching my log from last week". The Chat tab isn't tested ([result](tests/results/c16-activation.md)) | **Not met** |
 
 ### How the criteria are weighed
 
@@ -1003,7 +1003,8 @@ result file (code checks, the Reader, iteration 3).
   ownership of the thinking and the honesty of the sources win over depth
   and speed.
 - **Criteria that only a person can judge** (C14, C16, and the live parts of
-  C15) are the biggest remaining uncertainty. The automated results show the
+  C15) are the biggest remaining uncertainty. C16 was checked once by hand
+  in the Code tab: 9 of 10 and 0 of 10. The automated results show the
   skill follows its rules on realistic single replies. They don't yet show
   that students learn more.
 
@@ -1224,6 +1225,14 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   call that quotes its evidence.
 
 ### Known issues
+
+- **The resume phrase didn't activate the skill** (C16, checked by hand on
+  2026-12-08). In the Code tab, 9 of the 10 should-activate phrases
+  activated it and none of the 10 should-not phrases did. "continue my
+  research, attaching my log from last week" didn't, though the description
+  names "continue my research". Not yet diagnosed. Not tried in the Chat
+  tab, where students use it. The 20 phrases are now in
+  `tests/trigger-set.json`.
 
 - **The consistency run didn't finish, and C11 isn't met** (issue #35,
   `4e47129`). 330 of 393 runs ran before the account's weekly usage limit
@@ -1503,3 +1512,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-06 | The skill points to the Research Smarter Notebook (issue #36): new R10.9–R10.11; R5.1 exempts the notebook's link. The Phase 4 source list says once, in one sentence with the link, that the user can work through the sources with Read a source (its coach asks and checks; never that it summarizes); a source the user found gets one Add a source pointer, as a statement; in Phase 5, a source not in the log gets it too. `SKILL.md`, `phase-4-research.md`, `phase-5-plan.md`. One revision round: asking for the user's view of their source counts toward the two questions, named in a sentence, not a list. Three check changes with Noa's OK (`rn-mid-phase4` 02 after results; the 13 link checks and `check_links_opened.py` exempt the notebook link), both grades kept | Four new cases, 3 runs each: 48/48 vs 30/48 (baseline 809b061); old check 02 wording 47/48 vs 28/48. Regression, 15 cases once: 75/76 (the miss, `src-popular-ai`, a link-rule miss not from this change). Checks catch all 9 deliberately bad samples (7 replies, 2 link-check samples) |
 | 2026-12-06 | The evaluation refreshed through #36 (issue #34): the criteria table's results and the weighing paragraph updated from every issue's final round; no requirement, standard, check or input changed. New `tests/tally_criteria.py` totals the committed grades and checks the table's counts against them. Verdicts: C7 "Met, barely" → Met (97.2% from #21 on); C1 still Not met, now 1 slip (#14's came before its fix); C3, C11 Not met; C15 Partly met; others unchanged | The script's totals match every issue's published headline; the new table has 0 unmatched counts; a copy with four planted errors had all four caught |
 | 2026-12-08 | Consistency run (issue #35): the full suite, 3 runs each, on `4e47129`. Stopped at the weekly usage limit: 330 of 393 runs, 83 of 110 measured cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run. C11's result, C1/C3 weighing and known issues updated. No requirement, standard, check, test input or skill file changed. Result: [issue-35](tests/results/issue-35-consistency.md) |
+| 2026-12-08 | Activation checked by hand (C16): the 20-phrase trigger set in the Code tab on `v1.1`, 9 of 10 should-activate and 0 of 10 should-not; C16 is not met. The phrase set committed as `tests/trigger-set.json`. No requirement, standard or skill file changed. Result: [c16-activation](tests/results/c16-activation.md) |

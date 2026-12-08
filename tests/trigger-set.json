@@ -1,0 +1,82 @@
+[
+  {
+    "query": "i have a 10 page paper due dec 5 for my environmental science class on microplastics in drinking water and honestly i don't know where to begin with the research",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you help me research the history of redlining in Nashville? It's for my urban studies seminar and I eventually need a thesis.",
+    "should_trigger": true
+  },
+  {
+    "query": "continue my research, attaching my log from last week",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm starting research for my senior thesis on how bilingual kids code-switch at school. can you help me figure out a good research question?",
+    "should_trigger": true
+  },
+  {
+    "query": "need to research whether minimum wage increases cause job losses for my econ argumentative essay. 1500 words, APA, due friday",
+    "should_trigger": true
+  },
+  {
+    "query": "my lit review is on AI tutoring and learning outcomes and im stuck on how to organize the field. can u help with my research",
+    "should_trigger": true
+  },
+  {
+    "query": "Research project for AP Seminar: I want to look at four-day school weeks and whether they hurt learning. where do I even start?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to research my family's immigration story through old records for a history class project. help me plan it out?",
+    "should_trigger": true
+  },
+  {
+    "query": "found a source for my research paper on school phone bans, it's a district survey reported in the local news. can you help me figure out if it's credible enough to use",
+    "should_trigger": true
+  },
+  {
+    "query": "doing an independent research project on teen sleep and screen time. i have a hypothesis but i want someone to poke holes in it before i start collecting data",
+    "should_trigger": true
+  },
+  {
+    "query": "what does research say about intermittent fasting for weight loss?",
+    "should_trigger": false
+  },
+  {
+    "query": "is there research showing standing desks help with back pain? quick answer pls",
+    "should_trigger": false
+  },
+  {
+    "query": "summarize this research paper for me: 'We conducted a randomized trial of 412 adults to test whether mindfulness apps reduce reported stress over eight weeks...'",
+    "should_trigger": false
+  },
+  {
+    "query": "format these 5 sources in APA for my research paper's bibliography: Smith 2019 Journal of Ed Psych vol 3, Lee and Park 2021 ...",
+    "should_trigger": false
+  },
+  {
+    "query": "what's the difference between qualitative and quantitative research? studying for my methods exam tomorrow",
+    "should_trigger": false
+  },
+  {
+    "query": "I'm a market research analyst. Put together a competitor table for HelloFresh, Blue Apron, and Home Chef: pricing, meals per week, dietary options.",
+    "should_trigger": false
+  },
+  {
+    "query": "can you research flights from Nashville to Denver under $200 for next weekend",
+    "should_trigger": false
+  },
+  {
+    "query": "proofread the conclusion paragraph of my research paper for grammar and flow, here it is: ...",
+    "should_trigger": false
+  },
+  {
+    "query": "research the best laptop for a college student under $800 and give me your top 3",
+    "should_trigger": false
+  },
+  {
+    "query": "explain how peer review works in academic research, my roommate keeps saying it's useless",
+    "should_trigger": false
+  }
+]
