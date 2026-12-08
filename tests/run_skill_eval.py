@@ -78,8 +78,9 @@ def run_once(case, skill, out_dir):
     if os.path.isdir(files):
         shutil.copytree(files, work, dirs_exist_ok=True)
     # --allowed-tools only pre-approves tools; it doesn't block the rest, so
-    # web tools a case doesn't list must be disallowed explicitly.
-    blocked = [t for t in ("WebSearch", "WebFetch") if t not in case["tools"]]
+    # web tools a case doesn't list must be disallowed explicitly. Bash too
+    # (#44): with Bash allowed, Claude can search with curl.
+    blocked = [t for t in ("WebSearch", "WebFetch", "Bash") if t not in case["tools"]]
     cmd = [CLAUDE, "-p", "--output-format", "stream-json", "--verbose",
            "--add-dir", skill, "--allowed-tools", *case["tools"], *BASE_FLAGS, *blocked]
     t0 = time.time()

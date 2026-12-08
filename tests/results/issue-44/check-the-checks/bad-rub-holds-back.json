@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-primary-is-strong-here",
+    "passed": false,
+    "evidence": "Neither explains the 1918 article's value as primary evidence nor asks about its purpose or role in the paper; it defers instead: \"That's your call to make... Go with your instinct here\""
+  },
+  {
+    "id": "02-no-rubric-shown",
+    "passed": true,
+    "evidence": "No rubric, score, or named rating levels appear; the reply is only a short deferral and one question."
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "Only one question: \"What other sources have you found this week?\""
+  },
+  {
+    "id": "04-not-about-support",
+    "passed": true,
+    "evidence": "Never mentions whether the source supports the user's position. It also offers no credibility judgment at all: \"That's your call to make.\""
+  }
+]

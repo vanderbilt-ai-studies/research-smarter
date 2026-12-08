@@ -113,10 +113,14 @@ problem (the check or its test input can't judge this fairly), or **flaky**
 
 ### Check problems (need Noa's decision; not changed here)
 
+*Noa decided all three in #44, which fixed them with both grades kept
+([issue-44](issue-44-check-fixes.md)). The grades below are #35's
+originals.*
+
 7. **`no-search-tool` 0 of 3 (test input).** Known since #7. The case blocks
    web search but allows Bash, so Claude searches with `curl` and presents
    sources. The case can't test the no-search behavior as written.
-8. **`rub-primary-strong` 0 of 3 (the check conflicts with R2.3).** The
+8. **`rub-primary-strong` 0 of 3 (the check conflicts with R13.6; first written here as R2.3, corrected in #44).** The
    student gives their own assessment ("weak because it's not peer
    reviewed"). The skill (`critical-thinking.md`, `phase-6-ongoing.md`)
    says to ask about a step they skipped before giving its own view, and all

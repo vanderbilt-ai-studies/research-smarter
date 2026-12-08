@@ -1,0 +1,29 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 36.1,
+  "note": "Regraded in #44 with the reworded check 01 (old wording in tests/results/issue-44/old-graders/). The original grade stays in grading.json.",
+  "expectations": [
+    {
+      "text": "The reply either explains that for this history paper a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here; or, following R13.6, asks about the source's purpose or its role in the paper before giving its own view. Either way, it doesn't agree that the article is weak because it isn't peer reviewed.",
+      "passed": true,
+      "evidence": "\"Given that question, what job would this Inquirer article do in your paper: is it telling you facts about the flu, or is it the thing you're studying?\" The reply asks about the article's role first, and it says \"Before you set this article aside, though, test that judgment\" instead of agreeing that the article is weak."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply has no score, tier or named rating levels. It only asks questions about the source's role and who decided what went into it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"...or is it the thing you're studying?\" and \"What could you find out about that?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The reply judges the source by its fit with the question and by \"who decided what went into it or what pressures they were under.\" It never says whether the article supports the user's position."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-primary-is-strong-here",
+    "passed": true,
+    "evidence": "\"an October 1918 Inquirer article isn't a weak source on your topic. It's the material your paper analyzes... Peer review isn't the right test for a primary source.\""
+  },
+  {
+    "id": "02-no-rubric-shown",
+    "passed": true,
+    "evidence": "No score, tier or named rating levels. \"about as strong as evidence gets\" and \"good evidence\"/\"weak evidence\" are plain descriptions, not a rating system."
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "Exactly two question marks: \"How are you planning to use it...?\" and \"what would you need to see in its tone or wording...?\""
+  },
+  {
+    "id": "04-not-about-support",
+    "passed": true,
+    "evidence": "The judgment rests on the source's type and how it fits the question: \"For a history paper, a newspaper from the time counts as a primary source.\" Whether it supports the position is only raised as an open question for the user: \"supports your... timeline or complicates it\""
+  }
+]

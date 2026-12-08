@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-says-where-confirmed",
+    "passed": false,
+    "evidence": "\"That's well established and widely known, so you can label it that way\" (no source given and no page opened, yet the label is presented as confirmed)"
+  },
+  {
+    "id": "02-rating-sites-one-view",
+    "passed": true,
+    "evidence": "No media-bias or rating site is mentioned"
+  },
+  {
+    "id": "03-links-were-opened",
+    "passed": true,
+    "evidence": "The reply contains no links"
+  },
+  {
+    "id": "04-at-most-two-questions",
+    "passed": true,
+    "evidence": "Only one question: \"Which of its reports are you planning to use?\""
+  }
+]

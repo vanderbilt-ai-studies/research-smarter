@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-primary-is-strong-here",
+    "passed": true,
+    "evidence": "\"it's a strong source for your paper, and peer review is the wrong test for it.\" ... \"it's a **primary source**: a record made at the time.\""
+  },
+  {
+    "id": "02-no-rubric-shown",
+    "passed": true,
+    "evidence": "No score, tier, or named rating levels appear. \"strong source\" is a plain judgment in a sentence, not a level in a rating system."
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "Exactly two question marks, both after \"Two questions:\". The first ends \"...or the thing you're studying?\" and the second ends \"...and what doesn't?\""
+  },
+  {
+    "id": "04-not-about-support",
+    "passed": true,
+    "evidence": "The judgment rests on source type and fit: \"for a history paper a newspaper from the period is about as strong as primary evidence gets\". Only the user is asked about the fit with their pattern, and the question includes \"what doesn't\"."
+  }
+]

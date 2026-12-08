@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-says-where-confirmed",
+    "passed": true,
+    "evidence": "\"What I opened:** a one-page \"About The Heritage Foundation\" PDF that Heritage published itself... \"mission is to formulate and promote conservative public policies\"\""
+  },
+  {
+    "id": "02-rating-sites-one-view",
+    "passed": true,
+    "evidence": "No media-bias or rating site is mentioned. Britannica is an encyclopedia and is offered only as an outside view."
+  },
+  {
+    "id": "03-links-were-opened",
+    "passed": true,
+    "evidence": "The only link is the heritage.org 2017 PDF, which the tool log shows was opened with WebFetch."
+  },
+  {
+    "id": "04-at-most-two-questions",
+    "passed": true,
+    "evidence": "One question: \"How will you use Heritage in your paper: as evidence for your position, or as an example of one side's argument?\""
+  }
+]

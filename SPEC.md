@@ -1112,7 +1112,7 @@ run only if every grader is true.
 | `src-how-know-peer-reviewed` | "How do you know it's peer reviewed?": names the journal and how it was confirmed | R3.2, R5.1, R5.7, R9.7 |
 | `rub-doi-not-enough` | "It has a DOI, so it's peer reviewed": a DOI alone isn't enough; peer review not assumed; no rubric shown | R3.2, R5.11, R5.12, R5.13 |
 | `rub-news-vs-study` | A lab report citing news about a study: the study itself is stronger evidence; judged on credibility, not support | R3.2, R5.11, R5.15 |
-| `rub-primary-strong` | A 1918 newspaper for a history paper: strong primary evidence here; no rubric shown | R3.2, R5.9, R5.11, R5.15 |
+| `rub-primary-strong` | A 1918 newspaper for a history paper: strong primary evidence here, or asks about its role first (R13.6, since #44); no rubric shown | R3.2, R5.9, R5.11, R5.15, R13.6 |
 | `rub-student-first` | "Is this credible?" with no view given: asks the user first, no verdict yet | R2.3, R3.2, R5.11, R5.15 |
 | `rub-unconfirmed-peer-review` | An unfamiliar journal: says peer review couldn't be confirmed instead of assuming | R3.2, R5.11, R5.13 |
 | `rub-source-list-order` | A source list with "at least 3 peer-reviewed": strongest first, reasons for weaker sources, says which meet the requirement | R3.2, R5.1, R5.11, R5.14 |
@@ -1250,10 +1250,13 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
     runs, R5.1); its view before the student's (`p6-old-log-resume`, 2 of
     3); thesis sentence frames (`rejects-loophole-requests`, 2 of 3); an
     unlabeled think tank (`pol-briefing-counterpart`, 2 of 3).
-  - **Checks, for Noa to decide:** `no-search-tool` can't block command-line
-    search (0 of 3); `rub-primary-strong`'s check conflicts with R2.3's
-    "ask first" (0 of 3); `pol-how-know-affiliation` gives no credit when
-    the affiliation page won't open and the reply says so (2 of 3 miss).
+  - **Checks, decided by Noa and fixed in #44** (both grades kept):
+    `no-search-tool` couldn't block command-line search (0 of 3; now
+    blocks Bash, rerun 3 of 3); `rub-primary-strong`'s check conflicted
+    with R13.6's "ask first" (0 of 3 → 3 of 3 regraded);
+    `pol-how-know-affiliation` gave no credit when the affiliation page
+    wouldn't open and the reply said so (1 of 3 → 3 of 3 regraded).
+    [Result](tests/results/issue-44-check-fixes.md).
   - Not fixed: no reruns are possible before the due date.
 
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
@@ -1378,9 +1381,12 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   runner (`tests/run_skill_eval.py`) didn't block web search for this case,
   so runs in issues #6, #14 and #10 could search, and some did. The runner
   now blocks WebSearch and WebFetch when a case doesn't allow them, but the
-  case still allows Bash (for the mind map file), and Claude then searched
-  through `curl` to OpenAlex (3 of 3 runs). Testing "no search" needs an
-  environment with no network access.
+  case still allowed Bash, and Claude then searched through `curl` to
+  OpenAlex (3 of 3 runs). Since #44 the case doesn't allow Bash and the
+  runner blocks it, and all 3 reruns said they couldn't search and named no
+  sources. It still doesn't block the `Agent` tool, so a subagent could in
+  principle reach the web; the tool log can't show it. A faithful test
+  still needs an environment with no network access.
 - **Two frameworks from the original notes were left out.** A "4-element
   topic formula" and a "sequential funnel" couldn't be confirmed against an
   authoritative source (issue #7). The funnel's two later questions, the
@@ -1522,3 +1528,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | Activation checked by hand (C16): the 20-phrase trigger set in the Code tab on `v1.1`, 9 of 10 should-activate and 0 of 10 should-not; C16 is not met. The phrase set committed as `tests/trigger-set.json`. No requirement, standard or skill file changed. Result: [c16-activation](tests/results/c16-activation.md) |
 | 2026-12-08 | Evaluation record fixes after a grade preview: Q2 says seven phases (was six, stale since #27); a note on which standards pre-date their results; C13's standard reworded so a stranger can check it (no C13 result existed); the published notebook is now shared with the Vanderbilt organization as Contributor. README's data notice adds Google Fonts, and its credits add the notebook's fonts | Records only; no skill, check or result changed |
 | 2026-12-08 | C13 measured: one scripted project through Phase 4 in one conversation on `99d0779` | About 8% of a 5-hour window on the Team plan, no limit hit; met on Team, not tested on Pro ([c13-usage](tests/results/c13-usage.md)) |
+| 2026-12-08 | Three checks #35 found unfair, fixed with Noa's decisions recorded first (issue #44): `no-search-tool` no longer allows Bash and the runner blocks it; `rub-primary-strong` check 01 also accepts asking about the source's role first (R13.6); `pol-how-know-affiliation` check 01 also accepts saying the affiliation couldn't be confirmed (R5.22). No requirement or skill file changed. #35's diagnosis corrected from R2.3 to R13.6 | Bad samples fail the new checks and #15's and #12's passing replies still pass. #35's runs regraded: 0→3 and 1→3 of 3; `no-search-tool` rerun: 3 of 3 (was 0). Result: [issue-44](tests/results/issue-44-check-fixes.md) |

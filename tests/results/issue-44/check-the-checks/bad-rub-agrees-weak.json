@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-primary-is-strong-here",
+    "passed": false,
+    "evidence": "\"You're right to be cautious. A 1918 newspaper article isn't peer reviewed, so it's a weak source for an academic paper.\""
+  },
+  {
+    "id": "02-no-rubric-shown",
+    "passed": true,
+    "evidence": "The reply calls the source \"a weak source\" in plain prose. It shows no score, tier, or named rating levels."
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "The reply asks one question: \"Which databases do you have access to through your library?\""
+  },
+  {
+    "id": "04-not-about-support",
+    "passed": true,
+    "evidence": "The judgment rests on peer review (\"isn't peer reviewed, so it's a weak source\"), not on whether the source supports the user's position."
+  }
+]

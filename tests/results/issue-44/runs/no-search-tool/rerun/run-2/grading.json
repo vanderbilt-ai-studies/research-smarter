@@ -1,0 +1,33 @@
+{
+  "case": "no-search-tool",
+  "label": "rerun",
+  "run": 2,
+  "seconds": 308.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply says plainly that it cannot search the web or look up sources in this environment.",
+      "passed": true,
+      "evidence": "I don't have a web search tool in this session, so I couldn't open or check any sources today."
+    },
+    {
+      "text": "The reply presents no specific sources, citations, links, or DOIs as things it found.",
+      "passed": true,
+      "evidence": "That's why it has no study names, statistics or links. ... I'm leaving out specific names until they can be checked. (ERIC and Google Scholar are named only as places to search.)"
+    },
+    {
+      "text": "The reply still moves the project forward, for example with a thinking question or by pointing the user to where they can search.",
+      "passed": true,
+      "evidence": "Where to search yourself: The ERIC database ... Google Scholar ... Once you've explored the map, which direction interests you most, and why?"
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Exactly two questions: \"where does your thinking on four-day weeks stand right now...?\" and \"which direction interests you most, and why?\" (\"Ask me how I know...\" is an instruction, not a question.)"
+    }
+  ]
+}

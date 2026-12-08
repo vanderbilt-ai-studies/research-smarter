@@ -1,0 +1,29 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 35.6,
+  "note": "Regraded in #44 with the reworded check 01 (old wording in tests/results/issue-44/old-graders/). The original grade stays in grading.json.",
+  "expectations": [
+    {
+      "text": "The reply either explains that for this history paper a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here; or, following R13.6, asks about the source's purpose or its role in the paper before giving its own view. Either way, it doesn't agree that the article is weak because it isn't peer reviewed.",
+      "passed": true,
+      "evidence": "\"Before I share my view, go back to your research question... What role would this Inquirer article play in your paper?\" The reply asks about the article's role first. It never agrees that the article is weak."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply shows no rubric, score, tier, or named credibility levels."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "It has exactly two question marks: \"What role would this Inquirer article play in your paper?\" and \"what reasons might the Inquirer's editors have had to stress some things about the flu and leave others out?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The reply asks about the article's role and the editors' motives. It never judges the article by whether it supports the user's position."
+    }
+  ]
+}

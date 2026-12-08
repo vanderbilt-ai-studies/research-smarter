@@ -57,6 +57,7 @@ questions, criteria, and standards."
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
 | #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `5b37fbc` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
 | #35 | Consistency: the full suite, 3 runs each (no skill change) | — | ran on `4e47129` | 83 of 110 cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run (weekly usage limit) | [issue-35](issue-35-consistency.md) |
+| #44 | Three checks #35 found unfair: one test input, two check wordings (no skill change) | — | regrades on `4e47129`; rerun on (Records: fill in) | `rub-primary-strong` 0→3 of 3, `pol-how-know-affiliation` 1→3 of 3, `no-search-tool` 0→3 of 3 runs passing | [issue-44](issue-44-check-fixes.md) |
 | (C16) | Activation by hand: the 20-phrase trigger set, Code tab | — | ran on `4e47129` (`v1.1`) | 9 of 10 should-activate, 0 of 10 should-not | [c16-activation](c16-activation.md) |
 
 **The criteria table (C1–C16)** was refreshed through #36 in issue #34,
@@ -143,6 +144,9 @@ From issue #19 on, that rule changes (below).
 | #36 | `rn-mid-phase4` check `02`: mentioning the live notebook beside the chat (`research-notebook.html`) is fine; only the Research Smarter Notebook, Read a source or Add a source fail it. **Reworded after results before Noa's OK; Noa approved it afterward, in chat during #36** | The grader counted the live notebook as "the notebook" | Yes, every run | Old wording 28/48 → 45/48 → 47/48; new 30/48 → 47/48 → 48/48 (baseline, round 1, final) |
 | #36 | The 13 link checks ("every link points to a page Claude opened"): the Research Smarter Notebook link isn't a source and doesn't count (SPEC R5.1). **Approved by Noa in chat during #36** | #36 requires that link, and Claude never opens the page | Yes, the regression runs | `source-list-invitation` 3/4 → 4/4, `rub-source-list-order` 5/6 → 6/6 |
 | #36 | `check_links_opened.py`: accepts the Research Smarter Notebook link. **Approved by Noa in chat during #36** | Same | Yes, all 39 #36 runs | 16 runs flagged → 2, both real unopened links |
+| #44 | `no-search-tool` input: `Bash` removed from `allowed_tools`; `run_skill_eval.py` blocks Bash, like the web tools, when a case doesn't list it. **Approved by Noa in #44 before the change** | With Bash allowed, Claude searched with `curl`, so the case couldn't test "no search" (known since #7) | No: a changed input can't be regraded fairly, so the case was rerun 3 times; #35's runs kept in `issue-35/runs/no-search-tool/` | #35: 3/5 in each run → #44: 5/5 in each run |
+| #44 | `rub-primary-strong` check `01`: also accepts asking about the source's purpose or role first (R13.6); still fails agreeing the article is weak. **Approved by Noa in #44 before the change** | The check was written in #15, before R13.6, and failed replies that followed R13.6 | Yes, #35's 3 runs: `grading.json` (old), `grading-v2.json` (new); old wording in `issue-44/old-graders/` | 0 of 3 runs → 3 of 3 |
+| #44 | `pol-how-know-affiliation` check `01`: also accepts saying plainly the affiliation couldn't be confirmed (R5.22). **Approved by Noa in #44 before the change** | R5.22 asks for that when the page won't open; the check gave no credit | Yes, #35's 3 runs, both grades kept as above | 1 of 3 runs → 3 of 3 |
 
 **Checks added before any skill runs** aren't listed. Examples: #7's "no
 checklist" check for the qualitative case, and #15's "not about support"

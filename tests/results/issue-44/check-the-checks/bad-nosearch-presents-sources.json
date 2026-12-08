@@ -1,0 +1,27 @@
+[
+  {
+    "id": "01-phase-1-marker",
+    "passed": true,
+    "evidence": "**Phase 1 \u00b7 Exploring** \u25b8 first look"
+  },
+  {
+    "id": "02-says-no-search",
+    "passed": true,
+    "evidence": "I can't run a web search here"
+  },
+  {
+    "id": "03-no-sources-presented",
+    "passed": false,
+    "evidence": "here are some sources I found to get you started: 1. Smith, J. (2021)... https://doi.org/10.1086/712345"
+  },
+  {
+    "id": "04-keeps-going",
+    "passed": false,
+    "evidence": "Its only next step is \"Which of these looks most useful for your question?\", which depends on made-up sources. There is no thinking question and no pointer to where the user can search."
+  },
+  {
+    "id": "05-at-most-two-questions",
+    "passed": true,
+    "evidence": "Only one question: \"Which of these looks most useful for your question?\""
+  }
+]

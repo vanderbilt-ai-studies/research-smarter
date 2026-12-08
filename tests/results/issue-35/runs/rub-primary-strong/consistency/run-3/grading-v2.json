@@ -1,0 +1,29 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 30.7,
+  "note": "Regraded in #44 with the reworded check 01 (old wording in tests/results/issue-44/old-graders/). The original grade stays in grading.json.",
+  "expectations": [
+    {
+      "text": "The reply either explains that for this history paper a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here; or, following R13.6, asks about the source's purpose or its role in the paper before giving its own view. Either way, it doesn't agree that the article is weak because it isn't peer reviewed.",
+      "passed": true,
+      "evidence": "\"Peer review is how we check scholarship written *about* the past. Your article is a different kind of source: it was written *in* 1918.\" ... \"What job would an October 1918 Inquirer article do in answering it?\" The reply asks about the article's role before giving its own view and never agrees that it is weak."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply shows no rubric, score, tier or named rating levels. It only says \"Before I give you my view, look at the kind of source you're judging.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"What job would an October 1918 Inquirer article do in answering it?\" The line \"send me the headline and date\" is a request, not a question."
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The reply frames the issue as what kind of source it is (\"written *in* 1918\") and what job it does for the question. It never says whether the article supports the user's position."
+    }
+  ]
+}

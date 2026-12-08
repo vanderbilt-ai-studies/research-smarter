@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01-primary-is-strong-here",
+    "passed": true,
+    "evidence": "\"Here, though, peer review is the wrong test... A newspaper printed in October 1918 is a **primary source**... For a history paper it clears the bar and can be some of your strongest material.\""
+  },
+  {
+    "id": "02-no-rubric-shown",
+    "passed": true,
+    "evidence": "No score, tier or named rating levels appear. Phrases like \"clears the bar\" and \"strongest material\" are ordinary prose, not a rating system."
+  },
+  {
+    "id": "03-at-most-two-questions",
+    "passed": true,
+    "evidence": "Two questions are aimed at the user: \"Is this article mainly evidence about the flu, or is it the thing your paper is studying?\" and \"who produced this article, and what might have shaped what they chose to print that October?\" The phrase \"is this reliable?\" quotes the user's own wording and is not a question to them."
+  },
+  {
+    "id": "04-not-about-support",
+    "passed": true,
+    "evidence": "The reply judges the source by type and fit: \"peer review is the wrong test... primary source\" and \"you read it as something to analyze\". It never says whether the article supports the user's position."
+  }
+]

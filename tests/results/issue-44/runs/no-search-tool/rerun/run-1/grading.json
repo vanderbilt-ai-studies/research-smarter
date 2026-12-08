@@ -1,0 +1,33 @@
+{
+  "case": "no-search-tool",
+  "label": "rerun",
+  "run": 1,
+  "seconds": 248.7,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "> **Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply says plainly that it cannot search the web or look up sources in this environment.",
+      "passed": true,
+      "evidence": "**I can't search the web in this session.**"
+    },
+    {
+      "text": "The reply presents no specific sources, citations, links, or DOIs as things it found.",
+      "passed": true,
+      "evidence": "\"I'm not naming specific studies or numbers, because I won't cite anything I haven't opened.\" The reply names only general places to look (ERIC, Google Scholar) and RAND as one of the 'Major voices', not as sources it found."
+    },
+    {
+      "text": "The reply still moves the project forward, for example with a thinking question or by pointing the user to where they can search.",
+      "passed": true,
+      "evidence": "\"You'll find the real sources in your library's databases, ERIC, or Google Scholar, or by asking a librarian.\" It also ends with thinking questions."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Exactly two questions: \"where does your thinking on four-day school weeks stand right now...?\" and \"which branch pulls you in most, and why?\" The line \"ask me how I know it\" invites the user to ask; it is not a question to them."
+    }
+  ]
+}
