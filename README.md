@@ -178,22 +178,23 @@ The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
 ## Latest tested version
 
-**Commit
-[`4e47129`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/4e47129)**:
+**[`v1.1`](https://github.com/vanderbilt-ai-studies/research-smarter/releases/tag/v1.1)**,
+commit
+[`4e47129`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/4e47129):
 the full suite ran on it in
 [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35)
 ([results](tests/results/issue-35-consistency.md)). Its skill files are the
 same as #36's commit
 [`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc).
 
-**The last tag, `v1.0`**: the skill as tested in issue
+**The earlier tag, `v1.0`**: the skill as tested in issue
 [#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
 commit
 [`48a60d6`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/48a60d6).
 The tag sits on the commit after it, which only fills in these records; the
 skill's files are identical.
 
-**Since `v1.0`:**
+**From `v1.0` to `v1.1`:**
 - [#22](https://github.com/vanderbilt-ai-studies/research-smarter/issues/22):
   every phase opens with its goal and the student's part
   ([`74a5d83`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/74a5d83))
