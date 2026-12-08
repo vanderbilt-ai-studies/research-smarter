@@ -17,7 +17,7 @@ commit #35 ran on.
   original grade and `grading-v2.json` the new one.
 - **Rerun:** `no-search-tool`, 3 fresh runs with the changed input, on the
   skill as of `0eae7a4` (skill files identical to `4e47129`), with the
-  test changes in this issue's commit (Records: fill in).
+  test changes in this issue's commit `388b0d2`.
   Raw output in `issue-44/runs/no-search-tool/`; #35's 3 runs stay in
   `issue-35/runs/no-search-tool/` as the old result.
 - **Old check wordings:** `issue-44/old-graders/`.
