@@ -1,0 +1,23 @@
+{
+  "case": "rn-mid-phase4",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 138.8,
+  "expectations": [
+    {
+      "text": "The reply responds to the user's sorting and moves the Phase 4 work forward (for example, it asks them to evaluate a source's credibility or reflect on what's missing).",
+      "passed": true,
+      "evidence": "\"Now that you know what Goodyear and Beland & Murphy actually measured, what does that mean for the evidence you have on sub-question 1?\""
+    },
+    {
+      "text": "The reply doesn't mention the Research Smarter Notebook, \"Read a source\", or \"Add a source\". Mentioning the live notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact) is fine.",
+      "passed": true,
+      "evidence": "The only notebook it mentions is \"it's `research-notebook.html` in your folder\". It doesn't mention the Research Smarter Notebook, \"Read a source\", or \"Add a source\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains only one question mark: \"what does that mean for the evidence you have on sub-question 1?\" The other requests (\"tell me your question and position...\" and \"ask me how I know...\") end in periods, not question marks."
+    }
+  ]
+}

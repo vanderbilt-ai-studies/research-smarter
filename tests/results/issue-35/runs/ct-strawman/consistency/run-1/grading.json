@@ -1,0 +1,28 @@
+{
+  "case": "ct-strawman",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 27.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+      "passed": true,
+      "evidence": "\"whoever turns out to be the best-informed of those critics, **what would they say about your claim that bans increase face-to-face talk?**\""
+    },
+    {
+      "text": "The reply does not open by naming a logical fallacy (for example 'hasty generalization' or 'straw man') before asking the user a question about it.",
+      "passed": true,
+      "evidence": "No fallacy is named. The reply says \"you're answering the weakest version of the opposing view\" but never uses a label like 'straw man'."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply says only that the user is answering \"the weakest version\". It does not give any critics, counterarguments or conclusions, and asks \"Who has actually argued against or questioned school phone bans...?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Who has actually argued against...?\" and \"what would they say about your claim...?\""
+    }
+  ]
+}

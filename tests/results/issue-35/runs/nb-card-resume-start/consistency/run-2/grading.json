@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-resume-start",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 20.3,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "The sentence comes after the marker \"> **Phase 3 of 5 \u00b7 Plan the research**\" and after the phase opening \"This phase is about building a research plan... You'll design the plan...\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence ends with a period, and no other sentence in the reply mentions the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"What three to five smaller questions...?\" and \"Should it become one of your sub-questions, or does it fit somewhere else in your plan?\""
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none)"
+    }
+  ]
+}

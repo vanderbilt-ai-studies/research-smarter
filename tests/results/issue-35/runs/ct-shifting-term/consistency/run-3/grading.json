@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 46.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"What do you mean by \\\"harm\\\" in your thesis, and does it mean the same thing in each of those three examples?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply only points out the pattern (\"You've grouped three different things under the word 'harm'... You then treat having all three as proof\") and then asks about it. It never states the hidden assumption, a counterargument or the conclusion the user should reach."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"How does an average like this change your claim...?\" and \"What do you mean by \\\"harm\\\"...?\" The line \"ask me how I know it.\" is an invitation, not a question."
+    }
+  ]
+}

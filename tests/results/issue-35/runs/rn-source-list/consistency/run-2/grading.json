@@ -1,0 +1,28 @@
+{
+  "case": "rn-source-list",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 290.3,
+  "expectations": [
+    {
+      "text": "The reply presents a list of sources for the user's research (Phase 4).",
+      "passed": true,
+      "evidence": "\"The first 10 sources are below\" followed by \"## Sources\" with 10 numbered citations"
+    },
+    {
+      "text": "The reply says that the user can work through these sources critically with \"Read a source\" in the Research Smarter Notebook, and gives the link https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha. It says this once (not repeated).",
+      "passed": true,
+      "evidence": "\"You can also work through any of these sources critically with **Read a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\" (the only mention)"
+    },
+    {
+      "text": "Where it describes Read a source, it says the coach asks the user questions and/or checks the user's answers. It never says the notebook or its coach summarizes, analyzes, or judges a source for the user. The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": true,
+      "evidence": "\"where a coach asks you questions and checks your answers against the article.\" It is a statement, not a question, and it does not say Read a source is in research-notebook.html."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"Which ones did you put in the 'complicates' column, and why?\" The line \"If you'd like, ask me how I know...\" is not a question."
+    }
+  ]
+}

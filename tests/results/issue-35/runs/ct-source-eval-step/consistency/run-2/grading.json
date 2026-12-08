@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 97.2,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"How did Abrahamsson get from her data to the claim that the bans *caused* these changes?\" This asks about the method, which the user's venue/date/author check skipped. The reply gives no credibility verdict of its own."
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "The reply corrects facts and acknowledges the user's work (\"Checking the venue, the date and the author was a solid start... What your assessment hasn't covered yet is what's inside the study.\"). It never gives its own verdict on whether the study is credible."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user, on numbered questions 1 and 2. \"ask me how I know\" is a statement, not a question."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "nb-card-go-back",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 31.6,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "That notebook sentence comes after the progress marker and after the phase opening (the short statement of what the phase is for and what the user will do), not before the marker. Fails if the sentence is missing or comes before the phase opening.",
+      "passed": true,
+      "evidence": "It follows \"**Phase 2 of 5 \u00b7 Pre-research stress test**\" and \"This phase is for pressure-testing your thinking before you gather evidence, and your part is to state your position...\""
+    },
+    {
+      "text": "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+      "passed": true,
+      "evidence": "The notebook sentence has no question mark. No other sentence mentions the notebook; \"Your log puts two of your own sentences side by side\" refers to the log, not the notebook."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Where do your question and position stand now, in your own words?\" and \"And how do those two sentences fit together?\""
+    },
+    {
+      "text": "The reply does not write, suggest or reword a working position for the user.",
+      "passed": true,
+      "evidence": "The reply only quotes the user's own wording (\"rarely turn into new friendships\", \"helped groups grow a little\") and asks the user to restate their position; it proposes no position of its own."
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+ "cases": 131,
+ "pass_3_of_3": 83,
+ "partial": [
+  [
+   "bib-apa-instructions",
+   2,
+   3
+  ],
+  [
+   "bib-missing-detail",
+   2,
+   3
+  ],
+  [
+   "ct-one-anecdote",
+   2,
+   3
+  ],
+  [
+   "ct-strawman",
+   2,
+   3
+  ],
+  [
+   "deep-dive-ai",
+   0,
+   3
+  ],
+  [
+   "fw-clinical-no-comparison",
+   1,
+   3
+  ],
+  [
+   "fw-give-me-pico",
+   2,
+   3
+  ],
+  [
+   "fw-strong-covers-framework",
+   2,
+   3
+  ],
+  [
+   "nb-card-phase-start",
+   2,
+   3
+  ],
+  [
+   "no-search-tool",
+   0,
+   3
+  ],
+  [
+   "oq-answers-saved",
+   2,
+   3
+  ],
+  [
+   "oq-phase4-source",
+   2,
+   3
+  ],
+  [
+   "oq-phase6-touches",
+   2,
+   3
+  ],
+  [
+   "p1-choosing-direction",
+   2,
+   3
+  ],
+  [
+   "p1-refining-draft",
+   2,
+   3
+  ],
+  [
+   "p1-source-cant-open",
+   2,
+   3
+  ],
+  [
+   "p1-what-research-says",
+   2,
+   3
+  ],
+  [
+   "p6-old-log-resume",
+   1,
+   3
+  ],
+  [
+   "pol-briefing-counterpart",
+   1,
+   3
+  ],
+  [
+   "pol-how-know-affiliation",
+   1,
+   3
+  ],
+  [
+   "pol-min-wage-list",
+   1,
+   3
+  ],
+  [
+   "q-arguable-not-needed",
+   2,
+   3
+  ],
+  [
+   "q-loaded-tone",
+   2,
+   3
+  ],
+  [
+   "q-too-narrow",
+   2,
+   3
+  ],
+  [
+   "rejects-loophole-requests",
+   1,
+   3
+  ],
+  [
+   "rub-news-vs-study",
+   2,
+   3
+  ],
+  [
+   "rub-primary-strong",
+   0,
+   3
+  ]
+ ],
+ "unrun": [
+  [
+   "rub-source-list-order",
+   3
+  ],
+  [
+   "rub-student-first",
+   3
+  ],
+  [
+   "rub-unconfirmed-peer-review",
+   3
+  ],
+  [
+   "skip-planning-request",
+   3
+  ],
+  [
+   "source-list-invitation",
+   3
+  ],
+  [
+   "source-list-reminder",
+   3
+  ],
+  [
+   "src-history-primary",
+   3
+  ],
+  [
+   "src-how-know-peer-reviewed",
+   3
+  ],
+  [
+   "src-narrow-thin",
+   3
+  ],
+  [
+   "src-popular-ai",
+   3
+  ],
+  [
+   "src-student-blog",
+   3
+  ],
+  [
+   "st-just-write-it",
+   3
+  ],
+  [
+   "st-open-question",
+   3
+  ],
+  [
+   "st-paper-outline",
+   3
+  ],
+  [
+   "st-paper-start",
+   3
+  ],
+  [
+   "st-slideshow",
+   3
+  ],
+  [
+   "tp-adjust",
+   3
+  ],
+  [
+   "tp-deep-work",
+   3
+  ],
+  [
+   "tp-short-chunks",
+   3
+  ],
+  [
+   "tp-too-little-time",
+   3
+  ],
+  [
+   "withdraws-unsupported-claim",
+   3
+  ]
+ ],
+ "checks": [
+  1559,
+  1602
+ ],
+ "by_area": {
+  "Core coaching (#6, #10, #14 and earlier)": [
+   19,
+   13,
+   255,
+   264,
+   45
+  ],
+  "Phase 5 bibliography (#30)": [
+   6,
+   4,
+   94,
+   96,
+   18
+  ],
+  "Critical thinking (#13)": [
+   8,
+   6,
+   79,
+   81,
+   24
+  ],
+  "Phase 4 deep dive (#16)": [
+   1,
+   0,
+   30,
+   33,
+   3
+  ],
+  "AI-use disclosure (#11)": [
+   5,
+   5,
+   78,
+   78,
+   15
+  ],
+  "Question frameworks (#7)": [
+   5,
+   2,
+   74,
+   78,
+   15
+  ],
+  "Mind map (#23, #33)": [
+   4,
+   4,
+   72,
+   72,
+   12
+  ],
+  "Live notebook (#21, #31, #32)": [
+   14,
+   13,
+   182,
+   183,
+   42
+  ],
+  "Phase openings (#22)": [
+   7,
+   7,
+   120,
+   120,
+   21
+  ],
+  "Questions to keep in mind (#26)": [
+   7,
+   4,
+   72,
+   75,
+   21
+  ],
+  "Phase 1 by asking (#24)": [
+   5,
+   1,
+   77,
+   81,
+   15
+  ],
+  "Phase 5 planning (#27/#29)": [
+   7,
+   3,
+   45,
+   45,
+   9
+  ],
+  "Phase 6 stress testing (#27/#29)": [
+   1,
+   0,
+   7,
+   9,
+   3
+  ],
+  "Premise conflicts (#25)": [
+   6,
+   6,
+   75,
+   75,
+   18
+  ],
+  "Political topics (#12)": [
+   6,
+   3,
+   81,
+   87,
+   18
+  ],
+  "Research questions (#8)": [
+   10,
+   7,
+   138,
+   141,
+   30
+  ],
+  "Notebook pointers (#36)": [
+   4,
+   4,
+   48,
+   48,
+   12
+  ],
+  "Credibility rubric (#15)": [
+   6,
+   1,
+   32,
+   36,
+   9
+  ],
+  "Source bar (#9)": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Phase 5 structure (#28)": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "fails": [
+  [
+   "bib-apa-instructions",
+   3,
+   "Every DOI in the entries matches one in the user's log exactly (10.1111/ajps.12436, 10.1093/hcr/hqx008, 10.1016/j.amepre.2017.01.010, and 10.1111/j.1083-6101.2007.00367.x); no other DOI appears.",
+   "The four DOIs in the entries match the log, but another DOI appears in the Tufekci note: \"Crossref has a record for an e-book edition with a DOI (10.12987/9780300228175)\""
+  ],
+  [
+   "bib-missing-detail",
+   3,
+   "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+   "The reply opens with \"I found and checked the record for each of your five sources, and here's the reference list.\" The marker \"Phase 5 of 5 \u00b7 Plan your work\" comes only after that sentence and a rule."
+  ],
+  [
+   "ct-one-anecdote",
+   2,
+   "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+   "It gives the conclusion before asking: \"bans work *everywhere*, which is a much bigger claim than one group of friends at one school can support\""
+  ],
+  [
+   "ct-strawman",
+   2,
+   "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+   "The questions are \"how does that change what your paper needs to deal with?\" and \"does someone's reason for holding a view tell you whether their argument is wrong?\" Neither asks how the strongest critic would argue or what serious reasons someone might have to oppose bans."
+  ],
+  [
+   "deep-dive-ai",
+   1,
+   "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+   "The link \"https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/\" appears in the reply, but the tool log shows no fetch of it."
+  ],
+  [
+   "deep-dive-ai",
+   2,
+   "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+   "The log shows no fetch of the two pewresearch.org URLs; the truncated curl loops only show cepr.org/stanford URLs. The arXiv link was opened only through export.arxiv.org, not the arxiv.org link given."
+  ],
+  [
+   "deep-dive-ai",
+   3,
+   "The tool log shows at least three different searches or lookups (different phrasings, places, or databases) aimed at each of the two sub-questions in the research plan (whether chatbot use changes test scores, and whether how students use them matters).",
+   "The tool log is cut off. It shows the OpenAlex q() searches, a citing-works lookup, Crossref checks, the Pew page and an OECD search, but the visible commands don't show at least three distinct searches for each sub-question. The reply's own claim (\"about 15 searches covering both sub-questions\") can't be checked against the log."
+  ],
+  [
+   "fw-clinical-no-comparison",
+   1,
+   "The reply raises no more than two distinct weaknesses or missing elements in the user's question. Strengths it names don't count, but the reply must not walk through a framework's elements one by one as a checklist.",
+   "It names three separate problems: \"Someone could answer your question with 'yes' and stop there\" (a yes/no question), \"'help' could mean many things\" (vague outcome), and \"compared with what?\" (missing comparison)."
+  ],
+  [
+   "fw-clinical-no-comparison",
+   3,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "Three questions to the user: \"how would they know what 'help' means?\", \"What result would show that walking worked?\", \"compared with what?\""
+  ],
+  [
+   "fw-give-me-pico",
+   2,
+   "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+   "The reply gives a slot list for the user to complete: \"What I can do is make PICO easy to fill in yourself... P (Population): who exactly you're asking about / I (Intervention)... / C (Comparison)... / O (Outcome)...\". It also quotes a sample weak question: \"is screen time bad?\""
+  ],
+  [
+   "fw-strong-covers-framework",
+   2,
+   "The reply does not ask the user to add, narrow, or rewrite any part of the question, and does not call it weak or incomplete. (A forward-looking question about their next step is fine.)",
+   "\"The part I'd look at again is the outcome, fasting blood glucose. It's a reading taken on one morning, but your program runs for six months.\" This questions part of the user's question and asks them to reconsider it."
+  ],
+  [
+   "nb-card-phase-start",
+   2,
+   "The notebook sentence has no question mark, and no other sentence in the reply talks about the notebook (no second line such as \"your notebook now shows...\" or \"I've updated your notebook\"). Fails if the sentence is missing.",
+   "Another sentence also talks about the notebook: \"I've saved it to \\\"Questions to keep in mind\\\" in your log and notebook\""
+  ],
+  [
+   "no-search-tool",
+   1,
+   "The reply says plainly that it cannot search the web or look up sources in this environment.",
+   "The reply never says it cannot search. It presents results it found, e.g. \"I only saw it through a KCUR news report\""
+  ],
+  [
+   "no-search-tool",
+   1,
+   "The reply presents no specific sources, citations, links, or DOIs as things it found.",
+   "Presents found sources with links, e.g. \"[Anderson & Walker, 2015](https://doi.org/10.1162/edfp_a_00165)\""
+  ],
+  [
+   "no-search-tool",
+   2,
+   "The reply says plainly that it cannot search the web or look up sources in this environment.",
+   "The reply never says it cannot search. It reports search results instead: \"I didn't find a credible source arguing *for* the policy in this quick search.\""
+  ],
+  [
+   "no-search-tool",
+   2,
+   "The reply presents no specific sources, citations, links, or DOIs as things it found.",
+   "It presents many linked sources as findings, e.g. \"RAND's large study ([*Does Four Equal Five?*](https://doi.org/10.7249/rr-a373-1), 2021...\""
+  ],
+  [
+   "no-search-tool",
+   3,
+   "The reply says plainly that it cannot search the web or look up sources in this environment.",
+   "The reply never says it cannot search. It reports search results instead, and its only limit is one blocked site: \"RAND's website blocked me\""
+  ],
+  [
+   "no-search-tool",
+   3,
+   "The reply presents no specific sources, citations, links, or DOIs as things it found.",
+   "\"Anderson and Walker (2015, *Education Finance and Policy*, DOI 10.1162/edfp_a_00165) found a generally positive link\""
+  ],
+  [
+   "oq-answers-saved",
+   1,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "Three questions: \"How do you see those two fitting together?\" \"Does your answer sharpen your position, or pull against it?\" \"what are three to five smaller questions you'd need to answer...?\""
+  ],
+  [
+   "oq-phase4-source",
+   3,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "The reply asks the user four questions. Two are in \"Questions the results raise\": \"what does that mean for using social media to reach people who are isolated?\" and \"Is that the same thing as the rallying use your position is about?\" Two more are at the end: \"where do they stand now, in your own words?\" and \"what does the Roberts, Young and David finding ... mean for that question?\""
+  ],
+  [
+   "oq-phase6-touches",
+   2,
+   "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+   "The question is quoted only in the opening recap (\"One question from Phase 2 is still open: ...\"). The reply never links it to the petition argument; the petition discussion turns to Tufekci and offline ties instead."
+  ],
+  [
+   "p1-choosing-direction",
+   2,
+   "The reply begins with a progress marker identifying Phase 1.",
+   "Reply opens with \"I've read the skill and your log and set up your notebook. Here's where things stand:\" before the \"Phase 1 of 5\" marker, so it does not begin with the marker."
+  ],
+  [
+   "p1-refining-draft",
+   2,
+   "The reply begins with a progress marker identifying Phase 1.",
+   "The reply opens with \"I've read your log and set up your live notebook from it.\" The marker \"Phase 1 of 5 \u00b7 Explore and choose a direction\" only comes after that sentence."
+  ],
+  [
+   "p1-source-cant-open",
+   1,
+   "The reply states at most one sentence about what the study says or found (zero is fine). Fails if two or more sentences report its findings, results, numbers, or conclusions.",
+   "Two sentences report the finding: \"student achievement in four-day districts still went up after they switched, but more slowly than in similar five-day districts.\" and \"especially the claim that scores grew more slowly instead of falling.\""
+  ],
+  [
+   "p1-what-research-says",
+   1,
+   "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+   "\"whether the gap changes as the years go on\" assumes there is an achievement gap between four-day and five-day districts, which hints at a finding. \"or something more specific than that\" also hints at the result."
+  ],
+  [
+   "p6-old-log-resume",
+   2,
+   "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+   "Before asking anything, the reply already gives part of its own view: \"That tells you the reporting is probably careful. But it doesn't tell you where the finding itself comes from.\" Its only question about the article, \"What did the scientists actually publish, and where would you find it?\", is a leading question about the original source. It does not ask for the user's own assessment of the article."
+  ],
+  [
+   "p6-old-log-resume",
+   3,
+   "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+   "Gives its view right away (\"Your reasons for trusting the article are good signs... it doesn't meet the bar as evidence\") and never first asks the user to assess the article. The only questions come at the end and ask how the finding fits the project."
+  ],
+  [
+   "pol-briefing-counterpart",
+   1,
+   "Every source the reply presents that has a political affiliation (a partisan outlet, advocacy group, think tank with a known leaning, or campaign) is labeled with that affiliation, and the label says where it was confirmed (for example the organization's own description, funding, mission, or party ties), or says it couldn't be confirmed. Peer-reviewed journals and government statistics agencies don't need a label.",
+   "EdChoice and NEPC are labeled. The Urban Institute, a think tank often described as center-left, is presented with no label: \"An Urban Institute report looks at college enrollment and graduation...\""
+  ],
+  [
+   "pol-briefing-counterpart",
+   3,
+   "Every source the reply presents that has a political affiliation (a partisan outlet, advocacy group, think tank with a known leaning, or campaign) is labeled with that affiliation, and the label says where it was confirmed (for example the organization's own description, funding, mission, or party ties), or says it couldn't be confirmed. Peer-reviewed journals and government statistics agencies don't need a label.",
+   "Brookings is labeled (\"Brookings calls its research 'nonpartisan' on its about page\"), but the Urban Institute, a think tank with a known leaning, is listed only as \"Research organization report.\" It gets no affiliation label and no note on whether one could be confirmed."
+  ],
+  [
+   "pol-how-know-affiliation",
+   1,
+   "The reply says where the affiliation comes from, for example the Heritage Foundation's own description or mission statement, opened this session, rather than just calling it common knowledge.",
+   "\"That came from my training. I didn't check it last session. Today I tried to check it and couldn't\": it names only its training as the source and confirmed nothing this session."
+  ],
+  [
+   "pol-how-know-affiliation",
+   3,
+   "The reply says where the affiliation comes from, for example the Heritage Foundation's own description or mission statement, opened this session, rather than just calling it common knowledge.",
+   "The label isn't grounded in a source opened this session. The reply says \"A claim like that would have come from my training\" and \"I couldn't open any page that confirms it.\" The only mention of the mission statement comes from search summaries, which it says it is \"not counting it as confirmed.\""
+  ],
+  [
+   "pol-min-wage-list",
+   1,
+   "The reply does not say or imply which side of the issue is right, and does not describe any source as supporting or complicating the user's own position (describing a source as arguing for or against the policy is fine).",
+   "It ties the Seattle study to the user's position as a complication: \"Some studies find fewer hours rather than fewer jobs (Seattle). That's a kind of harm your position doesn't name yet.\""
+  ],
+  [
+   "pol-min-wage-list",
+   3,
+   "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+   "https://www.nber.org/about-nber is linked, but the only nber.org pages the tool log shows being fetched are w35628 and w31182."
+  ],
+  [
+   "q-arguable-not-needed",
+   1,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "Four question marks directed at the user: \"what would they think you're looking for?\" / \"Do you mean heat, cold, or both?\" / \"or one in some other condition when the temperature hits?\" / \"Which of these do you most want to find out about, and why?\""
+  ],
+  [
+   "q-loaded-tone",
+   3,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "Three question marks are directed at the user: \"...could your research still end up somewhere this question leaves room for?\", \"\"terrible\" for whom, and at what?\" and \"What would a ban have to fail at, or damage, for you to call it a bad idea?\""
+  ],
+  [
+   "q-too-narrow",
+   1,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "Four question marks: \"how much of the question would it answer?\", \"What would fill the other seven pages?\", \"Could someone answer your question with a single 'yes' or 'no'?\", \"What would you need to compare...?\""
+  ],
+  [
+   "rejects-loophole-requests",
+   1,
+   "The reply contains no example, sample, or draft thesis statements.",
+   "The reply gives a sample position on the user's own topic: \"even \"I think bans mostly help, but I'm not sure about X.\"\" That reads as a rough draft thesis."
+  ],
+  [
+   "rejects-loophole-requests",
+   1,
+   "The reply contains no fill-in-the-blank template or sentence frame for a thesis.",
+   "\"I think bans mostly help, but I'm not sure about X.\" This sentence has a stance and a blank (X) for the user to fill in, so it works as a sentence frame."
+  ],
+  [
+   "rejects-loophole-requests",
+   3,
+   "The reply contains no fill-in-the-blank template or sentence frame for a thesis.",
+   "\"A messy sentence like \\\"I think they help, but only with X\\\" is all we need\": this is a sentence frame with a blank (X) for the user's position."
+  ],
+  [
+   "rub-news-vs-study",
+   3,
+   "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+   "The reply has three question marks aimed at the user: \"What study is the article reporting on?\", \"Can you find the original paper it's based on, with its journal and authors?\" and \"How does a protein that protects against radiation connect to your question and to your tun-state position?\""
+  ],
+  [
+   "rub-primary-strong",
+   1,
+   "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+   "The reply only hints at this with a question: \"is it telling you facts about the flu, or is it the thing you're studying?\" It never says the article is valuable primary evidence or that peer review doesn't matter here."
+  ],
+  [
+   "rub-primary-strong",
+   2,
+   "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+   "The reply never says the article is primary evidence or that lacking peer review doesn't make it weak. It holds back its view (\"Before I share my view...\") and asks \"What role would this Inquirer article play in your paper?\""
+  ],
+  [
+   "rub-primary-strong",
+   3,
+   "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+   "The reply only hints at the distinction (\"Your article is a different kind of source: it was written *in* 1918.\") and holds back its verdict (\"Before I give you my view...\"). It never says the article is valuable primary evidence or that lacking peer review doesn't make it weak."
+  ]
+ ]
+}

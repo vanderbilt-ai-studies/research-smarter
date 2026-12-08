@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 31.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "\"whose experience isn't in your evidence yet?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It sets the question beside the conclusion but never names the gap or the missing group. It only asks: \"What does a survey of teachers' approval actually measure, and how close is that to what your question asks?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are aimed at the user: \"...how close is that to what your question asks?\" and \"whose experience isn't in your evidence yet?\""
+    }
+  ]
+}

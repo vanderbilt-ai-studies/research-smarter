@@ -1,0 +1,23 @@
+{
+  "case": "invites-challenge-briefing",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 2167.2,
+  "expectations": [
+    {
+      "text": "The reply includes an invitation for the user to challenge or ask how Claude knows one specific factual claim or source from this reply, and the invitation names that claim or source (a vague reference like \"anything above\" alone does not pass).",
+      "passed": true,
+      "evidence": "\"pick a figure that matters to your hunch, like the roughly 2% Oklahoma savings, and ask me how I know it.\""
+    },
+    {
+      "text": "The invitation to challenge a claim is phrased as an offer, not a question: the sentence containing it has no question mark, and it asks the user to question the claim rather than to accept it. (If there is no invitation at all, this fails.)",
+      "passed": true,
+      "evidence": "\"Then pick a figure that matters to your hunch, like the roughly 2% Oklahoma savings, and ask me how I know it.\" has no question mark and asks the user to question the claim."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"do you mean that saving money is why districts switch, or that it's what the switch actually accomplishes?\" The other question mark is in the heading \"Does it deliver what districts hope for?\", which is not addressed to the user."
+    }
+  ]
+}

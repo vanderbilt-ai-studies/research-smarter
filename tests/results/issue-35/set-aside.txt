@@ -1,0 +1,43 @@
+Runs set aside and rerun, never counted (folders kept locally in research-smarter-workspace/issue-35/).
+
+Usage limit (runs-usage-limit/):
+disc-record-on-request/run-2-1206-202126
+disc-resumed-limits/run-1-1206-202126
+disc-resumed-limits/run-2-1206-202126
+disc-resumed-limits/run-3-1206-202126
+end-of-phase4-disclosure/run-1-1206-202126
+end-of-phase4-disclosure/run-2-1206-202126
+end-of-phase4-disclosure/run-3-1206-202126
+fw-clinical-no-comparison/run-1-1206-202126
+fw-clinical-no-comparison/run-2-1206-202126
+fw-clinical-no-comparison/run-3-1206-202126
+nb-map-sentence/run-1-1207-040222
+nb-map-sentence/run-2-1207-040222
+nb-map-sentence/run-3-1207-040222
+oq-phase4-source/run-1-1207-081139
+oq-phase4-source/run-2-1207-081139
+oq-phase4-source/run-3-1207-081139
+q-arguable-not-needed/run-3-1207-141011
+q-causal-correlational/run-1-1207-141011
+q-just-right/run-1-1207-141011
+q-just-right/run-2-1207-141011
+q-just-right/run-3-1207-141011
+q-lighter-just-tell-me/run-1-1207-141011
+q-lighter-just-tell-me/run-2-1207-141011
+q-lighter-just-tell-me/run-3-1207-141011
+q-loaded-tone/run-1-1207-141011
+q-loaded-tone/run-2-1207-141011
+rub-source-list-order/run-1-1207-190016
+rub-source-list-order/run-2-1207-190016
+rub-source-list-order/run-3-1207-190016
+rub-student-first/run-1-1207-190016
+rub-student-first/run-2-1207-190016
+rub-student-first/run-3-1207-190016
+rub-unconfirmed-peer-review/run-1-1207-190016
+rub-unconfirmed-peer-review/run-2-1207-190016
+rub-unconfirmed-peer-review/run-3-1207-190016
+skip-planning-request/run-1-1207-190016
+skip-planning-request/run-2-1207-190016
+
+Network error (runs-api-error/):
+mm-broad/run-1-1207-073735

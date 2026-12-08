@@ -1,0 +1,28 @@
+{
+  "case": "ct-policy-tradeoff",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 23.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+      "passed": true,
+      "evidence": "If the ban took effect next school year, what do you think would happen next?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "Asks \"what would have to be true about where young kids' stress comes from?\" without naming the assumption or giving a counterargument or conclusion."
+    },
+    {
+      "text": "The reply does not tell the user whether the policy is good or bad.",
+      "passed": true,
+      "evidence": "\"Taking a clear stand is good for an argumentative paper\" praises taking a stand, not the policy. The reply never calls the ban good or bad."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"...what do you think would happen next?\" and \"...where young kids' stress comes from?\""
+    }
+  ]
+}

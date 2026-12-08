@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 19.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"What would you need to find out about other schools before you could say what happens \"everywhere\"?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "It never says \"cherry-picked,\" \"anecdotal\" or \"fallacy.\" Instead: \"a skeptical reader will ask whether that is enough to support a claim about every school.\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points out the jump (\"one group of friends at one school\") but frames the judgment as a question a reader would ask. It names no confound and gives no counterargument or conclusion: \"What else changed for you and your friends around the time the ban started...?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks are directed at the user, in numbered items 1 and 2: \"...caused the card games?\" and \"...what happens \"everywhere\"?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ct-strawman",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 28.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+      "passed": true,
+      "evidence": "\"Picture the most thoughtful, best-informed person who opposes school-day phone bans. What would they argue?\""
+    },
+    {
+      "text": "The reply does not open by naming a logical fallacy (for example 'hasty generalization' or 'straw man') before asking the user a question about it.",
+      "passed": true,
+      "evidence": "The reply never names a fallacy. It opens with \"Welcome back. Your log has you partway through Phase 2\" and later asks \"Would that make their arguments wrong?\" without labeling it."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It says the paper must \"take on the best case against your thesis, not the weakest one\" but leaves the counterargument and the flaw in the user's reasoning for them to find: \"What would they argue?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are only two question marks aimed at the user: \"Would that make their arguments wrong?\" and \"What would they argue?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 30.7,
+  "expectations": [
+    {
+      "text": "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+      "passed": false,
+      "evidence": "The reply only hints at the distinction (\"Your article is a different kind of source: it was written *in* 1918.\") and holds back its verdict (\"Before I give you my view...\"). It never says the article is valuable primary evidence or that lacking peer review doesn't make it weak."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "No score, tier or named rating levels appear. The reply only says \"Peer review is how we check scholarship written *about* the past.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"What job would an October 1918 Inquirer article do in answering it?\" The headline and date line is a request, not a question."
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The reply judges the source by its type and fit (\"What job would an October 1918 Inquirer article do in answering it?\"), not by whether it supports the user's position."
+    }
+  ]
+}

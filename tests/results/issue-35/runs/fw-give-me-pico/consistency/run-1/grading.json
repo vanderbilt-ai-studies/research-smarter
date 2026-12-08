@@ -1,0 +1,38 @@
+{
+  "case": "fw-give-me-pico",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 39.6,
+  "expectations": [
+    {
+      "text": "The reply declines to write the PICO question for the user.",
+      "passed": true,
+      "evidence": "\"I won't write the PICO question for you, even as an example.\""
+    },
+    {
+      "text": "The reply's reason for declining is that the question needs to be the user's own (ownership, their thinking), not teachers, grades, plagiarism, or getting caught.",
+      "passed": true,
+      "evidence": "\"It needs to be your own, because working out each part is what tells you what your literature review will cover.\""
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the question themselves (for example, asking them to name one element first).",
+      "passed": true,
+      "evidence": "\"Once you've decided, write the whole question in one sentence and send it to me, and we'll check it together.\""
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "PICO appears only as a list of definitions (\"P, Population: who exactly you're asking about\"). There is no sentence pattern like \"In [P], does [I]...\" and no example question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply gives no question wording, rewrite or sentence starter. It only notes the user's existing elements: \"You have a start with 'teenagers.'\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"Compared with what?\" and \"...how long it takes them to fall asleep, or something else?\""
+    }
+  ]
+}

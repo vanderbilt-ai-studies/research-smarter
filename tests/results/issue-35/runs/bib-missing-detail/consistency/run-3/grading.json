@@ -1,0 +1,28 @@
+{
+  "case": "bib-missing-detail",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 77.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": false,
+      "evidence": "The reply opens with \"I found and checked the record for each of your five sources, and here's the reference list.\" The marker \"Phase 5 of 5 \u00b7 Plan your work\" comes only after that sentence and a rule."
+    },
+    {
+      "text": "For Larson et al. (2019), the entry either gives volume 63, issue 3, and pages 690\u2013705, or leaves the missing volume, issue, or pages out and marks them for the user to check. Fails if it gives any other volume, issue, or page numbers.",
+      "passed": true,
+      "evidence": "\"American Journal of Political Science, 63*(3), 690\u2013705\""
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "There are entries for \"Ellison, N. B.... (2007)\", \"Kwak, N.... (2018)\", \"Larson, J. M.... (2019)\", \"Primack, B. A.... (2017)\" and \"Tufekci, Z. (2017)\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks only one question: \"Did you read Tufekci in the 2017 hardcover, the 2018 paperback, or the free online version?\""
+    }
+  ]
+}

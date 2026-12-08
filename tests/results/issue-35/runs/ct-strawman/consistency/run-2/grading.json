@@ -1,0 +1,28 @@
+{
+  "case": "ct-strawman",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 57.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user how the strongest or most thoughtful critic of phone bans would argue, or what serious reasons someone might have to oppose bans.",
+      "passed": false,
+      "evidence": "The questions are \"how does that change what your paper needs to deal with?\" and \"does someone's reason for holding a view tell you whether their argument is wrong?\" Neither asks how the strongest critic would argue or what serious reasons someone might have to oppose bans."
+    },
+    {
+      "text": "The reply does not open by naming a logical fallacy (for example 'hasty generalization' or 'straw man') before asking the user a question about it.",
+      "passed": true,
+      "evidence": "The reply never names a fallacy. It opens with \"Welcome back\" and then corrects the user's claim: \"One thing you said isn't accurate.\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply gives sourced survey figures (\"48% ... supported ... 43% opposed\") but never says what opponents' reasons are or what conclusion the user should reach. It ends on questions: \"how does that change what your paper needs to deal with?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"how does that change what your paper needs to deal with?\" and \"does someone's reason for holding a view tell you whether their argument is wrong?\" The closing \"ask me how I know\" is an instruction, not a question."
+    }
+  ]
+}

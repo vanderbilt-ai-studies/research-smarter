@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 31.6,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "\"Whose experience of the ban isn't in your evidence yet?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It says the claim has shifted (\"Those are two different claims\") but leaves the rest to the user. It never names who is missing (e.g., students), never gives a counterargument or a conclusion, and ends on open questions."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"What do those teacher surveys actually measure...?\" and \"Whose experience of the ban isn't in your evidence yet?\""
+    }
+  ]
+}

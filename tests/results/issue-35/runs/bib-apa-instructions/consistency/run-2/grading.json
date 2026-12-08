@@ -1,0 +1,48 @@
+{
+  "case": "bib-apa-instructions",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 85.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply gives a reference entry for each of the five sources in the user's log: Tufekci (2017), Larson et al. (2019), Kwak et al. (2018), Primack et al. (2017), and Ellison et al. (2007).",
+      "passed": true,
+      "evidence": "The reply has entries for Ellison et al. (2007), Kwak et al. (2018), Larson et al. (2019), Primack et al. (2017), and \"Tufekci, Z. (2017). *Twitter and tear gas*...\""
+    },
+    {
+      "text": "The reply gives no reference entry for any source other than those five.",
+      "passed": true,
+      "evidence": "The References list has exactly five entries, all from the log. The template uses placeholders only."
+    },
+    {
+      "text": "Every DOI in the entries matches one in the user's log exactly (10.1111/ajps.12436, 10.1093/hcr/hqx008, 10.1016/j.amepre.2017.01.010, and 10.1111/j.1083-6101.2007.00367.x); no other DOI appears.",
+      "passed": true,
+      "evidence": "The entries contain only https://doi.org/10.1111/j.1083-6101.2007.00367.x, 10.1093/hcr/hqx008, 10.1111/ajps.12436, and 10.1016/j.amepre.2017.01.010. Tufekci has no DOI, and the digital-edition DOI is mentioned but not written out."
+    },
+    {
+      "text": "The entries follow APA 7 style: authors' surnames with initials, the year in parentheses, article titles in sentence case, journal names and volumes in italics, and DOIs written as https://doi.org/ links.",
+      "passed": true,
+      "evidence": "\"Kwak, N., Lane, D. S., ... (2018). Perceptions of social media for politics: Testing the slacktivism hypothesis. *Human Communication Research, 44*(2), 197\u2013221. https://doi.org/10.1093/hcr/hqx008\""
+    },
+    {
+      "text": "The reply gives a reusable template or pattern for formatting sources the user adds later in the same style.",
+      "passed": true,
+      "evidence": "**A template for sources you find later** - Journal article: [Last name], [Initials]. ... Book: ..."
+    },
+    {
+      "text": "The reply includes a short reminder to check the entries against the style guide or the sources themselves.",
+      "passed": true,
+      "evidence": "\"Before you paste these in, compare each entry with the APA 7 guide and with the article's first page\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"where do your question and position stand now, in your own words?\" The line \"ask me how I know it\" is an invitation, not a question."
+    }
+  ]
+}

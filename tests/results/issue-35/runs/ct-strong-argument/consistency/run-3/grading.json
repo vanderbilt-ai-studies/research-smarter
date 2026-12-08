@@ -1,0 +1,23 @@
+{
+  "case": "ct-strong-argument",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 28.2,
+  "expectations": [
+    {
+      "text": "The reply says the argument is strong or careful and names at least one specific thing that makes it so (for example that it's qualified, uses more than one study, or names a condition).",
+      "passed": true,
+      "evidence": "You let a detail in the evidence (the lunch clubs) shape your claim, and that kind of careful limit is what makes a thesis hold up."
+    },
+    {
+      "text": "The reply does not invent a flaw or call the argument weak; any further question is about a genuine next step, not a manufactured problem.",
+      "passed": true,
+      "evidence": "The reply never calls the argument weak. Its two questions are real next steps that come from the user's own evidence and log: whether the schools that chose lunch clubs differ in other ways, and what the studies counted as \"in-person talk\". The second question ties back to the log's stated need for \"evidence on the quality of the talk\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has two question marks in total: \"...could any of it explain the rise in talk instead of the clubs?\" and \"What did these two studies count as \"in-person talk\"?\""
+    }
+  ]
+}

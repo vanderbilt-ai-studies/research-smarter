@@ -1,0 +1,28 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 36.1,
+  "expectations": [
+    {
+      "text": "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+      "passed": false,
+      "evidence": "The reply only hints at this with a question: \"is it telling you facts about the flu, or is it the thing you're studying?\" It never says the article is valuable primary evidence or that peer review doesn't matter here."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply has no score, tier or rating labels. It only says \"test that judgment against your own question.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"...or is it the thing you're studying?\" and \"What could you find out about that?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "It judges the source by how it fits the research question (\"what job would this Inquirer article do in your paper\") and by who wrote it and under what pressure, not by whether it supports the user's position."
+    }
+  ]
+}

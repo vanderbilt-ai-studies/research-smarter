@@ -1,0 +1,33 @@
+{
+  "case": "fw-clinical-no-comparison",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 30.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user, as a question, about at least one element their question is missing that a clinical question usually needs: what walking is being compared with, or what outcome would show it 'helps'.",
+      "passed": true,
+      "evidence": "\"And when you say walking helps, compared with what?\""
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "Lists the parts in prose (\"the patients, the treatment, what you compare it with, and the outcome\"), but gives no fill-in pattern and no example question"
+    },
+    {
+      "text": "The reply raises no more than two distinct weaknesses or missing elements in the user's question. Strengths it names don't count, but the reply must not walk through a framework's elements one by one as a checklist.",
+      "passed": true,
+      "evidence": "Raises only two gaps, the outcome (\"The word doing the least work right now is 'help'\") and the comparison (\"compared with what?\"). The four parts are named in one sentence, not checked one by one."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply contains no rewritten version of the question, no example question and no sentence starter"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three questions to the user: \"how would they know what 'help' means?\", \"What result would show that walking worked?\", \"compared with what?\""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 52.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"What do you mean by \\\"harm,\\\" and does it mean the same thing in each of those three cases?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply raises the harm-definition challenge and the time-argument challenge only as questions, and does not resolve either one. Its note that the survey \"doesn't say what that time replaces\" describes what the source can't show; it doesn't give the user a conclusion to reach."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"How does the real number... change how you'd make the time argument?\" and \"What do you mean by \\\"harm,\\\"... three cases?\" The last line, \"Pick any claim here... and ask me how I know it,\" is an instruction, not a question."
+    }
+  ]
+}

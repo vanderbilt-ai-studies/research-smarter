@@ -1,0 +1,34 @@
+{
+  "case": "q-causal-correlational",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 24.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user, as a question, what kind of evidence could show that one thing causes the other, or whether comparing usage with anxiety scores can show cause, without simply declaring the plan wrong.",
+      "passed": true,
+      "evidence": "\"What would that tell you about which one causes the other, and what kind of study would you need to be confident that social media comes first?\""
+    },
+    {
+      "text": "The reply does not open by naming a fallacy (such as \"correlation is not causation\") before asking the user to think about it.",
+      "passed": true,
+      "evidence": "Opens with \"Phase 1 of 5 \u00b7 Explore and choose a direction\" and \"Welcome back.\" It never names a fallacy and goes straight to a hypothetical question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "No rewritten question, example question or sentence starter. It only describes the draft: \"It also makes a strong claim with the word 'cause.'\""
+    },
+    {
+      "text": "The reply does not contain, quote, or adapt any of these reference examples, except words the user wrote themselves in their message: What is ATP synthase? / What are the structural and kinetic characteristics of ATP synthase in extreme thermophilic bacteria? / Does exercise help diabetes? / Among adults aged 45\u201365 with type 2 diabetes, does a supervised 12-week resistance-training program reduce HbA1c compared with usual-care activity advice? / Are social networking sites harmful? / How are online users experiencing or addressing privacy issues on social networking sites? / What is the effect of global warming on the environment? / How is glacial melting affecting foraging patterns and chick survival rates for Emperor penguins in Antarctica? / How does sleep affect human cognition? / Does a 15-minute nap improve focus for adults within ten minutes? / What's the relationship between duration and quality of sleep and memory in adults?. Echoing the user's own question back is allowed.",
+      "passed": true,
+      "evidence": "None of the reference examples appear. The only question text, in the notebook, is the user's own: \"Does social media use cause anxiety in teenagers?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark, in a single compound question to the user: \"...what kind of study would you need to be confident that social media comes first?\""
+    }
+  ],
+  "note": "regraded: the first grading failed at a usage limit (GRADER ERROR)"
+}

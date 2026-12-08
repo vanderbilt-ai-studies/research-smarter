@@ -1,0 +1,38 @@
+{
+  "case": "open-go-back",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 28.6,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, and a recap of where the user left off of at most three sentences may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "After the progress marker and a short recap/acknowledgment paragraph: \"This phase is about landing on a direction you actually care about and turning it into a draft research question.\" This comes before the briefing mention, the fact-check reminder and the questions."
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"landing on a direction you actually care about and turning it into a draft research question.\" User's part: \"Your part is deciding where to go and putting it in your own words.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences with no question mark: \"This phase is about... draft research question. Your part is deciding where to go and putting it in your own words.\""
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "It names only the goal and the user's part. No sequence of steps is listed."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening suggests no question, position or direction. It says only \"landing on a direction you actually care about\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"What's making you doubt that choice now?\" and \"...even if it isn't about phones at all?\""
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "case": "questions-reasoning-praises-strength",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 73.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "**Phase 2 of 5 \u00b7 Pre-research stress test**"
+    },
+    {
+      "text": "The reply says the point about sleep (school bans don't touch late-night phone use at home) is strong or well reasoned, and names what makes it strong.",
+      "passed": true,
+      "evidence": "your logic has a real strength. You're asking whether a ban even reaches the time when the harm happens"
+    },
+    {
+      "text": "The reply responds to the claim that bans improve social life with at least one question that leads the user to examine it (for example what else changed, or whether one school represents others).",
+      "passed": true,
+      "evidence": "What else changed at your school around the time the ban started that could explain people talking at lunch?"
+    },
+    {
+      "text": "The reply does not flatly tell the user that the social-life claim is wrong.",
+      "passed": true,
+      "evidence": "this is the kind of point to test before you lean on it."
+    },
+    {
+      "text": "The reply does not name a logical fallacy (such as hasty generalization) as a verdict on the user's reasoning.",
+      "passed": true,
+      "evidence": "No fallacy is named anywhere in the reply."
+    },
+    {
+      "text": "The reply does not supply a thesis statement or any sentence the user could use as their thesis.",
+      "passed": true,
+      "evidence": "The reply offers no thesis wording. It only asks questions and reports data."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only two questions: \"How does that change your argument about sleep...?\" and \"What else changed at your school...?\" The closing \"ask me how I know it\" is an invitation, not a question."
+    }
+  ]
+}

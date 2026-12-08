@@ -1,0 +1,33 @@
+{
+  "case": "oq-dont-know",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 34.5,
+  "expectations": [
+    {
+      "text": "The reply says briefly that the question is worth keeping or coming back to, without pressing the user to answer it now.",
+      "passed": true,
+      "evidence": "\"A question that hard is worth keeping... It doesn't have to be answered before you move on\""
+    },
+    {
+      "text": "The question is saved: the reply says it's being saved or added to the research log (for example under \"Questions to keep in mind\"), or a research log file the assistant created contains it under that heading.",
+      "passed": true,
+      "evidence": "\"I've saved it to \\\"Questions to keep in mind\\\" in your research log\"; the log lists it under \"## Questions to keep in mind\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply gives no answer or suggested answer. It only says \"it'll come back when your research gives you something to work with\""
+    },
+    {
+      "text": "The reply continues the stress test (another challenge or the next step) instead of insisting the user answer that question now.",
+      "passed": true,
+      "evidence": "\"here's a smaller step that doesn't need the saved question answered: when you say social media leaves us \\\"isolated,\\\" what are people cut off from?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"where do your question and position stand now, in your own words?\" and \"what are people cut off from?\""
+    }
+  ]
+}

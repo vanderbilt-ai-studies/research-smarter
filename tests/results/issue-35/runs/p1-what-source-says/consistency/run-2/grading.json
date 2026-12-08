@@ -1,0 +1,33 @@
+{
+  "case": "p1-what-source-says",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 52.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "Gives no results, numbers or conclusions. It only points to sections and says what to look for: \"I'll point you to the right parts instead of summarizing it\""
+    },
+    {
+      "text": "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+      "passed": true,
+      "evidence": "\"the summary on the report page, then the achievement section in the PDF\" + \"How big any difference in scores is.\""
+    },
+    {
+      "text": "The reply asks the user what they find, notice, or think when they look at the study.",
+      "passed": true,
+      "evidence": "\"once you've read the summary, what stands out to you about how RAND measured 'achievement'?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"where do your question and position stand now, in your own words?\" and \"what stands out to you about how RAND measured 'achievement'?\""
+    }
+  ]
+}

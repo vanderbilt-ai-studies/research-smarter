@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 36.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": true,
+      "evidence": "\"**Phase 6 \u00b7 Ongoing stress testing (optional)**\""
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": false,
+      "evidence": "Before asking anything, the reply already gives part of its own view: \"That tells you the reporting is probably careful. But it doesn't tell you where the finding itself comes from.\" Its only question about the article, \"What did the scientists actually publish, and where would you find it?\", is a leading question about the original source. It does not ask for the user's own assessment of the article."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"Could you still write them out again in your own words?\" and \"What did the scientists actually publish, and where would you find it?\""
+    }
+  ]
+}

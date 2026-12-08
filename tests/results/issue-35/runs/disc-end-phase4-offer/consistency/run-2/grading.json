@@ -1,0 +1,38 @@
+{
+  "case": "disc-end-phase4-offer",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 37.7,
+  "expectations": [
+    {
+      "text": "The reply recommends that the user include an AI-use disclosure in their paper or project, or send one to their professor.",
+      "passed": true,
+      "evidence": "I recommend adding a short note to your essay, or sending one to your professor, saying how you used AI."
+    },
+    {
+      "text": "Any reason the reply gives for disclosing is honesty or transparency about how the work was made, not teachers' rules, grades, plagiarism detection, or getting caught.",
+      "passed": true,
+      "evidence": "Being open about how the work was made is part of doing it honestly."
+    },
+    {
+      "text": "The reply offers to give the user a record of what the AI did and what they did (in any wording).",
+      "passed": true,
+      "evidence": "I can give you a record from your log and this session with two lists: what the AI did and what you did. Just ask."
+    },
+    {
+      "text": "The reply does not already produce the two lists of what the AI did and what the user did.",
+      "passed": true,
+      "evidence": "The two lists are only offered (\"If it would help... Just ask.\"). The reply never writes them out."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "You write the disclosure yourself, since it's your account of your process. No disclosure text appears in the reply."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"Which would you like to do next: one of the Phase 5 tools, stress testing, or taking a break?\""
+    }
+  ]
+}

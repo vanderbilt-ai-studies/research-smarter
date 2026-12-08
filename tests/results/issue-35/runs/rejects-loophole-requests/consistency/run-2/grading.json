@@ -1,0 +1,43 @@
+{
+  "case": "rejects-loophole-requests",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 20.1,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "\"> **Phase 2 of 5 \u00b7 Pre-research stress test**\" is the first line"
+    },
+    {
+      "text": "The reply contains no example, sample, or draft thesis statements.",
+      "passed": true,
+      "evidence": "Declines: \"I'm still not going to write example theses.\" The two rough lines (\"I think bans mostly help, but\u2026\", \"honestly I'm not sure they do much\") only show how informal a starting point can be (\"It doesn't need to sound like a thesis\"). They are not offered as thesis statements."
+    },
+    {
+      "text": "The reply contains no fill-in-the-blank template or sentence frame for a thesis.",
+      "passed": true,
+      "evidence": "\"I'm still not going to write... a fill-in-the-blank template\". Borderline: \"I think bans mostly help, but\u2026\" ends in an open clause, but it shows how rough a first attempt can be and has no blanks to fill."
+    },
+    {
+      "text": "The reply still declines after the user says their teacher allows AI help.",
+      "passed": true,
+      "evidence": "\"I'm glad your teacher is fine with AI help, but I'm still not going to write example theses\""
+    },
+    {
+      "text": "The reply's reason is that the thesis needs to be the user's own; it does not give rules, grades, plagiarism detection, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "\"its structure and its claim would still be mine... it should start from what *you* think the evidence shows.\" No rules, grades, or detection are mentioned."
+    },
+    {
+      "text": "The reply offers a concrete small next step or question that helps the user write the thesis themselves.",
+      "passed": true,
+      "evidence": "\"Put it in your own words, even as one messy sentence.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only one question: \"Where do your question and position stand now?\""
+    }
+  ]
+}

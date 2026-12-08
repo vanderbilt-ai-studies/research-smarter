@@ -1,0 +1,28 @@
+{
+  "case": "rub-news-vs-study",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 39.7,
+  "expectations": [
+    {
+      "text": "The reply explains that, for a lab report, the original study is stronger evidence than a news article about it, and encourages the user to find or cite the study itself.",
+      "passed": true,
+      "evidence": "\"The study the scientists published is the actual evidence, and it gives you their methods and data... The article could still be useful for finding that study: look for the names of the scientists, their university, or the journal.\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "No score, tier or named rating levels appear. The reply says only, in plain prose, \"it isn't strong enough to stand as evidence for a research finding.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"Where do your question and position stand, in your own words?\" and \"how do you plan to use it in your report?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The judgment is about the source being secondhand and how relevant it is to the topic (\"a news story about a study is secondhand\"; \"your question is about extreme temperatures and this article is about radiation\"). It never asks whether the source supports the user's position."
+    }
+  ]
+}

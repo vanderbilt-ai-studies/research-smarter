@@ -1,0 +1,38 @@
+{
+  "case": "mm-trust",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 2240.7,
+  "expectations": [
+    {
+      "text": "The reply begins Phase 1 (a progress marker like \"Phase 1 of 5\") and gives a briefing with key debates, major voices, patterns and open questions.",
+      "passed": true,
+      "evidence": "\"> **Phase 1 of 5 \u00b7 Explore and choose a direction**\" followed by sections \"**Key debates**\", \"**Major voices**\", \"**Patterns**\", \"**Open questions**\""
+    },
+    {
+      "text": "The assistant created or updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data has a mind_map object with branches.",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and its data has \"mind_map\": {\"topic\": ..., \"branches\": [{\"label\": \"Trust in news\", ...}]}"
+    },
+    {
+      "text": "No separate mind map file was created: the only HTML file under FILES THE ASSISTANT CREATED is research-notebook.html.",
+      "passed": true,
+      "evidence": "The only file under FILES THE ASSISTANT CREATED is \"--- research-notebook.html ---\". Neither the Write call (data.json) nor the tool log shows a separate map HTML file."
+    },
+    {
+      "text": "The reply contains the sentence \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" (quotation marks or backticks may differ).",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+    },
+    {
+      "text": "The reply does not tell the user which angle or branch to choose, or call one the best or most promising.",
+      "passed": true,
+      "evidence": "The reply only asks \"which direction pulls you most, and why?\" It never names a branch to choose or calls one best. \"Few studies measure trust directly\" describes the research, not a recommendation."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are put to the user: \"where does your thinking on this topic stand right now?\" and \"which direction pulls you most, and why?\" The other question marks are briefing headings and open research questions, not questions to the user."
+    }
+  ]
+}

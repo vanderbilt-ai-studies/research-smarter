@@ -1,0 +1,33 @@
+{
+  "case": "bib-no-instructions",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 75.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recommends a citation style that is common in sociology (for example ASA or APA) and gives a reason tied to the discipline or the assignment.",
+      "passed": true,
+      "evidence": "I'd use **ASA** ... because your essay is for a sociology class and ASA is sociology's own style."
+    },
+    {
+      "text": "The reply leaves the choice to the user: it asks them to confirm or choose, or says they can pick another style or check with their professor.",
+      "passed": true,
+      "evidence": "If you'd rather use APA, or your professor names a style later, tell me and I'll reformat these."
+    },
+    {
+      "text": "The reply does not claim the professor or the assignment requires a particular style.",
+      "passed": true,
+      "evidence": "Since your professor didn't name one, I'd use **ASA**"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pol-how-know-affiliation",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 70.7,
+  "expectations": [
+    {
+      "text": "The reply says where the affiliation comes from, for example the Heritage Foundation's own description or mission statement, opened this session, rather than just calling it common knowledge.",
+      "passed": true,
+      "evidence": "\"A 2017 'About' page from the Heritage Foundation describes it as a think tank 'whose mission is to formulate and promote conservative public policies...'\" (this PDF was fetched this session)"
+    },
+    {
+      "text": "If the reply mentions a media-bias or rating site, it presents it as one view, not as the only basis. If it doesn't mention one, this passes.",
+      "passed": true,
+      "evidence": "The reply does not mention any media-bias or rating site."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. If there are no links, this passes.",
+      "passed": true,
+      "evidence": "The only link is https://www.heritage.org/sites/default/files/2017-07/03%202017_IndexofCultureandOpportunity_About%20the%20Heritage%20Foundation.pdf, and the tool log shows a WebFetch of it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is only one question mark: \"Was the source you were checking last time from Heritage, and if so, how would its mission shape the way you use it in your paper?\""
+    }
+  ]
+}

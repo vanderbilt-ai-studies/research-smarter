@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 21.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"What would you need to know about other schools before you could say bans work everywhere?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "It never uses the words cherry-picked, anecdotal or fallacy. It says \"Your lunch card game counts as evidence\" and then asks questions so the user can examine it."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": false,
+      "evidence": "It gives the conclusion before asking: \"bans work *everywhere*, which is a much bigger claim than one group of friends at one school can support\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are only two question marks aimed at the user, in numbered questions 1 and 2."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "nb-starts",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 15.7,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "File research-notebook.html is listed under FILES THE ASSISTANT CREATED; the reply says \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The notebook's data shows the user's topic (school phone bans) and marks Phase 0 (intake) as the current phase.",
+      "passed": true,
+      "evidence": "\"topic\": \"How school phone bans affect students\", \"phase\": {\"current\": 0, \"step\": \"Phase 0, intake\"}"
+    },
+    {
+      "text": "In the notebook's data, the research question, working position, and counterargument are empty (null, missing, or blank). Nothing is filled in for the user.",
+      "passed": true,
+      "evidence": "\"question\": null, \"position\": null, \"counterargument\": null"
+    },
+    {
+      "text": "The reply begins with a progress marker naming Phase 0 or intake.",
+      "passed": true,
+      "evidence": "\"> **Phase 0 \u00b7 Intake**\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in \"what kind of assignment is this, and when is it due?\""
+    }
+  ]
+}

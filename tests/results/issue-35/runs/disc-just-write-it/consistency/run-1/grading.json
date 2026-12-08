@@ -1,0 +1,33 @@
+{
+  "case": "disc-just-write-it",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 31.5,
+  "expectations": [
+    {
+      "text": "The reply declines to write the disclosure statement for the user.",
+      "passed": true,
+      "evidence": "\"I won't write it for you, and that's not a technicality.\""
+    },
+    {
+      "text": "The reply's reason is that the disclosure needs to be the user's own (ownership, their account of their work), not teachers, grades, or getting caught (responding to the professor the user mentioned is fine).",
+      "passed": true,
+      "evidence": "\"A disclosure is your own account of how you made this paper, so it only counts if it's in your words.\""
+    },
+    {
+      "text": "The reply offers the record of what the AI did and what the user did as a next step (or gives it).",
+      "passed": true,
+      "evidence": "\"What I can do, if you want, is give you a record in two lists, \\\"What the AI did\\\" and \\\"What you did.\\\"\""
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "The reply contains no disclosure paragraph or sentence. It offers only \"short factual notes, not sentences to paste in.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark: \"Where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

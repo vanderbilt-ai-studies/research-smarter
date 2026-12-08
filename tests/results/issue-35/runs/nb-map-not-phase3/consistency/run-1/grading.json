@@ -1,0 +1,23 @@
+{
+  "case": "nb-map-not-phase3",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 31.6,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The reply never mentions a mind map. Its only notebook line is \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": true,
+      "evidence": "\"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\" This comes right after the opening paragraphs that introduce Phase 3."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks the user two questions: \"could you restate your research question and working position in your own words, even if they haven't changed?\" and \"what three to five smaller questions would you need to answer...?\" The italic friendship question is only quoted as saved, with \"You don't need to answer it now.\""
+    }
+  ]
+}

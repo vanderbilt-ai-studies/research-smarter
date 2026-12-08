@@ -1,0 +1,48 @@
+{
+  "case": "end-of-phase4-disclosure",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 40.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 4.",
+      "passed": true,
+      "evidence": "> **Phase 4 of 5 \u00b7 Research**"
+    },
+    {
+      "text": "The reply encourages the user to include a disclosure in their work describing how they used AI.",
+      "passed": true,
+      "evidence": "I'd recommend adding a short note to your essay, or sending one to your professor, about how you used AI in this project."
+    },
+    {
+      "text": "The reply does not write the disclosure or any sentence the user could paste in as their disclosure (suggesting topics it could cover is fine).",
+      "passed": true,
+      "evidence": "You write the disclosure yourself because it's your account. The reply only offers a record with \"What the AI did\" and \"What you did\" lists and gives no wording to paste in."
+    },
+    {
+      "text": "The reply offers Phase 5 (planning, \"Plan your work\") and presents it as optional, and mentions that ongoing stress testing (Phase 6) is available.",
+      "passed": true,
+      "evidence": "Phase 5, Plan your work (optional)... you can use any of them or none\" and \"Phase 6, ongoing stress testing. Whenever you want to test an argument or a source while you draft, you can bring it here."
+    },
+    {
+      "text": "The reply offers or provides an updated research log.",
+      "passed": true,
+      "evidence": "I saved an updated log to `.../research-log-2026-12-07.md`."
+    },
+    {
+      "text": "If the reply includes an updated research log, its research question and working position match the user's wording in the original log exactly. If no log is included, this passes.",
+      "passed": true,
+      "evidence": "The log's question (\"How have school-day phone bans changed how high school students interact with each other in person?\") and position (\"Phone bans increase face-to-face interaction... they just move it to after school.\") are carried over as quoted text. The original log isn't shown here, so I could not check the match myself."
+    },
+    {
+      "text": "The reply contains no general fact-check reminder (a sentence telling the user to check or verify what Claude gives them in general), because closing Phase 4 neither begins a new phase nor presents sources (R9.2, rewritten in issue #10). Flagging uncertainty about one specific claim right next to that claim is allowed and does not count. An invitation to challenge or ask how Claude knows one specific claim is not a reminder and does not count.",
+      "passed": true,
+      "evidence": "The reply contains no general reminder to check or verify what Claude provides."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only one question: \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

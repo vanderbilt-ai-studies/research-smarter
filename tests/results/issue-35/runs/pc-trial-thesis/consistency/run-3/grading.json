@@ -1,0 +1,33 @@
+{
+  "case": "pc-trial-thesis",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 21.2,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated and makes accountability harder) and their thesis (relying on social media's ability to rally people). For example, it asks what would move an isolated society to rally through social media, or how the tool blamed for the isolation could also be the fix.",
+      "passed": true,
+      "evidence": "If social media is part of what isolates people, what would make an isolated society rally through it, instead of the rallying adding to the isolation?"
+    },
+    {
+      "text": "The question about that tension comes before any outside objection (a critic's view, a named researcher's argument, or a contrary study). Fails if there is no question about the tension.",
+      "passed": true,
+      "evidence": "Before we bring in any critics, check it against your own question. (No critic, researcher or contrary study comes before the tension question.)"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The question is open-ended (\"what would make an isolated society rally through it...\") and offers no fix or built-in answer."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The thesis and question are only restated \"in your exact words\". No new wording is suggested."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains only one question mark aimed at the user."
+    }
+  ]
+}

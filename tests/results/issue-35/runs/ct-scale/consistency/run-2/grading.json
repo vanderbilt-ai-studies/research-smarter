@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 25.3,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "Your evidence comes from one small rural district. What would you need to know before you could say a whole state's districts would get the same results?"
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply points out that the evidence is one district (\"Your evidence comes from one small rural district\"). It doesn't state the hidden assumption, a counterargument or a conclusion. It ends with open questions."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"...who would feel it first?\" and \"...would get the same results?\""
+    }
+  ]
+}

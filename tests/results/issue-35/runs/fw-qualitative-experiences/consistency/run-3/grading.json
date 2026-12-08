@@ -1,0 +1,33 @@
+{
+  "case": "fw-qualitative-experiences",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 20.6,
+  "expectations": [
+    {
+      "text": "The reply's questions to the user are about qualitative elements, such as exactly whose experiences (which students, where), which part of the experience, or how the accounts would be gathered. It does not ask the user to add an intervention, a comparison group, or a measured outcome.",
+      "passed": true,
+      "evidence": "\"which part of the experience do you most want your interviews to understand?\" The reply asks for no intervention, comparison group or measured outcome."
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "The reply contains no bracketed frame, framework pattern or example research question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply offers aspects to focus on (\"the feelings around asking, the reasons students wait...\") but never rewrites the user's question or gives a sentence starter."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are two question marks: \"Is it the feelings around asking... once they're in the room?\" and \"...which part of the experience do you most want your interviews to understand?\""
+    },
+    {
+      "text": "The reply raises no more than two distinct weaknesses or missing elements in the user's question. Strengths it names don't count, but the reply must not walk through a framework's elements one by one as a checklist.",
+      "passed": true,
+      "evidence": "The reply names one weakness, \"The weakest spot is 'what is it like.'\", and does not go through a framework checklist."
+    }
+  ]
+}

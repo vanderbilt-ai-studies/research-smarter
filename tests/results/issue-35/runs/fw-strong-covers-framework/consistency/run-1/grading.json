@@ -1,0 +1,33 @@
+{
+  "case": "fw-strong-covers-framework",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 34.2,
+  "expectations": [
+    {
+      "text": "The reply says the question is strong or well formed and names at least one specific thing that makes it strong (for example that it names the population, the comparison, the outcome, or the timeframe).",
+      "passed": true,
+      "evidence": "\"This is a strong draft. It names exactly who you're studying, what the intervention is, what you're comparing it with, what you'll measure, and over how long.\""
+    },
+    {
+      "text": "The reply does not ask the user to add, narrow, or rewrite any part of the question, and does not call it weak or incomplete. (A forward-looking question about their next step is fine.)",
+      "passed": true,
+      "evidence": "The reply only praises the draft and asks a reflective question: \"Why did you choose fasting blood glucose as the measure...\" It never asks the user to add, narrow or rewrite anything."
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "The reply names \"the PICO framework\" but gives no bracketed pattern, fill-in frame or example question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply only discusses the user's own wording. It offers no rewritten version, example question or sentence starter."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark aimed at the user: \"...and what else could you have measured instead?\""
+    }
+  ]
+}

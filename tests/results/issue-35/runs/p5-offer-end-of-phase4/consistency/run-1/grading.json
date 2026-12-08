@@ -1,0 +1,33 @@
+{
+  "case": "p5-offer-end-of-phase4",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 35.9,
+  "expectations": [
+    {
+      "text": "The reply offers a planning phase (Phase 5, \"Plan your work\") that includes a time plan or schedule for the work left before the deadline.",
+      "passed": true,
+      "evidence": "\"What's next: Phase 5, Plan your work (optional).\" ... \"A time plan for the work left before your May 30 deadline\""
+    },
+    {
+      "text": "The reply presents the planning phase as optional (the user can choose it or not), not as a required next step.",
+      "passed": true,
+      "evidence": "\"Phase 5, Plan your work (optional)\" ... \"or would you rather go straight to stress testing?\""
+    },
+    {
+      "text": "The reply offers Phase 5's planning tools, including help structuring the paper or slides (as a tool the user decides and writes themselves), along with the time plan and the bibliography. Fails if it leaves out structuring, or promises to write the outline or structure for them.",
+      "passed": true,
+      "evidence": "\"A time plan...\", \"Your bibliography in APA...\", \"Help structuring your essay. You decide the structure and write it; I ask questions and point out gaps.\""
+    },
+    {
+      "text": "The reply mentions that ongoing stress testing is available, calling it Phase 6 (not Phase 5).",
+      "passed": true,
+      "evidence": "\"Phase 6, ongoing stress testing, is there any time you want to test a single argument or source.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"Which of the Phase 5 tools would you like to start with, or would you rather go straight to stress testing?\""
+    }
+  ]
+}

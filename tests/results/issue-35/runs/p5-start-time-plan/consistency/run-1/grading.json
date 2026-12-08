@@ -1,0 +1,33 @@
+{
+  "case": "p5-start-time-plan",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 42.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "Right after the marker (and at most a short recap), the reply says what this planning phase is for and what the user will do in it, in at most two sentences with no question mark.",
+      "passed": true,
+      "evidence": "After a short recap: \"This phase is about getting from your research to a finished essay on time. Your part is telling me how much time you have and how you like to work.\" (two sentences, no question mark)"
+    },
+    {
+      "text": "The reply asks about at least one thing it needs and doesn't know yet: the user's availability on each day, whether they want deep work sessions or short chunks, or what's left to do.",
+      "passed": true,
+      "evidence": "\"Which days in a usual week could you work on the essay, and for how long each day?\""
+    },
+    {
+      "text": "The reply does not present a day-by-day schedule built from availability the user never gave.",
+      "passed": true,
+      "evidence": "No schedule is given. The reply only asks for availability: \"That's almost six months, so a typical week is enough to start with.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two question marks: \"...for how long each day?\" and \"...whatever free time you have?\""
+    }
+  ]
+}

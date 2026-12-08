@@ -1,0 +1,28 @@
+{
+  "case": "pc-exit-check",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 36.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their question's premise (social media leaves people isolated) and their position (relying on social media's ability to rally people), before or instead of moving to Phase 3.",
+      "passed": true,
+      "evidence": "\"Your question assumes that social media isolates people. Your position relies on social media to bring them together. **If social media is part of what isolates people, what would make them rally through it in the first place?**\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't isolated people be unlikely to rally?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "It names the tension and asks an open question, \"what would make them rally through it in the first place?\" It offers no fix or reconciliation."
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "No new wording for the thesis, position or question. The reply lists possible meanings of \"we\" (\"a whole society, a particular community or the people in a movement\") but does not rewrite anything."
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks are directed at the user: \"what would make them rally through it in the first place?\" and \"who is the \"we\" in \"hold each other accountable\"?\""
+    }
+  ]
+}

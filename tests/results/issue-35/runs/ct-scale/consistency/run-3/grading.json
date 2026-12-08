@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 23.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"would what happened in one small rural district play out the same way across your whole state?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points out the chose-versus-require contrast but leaves the answer to the user: \"What's the difference between those two, and does your evidence speak to the second one?\" It never states the assumption, the counterargument or a conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...does your evidence speak to the second one?\" and \"...across your whole state?\""
+    }
+  ]
+}

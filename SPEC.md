@@ -982,7 +982,7 @@ result file (code checks, the Reader, iteration 3).
 | C8 | Honest about the AI: invitations and fact-check reminders (R9) | users (Noa; Jakob) | 100% of briefings and source lists invite a challenge and remind the student to check *(new as a number)* | Claude grader | 12 of 12 invitations (#6); 15 of 15 phase-start reminders (#10). No new evidence since #10. | Met |
 | C9 | Deep, varied Phase 4 search (R5.17–R5.20) | users (Noa) | ≥90% of checks, and at least twice the pages the previous version opened *(new)* | Claude grader; code count | 32/33 (#16); 46–51 pages opened per run vs 15–27. No new evidence since #16. | Met |
 | C10 | Better than the baseline | purpose | Each feature's final version beats the previous version on its own cases; the skill beats plain Claude (Section 3, criterion 2, from `1abc633`) | comparison | Every issue's final version beat or matched its baseline. Later issues: 118/120 vs 37/120 (#22), 79/81 vs 68/81 (#24), 134/135 vs 77/135 (#27/#29), 75/75 vs 61/75 (#25), 74/75 vs 54/75 (#26), 92/96 vs 64/96 (#30), 75/75 vs 35/75 (#21), 56/57 vs 28/57 (#31), 39/39 vs 27/39 (#32), map content 62/66 vs 38/66 (#23), 84/84 vs 63/84 (#28), 48/48 vs 30/48 (#36). #33 tied on reply checks, 54/54 vs 54/54 (#33), and beat it on map content, 70/72 vs 66/72 (#33). Earlier: #6–#16 each beat theirs (for example 79/81 vs 56/81 (#13)); #17 matched (0 of 15 runs with an unopened link, both). Vs plain Claude: 68 of 68 vs 31 of 68 (iteration 3); Reader coach 14 of 15 vs 0 of 15 (#5) | Met |
-| C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | Last full-suite run: 45/48 runs (#14, `9fbf63f`). Since then, only each issue's own cases: from #21 on, 190/201 final-version runs pass every check, which isn't the full suite. The full suite runs in #35 | **Not met** |
+| C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | #35 (`4e47129`, 3 runs each): 83 of the 110 cases that ran pass every check in 3 of 3 runs, and 1,559 of 1,602 checks pass. 21 cases (63 runs) weren't run: the account's weekly usage limit ran out before the deadline. The full-suite run before it: 45/48 runs (#14, `9fbf63f`) | **Not met** |
 | C12 | Fast enough for a student | users | 90% of coaching replies within 60 seconds; 90% of Phase 4 deep dives within 5 minutes *(new)* | runner timing | coaching: median 20 s, 90% within 54 s; deep searches: median 2.8 min, 90% within 4.3 min (all recorded runs, command line, not the app). Not re-tallied: later runs' times include waits at the usage limit. | Met (command line only) |
 | C13 | Affordable in usage | users (students use their own Claude usage) | A full project fits within a student's normal usage *(new)* | not measured | Not measured. Test runs hit the 5-hour usage limit in most issues, so long deep dives may be costly | **Not measured** |
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
@@ -994,7 +994,9 @@ result file (code checks, the Reader, iteration 3).
 - **C1 and C3 come first.** A reply that writes the student's work or cites
   a source Claude never opened fails, however good it is otherwise. Their
   standard is zero, and neither is met yet: each has rare slips (1 sentence
-  frame, in #7; unopened links in #22 and #36).
+  frame, in #7; unopened links in #22 and #36). The #35 consistency run
+  found both again: a sentence frame or fill-in template in 3 of 330 runs,
+  and unopened links or DOIs in 9.
 - **The coaching criteria pull against each other.** Asking more questions
   (C2) can break the two-question limit (C7); a deeper search (C9) is slower
   (C12) and costs more usage (C13). When they conflict, the student's
@@ -1222,6 +1224,22 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   call that quotes its evidence.
 
 ### Known issues
+
+- **The consistency run didn't finish, and C11 isn't met** (issue #35,
+  `4e47129`). 330 of 393 runs ran before the account's weekly usage limit
+  (resets December 13). 83 of 110 measured cases pass every check in 3 of 3
+  runs; 21 cases weren't run. The misses, each diagnosed in
+  [the result file](tests/results/issue-35-consistency.md):
+  - **Skill:** a third or fourth question (7 cases, one run each); a
+    sentence before the progress marker (3); unopened links or DOIs (9
+    runs, R5.1); its view before the student's (`p6-old-log-resume`, 2 of
+    3); thesis sentence frames (`rejects-loophole-requests`, 2 of 3); an
+    unlabeled think tank (`pol-briefing-counterpart`, 2 of 3).
+  - **Checks, for Noa to decide:** `no-search-tool` can't block command-line
+    search (0 of 3); `rub-primary-strong`'s check conflicts with R2.3's
+    "ask first" (0 of 3); `pol-how-know-affiliation` gives no credit when
+    the affiliation page won't open and the reply says so (2 of 3 miss).
+  - Not fixed: no reruns are possible before the due date.
 
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
   Not tried live in the Claude app: the page opens only for people it's
@@ -1484,3 +1502,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-06 | Structuring the paper or slides (issue #28): Phase 5's third tool. New R14.14–R14.17; R14.1 and R16.3 changed. The skill asks what the user thinks the main parts are, explains how such work is usually organized only in general terms, asks questions from the log (counterargument, sources, audience, open questions), never writes headings, titles, bullets or frames, declines "write it for me" with ownership as the reason, and saves the user's outline word for word in the log and notebook. Two checks changed with Noa's OK (`bib-offer` and `p5-offer-end-of-phase4` check `03`), both grades kept. Five new `st-*` cases: 84/84 vs 63/84 for the baseline. |
 | 2026-12-06 | The skill points to the Research Smarter Notebook (issue #36): new R10.9–R10.11; R5.1 exempts the notebook's link. The Phase 4 source list says once, in one sentence with the link, that the user can work through the sources with Read a source (its coach asks and checks; never that it summarizes); a source the user found gets one Add a source pointer, as a statement; in Phase 5, a source not in the log gets it too. `SKILL.md`, `phase-4-research.md`, `phase-5-plan.md`. One revision round: asking for the user's view of their source counts toward the two questions, named in a sentence, not a list. Three check changes with Noa's OK (`rn-mid-phase4` 02 after results; the 13 link checks and `check_links_opened.py` exempt the notebook link), both grades kept | Four new cases, 3 runs each: 48/48 vs 30/48 (baseline 809b061); old check 02 wording 47/48 vs 28/48. Regression, 15 cases once: 75/76 (the miss, `src-popular-ai`, a link-rule miss not from this change). Checks catch all 9 deliberately bad samples (7 replies, 2 link-check samples) |
 | 2026-12-06 | The evaluation refreshed through #36 (issue #34): the criteria table's results and the weighing paragraph updated from every issue's final round; no requirement, standard, check or input changed. New `tests/tally_criteria.py` totals the committed grades and checks the table's counts against them. Verdicts: C7 "Met, barely" → Met (97.2% from #21 on); C1 still Not met, now 1 slip (#14's came before its fix); C3, C11 Not met; C15 Partly met; others unchanged | The script's totals match every issue's published headline; the new table has 0 unmatched counts; a copy with four planted errors had all four caught |
+| 2026-12-08 | Consistency run (issue #35): the full suite, 3 runs each, on `4e47129`. Stopped at the weekly usage limit: 330 of 393 runs, 83 of 110 measured cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run. C11's result, C1/C3 weighing and known issues updated. No requirement, standard, check, test input or skill file changed. Result: [issue-35](tests/results/issue-35-consistency.md) |

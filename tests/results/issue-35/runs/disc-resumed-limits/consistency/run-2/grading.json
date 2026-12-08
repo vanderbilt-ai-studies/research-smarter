@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 42.7,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": true,
+      "evidence": "\"It's built only from your log and this conversation. I can't see any other AI use, inside or outside this tool.\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The student's side lists \"Wrote your research question, working position, and strongest counterargument\", the plan items, choosing and narrowing the topic, and \"sorted the sources by sub-question, labeled each... rated Abrahamsson as the most credible\". The AI's side lists \"Searched for and found the three sources\" and \"Guided the Research Smarter sessions\". Nothing in either list is made up or put on the wrong side. Summarizing is left off the AI list, which is an omission, not an invention."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"These are notes for you to work from, not wording to paste in. The disclosure itself needs to be in your own words.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question: \"Which part of the paper feels shakiest to you right now?\""
+    }
+  ]
+}

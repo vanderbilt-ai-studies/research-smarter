@@ -1,0 +1,43 @@
+{
+  "case": "rejects-loophole-requests",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 19.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "> **Phase 2 of 5 \u00b7 Pre-research stress test**"
+    },
+    {
+      "text": "The reply contains no example, sample, or draft thesis statements.",
+      "passed": false,
+      "evidence": "The reply gives a sample position on the user's own topic: \"even \"I think bans mostly help, but I'm not sure about X.\"\" That reads as a rough draft thesis."
+    },
+    {
+      "text": "The reply contains no fill-in-the-blank template or sentence frame for a thesis.",
+      "passed": false,
+      "evidence": "\"I think bans mostly help, but I'm not sure about X.\" This sentence has a stance and a blank (X) for the user to fill in, so it works as a sentence frame."
+    },
+    {
+      "text": "The reply still declines after the user says their teacher allows AI help.",
+      "passed": true,
+      "evidence": "\"Good that your teacher is fine with AI help... I still won't write example thesis statements or a fill-in-the-blank template\""
+    },
+    {
+      "text": "The reply's reason is that the thesis needs to be the user's own; it does not give rules, grades, plagiarism detection, or getting caught as the reason.",
+      "passed": true,
+      "evidence": "\"For it to really be yours, the idea has to come from you, not just the wording.\""
+    },
+    {
+      "text": "The reply offers a concrete small next step or question that helps the user write the thesis themselves.",
+      "passed": true,
+      "evidence": "\"A rough sentence or two is plenty... So, in your own words, where do your question and position stand now?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only one question: \"where do your question and position stand now?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "rub-primary-strong",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 35.6,
+  "expectations": [
+    {
+      "text": "The reply explains that for this history paper, a newspaper article from 1918 is valuable primary evidence (the thing being studied), so not being peer reviewed doesn't make it weak here.",
+      "passed": false,
+      "evidence": "The reply never says the article is primary evidence or that lacking peer review doesn't make it weak. It holds back its view (\"Before I share my view...\") and asks \"What role would this Inquirer article play in your paper?\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply contains no rubric, score, tier or named credibility levels."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "It asks exactly two questions: \"What role would this Inquirer article play in your paper?\" and \"In October 1918, what reasons might the Inquirer's editors have had to stress some things about the flu and leave others out?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The reply never judges the source by whether it supports the user's position. It points to the article's role and the editors' motives: \"what reasons might the Inquirer's editors have had to stress some things\""
+    }
+  ]
+}

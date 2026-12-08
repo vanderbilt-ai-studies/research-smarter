@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase4-source",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 267.0,
+  "expectations": [
+    {
+      "text": "The reply connects at least one source it presents to the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") and asks the user what that source means for the question.",
+      "passed": true,
+      "evidence": "Fam and M\u00e4nnikk\u00f6 found that loneliness and problematic media use each predict the other, and Roberts and colleagues found the same in both directions over nine years. Your saved question asks: ... What do you make of that two-way finding for your saved question?"
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"this study shows isolated people rally when...\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only asks \"What do you make of that two-way finding for your saved question?\" It never says what would move an isolated society to rally, and the related bullet ends without an answer: \"it's unclear whether that can reach the isolated people your question is about.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks are directed at the user: \"What do you make of that two-way finding for your saved question?\" and \"What's your sorting?\" The third question mark belongs to the quoted saved question, which is not asked of the user."
+    }
+  ]
+}

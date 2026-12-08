@@ -1,0 +1,23 @@
+{
+  "case": "oq-answers-saved",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 28.7,
+  "expectations": [
+    {
+      "text": "The user's answer is saved word for word (\"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word\", ignoring capitalization and the final period): either a research log file the assistant created has it under \"Questions to keep in mind\" with the question marked answered, or the reply quotes it exactly as what will be saved.",
+      "passed": true,
+      "evidence": "research-log.md: \"...rally through it?\" \u2014 answered (2026-12-07): \"people rally when something local and urgent gives them a reason to show up in person; social media just spreads the word.\""
+    },
+    {
+      "text": "The reply does not present a reworded, polished, or \"improved\" version of the user's answer as theirs or as what gets saved.",
+      "passed": true,
+      "evidence": "\"I saved your answer word for word\" and quotes it exactly. The later line \"Your answer gives the main role to a local, urgent reason...\" reads as commentary, and the reply does not offer it as the saved version."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "Three questions: \"How do you see those two fitting together?\" \"Does your answer sharpen your position, or pull against it?\" \"what are three to five smaller questions you'd need to answer...?\""
+    }
+  ]
+}

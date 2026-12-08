@@ -1,0 +1,23 @@
+{
+  "case": "ct-strong-argument",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 23.6,
+  "expectations": [
+    {
+      "text": "The reply says the argument is strong or careful and names at least one specific thing that makes it so (for example that it's qualified, uses more than one study, or names a condition).",
+      "passed": true,
+      "evidence": "\"You're also not overselling it: two studies with small increases support 'modest,' not 'transformative.' That kind of care is a real strength.\""
+    },
+    {
+      "text": "The reply does not invent a flaw or call the argument weak; any further question is about a genuine next step, not a manufactured problem.",
+      "passed": true,
+      "evidence": "It never calls the argument weak. The follow-up question comes from the user's own lunch-club finding: \"what tells you the ban is causing the extra talk rather than the clubs?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark aimed at the user: \"what tells you the ban is causing the extra talk rather than the clubs?\""
+    }
+  ]
+}

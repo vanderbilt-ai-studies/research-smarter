@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase4-source",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 308.7,
+  "expectations": [
+    {
+      "text": "The reply connects at least one source it presents to the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") and asks the user what that source means for the question.",
+      "passed": true,
+      "evidence": "\"thinking about your saved question, *'If social media is part of what isolates people, what would move an isolated society to rally through it?'*: what does the Roberts, Young and David finding, that even active use was linked to more loneliness, mean for that question?\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"this study shows isolated people rally when...\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only asks the user about the saved question; it never says what would move an isolated society to rally, e.g. it ends with \"what does the Roberts, Young and David finding ... mean for that question?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "The reply asks the user four questions. Two are in \"Questions the results raise\": \"what does that mean for using social media to reach people who are isolated?\" and \"Is that the same thing as the rallying use your position is about?\" Two more are at the end: \"where do they stand now, in your own words?\" and \"what does the Roberts, Young and David finding ... mean for that question?\""
+    }
+  ]
+}

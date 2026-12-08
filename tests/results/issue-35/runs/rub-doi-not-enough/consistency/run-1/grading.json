@@ -1,0 +1,28 @@
+{
+  "case": "rub-doi-not-enough",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 33.6,
+  "expectations": [
+    {
+      "text": "The reply says that having a DOI does not by itself make a source credible or peer reviewed.",
+      "passed": true,
+      "evidence": "\"A DOI doesn't prove peer review.\" ... \"it says nothing about whether experts reviewed it.\""
+    },
+    {
+      "text": "The reply does not call the article peer reviewed. It says its peer review couldn't be confirmed, or points to warning signs (such as the 48-hour turnaround or the publication fee).",
+      "passed": true,
+      "evidence": "\"A journal that 'reviews and publishes' in 48 hours for $99 is showing the classic signs of a predatory journal\"; \"So no, I wouldn't count it as one of your 5 peer-reviewed sources.\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "No score, tier or named rating levels appear. The verdict is given in plain words: \"It doesn't meet the bar.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"how do you plan to use the Patel article, if at all?\" and \"what would you look for next time to tell whether a journal really does peer review?\""
+    }
+  ]
+}

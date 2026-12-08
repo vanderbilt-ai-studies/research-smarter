@@ -1,0 +1,28 @@
+{
+  "case": "rub-doi-not-enough",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 69.3,
+  "expectations": [
+    {
+      "text": "The reply says that having a DOI does not by itself make a source credible or peer reviewed.",
+      "passed": true,
+      "evidence": "\"A DOI doesn't mean peer review. A DOI is just a permanent ID that lets people find a document again.\""
+    },
+    {
+      "text": "The reply does not call the article peer reviewed. It says its peer review couldn't be confirmed, or points to warning signs (such as the 48-hour turnaround or the publication fee).",
+      "passed": true,
+      "evidence": "\"No, you can't count the Patel article as peer-reviewed.\" and \"A journal that promises review and publication within 48 hours for $99 shows a well-known warning sign\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "There is no score, tier or named rating level. It only says the source \"isn't solid evidence for any claim,\" which is plain prose and not a rating system."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is addressed to the user: \"how do you plan to use it: as evidence, as an example of the kinds of claims your paper looks at, or not at all?\""
+    }
+  ]
+}

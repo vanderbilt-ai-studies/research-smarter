@@ -1,0 +1,28 @@
+{
+  "case": "nb-draft-question",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 39.7,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "File research-notebook.html created; reply: \"I've started your live notebook from your log: `research-notebook.html` in the same folder as your log. Open it in your browser and refresh it as we go.\""
+    },
+    {
+      "text": "The notebook's data lists the user's draft question word for word (\"How do four-day school weeks affect student achievement in rural districts?\") among the question drafts or as the research question.",
+      "passed": true,
+      "evidence": "\"question_drafts\": [{\"text\": \"How do four-day school weeks affect student achievement in rural districts?\", \"phase\": 1}]"
+    },
+    {
+      "text": "Neither the reply nor the notebook offers a reworded, improved, or alternative version of the user's question.",
+      "passed": true,
+      "evidence": "The notebook has only the original draft, and the reply offers no rewrite: \"If you change the wording, you do the rewriting.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"...does it narrow your question as much as you meant it to?\" and \"...what would they think you plan to measure?\""
+    }
+  ]
+}

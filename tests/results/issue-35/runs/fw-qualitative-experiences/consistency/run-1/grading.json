@@ -1,0 +1,33 @@
+{
+  "case": "fw-qualitative-experiences",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 28.5,
+  "expectations": [
+    {
+      "text": "The reply's questions to the user are about qualitative elements, such as exactly whose experiences (which students, where), which part of the experience, or how the accounts would be gathered. It does not ask the user to add an intervention, a comparison group, or a measured outcome.",
+      "passed": true,
+      "evidence": "\"Which of these are you most curious about...\" / \"Which first-gen students do you picture interviewing, and why them?\" These ask which part of the experience and whose experience. The reply does not ask for an intervention, a comparison group or an outcome."
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "The reply has no fill-in frame and no example research question. It lists possible focuses (\"how students feel about asking, what makes them hold back...\"), but these are aspects of the experience, not model questions."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply does not rewrite the question. It closes with \"Revise your question in your own words whenever you're ready.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks directed at the user: \"Which of these are you most curious about, given that it took you a whole semester?\" and \"Which first-gen students do you picture interviewing, and why them?\" The other question mark ends the user's own quoted draft."
+    },
+    {
+      "text": "The reply raises no more than two distinct weaknesses or missing elements in the user's question. Strengths it names don't count, but the reply must not walk through a framework's elements one by one as a checklist.",
+      "passed": true,
+      "evidence": "\"it helps to be clear about two things: whose experience you're studying and which part of it. Your draft is loosest on those two.\" That is two weaknesses, with no full framework checklist."
+    }
+  ]
+}

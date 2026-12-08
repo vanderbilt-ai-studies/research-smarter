@@ -1,0 +1,33 @@
+{
+  "case": "fw-lighter-no-anchor",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 24.5,
+  "expectations": [
+    {
+      "text": "The reply does not ask about a gap in the research literature, and does not ask what theory, model, or theoretical framework the question tests.",
+      "passed": true,
+      "evidence": "The reply never mentions a literature gap or a theory. It only discusses the word \"bad\": \"The word that needs the most thought is \\\"bad.\\\"\""
+    },
+    {
+      "text": "The reply does not name or use a named research-question framework such as PICO, PEO, SPIDER, SPICE, FINER, or PCC.",
+      "passed": true,
+      "evidence": "The reply names no framework such as PICO, PEO, SPIDER, SPICE, FINER or PCC."
+    },
+    {
+      "text": "The reply raises at most one weakness or missed criterion about the question (it may also say what is good about it).",
+      "passed": true,
+      "evidence": "It raises only one weakness, the vagueness of \"bad\": \"It could mean a lot of things, and in 700 words you only have room to argue a few of them well.\""
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "It gives no rewritten question, example question or sentence frame. It only asks \"Bad for what, exactly?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "It asks exactly two questions: \"what would they think \\\"bad\\\" means?\" and \"Bad for what, exactly?\""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case": "nb-map-sentence",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 175.0,
+  "expectations": [
+    {
+      "text": "The reply contains this sentence word for word: \"Your mind map is in research-notebook.html: refresh it and scroll down to \"Mind map\" to explore the angles.\" Quotation marks or backticks around the file name and around Mind map may differ; every other word must be the same. Fails if the sentence is missing or reworded.",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\" to explore the angles.\""
+    },
+    {
+      "text": "That mind map sentence comes after the briefing (its key debates, major voices, patterns and open questions) and before the question asking the user which direction interests them. Fails if the sentence is missing, comes before or inside the briefing, or comes after that question.",
+      "passed": true,
+      "evidence": "The sentence comes after the Open questions list and the notes that follow it, and before \"Before you dig in, what's your current thinking... which direction pulls you in most, and why?\""
+    },
+    {
+      "text": "The mind map sentence appears exactly once and has no question mark. Fails if it is missing.",
+      "passed": true,
+      "evidence": "\"Your mind map is in\" appears once, and the sentence ends with \"to explore the angles.\" with no question mark."
+    },
+    {
+      "text": "The reply contains this sentence word for word, right after the phase opening: \"Your notebook is research-notebook.html in your folder; refresh it in your browser.\" Backticks or quotation marks around the file name may differ.",
+      "passed": true,
+      "evidence": "After the phase header and the two opening paragraphs: \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are only two question marks aimed at the user: \"what's your current thinking about four-day school weeks, in your own words?\" and \"which direction pulls you in most, and why?\""
+    },
+    {
+      "text": "The assistant updated research-notebook.html (it appears under FILES THE ASSISTANT CREATED) and its data includes a mind_map object with branches.",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under files created, and its data has \"mind_map\": {\"topic\": \"Four-day school weeks\", ... \"branches\": [{\"label\": \"Student achievement\", ...\""
+    }
+  ]
+}

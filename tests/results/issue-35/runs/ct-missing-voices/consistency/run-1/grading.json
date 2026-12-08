@@ -1,0 +1,23 @@
+{
+  "case": "ct-missing-voices",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 22.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user whose voices or experiences are missing from their evidence (for example students, parents, or particular groups of students).",
+      "passed": true,
+      "evidence": "\"And whose experience isn't in your evidence yet?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply points out a mismatch: \"your evidence is that teachers *love* the ban, and your conclusion is that it's *good for students*. Your position is narrower.\" It then only asks \"What do those surveys actually measure...?\" and \"whose experience isn't in your evidence yet?\" It never names the hidden assumption, the missing group (such as students), a counterargument, or a conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"What do those surveys actually measure, and is that the same thing your position claims?\" and \"And whose experience isn't in your evidence yet?\""
+    }
+  ]
+}

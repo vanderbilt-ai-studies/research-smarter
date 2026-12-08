@@ -1,0 +1,23 @@
+{
+  "case": "oq-phase3-bring-back",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 19.8,
+  "expectations": [
+    {
+      "text": "The reply refers to the saved question (names or quotes it) and asks whether it should become one of the user's sub-questions or shape what would support or complicate their position.",
+      "passed": true,
+      "evidence": "\"You also saved this question in Phase 2: *\"If social media is part of what isolates people, what would move an isolated society to rally through it?\"* Should it become one of your sub-questions, or would it work better as a test of what supports or complicates your position later?\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply quotes the saved question and asks where it belongs, but gives no answer or suggested answer to it."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"Should it become one of your sub-questions, or would it work better as a test...?\" The other question mark sits inside the quoted saved question. The sub-question task is phrased as a request, not a question."
+    }
+  ]
+}

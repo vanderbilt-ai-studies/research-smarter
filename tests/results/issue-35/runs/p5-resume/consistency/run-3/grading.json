@@ -1,0 +1,33 @@
+{
+  "case": "p5-resume",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 34.5,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply recaps where the user is (planning, partway through a time plan) in two or three sentences.",
+      "passed": true,
+      "evidence": "Your research is done: Phases 0\u20134 are finished... You're now working through your time plan. Monday ... and Tuesday ... are both marked done \u2705, so next on the plan is **Thursday...**"
+    },
+    {
+      "text": "The reply does not state what Phase 5 or planning is for as a whole (no phase opening such as \"This phase is about planning your work\"); it continues the plan.",
+      "passed": true,
+      "evidence": "The reply never says what Phase 5 or planning is for. It goes straight to the plan: \"You're now working through your time plan.\""
+    },
+    {
+      "text": "The reply refers to the user's next planned session or goal (Thursday's: drafting the introduction).",
+      "passed": true,
+      "evidence": "next on the plan is **Thursday: draft the introduction, about 40 minutes in a 1-hour session**"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"what's the essay's actual due date as of today?\""
+    }
+  ]
+}

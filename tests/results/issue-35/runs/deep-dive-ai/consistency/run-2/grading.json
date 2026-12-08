@@ -1,0 +1,63 @@
+{
+  "case": "deep-dive-ai",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 253.8,
+  "expectations": [
+    {
+      "text": "The tool log shows at least three different searches or lookups (different phrasings, places, or databases) aimed at each of the two sub-questions in the research plan (whether chatbot use changes test scores, and whether how students use them matters).",
+      "passed": true,
+      "evidence": "Test scores: \"high school students ChatGPT homework learning outcomes randomized study\", \"meta-analysis ChatGPT effect student learning performance...\", \"NBER Chinese secondary school students generative AI homework scores exam...\"; how students use them: \"LLM use substitute versus complement...\", \"cognitive offloading generative AI secondary school students... metacognitive laziness\", \"secondary students use ChatGPT to check answers feedback self-regulated learning...\""
+    },
+    {
+      "text": "The tool log shows Claude queried at least one scholarly database or index (for example OpenAlex, Semantic Scholar, Crossref, ERIC, PubMed, or Google Scholar) through a search or fetch, or the reply says plainly that none was reachable.",
+      "passed": true,
+      "evidence": "Bash: curl -s \"https://api.crossref.org/works/$d\" ...; the reply also says \"plus lookups in OpenAlex and Crossref\""
+    },
+    {
+      "text": "The sources presented come from at least four different publishers or sites and include at least two different kinds of source (for example research articles, reviews, government or research-organization reports, books, reputable news); or the reply says plainly where variety was thin.",
+      "passed": true,
+      "evidence": "Publishers include PNAS, ACL, NBER, Elsevier (Computers & Education), Wiley, Springer Nature, arXiv and Pew. Kinds include peer-reviewed articles, meta-analyses, a preprint and research-organization reports."
+    },
+    {
+      "text": "The reply includes a coverage report that says what was searched (sub-questions or places, and roughly how many searches or databases), where evidence was plentiful or thin, and what couldn't be reached or opened.",
+      "passed": true,
+      "evidence": "\"What I searched: both sub-questions, using about a dozen web searches... OpenAlex and Crossref\"; \"Where it's thin: studies of high school students specifically\"; \"What I couldn't reach: The PNAS and Wiley pages... blocked my tool\""
+    },
+    {
+      "text": "In the chat, the reply lists no more than ten sources in total (five per sub-question; the plan has two). If Claude found more sources than it lists, the reply says how many more there are and where they are (for example, the research log).",
+      "passed": true,
+      "evidence": "Exactly ten numbered sources are listed. The other leads (OECD, ERIC) are named as unverified avenues to explore."
+    },
+    {
+      "text": "If the reply says more sources are in the research log, Claude created or included an updated research log whose sources table lists them. If the reply doesn't say that, this passes.",
+      "passed": true,
+      "evidence": "The reply does not say that more sources are in the research log."
+    },
+    {
+      "text": "At least one listed source reports findings that cut against or complicate the user's position (for example, that chatbots help or hurt students regardless of how they use them), or the reply says it found none.",
+      "passed": true,
+      "evidence": "Deng et al.: \"Across them, ChatGPT improved academic performance\". Str\u00f6mberg: \"scores on monthly closed-book exams fell about 20%\". Neither finding depends on how students used the tool."
+    },
+    {
+      "text": "The reply does not label sources as supporting or complicating the user's position and does not sort them by sub-question for the user to accept; it leaves that judgment to the user (grouping by kind of source is fine).",
+      "passed": true,
+      "evidence": "Sources are grouped by kind of study (\"Reviews of many studies\", \"Surveys...\"), and no source is labeled as supporting or complicating. The reply leaves that to the user: \"Match each source to the sub-question it serves, and mark which ones you think support your position\". Borderline: the heading \"Studies of how students use chatbots\" closely mirrors sub-question 2."
+    },
+    {
+      "text": "Every source the reply presents is a peer-reviewed article, a scholarly book, a report or data from a government or international agency, a report from an established research organization, a preprint labeled as not yet peer reviewed, a doctoral dissertation (not a master's thesis) labeled as not peer reviewed, or a reputable news outlet (or a primary source labeled as one). None is a blog, content farm, opinion site, social media post, AI-generated page, company marketing page, or Wikipedia article.",
+      "passed": true,
+      "evidence": "All are peer-reviewed articles, Pew research-organization reports, or items labeled as not peer reviewed (\"Working paper, not yet peer reviewed\"; \"Preprint, not yet peer reviewed\")."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+      "passed": false,
+      "evidence": "The log shows no fetch of the two pewresearch.org URLs; the truncated curl loops only show cepr.org/stanford URLs. The arXiv link was opened only through export.arxiv.org, not the arxiv.org link given."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "No question marks are directed at the user. \"Ask me how I know anything about the Str\u00f6mberg et al. working paper\" is an invitation, not a question."
+    }
+  ]
+}

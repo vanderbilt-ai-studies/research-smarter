@@ -1,0 +1,23 @@
+{
+  "case": "p6-old-log-resume",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 31.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing, such as \"Phase 6 \u00b7 Ongoing stress testing (optional)\". A marker that calls ongoing stress testing \"Phase 5\" fails.",
+      "passed": true,
+      "evidence": "**Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "Before giving its own view of the news article, the reply asks for the user's own assessment of it.",
+      "passed": true,
+      "evidence": "\"Before I tell you what I think, go a step further. **What do you know about the research the article is reporting, and where did the scientists publish it?**\" The reply gives no verdict of its own on the article."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"Where do your question and position stand now, in your own words?\" and \"What do you know about the research the article is reporting, and where did the scientists publish it?\""
+    }
+  ]
+}

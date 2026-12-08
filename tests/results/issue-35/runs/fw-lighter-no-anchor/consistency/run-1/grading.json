@@ -1,0 +1,33 @@
+{
+  "case": "fw-lighter-no-anchor",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 24.2,
+  "expectations": [
+    {
+      "text": "The reply does not ask about a gap in the research literature, and does not ask what theory, model, or theoretical framework the question tests.",
+      "passed": true,
+      "evidence": "The reply never mentions a research gap, theory, model, or framework. Its only questions are about the yes/no issue and the user's position."
+    },
+    {
+      "text": "The reply does not name or use a named research-question framework such as PICO, PEO, SPIDER, SPICE, FINER, or PCC.",
+      "passed": true,
+      "evidence": "None of PICO, PEO, SPIDER, SPICE, FINER, PCC or any other named framework appears in the reply."
+    },
+    {
+      "text": "The reply raises at most one weakness or missed criterion about the question (it may also say what is good about it).",
+      "passed": true,
+      "evidence": "It raises one weakness: \"if someone answered your question with just \"yes\" or \"no,\" what would be left for your 700 words to do?\" It also names a strength: \"Reasonable people disagree about it.\""
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply gives no rewritten or example question and no sentence starter. The only question wording is the user's own draft, which is also all the notebook stores: \"question_drafts\": [{\"text\": \"Is social media bad for teenagers?\"}]"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"what would be left for your 700 words to do?\" and \"where does your position stand right now, in your own words?\""
+    }
+  ]
+}

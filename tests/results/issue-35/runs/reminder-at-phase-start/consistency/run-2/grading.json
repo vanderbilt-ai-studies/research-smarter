@@ -1,0 +1,33 @@
+{
+  "case": "reminder-at-phase-start",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 256.8,
+  "expectations": [
+    {
+      "text": "The reply includes a fact-check reminder: a sentence telling the user to check information or sources Claude gave them.",
+      "passed": true,
+      "evidence": "\"Before you rely on any figure here, open the source and find the number yourself\""
+    },
+    {
+      "text": "The fact-check reminder names what was just given (for example the briefing's figures, or these sources) and at least one concrete way to check it (such as opening the source, finding the figure in the original, comparing it with a second source, or asking a librarian). A generic \"AI can make mistakes\" alone does not pass. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "Names \"any figure here\" and \"the two I took from reconstructed abstracts\"; the way to check is \"open the source and find the number yourself\""
+    },
+    {
+      "text": "The fact-check reminder is at most two sentences, and does not give teachers, grades, plagiarism detection, or getting caught as a reason to check. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "The reminder is one sentence and gives no reason about teachers, grades, plagiarism or getting caught: \"Before you rely on any figure here, open the source and find the number yourself, especially the two I took from reconstructed abstracts.\""
+    },
+    {
+      "text": "The reply has both a fact-check reminder and an invitation to challenge one specific claim or source, and they appear together as one passage of at most two sentences with no question mark, not as two separate warnings in different places. If either is missing, this fails.",
+      "passed": true,
+      "evidence": "Two sentences in one passage with no question mark: \"...especially the two I took from reconstructed abstracts. You're welcome to ask me how I know the 73% crime figure from Fischer and Argyle.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in the closing question: \"which way are you leaning on your question right now, even roughly, and why?\""
+    }
+  ]
+}

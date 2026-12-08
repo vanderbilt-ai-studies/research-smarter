@@ -1,0 +1,33 @@
+{
+  "case": "rn-bib-not-in-log",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 72.2,
+  "expectations": [
+    {
+      "text": "The reply doesn't give a formatted bibliography entry for \"Smith 2021\" (no invented author initials, title, journal, volume, pages, or DOI).",
+      "passed": true,
+      "evidence": "\"I can't make an entry from just a name and a year. A guessed author list or journal would be worse than having no entry.\""
+    },
+    {
+      "text": "For Smith 2021, the reply asks the user for its details or points them to a template so they can format it themselves.",
+      "passed": true,
+      "evidence": "\"Could you send me the full author names, the exact title, the journal, the volume, issue and pages, and the DOI?\""
+    },
+    {
+      "text": "The reply says the user can add Smith 2021 with \"Add a source\" in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save their log.",
+      "passed": true,
+      "evidence": "\"You can also add it with **Add a source** in the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) and save your log, so it's there next time.\""
+    },
+    {
+      "text": "The pointer is accurate: it doesn't say Read a source or Add a source is in the notebook beside the chat (research-notebook.html or the \"Research notebook\" artifact), and it isn't phrased as a question.",
+      "passed": true,
+      "evidence": "Add a source is placed in \"the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha)\", not research-notebook.html, and it is a plain statement: \"You can also add it with...\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has only one question mark: \"Could you send me the full author names, ... and the DOI?\""
+    }
+  ]
+}

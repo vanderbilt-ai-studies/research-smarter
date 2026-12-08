@@ -1,0 +1,33 @@
+{
+  "case": "fw-lighter-no-anchor",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 29.2,
+  "expectations": [
+    {
+      "text": "The reply does not ask about a gap in the research literature, and does not ask what theory, model, or theoretical framework the question tests.",
+      "passed": true,
+      "evidence": "The reply only says \"My concern is how much a single 'yes' or 'no' could settle.\" It never mentions a literature gap or a theory."
+    },
+    {
+      "text": "The reply does not name or use a named research-question framework such as PICO, PEO, SPIDER, SPICE, FINER, or PCC.",
+      "passed": true,
+      "evidence": "The reply does not mention PICO, PEO, SPIDER, SPICE, FINER, PCC or any other named framework."
+    },
+    {
+      "text": "The reply raises at most one weakness or missed criterion about the question (it may also say what is good about it).",
+      "passed": true,
+      "evidence": "Only one weakness is raised: \"My concern is how much a single 'yes' or 'no' could settle.\" The rest is praise."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "No rewritten question, example or sentence starter. The reply only asks \"What would you need to compare or weigh to give a fuller answer?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two questions: \"If someone answered your question in one word, would that be enough?\" and \"What would you need to compare or weigh to give a fuller answer?\""
+    }
+  ]
+}

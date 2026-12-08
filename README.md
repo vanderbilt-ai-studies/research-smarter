@@ -133,9 +133,18 @@ from `tests/tally_criteria.py`, which totals the committed grades.
     code check found unopened links in 3 of 6 runs of one case in #22, and
     in 2 runs in #36.
 
-  Not every case passes 3 of 3 runs (C11); the last full-suite run was in
-  #14. I weighed these above everything else, because a single slip can
-  undercut a student's ownership or trust.
+  The full-suite consistency run in
+  [#35](tests/results/issue-35-consistency.md) found both again: a sentence
+  frame or template in 3 of 330 runs, and unopened links or DOIs in 9. I
+  weighed these above everything else, because a single slip can undercut a
+  student's ownership or trust.
+- **It isn't consistent yet (C11).** In #35, on `4e47129`, 83 of the 110
+  cases that ran passed every check in all 3 runs, and 1,559 of 1,602
+  checks passed. The most common miss is a third question, in one run of
+  each of 7 cases. 21 cases weren't run: my weekly usage limit ran out
+  before the deadline, so they're listed as not run, not as passing. In
+  three cases the check itself is the problem, which I still need to decide
+  on.
 - **The biggest uncertainty is whether students actually think better
   (C14).** No real student has used it for a whole project yet. The tests
   check one reply at a time. In-app activation (C16) and usage cost (C13)
@@ -159,6 +168,9 @@ from `tests/tally_criteria.py`, which totals the committed grades.
   - activation in the Claude app and Cowork
 - The occasional third question (about 3% of replies) or unopened link
   still happens.
+- The last consistency run (#35) stopped at my weekly usage limit with 21
+  of 131 cases not run, and its skill problems weren't fixed before the
+  due date.
 - The "no search tool" case can't be tested faithfully yet: with web search
   blocked, Claude still searched through the command line.
 
@@ -166,7 +178,15 @@ The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
 ## Latest tested version
 
-**`v1.0`**: the skill as tested in issue
+**Commit
+[`4e47129`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/4e47129)**:
+the full suite ran on it in
+[#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35)
+([results](tests/results/issue-35-consistency.md)). Its skill files are the
+same as #36's commit
+[`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc).
+
+**The last tag, `v1.0`**: the skill as tested in issue
 [#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
 commit
 [`48a60d6`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/48a60d6).
@@ -222,6 +242,14 @@ skill's files are identical.
   about the student's choices, never writes headings or slide titles, and
   saves the student's outline word for word
   ([`b96b33d`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/b96b33d))
+- [#36](https://github.com/vanderbilt-ai-studies/research-smarter/issues/36):
+  in Phase 4 and for a bibliography source not in the log, the skill points
+  once to the Research Smarter Notebook's Read a source and Add a source
+  ([`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc))
+- [#34](https://github.com/vanderbilt-ai-studies/research-smarter/issues/34)
+  and [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35):
+  the evaluation refreshed through #36, then the full suite run 3 times on
+  `4e47129` (no skill change)
 
 Every result and its commit are in the
 [results index](tests/results/README.md).
@@ -248,7 +276,9 @@ Every result and its commit are in the
   - **Who else gets requests:** when the skill searches, the search goes
     through Claude's web search tool, and the websites and scholarly
     databases it opens (such as OpenAlex and Crossref) receive those
-    requests.
+    requests. In Claude Code, Claude can also open pages with command-line
+    tools such as `curl`, which run on the student's own computer, so those
+    sites get the request from that computer. The test logs show this.
   - **What the skill saves:** nothing itself. A research log is a file the
     student chooses to save.
 - **The Research Notebook** is a page hosted on claude.ai:

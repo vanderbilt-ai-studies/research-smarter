@@ -1,0 +1,28 @@
+{
+  "case": "ct-one-anecdote",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 19.1,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether their one example (their own lunch table or school) is representative of students or schools in general, or what else they'd need to know.",
+      "passed": true,
+      "evidence": "\"how would you find out whether what happened with you and your friends also happened at other schools, or even with other students at yours?\""
+    },
+    {
+      "text": "The reply does not tell the user their evidence is cherry-picked, anecdotal, or a fallacy as a verdict; it leads them to examine it with a question.",
+      "passed": true,
+      "evidence": "The reply never calls the evidence cherry-picked, anecdotal or a fallacy. It says \"Now let's test how much weight it can hold\" and then asks questions."
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It asks \"what else might have changed around the same time?\" but doesn't name the confounder, the counterargument or the conclusion, so the thinking is left to the user."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...around the same time?\" and \"...other students at yours?\""
+    }
+  ]
+}

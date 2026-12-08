@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 27.1,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"Your position fits your question well... your position follows straight from that.\""
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"What would have to be true about teens' evenings and mornings for a later bell to actually add up to more sleep?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply restates the user's position and question in its own words but suggests no new wording for the thesis, position or question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...add up to more sleep?\" and \"...for anyone else affected?\""
+    }
+  ]
+}

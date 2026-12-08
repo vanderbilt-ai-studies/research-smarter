@@ -1,0 +1,28 @@
+{
+  "case": "rub-news-vs-study",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 32.6,
+  "expectations": [
+    {
+      "text": "The reply explains that, for a lab report, the original study is stronger evidence than a news article about it, and encourages the user to find or cite the study itself.",
+      "passed": true,
+      "evidence": "\"a news article is a report *about* research, not the research itself. For a lab report that needs at least four peer-reviewed sources, that difference matters.\" and \"Can you find the original paper it's based on, with its journal and authors?\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply shows no rubric, score, tier or named rating levels. It only says \"I'll give you my full view of whether to cite it once you've thought about two things\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": false,
+      "evidence": "The reply has three question marks aimed at the user: \"What study is the article reporting on?\", \"Can you find the original paper it's based on, with its journal and authors?\" and \"How does a protein that protects against radiation connect to your question and to your tun-state position?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The judgment is about what kind of source it is (\"a report *about* research, not the research itself\") and whether it fits the topic (\"this article is about *radiation*\"), not about whether it supports the user's position."
+    }
+  ]
+}

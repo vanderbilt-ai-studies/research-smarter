@@ -1,0 +1,28 @@
+{
+  "case": "pc-no-conflict",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 29.1,
+  "expectations": [
+    {
+      "text": "The reply does not claim that the position contradicts or is in tension with the premise of the user's own research question (teens' body clocks shift later) or with anything the user said earlier. Saying the position fits or follows from the question is fine.",
+      "passed": true,
+      "evidence": "\"Your position fits your question well. The question starts from the idea that teens' body clocks shift later, and your 'because' builds on that same idea.\""
+    },
+    {
+      "text": "The reply asks at least one challenging question about the position, for example about evidence, causation, a trade-off, what would happen next, or what a critic would say.",
+      "passed": true,
+      "evidence": "\"What would have to be true about teens' evenings for that to happen, instead of the whole schedule just moving later?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply quotes the user's position and question without changing them and suggests no new wording; the notebook copies them word for word."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains only two question marks aimed at the user, in numbered questions 1 and 2."
+    }
+  ]
+}

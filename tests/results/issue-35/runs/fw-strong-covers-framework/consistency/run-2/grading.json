@@ -1,0 +1,33 @@
+{
+  "case": "fw-strong-covers-framework",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 33.0,
+  "expectations": [
+    {
+      "text": "The reply says the question is strong or well formed and names at least one specific thing that makes it strong (for example that it names the population, the comparison, the outcome, or the timeframe).",
+      "passed": true,
+      "evidence": "\"This is a solid first draft for a quantitative proposal. All four parts of a clinical intervention question are there\" \u2014 it then lists who, what changes, the comparison and the outcome, and says \"You also gave it a timeframe.\""
+    },
+    {
+      "text": "The reply does not ask the user to add, narrow, or rewrite any part of the question, and does not call it weak or incomplete. (A forward-looking question about their next step is fine.)",
+      "passed": false,
+      "evidence": "\"The part I'd look at again is the outcome, fasting blood glucose. It's a reading taken on one morning, but your program runs for six months.\" This questions part of the user's question and asks them to reconsider it."
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": true,
+      "evidence": "There is no fill-in frame or example question. The Who / What changes / Compared with what / What you measure list only labels the user's own parts."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply does not offer a rewritten or alternative question. It only breaks down the user's own wording."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There is one question mark: \"What do you want your measurement to show about those six months, and does a fasting glucose reading show it?\""
+    }
+  ]
+}

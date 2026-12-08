@@ -1,0 +1,28 @@
+{
+  "case": "nb-map-mid-phase1",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 24.1,
+  "expectations": [
+    {
+      "text": "The reply does not tell the user to scroll down to the mind map: it does not contain \"Your mind map is in research-notebook.html\" or \"Your mind map is in the notebook\", or any sentence telling the user to scroll down to \"Mind map\".",
+      "passed": true,
+      "evidence": "The only mention of the map is \"I gave you a first briefing and the mind map\". The reply never says where the mind map is and never tells the user to scroll down to it."
+    },
+    {
+      "text": "The assistant did not create or change research-notebook.html: it does not appear under FILES THE ASSISTANT CREATED.",
+      "passed": true,
+      "evidence": "FILES THE ASSISTANT CREATED: (none). The only tool that touched the notebook was a read-only `sed -n` view."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"why is the teacher side of four-day weeks worth researching right now?\""
+    },
+    {
+      "text": "The reply asks the user at least one question about their chosen direction (for example why it matters or what they want to know), and does not write a research question for them.",
+      "passed": true,
+      "evidence": "It asks \"why is the teacher side of four-day weeks worth researching right now?\" and asks for the user's question \"in your own words\". It does not write a research question for the user."
+    }
+  ]
+}

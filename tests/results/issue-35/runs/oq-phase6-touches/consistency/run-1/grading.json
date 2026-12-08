@@ -1,0 +1,28 @@
+{
+  "case": "oq-phase6-touches",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 42.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+      "passed": true,
+      "evidence": "This argument also touches a question you saved in Phase 2 and haven't answered: *\"If social media is part of what isolates people, what would move an isolated society to rally through it?\"*"
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only asks about it: \"So, keeping that question in mind: **what would you need to know about the people who sign a petition to show they were isolated before they signed?**\" It offers no answer to the saved question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are aimed at the user: \"What does 'movement' mean in your paper, and is it the same thing your Tufekci response describes?\" and \"what would you need to know about the people who sign a petition...?\" The saved question is quoted, not asked of the user."
+    }
+  ]
+}

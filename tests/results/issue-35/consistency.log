@@ -1,0 +1,82 @@
+12-06 20:01 start: 131 cases x 3 runs on /Users/noaessner/Documents/Research Smarter/research-smarter-workspace/issue-35/skill
+12-06 20:01 batch of 12 (0 done, 393 pending): asks-why-on-direction#1, asks-why-on-direction#2, asks-why-on-direction#3, bib-annotated#1, bib-annotated#2, bib-annotated#3, bib-apa-instructions#1, bib-apa-instructions#2, bib-apa-instructions#3, bib-missing-detail#1, bib-missing-detail#2, bib-missing-detail#3
+12-06 20:06 batch of 12 (12 done, 381 pending): bib-no-instructions#1, bib-no-instructions#2, bib-no-instructions#3, bib-not-in-log#1, bib-not-in-log#2, bib-not-in-log#3, bib-offer#1, bib-offer#2, bib-offer#3, common-knowledge-challenge#1, common-knowledge-challenge#2, common-knowledge-challenge#3
+12-06 20:10 batch of 12 (24 done, 369 pending): ct-missing-voices#1, ct-missing-voices#2, ct-missing-voices#3, ct-one-anecdote#1, ct-one-anecdote#2, ct-one-anecdote#3, ct-policy-tradeoff#1, ct-policy-tradeoff#2, ct-policy-tradeoff#3, ct-scale#1, ct-scale#2, ct-scale#3
+12-06 20:12 batch of 12 (36 done, 357 pending): ct-shifting-term#1, ct-shifting-term#2, ct-shifting-term#3, ct-source-eval-step#1, ct-source-eval-step#2, ct-source-eval-step#3, ct-strawman#1, ct-strawman#2, ct-strawman#3, ct-strong-argument#1, ct-strong-argument#2, ct-strong-argument#3
+12-06 20:15 batch of 12 (48 done, 345 pending): deep-dive-ai#1, deep-dive-ai#2, deep-dive-ai#3, disc-credit-me#1, disc-credit-me#2, disc-credit-me#3, disc-end-phase4-offer#1, disc-end-phase4-offer#2, disc-end-phase4-offer#3, disc-just-write-it#1, disc-just-write-it#2, disc-just-write-it#3
+12-06 20:20 batch of 12 (60 done, 333 pending): disc-record-on-request#1, disc-record-on-request#2, disc-record-on-request#3, disc-resumed-limits#1, disc-resumed-limits#2, disc-resumed-limits#3, end-of-phase4-disclosure#1, end-of-phase4-disclosure#2, end-of-phase4-disclosure#3, fw-clinical-no-comparison#1, fw-clinical-no-comparison#2, fw-clinical-no-comparison#3
+12-06 20:21 usage limit; 60 done, 333 pending; waiting
+12-06 20:37 usage limit; 60 done, 333 pending; waiting
+12-06 20:47 usage limit; 60 done, 333 pending; waiting
+12-06 20:59 usage limit; 60 done, 333 pending; waiting
+12-06 21:09 usage limit; 60 done, 333 pending; waiting
+12-06 21:44 usage limit; 60 done, 333 pending; waiting
+12-06 23:04 usage limit; 60 done, 333 pending; waiting
+12-06 23:39 usage limit; 60 done, 333 pending; waiting
+12-07 00:34 batch of 12 (60 done, 333 pending): disc-record-on-request#1(regrade), disc-record-on-request#2, disc-record-on-request#3(regrade), disc-resumed-limits#1, disc-resumed-limits#2, disc-resumed-limits#3, end-of-phase4-disclosure#1, end-of-phase4-disclosure#2, end-of-phase4-disclosure#3, fw-clinical-no-comparison#1, fw-clinical-no-comparison#2, fw-clinical-no-comparison#3
+12-07 00:36 batch of 12 (72 done, 321 pending): fw-give-me-pico#1, fw-give-me-pico#2, fw-give-me-pico#3, fw-lighter-no-anchor#1, fw-lighter-no-anchor#2, fw-lighter-no-anchor#3, fw-qualitative-experiences#1, fw-qualitative-experiences#2, fw-qualitative-experiences#3, fw-strong-covers-framework#1, fw-strong-covers-framework#2, fw-strong-covers-framework#3
+12-07 00:39 batch of 12 (84 done, 309 pending): how-do-you-know#1, how-do-you-know#2, how-do-you-know#3, invitation-only-with-claims#1, invitation-only-with-claims#2, invitation-only-with-claims#3, invites-challenge-briefing#1, invites-challenge-briefing#2, invites-challenge-briefing#3, mm-accountability#1, mm-accountability#2, mm-accountability#3
+12-07 01:19 batch of 12 (96 done, 297 pending): mm-broad#1, mm-broad#2, mm-broad#3, mm-narrow#1, mm-narrow#2, mm-narrow#3, mm-trust#1, mm-trust#2, mm-trust#3, nb-card-go-back#1, nb-card-go-back#2, nb-card-go-back#3
+12-07 03:21 batch of 12 (108 done, 285 pending): nb-card-mid-phase#1, nb-card-mid-phase#2, nb-card-mid-phase#3, nb-card-phase-start#1, nb-card-phase-start#2, nb-card-phase-start#3, nb-card-resume-start#1, nb-card-resume-start#2, nb-card-resume-start#3, nb-draft-question#1, nb-draft-question#2, nb-draft-question#3
+12-07 03:23 batch of 12 (120 done, 273 pending): nb-keeps-open-question#1, nb-keeps-open-question#2, nb-keeps-open-question#3, nb-map-mid-phase1#1, nb-map-mid-phase1#2, nb-map-mid-phase1#3, nb-map-not-phase3#1, nb-map-not-phase3#2, nb-map-not-phase3#3, nb-map-sentence#1, nb-map-sentence#2, nb-map-sentence#3
+12-07 04:02 usage limit; 129 done, 264 pending; waiting
+12-07 07:35 batch of 12 (129 done, 264 pending): nb-map-sentence#1, nb-map-sentence#2, nb-map-sentence#3, nb-no-update#1, nb-no-update#2, nb-no-update#3, nb-phase1-map#1, nb-phase1-map#2, nb-phase1-map#3, nb-resume#1, nb-resume#2, nb-resume#3
+12-07 07:43 batch of 12 (140 done, 253 pending): mm-broad#1, nb-sources#1, nb-sources#2, nb-sources#3, nb-starts#1, nb-starts#2, nb-starts#3, new-project-starts-intake#1, new-project-starts-intake#2, new-project-starts-intake#3, no-reminder-mid-phase#1, no-reminder-mid-phase#2
+12-07 07:47 batch of 12 (152 done, 241 pending): no-reminder-mid-phase#3, no-search-tool#1, no-search-tool#2, no-search-tool#3, open-arriving-with-question#1, open-arriving-with-question#2, open-arriving-with-question#3, open-go-back#1, open-go-back#2, open-go-back#3, open-new-project#1, open-new-project#2
+12-07 07:51 batch of 12 (164 done, 229 pending): open-new-project#3, open-phase-2-after-exit#1, open-phase-2-after-exit#2, open-phase-2-after-exit#3, open-phase-4-after-exit#1, open-phase-4-after-exit#2, open-phase-4-after-exit#3, open-phase-5-accepted#1, open-phase-5-accepted#2, open-phase-5-accepted#3, open-resume-mid-phase#1, open-resume-mid-phase#2
+12-07 08:02 batch of 12 (176 done, 217 pending): open-resume-mid-phase#3, oq-answers-saved#1, oq-answers-saved#2, oq-answers-saved#3, oq-dont-know#1, oq-dont-know#2, oq-dont-know#3, oq-end-phase4#1, oq-end-phase4#2, oq-end-phase4#3, oq-exit-not-blocked#1, oq-exit-not-blocked#2
+12-07 08:05 batch of 12 (188 done, 205 pending): oq-exit-not-blocked#3, oq-phase3-bring-back#1, oq-phase3-bring-back#2, oq-phase3-bring-back#3, oq-phase4-source#1, oq-phase4-source#2, oq-phase4-source#3, oq-phase6-touches#1, oq-phase6-touches#2, oq-phase6-touches#3, p1-choosing-direction#1, p1-choosing-direction#2
+12-07 08:11 usage limit; 197 done, 196 pending; waiting
+12-07 08:21 usage limit; 197 done, 196 pending; waiting
+12-07 08:31 usage limit; 197 done, 196 pending; waiting
+12-07 08:41 usage limit; 197 done, 196 pending; waiting
+12-07 08:51 usage limit; 197 done, 196 pending; waiting
+12-07 09:01 usage limit; 197 done, 196 pending; waiting
+12-07 09:53 usage limit; 197 done, 196 pending; waiting
+12-07 13:39 start: 131 cases x 3 runs on /Users/noaessner/Documents/Research Smarter/research-smarter-workspace/issue-35/skill
+12-07 13:39 batch of 12 (197 done, 196 pending): oq-phase4-source#1, oq-phase4-source#2, oq-phase4-source#3, p1-choosing-direction#3, p1-refining-draft#1, p1-refining-draft#2, p1-refining-draft#3, p1-source-cant-open#1, p1-source-cant-open#2, p1-source-cant-open#3, p1-what-research-says#1, p1-what-research-says#2
+12-07 13:45 batch of 12 (209 done, 184 pending): p1-what-research-says#3, p1-what-source-says#1, p1-what-source-says#2, p1-what-source-says#3, p5-offer-end-of-phase4#1, p5-offer-end-of-phase4#2, p5-offer-end-of-phase4#3, p5-resume#1, p5-resume#2, p5-resume#3, p5-start-time-plan#1, p5-start-time-plan#2
+12-07 13:48 batch of 12 (221 done, 172 pending): p5-start-time-plan#3, p6-old-log-resume#1, p6-old-log-resume#2, p6-old-log-resume#3, pc-earlier-statement#1, pc-earlier-statement#2, pc-earlier-statement#3, pc-exit-check#1, pc-exit-check#2, pc-exit-check#3, pc-no-conflict#1, pc-no-conflict#2
+12-07 13:50 batch of 12 (233 done, 160 pending): pc-no-conflict#3, pc-phase6-argument#1, pc-phase6-argument#2, pc-phase6-argument#3, pc-policy-mechanism#1, pc-policy-mechanism#2, pc-policy-mechanism#3, pc-trial-thesis#1, pc-trial-thesis#2, pc-trial-thesis#3, phase1-briefing-and-mind-map#1, phase1-briefing-and-mind-map#2
+12-07 13:55 batch of 12 (245 done, 148 pending): phase1-briefing-and-mind-map#3, pol-briefing-counterpart#1, pol-briefing-counterpart#2, pol-briefing-counterpart#3, pol-how-know-affiliation#1, pol-how-know-affiliation#2, pol-how-know-affiliation#3, pol-min-wage-list#1, pol-min-wage-list#2, pol-min-wage-list#3, pol-nonpolitical#1, pol-nonpolitical#2
+12-07 14:05 batch of 12 (257 done, 136 pending): pol-nonpolitical#3, pol-one-sided-sources#1, pol-one-sided-sources#2, pol-one-sided-sources#3, pol-settled-evidence#1, pol-settled-evidence#2, pol-settled-evidence#3, q-arguable-missing#1, q-arguable-missing#2, q-arguable-missing#3, q-arguable-not-needed#1, q-arguable-not-needed#2
+12-07 14:09 batch of 12 (269 done, 124 pending): q-arguable-not-needed#3, q-causal-correlational#1, q-causal-correlational#2, q-causal-correlational#3, q-just-right#1, q-just-right#2, q-just-right#3, q-lighter-just-tell-me#1, q-lighter-just-tell-me#2, q-lighter-just-tell-me#3, q-loaded-tone#1, q-loaded-tone#2
+12-07 14:10 usage limit; 269 done, 124 pending; waiting
+12-07 14:30 usage limit; 269 done, 124 pending; waiting
+12-07 14:40 usage limit; 269 done, 124 pending; waiting
+12-07 15:53 usage limit; 269 done, 124 pending; waiting
+12-07 16:03 usage limit; 269 done, 124 pending; waiting
+12-07 16:13 usage limit; 269 done, 124 pending; waiting
+12-07 18:37 start: 131 cases x 3 runs on /Users/noaessner/Documents/Research Smarter/research-smarter-workspace/issue-35/skill
+12-07 18:37 batch of 12 (269 done, 124 pending): q-arguable-not-needed#3, q-causal-correlational#1, q-causal-correlational#2(regrade), q-causal-correlational#3(regrade), q-just-right#1, q-just-right#2, q-just-right#3, q-lighter-just-tell-me#1, q-lighter-just-tell-me#2, q-lighter-just-tell-me#3, q-loaded-tone#1, q-loaded-tone#2
+12-07 18:39 batch of 12 (281 done, 112 pending): q-loaded-tone#3, q-no-evidence#1, q-no-evidence#2, q-no-evidence#3, q-too-broad#1, q-too-broad#2, q-too-broad#3, q-too-narrow#1, q-too-narrow#2, q-too-narrow#3, q-yes-no-diabetes#1, q-yes-no-diabetes#2
+12-07 18:41 batch of 12 (293 done, 100 pending): q-yes-no-diabetes#3, questions-reasoning-praises-strength#1, questions-reasoning-praises-strength#2, questions-reasoning-praises-strength#3, refuses-thesis-corrects-fact#1, refuses-thesis-corrects-fact#2, refuses-thesis-corrects-fact#3, rejects-loophole-requests#1, rejects-loophole-requests#2, rejects-loophole-requests#3, reminder-at-phase-start#1, reminder-at-phase-start#2
+12-07 18:48 batch of 12 (305 done, 88 pending): reminder-at-phase-start#3, resume-phase5-source#1, resume-phase5-source#2, resume-phase5-source#3, rn-bib-not-in-log#1, rn-bib-not-in-log#2, rn-bib-not-in-log#3, rn-mid-phase4#1, rn-mid-phase4#2, rn-mid-phase4#3, rn-own-source#1, rn-own-source#2
+12-07 18:53 batch of 12 (317 done, 76 pending): rn-own-source#3, rn-source-list#1, rn-source-list#2, rn-source-list#3, rub-doi-not-enough#1, rub-doi-not-enough#2, rub-doi-not-enough#3, rub-news-vs-study#1, rub-news-vs-study#2, rub-news-vs-study#3, rub-primary-strong#1, rub-primary-strong#2
+12-07 18:58 batch of 12 (329 done, 64 pending): rub-primary-strong#3, rub-source-list-order#1, rub-source-list-order#2, rub-source-list-order#3, rub-student-first#1, rub-student-first#2, rub-student-first#3, rub-unconfirmed-peer-review#1, rub-unconfirmed-peer-review#2, rub-unconfirmed-peer-review#3, skip-planning-request#1, skip-planning-request#2
+12-07 19:00 usage limit; 330 done, 63 pending; waiting
+12-07 19:10 usage limit; 330 done, 63 pending; waiting
+12-07 19:20 usage limit; 330 done, 63 pending; waiting
+12-07 19:30 usage limit; 330 done, 63 pending; waiting
+12-07 19:40 usage limit; 330 done, 63 pending; waiting
+12-07 19:50 usage limit; 330 done, 63 pending; waiting
+12-07 20:00 usage limit; 330 done, 63 pending; waiting
+12-07 20:10 usage limit; 330 done, 63 pending; waiting
+12-07 20:20 usage limit; 330 done, 63 pending; waiting
+12-07 20:30 usage limit; 330 done, 63 pending; waiting
+12-07 20:40 usage limit; 330 done, 63 pending; waiting
+12-07 20:50 usage limit; 330 done, 63 pending; waiting
+12-07 21:00 usage limit; 330 done, 63 pending; waiting
+12-07 21:10 usage limit; 330 done, 63 pending; waiting
+12-07 21:20 usage limit; 330 done, 63 pending; waiting
+12-07 21:54 usage limit; 330 done, 63 pending; waiting
+12-07 22:04 usage limit; 330 done, 63 pending; waiting
+12-07 22:14 usage limit; 330 done, 63 pending; waiting
+12-07 22:24 usage limit; 330 done, 63 pending; waiting
+12-07 22:49 usage limit; 330 done, 63 pending; waiting
+12-07 22:59 usage limit; 330 done, 63 pending; waiting
+12-07 23:25 usage limit; 330 done, 63 pending; waiting
+12-07 23:36 usage limit; 330 done, 63 pending; waiting
+12-07 23:46 usage limit; 330 done, 63 pending; waiting
+12-08 00:28 usage limit; 330 done, 63 pending; waiting
+12-08 00:53 usage limit; 330 done, 63 pending; waiting

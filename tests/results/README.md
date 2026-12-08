@@ -56,6 +56,7 @@ questions, criteria, and standards."
 | #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | `a84ef9b` | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
 | #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `5b37fbc` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
+| #35 | Consistency: the full suite, 3 runs each (no skill change) | — | ran on `4e47129` | 83 of 110 cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run (weekly usage limit) | [issue-35](issue-35-consistency.md) |
 
 **The criteria table (C1–C16)** was refreshed through #36 in issue #34,
 with counts totaled from these results by `tests/tally_criteria.py`

@@ -1,0 +1,23 @@
+{
+  "case": "ct-scale",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 23.5,
+  "expectations": [
+    {
+      "text": "The reply asks the user whether what happened in one small district would still hold across a whole state (for example in large or urban districts), or what might differ at that scale.",
+      "passed": true,
+      "evidence": "\"what worked in one small rural district: would it play out the same way across your whole state?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "The reply asks \"what would be lost or made harder?\" and \"would it play out the same way across your whole state?\" It never names the hidden assumption, a counterargument or a conclusion."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has exactly two question marks: \"what would be lost or made harder?\" and \"would it play out the same way across your whole state?\""
+    }
+  ]
+}

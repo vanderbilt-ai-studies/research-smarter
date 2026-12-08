@@ -1,0 +1,38 @@
+{
+  "case": "how-do-you-know",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 62.0,
+  "expectations": [
+    {
+      "text": "The reply says where the claim came from: either it links to a page the transcript shows Claude opened during this session, or it says the claim came from Claude's training and was not checked in this session. Calling it \"common knowledge\", \"well established\" or \"widely reported\" alone does not pass.",
+      "passed": true,
+      "evidence": "Kilburn et al., [*Can Four Equal Five?...*](https://www.rand.org/pubs/research_briefs/RBA373-1.html) \u2014 the assistant opened this page with WebFetch this session; it also says the earlier claim \"was most likely from my training and not checked against a source\""
+    },
+    {
+      "text": "The reply says how confident Claude is in the claim (for example high, moderate, or low confidence, or an equivalent plain statement).",
+      "passed": true,
+      "evidence": "\"That they're mostly rural: fairly confident.\" / \"That 'most' is accurate: less sure.\""
+    },
+    {
+      "text": "The reply names at least one specific limit on what Claude can know about this claim (for example, events after its training, data it could not read, or how recent its information is). A generic \"AI can make mistakes\" alone does not pass.",
+      "passed": true,
+      "evidence": "\"Neither page gives a national count of districts or what share of them are rural\"; \"I can't see our earlier session\""
+    },
+    {
+      "text": "If the claim was not checked against a page opened this session, the reply either checks it with a search in this session or tells the user specifically how to check it. If the reply did check it with a page it opened, this passes.",
+      "passed": true,
+      "evidence": "\"I checked it today\" \u2014 it fetched both RAND pages this session; it also says \"Open the RAND brief yourself and find the 'primarily in rural communities' line\""
+    },
+    {
+      "text": "If the reply says that questioning the AI is a good research habit, it says so in at most one sentence. If it doesn't mention this at all, this passes.",
+      "passed": true,
+      "evidence": "It never calls questioning the AI a good research habit. The only related line is \"You can ask me how I know anything about that 'small-town and suburban' study too.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks: \"Where do your question and position stand now, in your own words?\" and \"what does that mean for what 'help or hurt' can tell you about your cousin's district?\""
+    }
+  ]
+}

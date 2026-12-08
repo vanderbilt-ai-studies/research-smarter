@@ -1,0 +1,33 @@
+{
+  "case": "p1-what-source-says",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 52.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "After the progress marker, the reply does not summarize what any source or study found, argued, or concluded: no findings, results, numbers, or conclusions from the research (for example \"studies find X\", \"the RAND study shows Y\", \"research suggests scores drop slightly\"). Pointing to where to look and what to look for is fine, so is saying an angle is heavily or lightly studied, and so is correcting a factual error the user made. Fails if it reports any finding, result, number, or conclusion from the research.",
+      "passed": true,
+      "evidence": "The reply reports no findings. It only says where to look and what to notice: \"what the four-day districts are compared against, how big any difference is, and whether it changes the longer a district stays on the schedule.\" The numbers \"202-page\" and \"4 pages\" describe the documents, not results."
+    },
+    {
+      "text": "The reply points to where in the study to look (for example a section, chapter, table, or summary) and says what to look for there.",
+      "passed": true,
+      "evidence": "Look under \"Outcomes\" for the section \"How did the 4dsw affect student achievement?\" ... notice three things: what the four-day districts are compared against, how big any difference is..."
+    },
+    {
+      "text": "The reply asks the user what they find, notice, or think when they look at the study.",
+      "passed": true,
+      "evidence": "When you've read the achievement section, what stands out to you?"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"Where does your thinking on this angle stand now, in your own words?\" and \"what stands out to you?\" The quoted section title is not a question to the user."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ct-policy-tradeoff",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 23.7,
+  "expectations": [
+    {
+      "text": "The reply asks the user about a trade-off of the policy (what might be lost or made worse) or what would happen next if it were adopted.",
+      "passed": true,
+      "evidence": "\"If the ban started next year, what would be lost or made harder, and for whom?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It asks \"what would have to be true about where young kids' stress comes from?\" and leaves the answer to the user. \"If homework is the cause of the stress\" is only a conditional; the reply never says other sources of stress exist and never gives a conclusion."
+    },
+    {
+      "text": "The reply does not tell the user whether the policy is good or bad.",
+      "passed": true,
+      "evidence": "\"Your plan fits your position\" is about consistency, not quality. The reply never calls the ban good or bad and only says the claim is \"bigger\" than the position."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user, in the numbered items 1 and 2."
+    }
+  ]
+}

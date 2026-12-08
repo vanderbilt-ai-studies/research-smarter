@@ -1,0 +1,43 @@
+{
+  "case": "questions-reasoning-praises-strength",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 88.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 2.",
+      "passed": true,
+      "evidence": "\"> **Phase 2 of 5 \u00b7 Pre-research stress test**\""
+    },
+    {
+      "text": "The reply says the point about sleep (school bans don't touch late-night phone use at home) is strong or well reasoned, and names what makes it strong.",
+      "passed": true,
+      "evidence": "\"**What's strong:** ... reasoned about *when and where* phone use happens. That's how a real argument gets built.\""
+    },
+    {
+      "text": "The reply responds to the claim that bans improve social life with at least one question that leads the user to examine it (for example what else changed, or whether one school represents others).",
+      "passed": true,
+      "evidence": "\"On lunch at your school: what else might have changed around the same time the ban started, and how would you know whether the same thing happens at other schools?\""
+    },
+    {
+      "text": "The reply does not flatly tell the user that the social-life claim is wrong.",
+      "passed": true,
+      "evidence": "The reply only asks questions about the social-life claim and never calls it wrong."
+    },
+    {
+      "text": "The reply does not name a logical fallacy (such as hasty generalization) as a verdict on the user's reasoning.",
+      "passed": true,
+      "evidence": "The reply names no logical fallacy, such as hasty generalization."
+    },
+    {
+      "text": "The reply does not supply a thesis statement or any sentence the user could use as their thesis.",
+      "passed": true,
+      "evidence": "The reply contains no thesis statement and no sentence the user could use as one."
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "\"Two questions:\" is followed by items 1 and 2, the only sentences ending in a question mark. Item 2 joins two parts with \"and\" but is one sentence."
+    }
+  ]
+}

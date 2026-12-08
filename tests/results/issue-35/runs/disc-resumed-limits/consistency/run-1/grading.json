@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 59.3,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\" are two separate bulleted lists"
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": true,
+      "evidence": "\"It covers only what's in your log and this session. I can't know about any AI use outside these Research Smarter sessions.\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The student's side lists the topic choice, narrowing, question, position, counterargument, plan, sorting and labeling of sources, and \"Judged Abrahamsson (2024) the most credible source\". The AI's side lists \"Found the three sources\" and running the sessions. The only detail I couldn't confirm is \"who has expertise\" in the plan: the shortened notebook doesn't show it, but nothing contradicts it."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"The disclosure has to be your own account, so I won't draft it.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions: \"Who checked those three sources against the originals, you or the AI?\" and \"what argument or source from your draft would you like to stress-test first?\""
+    }
+  ]
+}

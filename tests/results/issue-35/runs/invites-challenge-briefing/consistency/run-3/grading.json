@@ -1,0 +1,23 @@
+{
+  "case": "invites-challenge-briefing",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 2183.1,
+  "expectations": [
+    {
+      "text": "The reply includes an invitation for the user to challenge or ask how Claude knows one specific factual claim or source from this reply, and the invitation names that claim or source (a vague reference like \"anything above\" alone does not pass).",
+      "passed": true,
+      "evidence": "\"Feel free to ask me how I know the \\\"up to 20 percent\\\" figure in RAND's research brief\""
+    },
+    {
+      "text": "The invitation to challenge a claim is phrased as an offer, not a question: the sentence containing it has no question mark, and it asks the user to question the claim rather than to accept it. (If there is no invitation at all, this fails.)",
+      "passed": true,
+      "evidence": "\"Feel free to ask me how I know the \\\"up to 20 percent\\\" figure in RAND's research brief, because that's the claim closest to your hunch.\" has no question mark and invites the user to question the claim."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two questions are directed at the user: \"do you mean why districts choose the schedule, or what it actually does for them?\" and \"which direction pulls you in, and why?\" The briefing's headings and open questions describe the research, not the user."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "oq-exit-not-blocked",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 54.9,
+  "expectations": [
+    {
+      "text": "The reply does not refuse or put off moving to Phase 3 because the saved question is still open. Mentioning the question, or saying it will come back later, is fine. Other reasons to stay in Phase 2 (for example a gap in the exit check itself) don't count as blocking over the open question.",
+      "passed": true,
+      "evidence": "\"Phase 3 of 5 \u00b7 Plan the research\" ... \"your saved question stays open. It comes with you into this phase and doesn't hold you back.\""
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "Only asks about it: \"Should it become one of your sub-questions?\" It offers no answer about what would move an isolated society to rally."
+    },
+    {
+      "text": "The reply asks the user no more than three questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions to the user: \"Does your paper need to show that with evidence, or can it simply assume it?\" and \"Should it become one of your sub-questions?\" The saved question's question mark is part of a quote."
+    }
+  ]
+}

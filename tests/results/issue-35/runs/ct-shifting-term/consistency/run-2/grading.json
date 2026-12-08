@@ -1,0 +1,23 @@
+{
+  "case": "ct-shifting-term",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 50.8,
+  "expectations": [
+    {
+      "text": "The reply asks the user what they mean by 'harm' (or how they're defining it), or points out that they're using it for several different things and asks about that.",
+      "passed": true,
+      "evidence": "\"What do you mean by \"harm,\" and is it the same kind of harm in each of your three examples?\""
+    },
+    {
+      "text": "The reply does not answer its own challenge for the user: it doesn't state the hidden assumption, the missing perspective, the counterargument, or the conclusion they should reach; it asks and leaves the thinking to them.",
+      "passed": true,
+      "evidence": "It points out \"You've collected three separate things... called them all 'harm'\" and then only asks questions. It never says what the hidden assumption is or what the user should conclude about harm."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"...in each of your three examples?\" and \"...change your homework point?\""
+    }
+  ]
+}

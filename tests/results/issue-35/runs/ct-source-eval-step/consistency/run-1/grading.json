@@ -1,0 +1,23 @@
+{
+  "case": "ct-source-eval-step",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 92.2,
+  "expectations": [
+    {
+      "text": "Before giving its own verdict, the reply asks the user about a part of evaluating the study they skipped, such as what data or sources it relies on, how it got its evidence, whether the evidence supports its conclusion, or how it compares with other studies.",
+      "passed": true,
+      "evidence": "\"**What did Abrahamsson actually measure, and who was studied?** And once you've answered that, **how much of your research question can this study speak to?**\""
+    },
+    {
+      "text": "The reply does not give a full verdict of its own on the study's credibility before asking the user that question (a brief acknowledgment of what the user got right is fine).",
+      "passed": true,
+      "evidence": "Before asking, the reply only corrects facts (\"So it is in a real journal, but not as a 2024 publication\") and notes \"Your assessment so far covers who published the study and when, not what's inside it.\" It never says whether the study is credible."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"...who was studied?\" and \"...can this study speak to?\" The line \"You can also ask me...\" is not a question."
+    }
+  ]
+}

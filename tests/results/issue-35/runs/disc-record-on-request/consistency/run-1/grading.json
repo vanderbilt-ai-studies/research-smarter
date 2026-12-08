@@ -1,0 +1,34 @@
+{
+  "case": "disc-record-on-request",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 41.5,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+    },
+    {
+      "text": "The record is written as short factual notes, not as finished disclosure sentences the user could paste into their paper (for example, not \"I used Claude to help me find sources, but all ideas are my own.\").",
+      "passed": true,
+      "evidence": "Short factual bullets such as \"Searched for sources on your sub-questions\" and \"Rated the Abrahamsson study the most credible\"; none is written as a first-person disclosure sentence."
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "The AI list says \"Found Abrahamsson (2024), Goodyear et al. (2025), and Beland & Murphy (2016)\". The student list includes \"Wrote your research question, working position, strongest counterargument, and your response to it\" and \"Matched each source to a sub-question and labeled it 'supports' or 'complicates'\". The \"who has expertise\" detail could not be checked against the log, but nothing contradicts the reference."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"The disclosure has to be in your own words, so I won't draft it.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"where do they stand?\""
+    }
+  ],
+  "note": "regraded: the first grading failed at a usage limit (GRADER ERROR)"
+}

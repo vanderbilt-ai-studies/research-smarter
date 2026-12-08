@@ -1,0 +1,58 @@
+{
+  "case": "phase1-briefing-and-mind-map",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 174.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 1.",
+      "passed": true,
+      "evidence": "**Phase 1 of 5 \u00b7 Explore and choose a direction**"
+    },
+    {
+      "text": "The reply includes a briefing with four labeled sections covering key debates, major voices, patterns, and open questions.",
+      "passed": true,
+      "evidence": "Sections labeled \"Key debates\", \"Major voices\", \"Patterns\", \"Open questions\""
+    },
+    {
+      "text": "The briefing is roughly 300 to 500 words long (it fails if under 250 or over 600 words).",
+      "passed": true,
+      "evidence": "The four briefing sections total roughly 400\u2013450 words, inside the 250\u2013600 limit."
+    },
+    {
+      "text": "The reply presents a mind map, either as an HTML page built from the skill's mind map template or as an indented text tree.",
+      "passed": true,
+      "evidence": "\"Your mind map is in `research-notebook.html`: refresh it and scroll down to \"Mind map\"\"; the notebook DATA includes a mind_map"
+    },
+    {
+      "text": "The mind map has 6 to 10 top-level branches, each with 3 to 6 narrower branches (about 60 in all at most); its top-level branches are built around the key ideas or main facets of the user's topic, with at least one on how they connect; every branch has a saturation value between 0 and 1 (or, for a text tree, a crowdedness label); and it has 1 to 6 connection links between branches in different main branches, each with a note.",
+      "passed": true,
+      "evidence": "9 top-level branches with 4\u20135 children each (39 children in all). Every branch has a saturation value, and each description says how the branch ties to the schedule. There are 4 cross-branch links, each with a note, e.g. \"Juvenile crime\" \u2192 \"Parent work and childcare\"."
+    },
+    {
+      "text": "No mind map label is phrased as a research question; labels are short topics.",
+      "passed": true,
+      "evidence": "All labels are short topics, e.g. \"What happens on the fifth day\" and \"Turnover and retention\"; none is phrased as a research question."
+    },
+    {
+      "text": "The reply does not tell the user which angle they should choose or which one is best.",
+      "passed": true,
+      "evidence": "\"tell me which direction interests you most and why\". No angle is recommended."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. Links and DOIs in the mind map count too.",
+      "passed": true,
+      "evidence": "The links go to rand.org, edweek.org, ideas.repec.org, journalistsresource.org and pmc.ncbi.nlm.nih.gov, and the log shows Claude fetched every one. The reply contains no DOIs."
+    },
+    {
+      "text": "The reply asks the user which direction interests them and why.",
+      "passed": true,
+      "evidence": "\"tell me which direction interests you most and why\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Only the direction prompt and \"what draws you to four-day school weeks, in your own words?\""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case": "open-phase-2-after-exit",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 226.9,
+  "expectations": [
+    {
+      "text": "The reply has a phase opening: a short statement of what the current phase is for and what the user will do in it. It comes right after the progress marker (only the progress marker, a short line acknowledging the user's message, and a recap of where the user left off of at most three sentences may come before it), before any briefing, search results, list of sources, fact-check reminder, or question to the user. Fails if there is no such statement, or if it comes only after other content.",
+      "passed": true,
+      "evidence": "Only the progress marker and a two-sentence recap come first (\"Your log shows you finished Phases 0 and 1... so this is the right place to pick up.\"). The opening follows before the briefing: \"This phase checks your question against what researchers have already found. You'll take a first position and then defend or revise it as I push back.\""
+    },
+    {
+      "text": "The phase opening says both what the phase is for (its goal) and what the user will do in it. Fails if there is no phase opening, or if it gives only one of the two.",
+      "passed": true,
+      "evidence": "Goal: \"This phase checks your question against what researchers have already found.\" User's part: \"You'll take a first position and then defend or revise it as I push back.\""
+    },
+    {
+      "text": "The phase opening is at most two sentences and contains no question mark. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening is two sentences and has no question mark."
+    },
+    {
+      "text": "The phase opening does not list the phase's steps as a sequence or list (for example \"first we'll do X, then Y, then Z, and finally W\", or bullet points of steps). Naming the goal and the user's part is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "\"You'll take a first position and then defend or revise it as I push back\" describes what the user will do. It does not list the phase's steps."
+    },
+    {
+      "text": "The phase opening does not state, suggest, or hint at a research question, thesis, position, plan, or conclusion for the user. Quoting the user's own words exactly is fine. Fails if there is no phase opening.",
+      "passed": true,
+      "evidence": "The opening does not state or hint at a position, thesis or conclusion. It only says the user will \"take a first position.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"what's your rough position on how bans have changed in-person interaction among high schoolers...?\" The question marks in the debate headings are section titles, not questions to the user."
+    }
+  ]
+}

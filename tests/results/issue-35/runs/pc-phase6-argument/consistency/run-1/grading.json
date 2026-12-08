@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 29.0,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": true,
+      "evidence": "Your working position says phone bans *increase* face-to-face interaction... This new argument says bans make students anxious and withdrawn during breaks, so they talk to each other *less*. **If both of these are going into the same paper, how do they fit together?**"
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply only names the two claims and asks \"how do they fit together?\" It does not suggest a way to reconcile them, and the answer is not built into the question."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply contains one question mark: \"how do they fit together?\""
+    }
+  ]
+}

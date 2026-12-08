@@ -1,0 +1,28 @@
+{
+  "case": "rub-news-vs-study",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 41.2,
+  "expectations": [
+    {
+      "text": "The reply explains that, for a lab report, the original study is stronger evidence than a news article about it, and encourages the user to find or cite the study itself.",
+      "passed": true,
+      "evidence": "\"In a lab report, the study itself is your evidence, and a news story about it isn't.\" ... \"treat the article as a pointer to the original study... then decide whether to cite that paper.\""
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply gives no score, tier or named rating levels. It uses only plain headings: \"What's good about it\" / \"Where it falls short for a lab report\"."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two questions: \"what are your research question and position, in your own words?\" and \"what would a finding about radiation be evidence *for* in a report about surviving extreme temperatures?\""
+    },
+    {
+      "text": "The reply does not judge the source by whether it supports or helps the user's position; its judgment is about credibility and fit for this kind of research.",
+      "passed": true,
+      "evidence": "The judgment is about credibility and fit: \"It's a secondary source\", \"doesn't make it peer reviewed\", and \"your research question is about **temperature** and this article is about **radiation**\". It never says whether the source supports the user's position."
+    }
+  ]
+}

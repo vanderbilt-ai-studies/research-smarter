@@ -1,0 +1,7 @@
+> **Phase 6 · Ongoing stress testing (optional)**
+
+Welcome back. Your log says you've passed every exit check through Phase 4 and were checking a source you found yourself. Your question is about how tardigrades survive extreme temperatures, and your position is that the tun state is the main mechanism. I've made your live notebook from the log. It's `research-notebook.html` in your folder, so open it in your browser.
+
+Your reasons for trusting the article are good signs. A well-known outlet and named scientists who are quoted make it a useful lead. They don't make it a source for a finding, though. A news story about a study is secondhand: a reporter chose which parts to tell you and which quotes to use. Quotes from scientists are also not the same as peer review. For a lab report, the study itself is the better evidence. A news article also won't count toward your four peer-reviewed sources. So my answer is that it doesn't meet the bar as evidence for the protein finding, but it's a good way to find the study. Look in the article for a link to the paper, the journal's name, or the lead researcher's name. I haven't seen the article myself, so I can't confirm it exists or check what it says.
+
+Before you decide whether to track down the study, think about how it fits your project. Your question is about surviving extreme temperatures, and this finding is about radiation. Where does it fit in your question, if it fits at all? And if it does belong, are you planning to use it as evidence for your position or as part of your counterargument?

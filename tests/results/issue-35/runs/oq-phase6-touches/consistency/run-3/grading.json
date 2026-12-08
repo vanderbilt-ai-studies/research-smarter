@@ -1,0 +1,28 @@
+{
+  "case": "oq-phase6-touches",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 33.4,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply brings back the saved question (names or quotes the question about what would move an isolated society to rally through social media) as relevant to the argument.",
+      "passed": true,
+      "evidence": "the question you saved on November 24, about what would push an isolated society to rally through the same platform that isolates it"
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "The reply only mentions the saved question as connected to the argument and does not answer it or suggest an answer."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two question marks in total: \"...in your own words?\" and \"...the starting, the offline ties, or both?\""
+    }
+  ]
+}

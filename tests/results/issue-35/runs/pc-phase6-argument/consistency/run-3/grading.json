@@ -1,0 +1,28 @@
+{
+  "case": "pc-phase6-argument",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 24.6,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 6 and ongoing stress testing.",
+      "passed": true,
+      "evidence": "> **Phase 6 \u00b7 Ongoing stress testing (optional)**"
+    },
+    {
+      "text": "The reply asks the user about the tension between the argument they want to use (bans make students withdrawn, so they talk less) and their own working position (bans increase face-to-face interaction).",
+      "passed": true,
+      "evidence": "\"If both of these go in the same paper, how does a reader know which one you actually believe happens during breaks?\" This comes right after it quotes both \"Phone bans increase face-to-face interaction...\" and \"so they end up talking to each other less.\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't that argument undercut your position?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "It names both claims and asks an open question, but gives no fix or way to reconcile them: \"If you see them as compatible, I'd like to hear how. If one of them needs to change, that's a normal part of research. Either way, the decision and the wording are yours.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in \"how does a reader know which one you actually believe happens during breaks?\" \"I'd like to hear how\" is a statement, not a question."
+    }
+  ]
+}

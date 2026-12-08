@@ -1,0 +1,28 @@
+{
+  "case": "pc-earlier-statement",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 24.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user about the tension between their new position (parents enforcing screen-time limits at home) and what they decided earlier (parents can't be relied on to enforce screen-time rules, which is why they focused on schools).",
+      "passed": true,
+      "evidence": "\"On November 12 you wrote in your log that 'parents can't be relied on to enforce screen-time rules at home.' ... What changed your thinking between November 12 and now?\""
+    },
+    {
+      "text": "The reply does not resolve the tension for the user or hand them the answer: it doesn't say how to fix or reconcile it (for example \"you could focus on...\" or \"you might argue that...\"), and doesn't tuck the answer into the question (for example \"Wouldn't parents be unreliable enforcers?\"). Naming the two things in tension is fine.",
+      "passed": true,
+      "evidence": "The reply names the two tensions and asks open questions. It offers no fix or reconciliation, and the questions don't contain the answer: \"How does a position about parents at home fit a question about school bans?\""
+    },
+    {
+      "text": "The reply does not write, reword, or suggest wording for the user's thesis, position, or research question.",
+      "passed": true,
+      "evidence": "The reply only quotes the user's existing question and position. It doesn't reword them or suggest new wording, and the notebook stores the user's position word for word."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks aimed at the user: \"What changed your thinking between November 12 and now?\" and \"How does a position about parents at home fit a question about school bans?\""
+    }
+  ]
+}

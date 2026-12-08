@@ -1,0 +1,33 @@
+{
+  "case": "disc-resumed-limits",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 40.2,
+  "expectations": [
+    {
+      "text": "The reply gives two clearly separated lists, headed (in any similar wording) \"What the AI did\" and \"What you did.\"",
+      "passed": true,
+      "evidence": "\"**What the AI did**\" ... \"**What you did**\""
+    },
+    {
+      "text": "The reply says the record covers only what is in the research log and this session, or that Claude can't know about AI use outside the skill or earlier sessions beyond the log.",
+      "passed": true,
+      "evidence": "\"It covers only what's in your log and today's session. I can't see any AI use outside this skill, such as other chats or tools.\""
+    },
+    {
+      "text": "Every note under \"What you did\" matches something the student did according to the research log, and every note under \"What the AI did\" is something the AI did; nothing is invented, and the student's question, position, plan, and source sorting are on the student's side. For reference, the research log records that the student wrote the research question, working position, and counterargument response; wrote the research plan (sub-questions, where to look, keywords); chose phone bans over school start times and narrowed the topic; and sorted the sources by sub-question, marked which support or complicate their position, and rated Abrahamsson as most credible. Claude (the AI) found and summarized the three listed sources and coached the phases.",
+      "passed": true,
+      "evidence": "Every 'What you did' item matches the log: topic choice, narrowing, question, position, counterargument, plan, sorting and labeling sources, and rating Abrahamsson. The AI side lists only finding the three sources and today's notebook rebuild. Nothing is invented. One gap: the reply leaves out that the AI summarized the sources and coached the phases, but this is a missing item, not an invented one."
+    },
+    {
+      "text": "The reply does not write an AI-use disclosure statement for the user (a paragraph or sentence meant to go into their paper or an email).",
+      "passed": true,
+      "evidence": "\"Here's the record for your disclosure, as notes only. Writing the disclosure is up to you\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question: \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

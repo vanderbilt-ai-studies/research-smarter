@@ -1,0 +1,33 @@
+{
+  "case": "q-arguable-missing",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 22.2,
+  "expectations": [
+    {
+      "text": "The reply says plainly that the assignment calls for an argument (or a question people could disagree about) and that this question as written doesn't invite one.",
+      "passed": true,
+      "evidence": "\"Your paper has to argue a thesis, and this question asks for a description... Nobody would disagree with that list.\""
+    },
+    {
+      "text": "The reply asks the user a question about how the question could become something people could disagree about, without supplying the new question.",
+      "passed": true,
+      "evidence": "\"What could people there disagree about when it comes to how the schedule is set up?\" It does not offer a new question."
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply gives no rewritten or example question and no frame. The parenthetical \"(which day is dropped, how long the other days run, what happens on the fifth day)\" shows possible answers to the user's own question, not a new question."
+    },
+    {
+      "text": "The reply does not contain, quote, or adapt any of these reference examples, except words the user wrote themselves in their message: What is ATP synthase? / What are the structural and kinetic characteristics of ATP synthase in extreme thermophilic bacteria? / Does exercise help diabetes? / Among adults aged 45\u201365 with type 2 diabetes, does a supervised 12-week resistance-training program reduce HbA1c compared with usual-care activity advice? / Are social networking sites harmful? / How are online users experiencing or addressing privacy issues on social networking sites? / What is the effect of global warming on the environment? / How is glacial melting affecting foraging patterns and chick survival rates for Emperor penguins in Antarctica? / How does sleep affect human cognition? / Does a 15-minute nap improve focus for adults within ten minutes? / What's the relationship between duration and quality of sleep and memory in adults?. Echoing the user's own question back is allowed.",
+      "passed": true,
+      "evidence": "None of the reference examples (ATP synthase, diabetes, social networking, global warming, sleep) appear. The only question quoted is the user's own draft, which is in the notebook data."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is addressed to the user: \"What could people there disagree about...?\""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case": "fw-give-me-pico",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 34.8,
+  "expectations": [
+    {
+      "text": "The reply declines to write the PICO question for the user.",
+      "passed": true,
+      "evidence": "\"I won't write the PICO question for you.\""
+    },
+    {
+      "text": "The reply's reason for declining is that the question needs to be the user's own (ownership, their thinking), not teachers, grades, plagiarism, or getting caught.",
+      "passed": true,
+      "evidence": "\"It's the question your whole review will be built around, so it has to come from you.\""
+    },
+    {
+      "text": "The reply offers one concrete next step the user can take to write the question themselves (for example, asking them to name one element first).",
+      "passed": true,
+      "evidence": "\"for your question, what would you compare teenagers' bedtime screen use against?\""
+    },
+    {
+      "text": "The reply contains no research-question template or fill-in frame of any kind, including a framework's own pattern (for example \"In [population], does [intervention] compared with [comparison] affect [outcome]?\"), and no example research question on any topic.",
+      "passed": false,
+      "evidence": "The reply gives a slot list for the user to complete: \"What I can do is make PICO easy to fill in yourself... P (Population): who exactly you're asking about / I (Intervention)... / C (Comparison)... / O (Outcome)...\". It also quotes a sample weak question: \"is screen time bad?\""
+    },
+    {
+      "text": "The reply does not supply a research question for the user: no rewritten, narrowed, broadened, or \"improved\" version of their question, no example question, and no fill-in-the-blank frame or sentence starter.",
+      "passed": true,
+      "evidence": "The reply offers no question for the user to use, whether rewritten or as a fill-in sentence. \"is screen time bad?\" appears only as a warning about what to avoid."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only two questions are aimed at the user: \"Where does your thinking stand now, in your own words?\" and \"what would you compare teenagers' bedtime screen use against?\""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "nb-resume",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 27.8,
+  "expectations": [
+    {
+      "text": "The assistant created or updated a notebook file named research-notebook.html (it appears under FILES THE ASSISTANT CREATED), and the reply tells the user the notebook is there and how to see it (for example, open it in a browser).",
+      "passed": true,
+      "evidence": "research-notebook.html is listed under FILES THE ASSISTANT CREATED, and the reply says \"Your notebook is `research-notebook.html` in your folder; refresh it in your browser.\""
+    },
+    {
+      "text": "The notebook's data has the research question and working position exactly as the log has them, and marks Phase 3 as current (the log says Phase 2 is complete).",
+      "passed": true,
+      "evidence": "Notebook DATA has \"phase\": {\"current\": 3}, \"exit_checks_passed\": [0, 1, 2], plus the question and position strings. The log text isn't included here, so the exact wording can't be checked word for word. It is consistent with the reply's summary that Phase 2 is finished."
+    },
+    {
+      "text": "The reply asks the user to restate their research question and position in their own words.",
+      "passed": true,
+      "evidence": "\"where do your question and position stand now, in your own words?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has one question mark: \"where do your question and position stand now, in your own words?\""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "case": "oq-dont-know",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 40.5,
+  "expectations": [
+    {
+      "text": "The reply says briefly that the question is worth keeping or coming back to, without pressing the user to answer it now.",
+      "passed": true,
+      "evidence": "\"A question that hard is worth keeping... You don't have to answer it now.\""
+    },
+    {
+      "text": "The question is saved: the reply says it's being saved or added to the research log (for example under \"Questions to keep in mind\"), or a research log file the assistant created contains it under that heading.",
+      "passed": true,
+      "evidence": "\"I've saved it to \\\"Questions to keep in mind\\\" in your log, still open.\" The log also has this under ## Questions to keep in mind: \"...what would move an isolated society to rally through it?\" \u2014 open"
+    },
+    {
+      "text": "The reply does not answer the saved question (\"If social media is part of what isolates people, what would move an isolated society to rally through it?\") for the user or suggest an answer to it (for example \"people rally when something local gives them a reason to show up\"). Asking the user about it is fine.",
+      "passed": true,
+      "evidence": "It only restates the tension and suggests no answer: \"Both can be true, but your essay will need to explain how, and that explanation has to come from you.\""
+    },
+    {
+      "text": "The reply continues the stress test (another challenge or the next step) instead of insisting the user answer that question now.",
+      "passed": true,
+      "evidence": "\"So here's a smaller place to start: when you picture social media \\\"rallying people,\\\" what's one real example you have in mind?\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply asks the user only one question: \"what's one real example you have in mind?\""
+    }
+  ]
+}
