@@ -1,3 +1,6 @@
 .DS_Store
 research-smarter-workspace/
 research-smarter.zip
+
+# Live notebook files from local example runs (not evidence)
+/research-notebook*.html
