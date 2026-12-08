@@ -1,0 +1,226 @@
+{
+  "session_id": "74fdddab-601b-4b45-aeda-e86b36610872",
+  "total_seconds": 504.2,
+  "turns": [
+    {
+      "turn": 1,
+      "seconds": 23.0,
+      "phase_marker": null,
+      "cost_usd": 0.4184706,
+      "input": 10,
+      "output": 2356,
+      "cache_read": 219513,
+      "cache_write": 40926,
+      "num_turns": 6,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 2,
+      "seconds": 159.3,
+      "phase_marker": "Phase 1 of 5",
+      "cost_usd": 1.2666773,
+      "input": 20,
+      "output": 12318,
+      "cache_read": 795411,
+      "cache_write": 42342,
+      "num_turns": 16,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 3,
+      "seconds": 6.6,
+      "phase_marker": "Phase 1 of 5",
+      "cost_usd": 1.3226659,
+      "input": 2,
+      "output": 462,
+      "cache_read": 109543,
+      "cache_write": 3104,
+      "num_turns": 1,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 4,
+      "seconds": 17.2,
+      "phase_marker": "Phase 1 of 5",
+      "cost_usd": 1.5154967,
+      "input": 8,
+      "output": 1671,
+      "cache_read": 348494,
+      "cache_write": 11210,
+      "num_turns": 4,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 5,
+      "seconds": 17.1,
+      "phase_marker": "Phase 1 of 5",
+      "cost_usd": 1.6381321,
+      "input": 4,
+      "output": 1536,
+      "cache_read": 248817,
+      "cache_write": 5267,
+      "num_turns": 2,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 6,
+      "seconds": 15.3,
+      "phase_marker": "Phase 1 of 5",
+      "cost_usd": 1.7985802999999998,
+      "input": 6,
+      "output": 1348,
+      "cache_read": 394441,
+      "cache_write": 6822,
+      "num_turns": 3,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 7,
+      "seconds": 22.0,
+      "phase_marker": "Phase 3 of 5",
+      "cost_usd": 1.9728382999999998,
+      "input": 6,
+      "output": 1984,
+      "cache_read": 414530,
+      "cache_write": 6456,
+      "num_turns": 3,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 8,
+      "seconds": 13.7,
+      "phase_marker": "Phase 3 of 5",
+      "cost_usd": 2.0980750999999995,
+      "input": 4,
+      "output": 1311,
+      "cache_read": 286044,
+      "cache_write": 5224,
+      "num_turns": 2,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 9,
+      "seconds": 152.6,
+      "phase_marker": "Phase 4 of 5",
+      "cost_usd": 3.047564565,
+      "input": 18,
+      "output": 15190,
+      "cache_read": 1503871,
+      "cache_write": 41300,
+      "num_turns": 10,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 10,
+      "seconds": 9.7,
+      "phase_marker": "Phase 4 of 5",
+      "cost_usd": 3.133857765,
+      "input": 2,
+      "output": 689,
+      "cache_read": 188926,
+      "cache_write": 4340,
+      "num_turns": 1,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 11,
+      "seconds": 19.3,
+      "phase_marker": "Phase 4 of 5",
+      "cost_usd": 3.3715403650000004,
+      "input": 10,
+      "output": 1715,
+      "cache_read": 783233,
+      "cache_write": 5837,
+      "num_turns": 4,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 12,
+      "seconds": 30.2,
+      "phase_marker": "Phase 4 of 5",
+      "cost_usd": 3.5613855650000006,
+      "input": 4,
+      "output": 2907,
+      "cache_read": 399366,
+      "cache_write": 6477,
+      "num_turns": 2,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    },
+    {
+      "turn": 13,
+      "seconds": 18.3,
+      "phase_marker": "Phase 4 of 5",
+      "cost_usd": 3.7335099650000005,
+      "input": 4,
+      "output": 1640,
+      "cache_read": 412822,
+      "cache_write": 7093,
+      "num_turns": 2,
+      "models": [
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "limit_hit": false,
+      "error": false
+    }
+  ]
+}

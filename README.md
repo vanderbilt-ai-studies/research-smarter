@@ -149,7 +149,10 @@ from `tests/tally_criteria.py`, which totals the committed grades.
   on.
 - **The biggest uncertainty is whether students actually think better
   (C14).** No real student has used it for a whole project yet. The tests
-  check one reply at a time. Usage cost (C13) hasn't been checked either.
+  check one reply at a time. Usage (C13) was measured once: a scripted
+  project through Phase 4 used about 8% of a 5-hour window on the Team plan
+  ([c13-usage](tests/results/c13-usage.md)); a real, longer project will use
+  more, and Pro wasn't tested.
   Activation (C16) was checked once by hand in the app's Code tab: 9 of 10
   research requests started the skill and 0 of 10 other requests did. The
   miss was a returning student's "continue my research"
