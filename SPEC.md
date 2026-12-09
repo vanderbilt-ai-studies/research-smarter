@@ -1321,7 +1321,8 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
   Not tried live in the Claude app. Since 2026-12-08 the page is shared with
   the whole Vanderbilt organization as Contributor, so students in the
-  organization can open it. Phase 5's general bibliography offer doesn't mention
+  organization should be able to open it and save. No second account has
+  tried it yet (#47 tests it live). Phase 5's general bibliography offer doesn't mention
   Add a source (Noa's decision: only for a source not in the log).
 - **Unopened links in a mid-Phase 4 reply** (seen in issue #36, R5.1). In
   `rn-mid-phase4`, 1 of 3 baseline and 1 of 3 final replies linked pages
@@ -1474,8 +1475,9 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   a second passage that gives away the next part of the answer.
 - **Who can use the notebook.** Saving needs a signed-in viewer with at least
   Contributor access to the page, and the Reader's coach spends the viewer's
-  own Claude usage after asking their permission. People outside the
-  organization can only view the notebook, not save in it.
+  own Claude usage after asking their permission. Since 2026-12-08 the page
+  is shared with the Vanderbilt organization only, so people outside it
+  can't open it.
 - **No live link between the skill and the published notebook.** The skill
   runs in chat and can't read or write the published notebook directly, so
   the two connect through the research log: the student loads it into the
