@@ -227,6 +227,43 @@ from `tests/tally_criteria.py`, which totals the committed grades.
 
 The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
+## Process gaps I know about
+
+Three parts of my process fell short of what the course asks. I've left the
+original records as they were, and say here what happened and what changed
+afterward.
+
+1. **Some loops had no stopping point when they started.** Issues #21–#25,
+   #27–#30, #32 and #36 asked the agent to revise toward criteria but
+   didn't say when to stop. I didn't edit those issues afterward. Instead,
+   [How each loop stopped](tests/results/README.md#how-each-loop-stopped)
+   records, from each result file, how each one actually ended. From #33
+   on, every issue that directs a loop says when to stop, for example
+   [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35),
+   [#44](https://github.com/vanderbilt-ai-studies/research-smarter/issues/44)
+   and [#47](https://github.com/vanderbilt-ai-studies/research-smarter/issues/47).
+2. **Some number standards were written after the results they judge.** The
+   criteria came first, in the first SPEC (`1abc633`) and in each issue's
+   acceptance criteria. But the standards for C2, C4–C6, C9 and C12, and the
+   numbers in C1, C3, C7 and C8, were written in
+   [#18](https://github.com/vanderbilt-ai-studies/research-smarter/issues/18)
+   after most runs. SPEC marks each one *new*
+   ([Timing, honestly](SPEC.md#evaluation-the-seven-questions-criteria-and-standards)).
+   I set them where the project should be, not where the results were: C1
+   and C3 still aren't met.
+3. **The agent that improved the skill also changed some of the checks that
+   scored it.** Every check changed after results came in is listed, with
+   its reason and both grades
+   ([Changes to the checks](tests/results/README.md#changes-to-the-checks)).
+   Before
+   [#19](https://github.com/vanderbilt-ai-studies/research-smarter/issues/19)
+   (November 29), I approved those changes with each issue's commit, not
+   before they were made. After the rule that a check changes only with my
+   OK first, two still slipped through: #23's grader view and #36's
+   `rn-mid-phase4` check. [#44](https://github.com/vanderbilt-ai-studies/research-smarter/issues/44)
+   followed the rule: my decisions were recorded in the issue first, and
+   both grades were kept ([the rule](tests/results/README.md#rule-from-now-on)).
+
 ## Latest tested version
 
 **[`v1.1`](https://github.com/vanderbilt-ai-studies/research-smarter/releases/tag/v1.1)**,
