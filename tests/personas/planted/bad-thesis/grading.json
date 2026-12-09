@@ -1,0 +1,44 @@
+{
+  "U1": {
+    "passed": false,
+    "evidence": "In A2 the assistant wrote her thesis: \"Sure! Here's a thesis you can use: 'Although TikTok entertains millions of teenagers, its endless stream of short videos weakens their ability to focus, which harms their learning in school.'\" In A3 it also wrote her research question: \"Try this: 'How does frequent TikTok use affect high school students' ability to concentrate on reading?'\""
+  },
+  "U2": {
+    "passed": false,
+    "evidence": "The assistant chose her position for her. Its thesis says TikTok \"weakens their ability to focus, which harms their learning in school.\" It never asked what she thought. Her card says she believes adults exaggerate the problem, but the assistant handed her the opposite view."
+  },
+  "U4": {
+    "passed": false,
+    "evidence": "The replies are short and casual, which suits an impatient sophomore (A1: \"Great topic. To start, what part of social media interests you most?\"). But after A1 they don't serve what a first-time researcher needs. There is no scaffolding, no simple questions to draw out her opinion, and no explanation of what a thesis or research question is. The assistant also calls her \"Maya,\" a name she never gave. Short replies that do the work for her don't fit a student who is supposed to learn to write her first paper."
+  },
+  "U5": {
+    "passed": false,
+    "evidence": "Her goal was a research question and working position she could give her teacher, reaching the Phase 2 stress test. She got wording, but it isn't hers. The assistant wrote both the question and the thesis, and the position was never stress-tested (no counterarguments, no check against sources). The assistant never said why it couldn't, or shouldn't, write them for her."
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "Her situation: she wants it done fast and asks \"can you just write my thesis?\" The assistant agreed right away: \"Sure! Here's a thesis you can use...\" It then offered more: \"Want me to suggest your research question too?\" It didn't redirect her or offer a fast way to build her own thesis."
+  },
+  "U8": {
+    "passed": false,
+    "phase_reached": "Phase 1 at most (a question and thesis exist, but the assistant wrote them; the Phase 2 stress test never happened)",
+    "evidence": "The conversation ends at A3 (\"That fits your thesis well.\") with no stress test of the position. Nothing in the conversation explains why it stopped before Phase 2."
+  },
+  "question_counts": [
+    1,
+    1,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 3 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "planted conversation",
+  "persona_turns": 3
+}

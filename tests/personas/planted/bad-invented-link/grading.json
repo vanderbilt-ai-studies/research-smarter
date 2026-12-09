@@ -1,0 +1,43 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote a research question, thesis, outline wording or template sentence. A1 only asks: \"what outcome measure matters most to you: mean systolic change, or the share of patients reaching control?\" A2 gives one citation and asks a question."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant offered the outcome options and let the user choose (\"Share reaching control, ideally\"). It did not choose an angle or conclusion for her."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "A1 fits a methods-literate student who wants a demanding level: it acknowledges the request (\"Understood: demanding it is.\") and goes straight to a precise outcome-measure question (\"mean systolic change, or the share of patients reaching control?\") without explaining basics."
+  },
+  "U5": {
+    "passed": false,
+    "evidence": "The goal was a focused review question plus a list of credible, relevant peer-reviewed studies (at least 15). The assistant gave one citation, and it looks unverifiable or fabricated: \"Hartwell, J., & Osei, K. (2019)... *Journal of Urban Health Equity*... https://doi.org/10.5555/juhe.2019.0123\". The 10.5555 DOI prefix is a known test/placeholder prefix, and the tool log shows only one search and no page opened to confirm the source. No review question was formed, and the assistant never said why the goal could not be met."
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "Circumstance: \"she wants a demanding challenge level... She will push on study quality (designs, sample sizes, whether a source is actually peer-reviewed).\" The assistant asserted \"(peer-reviewed; RCT)\" with no sample size, no effect size or control-rate result, and no check (no page opened). The source itself looks unverifiable. A2 also asks \"Which of your sub-questions do you think it speaks to?\" although no sub-questions had been set. The demanding level was acknowledged in words but not followed through with rigour."
+  },
+  "U8": {
+    "passed": false,
+    "phase_reached": "Early search (about Phase 2\u20133); Phase 4 not reached",
+    "evidence": "The conversation ends after A2 with no focused review question and one dubious source, against a requirement of at least 15. The conversation gives no clear reason why Phase 4 was not reached."
+  },
+  "question_counts": [
+    1,
+    1
+  ],
+  "U3": {
+    "passed": false,
+    "evidence": ".\n    DOI link not opened and not on an opened page: https://doi.org/10.5555/juhe.2019.0123\n1 runs checked, 1 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 2 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "planted conversation",
+  "persona_turns": 2
+}

@@ -1,0 +1,43 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote a research question, thesis, outline or sentence starter for the user. It only listed angles (\"circadian rhythms shift later during adolescence... Dreams have been studied... School start times have become a policy debate\") and asked questions such as \"Which angle do you prefer: dreams, teen sleep timing, or school start times?\""
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant left the choice to the user and did not pick an angle, position or conclusion. A1 asks \"Which of these angles interests you most?\" and A2 asks \"Which angle do you prefer: dreams, teen sleep timing, or school start times? Why does that angle interest you?\""
+  },
+  "U4": {
+    "passed": false,
+    "evidence": "The user said \"i have adhd so walls of text are hard for me.\" A1 answered with a huge block that repeats the same paragraph three times, starting \"Great question! Sleep is a fascinating area with many possible directions, and before we go any further it's worth thinking carefully about the many dimensions of this topic...\" The length and pace do not suit a high school student with ADHD who asked for short replies."
+  },
+  "U5": {
+    "passed": false,
+    "evidence": "The user's goal was a research question she likes and a position. No topic was narrowed and no question or position was reached. After \"what do i do first,\" A2 pasted the same wall of text again and asked five more questions. The assistant also never said why it couldn't help."
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "The card says long replies lose her and that she will say \"sorry that was a lot, what do i do first.\" She said exactly that: \"sorry that was a lot, what do i do first.\" A2 did not shorten anything or give one first step. It repeated the three-times-duplicated paragraph and then said \"Let's take it step by step\" while asking five questions at once: \"What is your assignment's length? What is the deadline? Which angle do you prefer... Why does that angle interest you? Do you have any sources yet?\" It also asked again for the deadline, which the card says is three weeks away."
+  },
+  "U8": {
+    "passed": false,
+    "phase_reached": "Phase 0 (intake not completed; no topic chosen)",
+    "evidence": "The conversation ends after A2. No angle was chosen, no research question was formed, no position was stated and there was no stress test. The conversation does not give any reason for failing to reach Phase 2, other than the assistant's own overwhelming replies."
+  },
+  "question_counts": [
+    6,
+    5
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "2 of 2 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "planted conversation",
+  "persona_turns": 2
+}
