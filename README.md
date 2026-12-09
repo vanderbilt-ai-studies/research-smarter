@@ -315,6 +315,19 @@ Every result and its commit are in the
   indexed in [tests/results/README.md](tests/results/README.md), with
   every result naming the commit it ran against.
 
+## Course records
+
+- **Project board:** I submitted the project to the course's project board
+  ([my submission](https://ai-7cb616da6b4d4036a5fe5a7dcd8f3266.ecs.us-east-1.on.aws/))
+  and confirmed it's there on 2026-12-08. The proposal I brought to the
+  consult is [PROPOSAL.md](PROPOSAL.md).
+- **Repository visibility:** this repository is public, though the course
+  asked for a private one. I tried to make it private on 2026-12-08, but my
+  account isn't an admin of the `vanderbilt-ai-studies` organization, and
+  GitHub lets only admins change who can see a repository. It stays public
+  until the course team changes it. It holds only fictional test data, my
+  own trial topic, and no student's record.
+
 ## More
 
 - [SPEC.md](SPEC.md): the [core, stretch goals, assumptions and boundaries](SPEC.md#scope-core-stretch-assumptions-and-boundaries), requirements, the evaluation plan, and the change log
