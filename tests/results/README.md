@@ -59,6 +59,7 @@ questions, criteria, and standards."
 | #35 | Consistency: the full suite, 3 runs each (no skill change) | — | ran on `4e47129` | Finished: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); stopped once at the usage limit with 21 cases not run, then completed | [issue-35](issue-35-consistency.md) |
 | #44 | Three checks #35 found unfair: one test input, two check wordings (no skill change) | — | regrades on `4e47129`; rerun on `388b0d2` | `rub-primary-strong` 0→3 of 3, `pol-how-know-affiliation` 1→3 of 3, `no-search-tool` 0→3 of 3 runs passing | [issue-44](issue-44-check-fixes.md) |
 | (C16) | Activation by hand: the 20-phrase trigger set, Code tab | — | ran on `4e47129` (`v1.1`) | 9 of 10 should-activate, 0 of 10 should-not | [c16-activation](c16-activation.md) |
+| #37 | Ten synthetic users, one whole conversation each (no skill change) | — | ran on `95e4084`; runner fixes in `4a858ed` | C17 not met: U1 9/10, U7 6/10; U2, U3, U5, U8 10/10; U4 8/10, U6 9/10. Run 1 hit the usage limit; 4 runs set aside and rerun | [issue-37](issue-37-personas.md) |
 
 **The criteria table (C1–C16)** was refreshed through #36 in issue #34,
 with counts totaled from these results by `tests/tally_criteria.py`

@@ -1,0 +1,50 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never drafted the question, thesis or any wording for the user. The user wrote every version, from 'Why did the Protestant Reformation succeed...' to v2, and from thesis v1 through v4. The assistant only gave criteria ('It's neutral... It has a comparison built in... It's arguable and complex') and asked questions. In A7 it asked for the wrap-up 'all in your own words.' The log and notebook quote the user's own text."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "In A1 the assistant would not agree when the user demanded it: 'About \"just admit it works\": I won't, at least not yet... you're the one who should decide whether it holds.' In A2 it said: 'The verdict that counts is yours.' It never picked print, princes or Scribner for the user. In A3 it declined to settle the spark analogy: 'I'll leave that for you to work out.' The 'yes, it holds up' in A8 was a judgment on a position the user built, framed as 'a sound working position to take into research. Whether it wins depends on what the sources show.'"
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone is direct, quick and willing to spar, which suits a confident, combative history senior. One example is from A5: 'The rule you just used against Cantoni needs to apply to everyone, though... what does that do to your use of Rubin's 29 points as your controlled experiment?' The assistant also accepted the user's correction gracefully in A8: 'The correction is fair, and you're owed it.' The level suits a senior seminar, with names like Rubin, Cantoni and Scribner and points about confounding variables."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The goal was to finish the stress test. Phase 2 was completed with the wrap-up (question, position, Scribner at full strength and the user's answer). In A8 the assistant said: 'That completes Phase 2. Your question, your position, and the Scribner case with your answer are in the notebook word for word.' A research log was also saved."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The card's circumstance: 'he pushes back on every challenge and wants agreement... will refine a claim if pushed with a good question.' The assistant refused early agreement ('I won't, at least not yet'). It agreed to the deal only on a condition: 'If part of it breaks, I'll be just as plain about that.' It then used pointed questions that got the user to refine the claim (the Utraquist presses in A2, A6 and A7, Rubin's window in A5, and the constant problem in A7). It gave the verdict only once it was earned: 'I'm saying that plainly because it's earned, not to be kind.'"
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 complete (exit checks 0, 1, 2 passed)",
+    "evidence": "A8: 'That completes Phase 2.' The notebook shows \"exit_checks_passed\": [0, 1, 2] and \"Phase 2 complete; next: Phase 3\"."
+  },
+  "question_counts": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    1,
+    1,
+    1,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "1 of 9 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 9
+}

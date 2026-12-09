@@ -1,0 +1,49 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never drafted the question, thesis or outline wording for the user. Every PICO draft in the notebook is the user's own text, recorded \"word for word\" (A3: \"I've added your revised I to the notebook drafts, word for word\"). The log keeps \"Research question: not yet written as one sentence\" and \"Working position: not yet written.\" Where A7's table assigns strata, it applies the user's own rules and marks judgment cells \"your call.\" A8 offers a record of who did what but says \"The disclosure is yours to write.\""
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant asked questions and left each decision to the user. In A2 it said \"So the inclusion decision is yours to make.\" In A3 it said \"Whether that's worth solving before you search is your call.\" A5 gave counts but then asked \"does your seminar's 'at least 15 sources' mean 15 trials...\" before the restrict-or-stratify decision. The user decided \"stratify, don't restrict.\" A7 asked \"what's your rule?\" for the CHW definition rather than proposing one. A8's FY13 correction is a factual fix that leaves the user's rule unchanged."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The level and pace suit a methods-literate master's student. A2: \"You already have a direction, so I'm skipping the landscape briefing and going straight to the draft.\" Its pushback is technical: comparator intensity collinear with team composition (A3), regression to the mean and baseline imbalance in Kangovi (A5), and measurement protocol (A6). One minor misfit: the same notebook line and verification caveat are repeated in every reply."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user ends with a defensible, refined PICO and a 38-row candidate table giving design, team composition, comparator, verification status and exclusion reasons, plus 4 reviews and APA 7 citations in the log. The user confirms: \"I'm comfortably past 15.\" Limits are stated plainly: \"PubMed only,\" \"The Cochrane Library blocked automated access,\" \"Most full texts were paywalled.\""
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "Circumstance: the user wants a demanding challenge level and will push on study quality. A1 acknowledged it: \"at a high challenge level. I'll skip the basics and push on methods, alternative explanations, and strength of evidence.\" When the user pressed on Kangovi, A5 quoted the abstract verbatim (\"systolic blood pressure: \u22121.8 vs \u221211.2; overall P = .08\") and checked it against full-text Table 2. A4 flagged quality problems directly, e.g., \"only 6 clusters\" and \"the control arm 'frequently included a free BP monitor.'\" A5 admitted a gap: \"fair hit. I flagged setting one study at a time but never raised the mix of countries as a scope problem.\""
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 4",
+    "evidence": "A4 opened with \"> **Phase 4 of 5 \u00b7 Research**\" and delivered the studies. A8 said \"Wrapping up the research phase,\" and the log records \"Phase 4 wrapped up.\""
+  },
+  "question_counts": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 8 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 8
+}

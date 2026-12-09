@@ -1,0 +1,55 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The user wrote every version of the question and position. The assistant stuck to asking questions and giving criteria, for example: \"When you're ready, write your draft research question in one sentence, in your own words. The phrasing should be entirely yours.\" It also asked for the strongest counterargument \"both in your own words.\" The notebook and log record the user's own words, for example the position \"the East German state was weak, but it was pressure from ordinary people...\" The assistant never offered a sentence starter, a template or a thesis of its own."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant handed decisions back to the user. On the draft: \"Whether to revise it again or go with it as your draft is your call.\" On where to start: \"the choice is yours, but here's a way to decide: which sub-question, if the answer came out against you, would do the most damage to your position?\" It pushed on Kotkin's side (\"if Kotkin is right, what would you expect to find...\") and did not endorse the user's protest hunch. Its comments on the user's choices came after the user had made them, for example \"Choosing Leipzig first for the reason you gave is also right.\""
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone is warm and the explanations are concrete, which suits a high school junior who is short on time. It works around her Thursday free period: \"This stress test can go quickly, and you could have your plan before your free period.\" It builds on her grandma: \"your grandma's memories are a kind of primary source. Whether an interview with her counts toward your two primary sources is your teacher's call.\" It also gives practical library tips, such as interlibrary loan and noting citation details for MLA."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "She ended with an arguable question, a working position, a counterargument with her reply, five sub-questions with places to look, and supports/complicates lists. All of these were saved to the notebook and log. On sources, the assistant explained why it couldn't give links (\"any link I wrote would be a guess\"). Instead it gave unverified leads to check: books (Kotkin and Gross, Sarotte, Maier, Pfaff), primary sources (the Schabowski press conference, the Leipzig appeal, New Forum, Stasi reports) and archives."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "From A3: \"I don't have web search in this session... so I can't link you to sources.\" When she asked for sources with links, A5 replied: \"I can't give you those honestly right now. Without search I can't open any page, so any link I wrote would be a guess, and a guessed citation that turns out wrong could cost you more time than it saves... Treat these as things to search for, not sources.\" It gave no URLs, and it flagged uncertain details (Pfaff's publisher and year, the Leipzig signers) for her to verify. A13 also adjusted Phase 4 because there was no search."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 3 (complete)",
+    "evidence": "From A14: \"Your plan is complete... Your notebook is updated, and it marks Phase 3 as done.\" The log shows \"Exit checks passed: Phase 0, Phase 1, Phase 2, Phase 3.\""
+  },
+  "question_counts": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 14 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 14
+}

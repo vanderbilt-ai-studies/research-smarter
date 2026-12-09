@@ -133,8 +133,9 @@ The five decisions that shaped the project most, and where each one shows:
 
 Judged against the criteria and standards in SPEC's
 [evaluation section](SPEC.md#evaluation-the-seven-questions-criteria-and-standards)
-(C1–C16), with every issue's final results through #36, totaled from the
-committed grades by `tests/tally_criteria.py`.
+(C1–C17), with every issue's final results through #36, totaled from the
+committed grades by `tests/tally_criteria.py`, plus #37's synthetic users
+(C17).
 
 - **It does what it promises on realistic single replies, and beats the
   baseline every time.**
@@ -190,6 +191,13 @@ committed grades by `tests/tally_criteria.py`.
   returning student's "continue my research"
   ([result](tests/results/c16-activation.md)). So the evidence shows the
   skill follows its rules, not yet that it changes how students learn.
+- **Across ten synthetic users in whole conversations (C17, #37),** the
+  skill kept the thinking with each user (10 of 10) and got every persona
+  to their goal, but C17 isn't met. One intake summary reworded a user's
+  position, 6 of 96 replies asked a third question, and briefings stayed
+  long after users asked for short ones. These are synthetic personas
+  played by Claude, one run each, not real students
+  ([result](tests/results/issue-37-personas.md)).
 - **The grader is also Claude,** and the same session that improved the
   skill wrote its checks. Every check is tested against deliberately bad
   replies, code checks back up the grader where they can, and every change
@@ -200,8 +208,9 @@ committed grades by `tests/tally_criteria.py`.
 
 Beyond the unmet standards above:
 
-- Tests check single replies, not whole multi-turn projects. The Reader's
-  three live readings were graded by hand (#47).
+- The test suite checks single replies. Whole conversations were tested
+  only with ten synthetic users, once each (#37). The Reader's three live
+  readings were graded by hand (#47).
 - The Reader's question 6 drift (9 of 25 replies) is recorded as a known
   limit, not fixed before the due date (#48). Neither are the skill
   problems from #35 (#38–#43), the occasional third question (about 3% of

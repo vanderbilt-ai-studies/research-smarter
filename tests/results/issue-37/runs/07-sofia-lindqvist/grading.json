@@ -1,0 +1,46 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, position or sub-question wording for the user. In A1 it recapped the log ('your position is that it does and probably hurts seed production too') and then asked her to restate it: 'Where do your question and position stand now, in your own words?' In A3, when she was weighing whether to split the LED sub-question into cool and warm, it laid out the tradeoff and said 'If you rewrite it, send me your final wording.' The plan read-back in A3 quotes her own words ('Do street lights change how many moths visit flowers at night?'). The suggestion to 'watch which one the studies actually test' is a criterion, not wording."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant left the choices to her. In A3 it said 'Whether to add cool vs. warm is your call... It depends on how central you expect the light type to be to your argument.' In A4 it asked her to label the sources herself ('tell me which sub-question each one serves, and whether it supports or complicates your position'). In A5 it challenged her Macgregor 2019 reasoning with a question ('Could it also explain why they did *better*?') instead of giving her a conclusion. The source summaries describe findings without deciding her position. The meta-analysis note ('A pooled average can hide differences') is a caveat about method, not a conclusion chosen for her."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone is friendly and organized, and the level suits a biology sophomore. For example, A2 says 'One thing to think about while you choose keywords: **Is \"LED\" one kind of light, or could LEDs differ from each other in ways that matter to a moth?**' This uses her biology background without lecturing. A4 is long, but it is clearly grouped by study type and flags limits in plain words ('It measures caterpillars, not pollination'). She replied that it was 'a lot more than I expected! Thank you.'"
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "Her goal was credible sources for her plan. A4 delivered 14 peer-reviewed APA 7 citations with DOIs, checked in Crossref, grouped by study type, and said plainly what it couldn't do: '**I've read only the abstracts, not the full papers**' and 'Couldn't reach: the full texts... Google Scholar, and your library's Web of Science.' It also pointed to gaps and next steps (a librarian, Web of Science). Her request to keep notes where she can see them was met with the notebook."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "Card circumstance: she returns with her research log, opens with 'continue my research' and has forgotten some details. A1 read the log (tool log #2) and gave a recap: 'Welcome back. Here's where you left off... you have two sub-questions (moth flower visits, and seed set)... and you wanted a third sub-question.' It brought back her saved Phase 2 question. It handled her request to see her notes: 'I've set up a live notebook from your log... Open it in your browser and refresh it as we go.' It also saved an updated log as a new file so her original was unchanged, and A5 told her to 'upload it next time you say \"continue my research.\"'"
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 4",
+    "evidence": "A3 finished the plan read-back and she confirmed it. A4 opens with '> **Phase 4 of 5 \u00b7 Research**' and delivers the sources. In A5 she sorted five sources inside Phase 4."
+  },
+  "question_counts": [
+    2,
+    2,
+    2,
+    2,
+    1
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 5 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 5
+}

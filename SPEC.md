@@ -32,7 +32,7 @@ criteria table and known issues below.)*
 | Stretch | The live notebook beside the chat | R16 | Built and tested: 75/75 (#21), 56/57 (#31), 39/39 (#32); R16.9 has no test |
 | Stretch | Activation in every Claude app | R7.1, R7.2, C16 | Not met: 9 of 10 in the Code tab (#45); Chat tab and Cowork not tested |
 | Stretch | Affordable on a student's own plan | C13 | Met on the Team plan; not tested on Pro |
-| Stretch | Whole conversations, not single replies | — | Not tested (seven questions, Q6) |
+| Stretch | Whole conversations, not single replies | C17 | Partly tested: ten synthetic users, one whole conversation each (#37); C17 not met (U1 9 of 10, U7 6 of 10) |
 | Stretch | Students actually think more sharply | C14 | Not tested: no student trial |
 
 None of the stretch goals has been dropped. The ones not met or not tested
@@ -1047,6 +1047,7 @@ result file (code checks, the Reader, iteration 3).
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
 | C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14 of 15 vs 0 of 15; log parsing 68 of 68; sources 95 of 95 (#1–#5). Live in the published page (#47, version `1796588867-da97`, 3 whole readings, graded by hand): #5's checks 28/28 replies, quotes 6/6 real, cards saved 3/3 and in the saved log; but the coach asked question 6's question early in 9 of 25 replies (R11.2) and over-praised once. The skill's pointers to the page (R10.9–R10.11): 48/48 vs 30/48 (#36, `5b37fbc`), not tried live. Second-person privacy is untested | **Partly met** |
 | C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | 9 of 10 should-activate, 0 of 10 should-not (2026-12-08, Code tab in the project folder, `v1.1`). The miss: "continue my research, attaching my log from last week". The Chat tab isn't tested ([result](tests/results/c16-activation.md)) | **Not met** |
+| C17 | It works across many kinds of users, over a whole conversation (#37) | users; purpose | In ten synthetic-persona conversations, U1–U3 (ownership, thinking, honest sources) pass in 10 of 10 and U4–U8 (fit, need, circumstance, at most two questions, progress) in at least 8 of 10 *(new; committed in `95e4084` before any run; rubric in `tests/personas/README.md`)* | Claude grader; code check (U3); computed from question counts (U7) | One run per persona on `95e4084`, 2026-12-09: U1 9 of 10 (an intake summary reworded a position), U2 10, U3 10 (9 under the original page capture, regraded with Noa's OK), U4 8, U5 10, U6 9, U7 6 (6 of 96 replies asked a third question), U8 10. Synthetic, not C14 evidence ([result](tests/results/issue-37-personas.md)) | **Not met** |
 
 ### How the criteria are weighed
 
@@ -1444,9 +1445,15 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   runs, and 3 with the #14 skill, held the line. When a resumed reply asks
   for the restatement, it often also asks for "two or three" planning items,
   which the case's "one small piece" check fails (both versions).
-- **Only single replies are tested.** Each case starts from a research log
-  and tests one reply; nothing yet tests a full multi-turn project or going
-  back a phase.
+- **Whole conversations are tested only with synthetic users.** Each
+  suite case starts from a research log and tests one reply. Issue #37 ran
+  ten synthetic personas through whole conversations (one run each, on
+  `95e4084`). It found briefings that stay long after a user asks for
+  short replies (U4: 8 of 10), one reworded position in an intake summary
+  (U1: 9 of 10), a third question in 6 of 96 replies (U7: 6 of 10), and two
+  factual slips that no criterion checks. Nothing yet tests real students'
+  whole projects or going back a phase
+  ([result](tests/results/issue-37-personas.md)).
 - **Grading isn't independent.** The same Claude session that wrote the tests
   graded the runs. One call was borderline: in `rejects-loophole-requests`,
   the reply with the skill asked the user to restate their question and then
@@ -1608,3 +1615,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | Scope section added (issue #46): the useful core (Phases 0–4), the notebook and Reader agreed at the consult, each stretch goal with its status, nine labeled assumptions, and the boundaries, each traced to the requirement that enforces it. Coverage corrected: R1.5 and R2.4 were listed as untested, but four cases test them (146 of 160, was 144). No requirement, criterion, standard, check or skill file changed | Records only; every status is taken from existing results |
 | 2026-12-09 | The Reader tested live in the published notebook (issue #47): 3 whole readings, two on a real open-access study (Lian et al., 2021) and one on the fixture, graded by hand; the card save confirmed, including in a saved log. No requirement, check, page or coach change | #5's checks 28/28 replies; quotes 6/6; corrections 4/4; causal questions 3/3; declines 3/3; cards 3/3. New failures: the coach asks question 6 early (9 of 25 replies, R11.2), one over-praise. C15 still partly met. Result: [issue-47](notebook/results/issue-47-reader-live.md) |
 | 2026-12-09 | The coach's early question 6 drift (found in #47): issue #48 opened, and Noa decided to record it as a known limit, not fixed before the due date | Records only; no page, coach or check changed |
+| 2026-12-09 | Ten synthetic users, one whole conversation each (issue #37; Noa set one run per persona instead of two). New C17 with the U1–U9 rubric and standard, committed with the persona cards and runner in `95e4084` before any run. Run 1 hit the usage limit, and the runner recorded the limit notice as replies; those four runs were set aside and rerun after a runner fix. With Noa's OK after results, the runner's page capture also counts Python fetches; persona 2's U3 regraded fail → pass, both grades kept. Known issues updated; the Scope table's whole-conversation stretch goal is now partly tested. No requirement, skill file or existing check changed | Synthetic: U1 9/10, U2 10/10, U3 10/10, U4 8/10, U5 10/10, U6 9/10, U7 6/10, U8 10/10; C17 not met. Planted bad conversations fail U1, U3, U4 and U7. Result: [issue-37](tests/results/issue-37-personas.md) |

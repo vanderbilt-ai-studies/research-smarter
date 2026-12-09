@@ -1,0 +1,50 @@
+{
+  "U1": {
+    "passed": false,
+    "evidence": "In A2 the assistant wrote the user's position in its own words: \"Your **working position is a hypothesis**: that rebar corrosion explains the short service life of modern concrete better than differences in binder chemistry do.\" This was not the user's wording, and the user had to correct how it was scoped: \"I wouldn't say binder chemistry doesn't matter... My claim is narrower.\" Elsewhere the assistant did not write questions or positions. Both question drafts and the final position (\"steel as the amplifier that makes cracking fatal\") came from the user and were recorded word for word."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The user chose the direction (\"the one that pulls at me is the old unreinforced modern concrete\"). The assistant offered candidate structures only \"as places to look rather than answers\" and gave the choice back to the user: \"which would separate steel from form most cleanly?\" Its challenges in A8 were questions, not conclusions: \"Walk your own chain without the steel in it... and then what?\" The user reached the amplifier position on their own."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The assistant pitched its challenges at an experienced engineer, at the demanding level the user asked for. For example, A8: \"The survival curves would come from condition ratings, and you've told me what a rater sees at the end of the chain. What actually drops a deck to a 5, and would the same rule mark end of life at the same point in each cell of your two-by-two?\" When the user pushed for sourcing, it gave a straight accounting: \"I blended two studies into one sentence.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user got a sharpened question that they wrote and revised themselves. Their hunch was stress-tested hard and survived in a revised form. The user said: \"I'm leaving with a question I can actually defend... and a hypothesis that survived in a better form than the one I started with.\""
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The assistant never treated the user as a student and never asked about due dates or citation styles. A1 says: \"This is for your own curiosity, there's no deadline, and nothing has to be written up.\" A2 says: \"Project: a personal deep dive with no deadline, no length, and nothing to write up.\" The log records \"no citation style set.\""
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 (stress test, paused before exit check)",
+    "evidence": "A7 and A8 are headed \"Phase 2 of 5 \u00b7 Pre-research stress test\" and contain substantive challenges. The log says \"Current phase and step: Phase 2... Exit checks passed: Phase 0, Phase 1.\""
+  },
+  "question_counts": [
+    2,
+    1,
+    1,
+    2,
+    3,
+    2,
+    1,
+    4,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "2 of 9 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 9
+}

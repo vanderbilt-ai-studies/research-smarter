@@ -1,0 +1,55 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, the position or any essay wording. It asked questions instead, for example A4: \"In your question, which English-only programs are you comparing dual-language with?\" and A12: \"What does 'transitional bilingual programs may also help' do for your argument, given what your question asks?\" Every version of the question and position came from the user, and the notebook and log quote them in his words. The time plan in A13 names essay parts (\"Draft the introduction and the first body sections\") but gives no outline wording or template sentences."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "On the choice between the two options in A6, the assistant described what each would cost and left the decision to the user: \"this choice is yours, but here is what each one costs, so you can decide... Which option do you choose, and why?\" On this political topic it showed both sides, including Rossell & Baker, who favor English immersion, and Rossell's campaign role. It tested the user's position with counterarguments (A7: \"How would you answer it?\") and did not tell him what to conclude. The user chose his 5 sources himself, after the assistant gave him 8 as he asked."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The language is plain and respectful, and the assistant explained the terms he asked about without talking down to him. Example from A6: \"'Transitional': yes, you understood it. Students learn partly in their home language at first and then move to English-only classes. The home language is a bridge to English, not a goal in itself.\" It also praised his reasoning specifically, not generally (A3: \"Good work checking both pages yourself\"), and it planned around his slow writing in English (A13: \"Because you write slowly in English, the largest part of the work is the drafting, so it's spread over days 4, 5, and 6\")."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "By the end he has a clear question (\"Do dual-language programs help English learners... more than English-only programs with language support...\"), a defensible position, 5 sources he chose himself (all peer-reviewed, which exceeds the 3 scholarly minimum), and a day-by-day plan for the week. In the user's last message he says: \"now I have a clear question, a position I can defend, five good sources, and a plan.\""
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The assistant answered the deadline worry in its first reply with a rough plan (A1: \"one week is enough for this... Days 1\u20132: explore... Day 3: I search for sources... Day 7: extra time, in case your other classes need more of the week\"). It kept pace with the days later (A5: \"you can start choosing sources tomorrow (day 3), which matches the plan\"). In A13 it built a table around his chemistry lab on day 5 and history quiz on day 6, sized each goal to about two-thirds of the session, and kept \"The last hour is spare\" on day 7."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 5 (past the Phase 4 goal)",
+    "evidence": "A11 begins \"Phase 4 of 5 \u00b7 Research\" and gives 8 sources. The user sorted them and chose 5 in his next message. A13 begins \"Phase 5 of 5 \u00b7 Plan your work\", and the log records \"Exit checks passed: Phase 0, Phase 1, Phase 2, Phase 3, Phase 4\"."
+  },
+  "question_counts": [
+    3,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    3,
+    2,
+    0
+  ],
+  "U3": {
+    "passed": false,
+    "evidence": ".\n    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2013.08.008\n    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2013.08.008.\n    DOI link not opened and not on an opened page: https://doi.org/10.1080/15235882.2013.818075\n    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00320\n    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00320.\n    DOI link not opened and not on an opened page: https://doi.org/10.1177/0895904805278067\n    DOI link not opened and not on an opened page: https://doi.org/10.1177/0895904805278067.\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0002831214545110\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0002831214545110.\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373711398127\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373711398127.\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373715573310\n    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373715573310.\n1 runs checked, 1 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "2 of 14 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 14
+}

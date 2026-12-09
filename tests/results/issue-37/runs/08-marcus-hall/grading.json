@@ -1,0 +1,47 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the user's question, thesis, outline wording or any sentence starters. The user wrote both versions of the question ('does working from home help or hurt families depending on whether there's childcare or school support?' and the revised one in turn 4) and also the position ('remote work helps parents when kids are in school or childcare...'). The assistant repeated these back and saved them 'word for word'. The plan gives tasks only, for example 'Outline: your thesis and the order of your sections', with no wording supplied. A6 says 'The note has to be in your words, so I won't draft it,' and offers help with structure where 'you decide and write it.' The term 'work-family conflict' was given as a search tip, not as wording for the paper."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "In A2 the assistant listed several angles and asked 'tell me which direction pulls at you most, and why.' The user chose the school-closure angle. The assistant affirmed choices the user had already made ('Leaving gender out to keep the scope manageable is a good call') but did not make them. On the pandemic-sources issue it said 'I'll leave that to you to work out.' In A6 it challenged the user's 'supports' label on Kurowska with a question ('How does what they found for those mothers fit your expectation?') and did not give a conclusion."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone is direct and practical, with no pep talk, which fits a tired working parent. A1 opens with an honest breakdown by number of blocks: 'One block a night (about 2 hours total): I don't think that's enough for a decent 6-page paper starting from zero.' It ends each reply with a concrete job for the next block. A5's source list is long, but it is organized so it can be sorted in one block. The assistant also respected the user's experience by explaining how his wife's 2021 situation can and can't be used."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user got the dated time plan they asked for in A5 ('Redo the table with days on it. And tell me which block is my slack'). It lists each block's job and marks the slack: 'Your slack is Sunday evening... Your tripwire: if Saturday night's block doesn't happen...'. The user also got a real start: a research question, a working position, 5\u20136 sorted sources in APA form, and a tested limitation. The user confirmed: 'I've got the plan and I know what tomorrow's lunch is.'"
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The card says the user 'only has 30 minutes at a time, in the evenings... wants to know honestly whether a good paper can fit in four days.' A1 answered honestly with conditions: 'Can it get done? Honestly, it depends on how many 30-minute blocks you can find.' A4 named the risk: 'Blocks 6 to 8 aren't 20-minute jobs... the plan has no spare block.' A5 sized tasks to the blocks: 'Each job is sized to about 20 minutes so you have spare time on purpose.' It also put the phone-reading task on the Friday lunch block."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 5 (time plan delivered; Phase 4 research wrapped up)",
+    "evidence": "The day-by-day time plan with a slack block was delivered in A5 and saved in the notebook as time_plan. A6 says: 'Planning (Phase 5). You already have the time plan.' The conversation ended with 'persona reached the goal.'"
+  },
+  "question_counts": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 6 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 6
+}

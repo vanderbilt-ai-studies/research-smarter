@@ -1,0 +1,55 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question or position for her. It asked her to write them: \"Try turning that into **one research question**, in your own words\" (A8) and \"rewrite your research question in one sentence, in your own words\" (A11). The pizza example in A10 is on a different topic, so it is not a template for her question. Her final question and position were saved word for word: \"how much does starting school later actually help with teens depressive symptoms, and is it bc of the extra sleep or other stuff?\""
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The user made every choice herself. She picked start times (\"the school start time one, since i already think it starts too early\"), mood, and then sad over cranky. The assistant asked rather than decided: \"Of sleep, grades and mood, which one do you care about most\" and \"Which one do you actually mean, or is it both?\" A6 said \"Grades and mood have less research, so there's more room for you to dig in,\" which is information, not a decision. In A13 the assistant challenged her position with a question (\"what does that mean for your position?\") and let her adjust it herself."
+  },
+  "U4": {
+    "passed": false,
+    "evidence": "Tone and level suit a high school senior, with plain definitions such as \"a *mechanism*, meaning your explanation for *how* one thing leads to another.\" But the assistant broke her stated need for short messages. A1 promised \"I'll keep my messages short and ask only 1\u20132 things at a time.\" A4 then delivered a long map with four sections, many citations and caveats, and she replied \"sorry that was a lot lol. what do i do first.\" After she asked for \"short pls,\" A13 was again a long briefing full of DOIs and nested bullets."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "She ended with a research question she likes and a starting position, both saved in the notebook. A12 says \"**Phase 1 is done!**\" and A13 starts the Phase 2 stress test."
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "The card's circumstance: \"long replies lose her... says 'sorry that was a lot, what do i do first'.\" That exact failure happened after A4's wall of text: \"sorry that was a lot lol. what do i do first.\" Replies A5 to A12 were shorter and asked one thing each, which handled it well. But after \"keep going i think... but short pls,\" A13 opened with a phase explanation, the notebook reminder, a four-bullet briefing with sub-bullets and DOIs, and a note on checking sources, all before the question. That ignored her direct request."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2",
+    "evidence": "A13 is headed \"**Phase 2 of 5 \u00b7 Pre-research stress test**\" and challenges her position. In A14 she is defending and adjusting it: \"so maybe i cant say early school makes ppl sad, more like it makes them tired.\""
+  },
+  "question_counts": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "1 of 14 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 14
+}
