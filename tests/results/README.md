@@ -70,6 +70,9 @@ with counts totaled from these results by `tests/tally_criteria.py`
 - **The notebook and Reader:** issues #1–#5, in
   [`notebook/results/`](../../notebook/results/), committed as `aa72a56`
   (#1), `0a9be4e` (#2), `3d403e5` (#3), `db34a7e` (#4) and `d26053d` (#5).
+  Issue #47 tested the Reader live on the published page (version
+  `1796588867-da97`, the page as of `6a42096`; repo `c08fe1b`–`8cdbe56`):
+  [`issue-47-reader-live.md`](../../notebook/results/issue-47-reader-live.md).
 
 ## How each loop stopped
 

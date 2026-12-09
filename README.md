@@ -121,7 +121,10 @@ from `tests/tally_criteria.py`, which totals the committed grades.
     cases, for example 79/81 against 56/81 for critical thinking and
     118/120 against 37/120 for the phase openings.
   - **Against plain Claude,** the skill passed 68/68 checks to 31/68, and
-    the Reader's coach 14/15 replies to 0/15.
+    the Reader's coach 14/15 replies to 0/15. Live in the published
+    notebook, three whole readings (one on a real study) passed #5's checks
+    in 28/28 replies and saved their cards, but the coach drifted ahead to
+    question 6 in 9 of 25 replies ([#47](notebook/results/issue-47-reader-live.md)).
   - **The standards met:** nine, covering source quality, political
     balance, question checks, honesty about the AI, the deep search, speed,
     keeping the thinking with the student, and at most two questions per
@@ -175,10 +178,12 @@ from `tests/tally_criteria.py`, which totals the committed grades.
 
 ## Limits
 
-- Tests check single replies, not whole multi-turn projects, and the
-  notebook's Reader was tested on one short fictional article.
+- Tests check single replies, not whole multi-turn projects. The Reader
+  was tested live in three whole readings, graded by hand (#47).
+- The Reader's coach asks the question 6 question (how the article relates
+  to the student's research) too early, in 9 of 25 replies (#47). Not
+  fixed.
 - Not yet confirmed live:
-  - saving a reading card in the notebook
   - privacy against a second person's account (accepted by Noa; the
     stored data didn't show a second person's record, see
     `notebook/results/feasibility.md`)
@@ -242,6 +247,7 @@ Every result and its commit are in the
 | Cornell Library guide; Think. Check. Submit. | What signals make a source credible | Think. Check. Submit. warns against journals promising very fast acceptance, which became a test case ([#15](tests/results/issue-15-credibility-rubric.md)) |
 | Paul & Elder (Foundation for Critical Thinking); WAC Clearinghouse; UVA Library; Princeton PCUR | Critical thinking and critical reading questions | Steel-manning, definitions and implications confirmed; "whose voice is missing" and "scale" weren't, so they're labeled as mine; a Harvard guide blocked access and wasn't used ([#13](tests/results/issue-13-critical-thinking.md)) |
 | A fictional study (`notebook/tests/fixtures/`) | Tests the Reader without copying a real article | Every number in it is invented and documented, so the coach's quotes can be checked exactly |
+| Lian et al. (2021), ["The effect of COVID-19 school closures on adolescent sleep duration"](https://pmc.ncbi.nlm.nih.gov/articles/PMC8353430/) (*BMC Public Health*, CC BY 4.0) | A real, open-access study for the live Reader test: a before-after survey, so it invites a causal misreading | Every passage the coach quoted was found in its text by a script; its full text isn't kept in the repo ([#47](notebook/results/issue-47-reader-live.md)) |
 | The Claude command line (`claude -p`) and a separate Claude grader | Fresh sessions like a real user's, and judgment checks that code can't make | The grader sees only a shortened tool log, so for links a code check that reads the full record decides ([#16](tests/results/issue-16-deep-dive.md)) |
 | OpenAlex and Crossref (used by the skill) | Confirming that papers exist and where they were published | Their JSON writes "/" as "\\/", which caused a bug in my link check; found and fixed ([#17](tests/results/issue-17-unopened-links.md)) |
 
@@ -293,6 +299,8 @@ Every result and its commit are in the
   (`research-smarter/references/`).
 - **pdf.js** (Mozilla, Apache License 2.0), used by the notebook to read
   PDFs.
+- **Lian Q. et al. (2021),** *BMC Public Health*, CC BY 4.0, used as the
+  real article in the live Reader test (#47).
 - **The notebook's fonts:** Inter, IBM Plex Mono and Space Grotesk, served
   by Google Fonts, all under the SIL Open Font License.
 - **The course's `project-proposal` skill**, and Anthropic's

@@ -26,7 +26,7 @@ criteria table and known issues below.)*
 | Part | What it is | Requirements | Status (evidence) |
 |---|---|---|---|
 | **Core** | The skill coaching a project from topic to sources, Phases 0–4, with the student writing every word, doing the thinking, and getting only real, opened, credible sources | R1–R9, R12, R13 | Built and tested on single replies. C2, C4–C10 met; C1, C3 and C11 not met because of rare slips (1 sentence frame; unopened links in #22, #36 and 7 of 393 #35 runs; 98 of 131 cases pass 3 of 3) |
-| **Agreed with the core** (consult, 2026-11-18) | The Research Notebook page: the student's record, the source library, and Read a Source with its coach | R10, R11 | C15 partly met: coach 14 of 15 vs 0 of 15 through the command line (#5); saving a reading card live and second-person privacy unconfirmed (#47 tests it live) |
+| **Agreed with the core** (consult, 2026-11-18) | The Research Notebook page: the student's record, the source library, and Read a Source with its coach | R10, R11 | C15 partly met: coach 14 of 15 vs 0 of 15 through the command line (#5); live, 3 whole readings saved their cards, but the coach drifts to question 6 early (#47); second-person privacy untested |
 | Stretch | Phase 5, "Plan your work": time plan, structure, bibliography | R14, R6.5 | Built and tested: 134/135 (#27/#29), 84/84 (#28), 92/96 (#30) |
 | Stretch | Phase 6 and questions to keep in mind | R6.8, R6.9, R15 | Built; R15 tested 74/75 (#26); R6.8 has no test |
 | Stretch | The live notebook beside the chat | R16 | Built and tested: 75/75 (#21), 56/57 (#31), 39/39 (#32); R16.9 has no test |
@@ -1045,7 +1045,7 @@ result file (code checks, the Reader, iteration 3).
 | C12 | Fast enough for a student | users | 90% of coaching replies within 60 seconds; 90% of Phase 4 deep dives within 5 minutes *(new)* | runner timing | coaching: median 20 s, 90% within 54 s; deep searches: median 2.8 min, 90% within 4.3 min (all recorded runs, command line, not the app). Not re-tallied: later runs' times include waits at the usage limit. | Met (command line only) |
 | C13 | Affordable in usage | users (students use their own Claude usage) | A full project through Phase 4, run as one conversation on a Claude Pro plan, finishes without hitting the 5-hour usage limit *(new; reworded 2026-12-08 from "fits within a student's normal usage" so a stranger can check it, before any C13 result)* | app usage card and CLI token counts | One scripted project through Phase 4 (13 messages, `99d0779`): about 8% of a 5-hour window and 2% of the weekly window on the Team plan, no limit hit ([c13-usage](tests/results/c13-usage.md)). A real, longer project will use more | **Met on Team; not tested on Pro** |
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
-| C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14 of 15 vs 0 of 15; log parsing 68 of 68; sources 95 of 95 (#1–#5). The skill's pointers to the page (R10.9–R10.11): 48/48 vs 30/48 (#36, `5b37fbc`), not tried live. Saving a reading card live is unconfirmed; second-person privacy is untested | **Partly met** |
+| C15 | The notebook and Reader work as specified (R10, R11) | consult decision | Every R10 and R11 requirement passes a repeatable test, and the coach beats plain Claude (Section 3, criterion 6) | code tests; Claude grader; Noa by hand | Coach 14 of 15 vs 0 of 15; log parsing 68 of 68; sources 95 of 95 (#1–#5). Live in the published page (#47, version `1796588867-da97`, 3 whole readings, graded by hand): #5's checks 28/28 replies, quotes 6/6 real, cards saved 3/3 and in the saved log; but the coach asked question 6's question early in 9 of 25 replies (R11.2) and over-praised once. The skill's pointers to the page (R10.9–R10.11): 48/48 vs 30/48 (#36, `5b37fbc`), not tried live. Second-person privacy is untested | **Partly met** |
 | C16 | It activates when a student wants to research (R7.1–R7.2) | users | 10 of 10 should-activate phrases and 0 of 10 should-not, by hand in the app (Section 3, criterion 4) | Noa by hand | 9 of 10 should-activate, 0 of 10 should-not (2026-12-08, Code tab in the project folder, `v1.1`). The miss: "continue my research, attaching my log from last week". The Chat tab isn't tested ([result](tests/results/c16-activation.md)) | **Not met** |
 
 ### How the criteria are weighed
@@ -1318,6 +1318,19 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   - Not fixed before the due date; the skill problems are #38–#43, each
     with a decision recorded.
 
+- **The Reader's coach jumps ahead to question 6** (found live in issue
+  #47, R11.2). In all 3 live readings, 9 of the 25 replies before question 6
+  asked how the article relates to the student's research question or
+  position. Also one reply praised a connection the student hadn't made, and
+  2 of 28 pointed at details the student hadn't raised. The command-line
+  tests in #5 saw single replies, so they couldn't show the drift. Not
+  diagnosed or fixed; the coach wasn't changed in #47.
+  [Result](notebook/results/issue-47-reader-live.md).
+- **A Reader card attaches to a source only when the reading starts from
+  that source** (issue #47, R11.10). From a source's Read this source, the
+  save marks it "read closely"; the card itself is in the log's Reading
+  cards section, not shown in the library. From the toolbar, no source is
+  marked.
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
   Not tried live in the Claude app. Since 2026-12-08 the page is shared with
   the whole Vanderbilt organization as Contributor, so students in the
@@ -1592,3 +1605,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | Three checks #35 found unfair, fixed with Noa's decisions recorded first (issue #44): `no-search-tool` no longer allows Bash and the runner blocks it; `rub-primary-strong` check 01 also accepts asking about the source's role first (R13.6); `pol-how-know-affiliation` check 01 also accepts saying the affiliation couldn't be confirmed (R5.22). No requirement or skill file changed. #35's diagnosis corrected from R2.3 to R13.6 | Bad samples fail the new checks and #15's and #12's passing replies still pass. #35's runs regraded: 0→3 and 1→3 of 3; `no-search-tool` rerun: 3 of 3 (was 0). Result: [issue-44](tests/results/issue-44-check-fixes.md) |
 | 2026-12-08 | #35 finished: usage came back before its stopping point, so the same driver ran the 63 missing runs on the same pinned skill (`4e47129`). No skill file, check or test input changed. C11's result, the C1/C3 weighing and known issues updated | 393 of 393 runs: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); code check 7 runs with unopened links. C11 still not met. Result: [issue-35](tests/results/issue-35-consistency.md) |
 | 2026-12-08 | Scope section added (issue #46): the useful core (Phases 0–4), the notebook and Reader agreed at the consult, each stretch goal with its status, nine labeled assumptions, and the boundaries, each traced to the requirement that enforces it. Coverage corrected: R1.5 and R2.4 were listed as untested, but four cases test them (146 of 160, was 144). No requirement, criterion, standard, check or skill file changed | Records only; every status is taken from existing results |
+| 2026-12-09 | The Reader tested live in the published notebook (issue #47): 3 whole readings, two on a real open-access study (Lian et al., 2021) and one on the fixture, graded by hand; the card save confirmed, including in a saved log. No requirement, check, page or coach change | #5's checks 28/28 replies; quotes 6/6; corrections 4/4; causal questions 3/3; declines 3/3; cards 3/3. New failures: the coach asks question 6 early (9 of 25 replies, R11.2), one over-praise. C15 still partly met. Result: [issue-47](notebook/results/issue-47-reader-live.md) |
