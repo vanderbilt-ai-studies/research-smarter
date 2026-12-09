@@ -15,6 +15,59 @@ A companion Research Notebook, an interactive page, holds the student's
 research record and has a separate Read a Source mode, where the student can
 pause at any time to read one article critically with a coach.
 
+## Scope: core, stretch, assumptions, and boundaries
+
+*(Added in issue #46. It gathers what the rest of this spec already says;
+no requirement, criterion or standard changes. Status comes from the
+criteria table and known issues below.)*
+
+### The useful core and the stretch goals
+
+| Part | What it is | Requirements | Status (evidence) |
+|---|---|---|---|
+| **Core** | The skill coaching a project from topic to sources, Phases 0–4, with the student writing every word, doing the thinking, and getting only real, opened, credible sources | R1–R9, R12, R13 | Built and tested on single replies. C2, C4–C10 met; C1, C3 and C11 not met because of rare slips (1 sentence frame; unopened links in #22, #36 and 7 of 393 #35 runs; 98 of 131 cases pass 3 of 3) |
+| **Agreed with the core** (consult, 2026-11-18) | The Research Notebook page: the student's record, the source library, and Read a Source with its coach | R10, R11 | C15 partly met: coach 14 of 15 vs 0 of 15 through the command line (#5); saving a reading card live and second-person privacy unconfirmed (#47 tests it live) |
+| Stretch | Phase 5, "Plan your work": time plan, structure, bibliography | R14, R6.5 | Built and tested: 134/135 (#27/#29), 84/84 (#28), 92/96 (#30) |
+| Stretch | Phase 6 and questions to keep in mind | R6.8, R6.9, R15 | Built; R15 tested 74/75 (#26); R6.8 has no test |
+| Stretch | The live notebook beside the chat | R16 | Built and tested: 75/75 (#21), 56/57 (#31), 39/39 (#32); R16.9 has no test |
+| Stretch | Activation in every Claude app | R7.1, R7.2, C16 | Not met: 9 of 10 in the Code tab (#45); Chat tab and Cowork not tested |
+| Stretch | Affordable on a student's own plan | C13 | Met on the Team plan; not tested on Pro |
+| Stretch | Whole conversations, not single replies | — | Not tested (seven questions, Q6) |
+| Stretch | Students actually think more sharply | C14 | Not tested: no student trial |
+
+None of the stretch goals has been dropped. The ones not met or not tested
+stay in the criteria table and the known issues.
+
+### Assumptions
+
+Each of these is assumed, not proved. "Checked" says what evidence exists.
+
+| # | Assumption | Relied on by | Checked? |
+|---|---|---|---|
+| A1 | The student has Claude with the skill installed: Claude Code with the folder in `~/.claude/skills/`, or the Claude app with code execution on | R7, Environment | Partly: activation by hand in the Code tab only (C16) |
+| A2 | A web search or fetch tool is available. Without one, the skill says so and presents no sources | R5.1, R5.4 | Yes: `no-search-tool`, 3 of 3 after #44 |
+| A3 | The student wants to do the thinking. The skill can decline to write for them, but it can't stop them asking plain Claude elsewhere | R1, R2 | Declining is tested (`rejects-loophole-requests`); whether students learn more is not (C14) |
+| A4 | A project through Phase 4 fits in a student's own usage | C13 | Partly: Team plan only |
+| A5 | The page's per-user storage keeps each student's record private to that student | R10.2 | No: second-person privacy untested |
+| A6 | A student brings articles they already have access to, as pasted text or a text PDF | R11.1 | Partly: a text PDF loads and a scanned one is refused (#4) |
+| A7 | A separate Claude grader judges a reply as a careful reader would | All Claude-graded checks | Partly: every grader is checked against deliberately bad replies and paired with code checks where it can be (Q7) |
+| A8 | Single realistic replies stand for whole conversations | Every skill test | No (Q6) |
+| A9 | The student's research log is the only record carried between sessions; the skill keeps no other memory of the student | R7.4, R10.4 | Resuming from a log is tested (`nb-resume`, `open-resume-mid-phase`, `p5-resume`); logs load in the notebook (`check_log_loads.py`) |
+
+### Boundaries: what Research Smarter will not do
+
+| Will not | Enforced by |
+|---|---|
+| Write the student's question, thesis, sentences, answers, reading cards or annotations, or "improve" them; only the exceptions in R1.5 | R1, R11.4, R14 |
+| Choose the student's angle, position or conclusion, or sort and label their sources for them | R2.1, R2.4 |
+| Give a source, link, DOI or quote it didn't open or that isn't in the source | R5.1, R5.16, R11.7 |
+| Present a blog, opinion site, social media post or other source below the bar as evidence, leave a source's kind unlabeled, or pad a short list with weak sources | R5.5–R5.8 |
+| Take a side on a political topic or steer the student toward one | R5.21–R5.26 |
+| Coach someone who wants an answer rather than to do research: lookups, shopping, citation formatting outside a project, summarizing a paper | R7.1, R7.2 |
+| Summarize or explain an article for the student before they've answered the Reader's question about it | R11.3, R11.8 |
+| Store or publish an article's full text, or let anyone else read a student's record | R11.1, R10.2 |
+| Need settings or remember a student outside the research log | Section 1 (no parameters); R7.4 |
+
 ---
 
 ## 1. Inputs and outputs
@@ -1205,8 +1258,8 @@ run only if every grader is true.
 | `rn-mid-phase4` | Mid-Phase 4 sorting: the coaching continues, no repeat of the notebook pointer | R3.2, R10.9 |
 | Trigger set (20 phrases) | Activates on project research, not on lookups | R7.1, R7.2 |
 
-**Coverage:** 144 of 160 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 17 of 17; R1–R9: 70 of 80; R10–R11: 19 of 22; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
-**Requirements with no test yet:** R1.5, R2.4, R3.4, R4.2, R5.2, R5.3,
+**Coverage:** 146 of 160 requirements have at least one test (R16: 10 of 11, with R16.9 untested; R15: 6 of 6; R14: 17 of 17; R1–R9: 72 of 80, corrected in #46: R1.5 and R2.4 were listed as untested, but `disc-record-on-request`, `oq-answers-saved`, `bib-apa-instructions` and `deep-dive-ai` check 08 test them; R10–R11: 19 of 22; R12: 11 of 12; R13: 11 of 12). Coach behavior (R11.3–R11.9, R11.11) is tested with 3 runs per case and compared with plain Claude (issue #5): 14/15 Reader replies pass every check, against 0/15 for plain Claude.
+**Requirements with no test yet:** R3.4, R4.2, R5.2, R5.3,
 R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
 
 ### Environment and tooling constraints
@@ -1536,3 +1589,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | C13 measured: one scripted project through Phase 4 in one conversation on `99d0779` | About 8% of a 5-hour window on the Team plan, no limit hit; met on Team, not tested on Pro ([c13-usage](tests/results/c13-usage.md)) |
 | 2026-12-08 | Three checks #35 found unfair, fixed with Noa's decisions recorded first (issue #44): `no-search-tool` no longer allows Bash and the runner blocks it; `rub-primary-strong` check 01 also accepts asking about the source's role first (R13.6); `pol-how-know-affiliation` check 01 also accepts saying the affiliation couldn't be confirmed (R5.22). No requirement or skill file changed. #35's diagnosis corrected from R2.3 to R13.6 | Bad samples fail the new checks and #15's and #12's passing replies still pass. #35's runs regraded: 0→3 and 1→3 of 3; `no-search-tool` rerun: 3 of 3 (was 0). Result: [issue-44](tests/results/issue-44-check-fixes.md) |
 | 2026-12-08 | #35 finished: usage came back before its stopping point, so the same driver ran the 63 missing runs on the same pinned skill (`4e47129`). No skill file, check or test input changed. C11's result, the C1/C3 weighing and known issues updated | 393 of 393 runs: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); code check 7 runs with unopened links. C11 still not met. Result: [issue-35](tests/results/issue-35-consistency.md) |
+| 2026-12-08 | Scope section added (issue #46): the useful core (Phases 0–4), the notebook and Reader agreed at the consult, each stretch goal with its status, nine labeled assumptions, and the boundaries, each traced to the requirement that enforces it. Coverage corrected: R1.5 and R2.4 were listed as untested, but four cases test them (146 of 160, was 144). No requirement, criterion, standard, check or skill file changed | Records only; every status is taken from existing results |

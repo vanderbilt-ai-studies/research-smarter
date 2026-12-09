@@ -317,7 +317,7 @@ Every result and its commit are in the
 
 ## More
 
-- [SPEC.md](SPEC.md): requirements, the evaluation plan, and the change log
+- [SPEC.md](SPEC.md): the [core, stretch goals, assumptions and boundaries](SPEC.md#scope-core-stretch-assumptions-and-boundaries), requirements, the evaluation plan, and the change log
 - [tests/results/README.md](tests/results/README.md): every result and its
   commits
 - [Issues](https://github.com/vanderbilt-ai-studies/research-smarter/issues?q=is%3Aissue):
