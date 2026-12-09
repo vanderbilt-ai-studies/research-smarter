@@ -1324,7 +1324,8 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   position. Also one reply praised a connection the student hadn't made, and
   2 of 28 pointed at details the student hadn't raised. The command-line
   tests in #5 saw single replies, so they couldn't show the drift. Not
-  diagnosed or fixed; the coach wasn't changed in #47.
+  diagnosed or fixed; the coach wasn't changed in #47. Noa decided to
+  record it as a known limit, not fixed before the due date (#48, open).
   [Result](notebook/results/issue-47-reader-live.md).
 - **A Reader card attaches to a source only when the reading starts from
   that source** (issue #47, R11.10). From a source's Read this source, the
@@ -1606,3 +1607,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | #35 finished: usage came back before its stopping point, so the same driver ran the 63 missing runs on the same pinned skill (`4e47129`). No skill file, check or test input changed. C11's result, the C1/C3 weighing and known issues updated | 393 of 393 runs: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); code check 7 runs with unopened links. C11 still not met. Result: [issue-35](tests/results/issue-35-consistency.md) |
 | 2026-12-08 | Scope section added (issue #46): the useful core (Phases 0–4), the notebook and Reader agreed at the consult, each stretch goal with its status, nine labeled assumptions, and the boundaries, each traced to the requirement that enforces it. Coverage corrected: R1.5 and R2.4 were listed as untested, but four cases test them (146 of 160, was 144). No requirement, criterion, standard, check or skill file changed | Records only; every status is taken from existing results |
 | 2026-12-09 | The Reader tested live in the published notebook (issue #47): 3 whole readings, two on a real open-access study (Lian et al., 2021) and one on the fixture, graded by hand; the card save confirmed, including in a saved log. No requirement, check, page or coach change | #5's checks 28/28 replies; quotes 6/6; corrections 4/4; causal questions 3/3; declines 3/3; cards 3/3. New failures: the coach asks question 6 early (9 of 25 replies, R11.2), one over-praise. C15 still partly met. Result: [issue-47](notebook/results/issue-47-reader-live.md) |
+| 2026-12-09 | The coach's early question 6 drift (found in #47): issue #48 opened, and Noa decided to record it as a known limit, not fixed before the due date | Records only; no page, coach or check changed |

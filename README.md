@@ -181,8 +181,8 @@ from `tests/tally_criteria.py`, which totals the committed grades.
 - Tests check single replies, not whole multi-turn projects. The Reader
   was tested live in three whole readings, graded by hand (#47).
 - The Reader's coach asks the question 6 question (how the article relates
-  to the student's research) too early, in 9 of 25 replies (#47). Not
-  fixed.
+  to the student's research) too early, in 9 of 25 replies (#47). Recorded
+  as a known limit, not fixed before the due date (#48).
 - Not yet confirmed live:
   - privacy against a second person's account (accepted by Noa; the
     stored data didn't show a second person's record, see
