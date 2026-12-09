@@ -86,9 +86,37 @@ The five decisions that shaped the project most, and where each one shows:
      the AI did and what the student did, so the student can write it
 2. **The Research Notebook** (`notebook/notebook.html`), a page published
    from Claude. It holds the student's research record and a source
-   library, and has a separate **Read a Source** mode. There, a coach asks
-   six fixed questions and checks the student's answers against the
-   article, then saves a reading card in the student's words.
+   library, and has a separate **Read a Source** mode.
+   - **Read a source, at any point in the research.** The **Read a source**
+     button is on every view of the notebook. Each source in the library
+     also has its own **Read this source** button. So whenever a student
+     finds a source, they can stop and read it critically before deciding
+     how to use it. The skill points to it once, when it gives the Phase 4
+     source list.
+   - **How it works:** the student pastes the article's text or opens a PDF
+     they already have. A coach then asks six questions, one at a time:
+     1. what was measured
+     2. who was studied and how they were chosen
+     3. what was found
+     4. what the result doesn't show
+     5. what limits the authors admit
+     6. how the source relates to the student's question
+   - **What the coach does and doesn't do:**
+     - It doesn't explain the article before the student answers, and it
+       never writes their answers.
+     - When a student misstates a fact, it says so and quotes the passage
+       that shows it.
+     - When a student reads a correlation as a cause, it asks a question
+       instead of declaring the answer wrong.
+   - **What's kept:** the student's answers become a reading card in their
+     own words. The card is saved to the notebook and the research log, and
+     a reading started from a source marks that source "read closely." The
+     article's text is never saved or shared.
+   - **Tested live:** three whole readings in the published page, one on a
+     real study, saved their cards
+     ([#47](notebook/results/issue-47-reader-live.md)). Its known limit:
+     the coach sometimes asks question 6 early
+     ([#48](https://github.com/vanderbilt-ai-studies/research-smarter/issues/48)).
 
 ## How to try it
 
