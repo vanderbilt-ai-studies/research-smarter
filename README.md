@@ -1,5 +1,7 @@
 # Research Smarter
 
+**Project Lead:** Noa Essner, noa.essner@vanderbilt.edu
+
 In 2024, the American Psychological Association said in
 [an article](https://www.apa.org/topics/artificial-intelligence-machine-learning/ai-research-writing)
 that, when it comes to research, "Ideally, AI tools will progress to the
