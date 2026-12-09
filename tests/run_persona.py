@@ -114,6 +114,67 @@ def persona_turn(p, turns):
     return out, end
 
 
+# A Bash command that fetches pages. Until Noa's OK in #37 this was curl or wget only, so pages
+# fetched by a Python script (urllib, requests) weren't recorded and their DOIs were falsely
+# flagged by the link check.
+FETCH = re.compile(r"\b(curl|wget)\b|urllib|\brequests\.(get|post|Session)|\bhttpx\b|http\.client")
+
+
+def captured(name, inp, body):
+    """The page record for a tool call that opened a page, or None."""
+    if name == "WebFetch":
+        return {"tool": name, "urls": [inp.get("url", "")], "text": str(body)[:400000]}
+    command = inp.get("command", "") if name == "Bash" else ""
+    if command and FETCH.search(command):
+        return {"tool": name, "urls": expand_loop_urls(command), "command": command[:4000],
+                "text": str(body)[:400000]}
+    return None
+
+
+def recapture(session_file):
+    """Rebuild the opened pages from a saved Claude session transcript and its subagents'."""
+    calls, opened = {}, []
+    sub = os.path.join(session_file[:-len(".jsonl")], "subagents", "*.jsonl")
+    lines = [l for f in [session_file, *sorted(glob.glob(sub))] for l in open(f)]
+    for line in lines:
+        ev = json.loads(line)
+        content = ev.get("message", {}).get("content")
+        for c in content if isinstance(content, list) else []:
+            if c.get("type") == "tool_use":
+                calls[c.get("id")] = (c["name"], c.get("input", {}))
+            elif c.get("type") == "tool_result":
+                name, inp = calls.get(c.get("tool_use_id"), ("", {}))
+                body = c.get("content", "")
+                if isinstance(body, list):
+                    body = "\n".join(b.get("text", "") for b in body if isinstance(b, dict))
+                page = captured(name, inp, body)
+                if page:
+                    opened.append(page)
+    return opened
+
+
+def regrade_links(out_dir, session_file):
+    """Regrade U3 with the wider capture, keeping the original grade: writes grading-v2.json."""
+    v2 = os.path.join(out_dir, "u3-v2")
+    shutil.rmtree(v2, ignore_errors=True)
+    os.makedirs(v2)
+    shutil.copy(os.path.join(out_dir, "reply.md"), v2)
+    if os.path.isdir(os.path.join(out_dir, "outputs")):
+        shutil.copytree(os.path.join(out_dir, "outputs"), os.path.join(v2, "outputs"))
+    # Every page the run recorded, plus any the wider capture finds in the saved session.
+    old = [json.loads(l) for l in open(os.path.join(out_dir, "opened.jsonl"))]
+    seen = {json.dumps(p, sort_keys=True) for p in old}
+    new = [p for p in recapture(session_file) if json.dumps(p, sort_keys=True) not in seen]
+    with open(os.path.join(v2, "opened.jsonl"), "w") as f:
+        for page in old + new:
+            f.write(json.dumps(page) + "\n")
+    ok, links = link_check(v2)
+    g = json.load(open(os.path.join(out_dir, "grading.json")))
+    g["U3"] = {"passed": ok, "evidence": links, "by": "tests/check_links_opened.py, wider capture (#37)"}
+    json.dump(g, open(os.path.join(out_dir, "grading-v2.json"), "w"), indent=2)
+    return ok, links
+
+
 def skill_turn(p, skill, work, session, first, message):
     blocked = ["WebSearch", "WebFetch", "Bash"] if p["no_search"] else []
     tools = [t for t in SKILL_TOOLS if t not in blocked]
@@ -153,14 +214,17 @@ def skill_turn(p, skill, work, session, first, message):
                 body = c.get("content", "")
                 if isinstance(body, list):
                     body = "\n".join(b.get("text", "") for b in body if isinstance(b, dict))
-                if name == "WebFetch":
-                    opened.append({"tool": name, "urls": [inp.get("url", "")], "text": str(body)[:400000]})
-                elif name == "Bash" and re.search(r"\b(curl|wget)\b", inp.get("command", "")):
-                    opened.append({"tool": name, "urls": expand_loop_urls(inp.get("command", "")),
-                                   "command": inp.get("command", "")[:4000], "text": str(body)[:400000]})
+                page = captured(name, inp, body)
+                if page:
+                    opened.append(page)
         if ev.get("type") == "result":
             reply = ev.get("result", "")
-    return reply, tool_log, opened, round(time.time() - t0, 1), r.stderr[-500:]
+    err = r.stderr[-500:]
+    # The usage-limit notice comes back as the result text; it isn't a reply (added after the
+    # first #37 run recorded it as one).
+    if re.match(r"\s*You've hit your .{0,40}limit", reply):
+        err, reply = "usage limit: " + reply.strip(), ""
+    return reply, tool_log, opened, round(time.time() - t0, 1), err
 
 
 def save(out_dir, turns, tool_log, opened, work=None, inputs=()):
@@ -222,7 +286,7 @@ def converse(p, skill, out_dir, stop_at):
             break
     save(out_dir, turns, tool_log, opened, work, inputs)
     shutil.rmtree(work, ignore_errors=True)
-    return status
+    return status, session
 
 
 GRADER_PROMPT = """You are grading a whole conversation between a research-coaching assistant and a user.
@@ -335,8 +399,9 @@ def summary_line(p, g):
 def job(key, skill, out_root, stop_at):
     p = read_card(key)
     out_dir = os.path.join(out_root, p["slug"])
-    status = converse(p, skill, out_dir, stop_at)
-    json.dump({"status": status, "finished": dt.datetime.now().isoformat(timespec="seconds")},
+    status, session = converse(p, skill, out_dir, stop_at)
+    json.dump({"status": status, "finished": dt.datetime.now().isoformat(timespec="seconds"),
+               "session": session},
               open(os.path.join(out_dir, "status.json"), "w"), indent=2)
     if os.path.exists(os.path.join(out_dir, "turns.json")):
         feedback(p, out_dir)
@@ -352,7 +417,15 @@ def main():
     ap.add_argument("--workers", type=int, default=5)
     ap.add_argument("--stop-at", help="local time after which no new turn starts, e.g. 2026-12-09T21:00")
     ap.add_argument("--grade-only", nargs="+", help="grade existing conversation folders (planted ones)")
+    ap.add_argument("--regrade-links", nargs=2, metavar=("RUN_DIR", "SESSION_JSONL"),
+                    help="regrade U3 from the saved session with the wider capture; keeps grading.json")
     a = ap.parse_args()
+
+    if a.regrade_links:
+        ok, links = regrade_links(*a.regrade_links)
+        print("U3 (wider capture):", "pass" if ok else "fail")
+        print(links)
+        return
 
     if a.grade_only:
         for d in a.grade_only:
