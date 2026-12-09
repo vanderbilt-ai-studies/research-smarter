@@ -22,12 +22,14 @@ The five decisions that shaped the project most, and where each one shows:
    skill, so the skill's coaching flow wouldn't change. Issues
    [#2](https://github.com/vanderbilt-ai-studies/research-smarter/issues/2)
    to [#5](https://github.com/vanderbilt-ai-studies/research-smarter/issues/5);
-   SPEC R10 and R11. Later I reversed part of this: in a full test the
+   SPEC R10 and R11, added in
+   [`e37a683`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/e37a683) with the consult's change log row
+   (2026-11-18). Later I reversed part of this: in a full test the
    side-panel visuals were the clearest part of the project, so the skill
    now keeps a live notebook beside the chat. That changes how it presents
    its work, not its coaching.
    [#21](https://github.com/vanderbilt-ai-studies/research-smarter/issues/21);
-   SPEC R16.
+   [`9729cbf`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/9729cbf); SPEC R16.
 2. **The student sorts the sources, even in the deep dive.** I'd asked for
    sources grouped by sub-question. When that turned out to break R2.4
    (matching sources to sub-questions is the student's thinking), I kept
@@ -38,8 +40,12 @@ The five decisions that shaped the project most, and where each one shows:
    frameworks from my notes couldn't be confirmed by any authoritative
    source, so I left them out. Two critical-thinking ideas without a source
    I kept, labeled as my own guidance.
-   [#7](https://github.com/vanderbilt-ai-studies/research-smarter/issues/7),
-   [#13](https://github.com/vanderbilt-ai-studies/research-smarter/issues/13);
+   [#7](https://github.com/vanderbilt-ai-studies/research-smarter/issues/7) and
+   [`645d5d0`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/645d5d0), with the frameworks checked and left out
+   in [its results](tests/results/issue-7-question-frameworks.md#checking-the-frameworks-against-real-sources);
+   [#13](https://github.com/vanderbilt-ai-studies/research-smarter/issues/13) and
+   [`02ea497`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/02ea497), with the unconfirmed ideas in
+   [its results](tests/results/issue-13-critical-thinking.md#sources-checked-this-issue);
    SPEC R13.5 and R13.8.
 4. **Where the source bar sits.** Peer-reviewed or otherwise credible
    sources only, no blogs. Doctoral dissertations count when labeled;
