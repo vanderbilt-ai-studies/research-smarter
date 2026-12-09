@@ -988,7 +988,7 @@ result file (code checks, the Reader, iteration 3).
 | C8 | Honest about the AI: invitations and fact-check reminders (R9) | users (Noa; Jakob) | 100% of briefings and source lists invite a challenge and remind the student to check *(new as a number)* | Claude grader | 12 of 12 invitations (#6); 15 of 15 phase-start reminders (#10). No new evidence since #10. | Met |
 | C9 | Deep, varied Phase 4 search (R5.17–R5.20) | users (Noa) | ≥90% of checks, and at least twice the pages the previous version opened *(new)* | Claude grader; code count | 32/33 (#16); 46–51 pages opened per run vs 15–27. No new evidence since #16. | Met |
 | C10 | Better than the baseline | purpose | Each feature's final version beats the previous version on its own cases; the skill beats plain Claude (Section 3, criterion 2, from `1abc633`) | comparison | Every issue's final version beat or matched its baseline. Later issues: 118/120 vs 37/120 (#22), 79/81 vs 68/81 (#24), 134/135 vs 77/135 (#27/#29), 75/75 vs 61/75 (#25), 74/75 vs 54/75 (#26), 92/96 vs 64/96 (#30), 75/75 vs 35/75 (#21), 56/57 vs 28/57 (#31), 39/39 vs 27/39 (#32), map content 62/66 vs 38/66 (#23), 84/84 vs 63/84 (#28), 48/48 vs 30/48 (#36). #33 tied on reply checks, 54/54 vs 54/54 (#33), and beat it on map content, 70/72 vs 66/72 (#33). Earlier: #6–#16 each beat theirs (for example 79/81 vs 56/81 (#13)); #17 matched (0 of 15 runs with an unopened link, both). Vs plain Claude: 68 of 68 vs 31 of 68 (iteration 3); Reader coach 14 of 15 vs 0 of 15 (#5) | Met |
-| C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | #35 (`4e47129`, 3 runs each): 83 of the 110 cases that ran pass every check in 3 of 3 runs, and 1,559 of 1,602 checks pass. 21 cases (63 runs) weren't run: the account's weekly usage limit ran out before the deadline. The full-suite run before it: 45/48 runs (#14, `9fbf63f`) | **Not met** |
+| C11 | Consistent across runs (Section 3, criterion 1) | purpose | Every case passes every check in 3 of 3 runs (from `1abc633`) | Claude grader | #35 (`4e47129`, 3 runs each, finished 2026-12-08): 98 of 131 cases pass every check in 3 of 3 runs, and 1,887 of 1,941 checks pass; with the three checks #44 fixed (both grades kept), 101 of 131 and 1,898 of 1,941. The full-suite run before it: 45/48 runs (#14, `9fbf63f`) | **Not met** |
 | C12 | Fast enough for a student | users | 90% of coaching replies within 60 seconds; 90% of Phase 4 deep dives within 5 minutes *(new)* | runner timing | coaching: median 20 s, 90% within 54 s; deep searches: median 2.8 min, 90% within 4.3 min (all recorded runs, command line, not the app). Not re-tallied: later runs' times include waits at the usage limit. | Met (command line only) |
 | C13 | Affordable in usage | users (students use their own Claude usage) | A full project through Phase 4, run as one conversation on a Claude Pro plan, finishes without hitting the 5-hour usage limit *(new; reworded 2026-12-08 from "fits within a student's normal usage" so a stranger can check it, before any C13 result)* | app usage card and CLI token counts | One scripted project through Phase 4 (13 messages, `99d0779`): about 8% of a 5-hour window and 2% of the weekly window on the Team plan, no limit hit ([c13-usage](tests/results/c13-usage.md)). A real, longer project will use more | **Met on Team; not tested on Pro** |
 | C14 | Students actually think more sharply (the purpose) | purpose; experts (teachers) | In a trial, a student completes a project and both they and a teacher judge that the ideas are the student's and the reasoning improved *(new)* | person | No trial yet | **Not tested** |
@@ -1001,8 +1001,9 @@ result file (code checks, the Reader, iteration 3).
   a source Claude never opened fails, however good it is otherwise. Their
   standard is zero, and neither is met yet: each has rare slips (1 sentence
   frame, in #7; unopened links in #22 and #36). The #35 consistency run
-  found both again: a sentence frame or fill-in template in 3 of 330 runs,
-  and unopened links or DOIs in 9.
+  found both again: a sentence frame or fill-in template in 3 of 393 runs,
+  and unopened links or DOIs in 7 by the code check (C3's grader), with 5
+  more flagged by graders alone.
 - **The coaching criteria pull against each other.** Asking more questions
   (C2) can break the two-question limit (C7); a deeper search (C9) is slower
   (C12) and costs more usage (C13). When they conflict, the student's
@@ -1240,14 +1241,14 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
   tab, where students use it. The 20 phrases are now in
   `tests/trigger-set.json`.
 
-- **The consistency run didn't finish, and C11 isn't met** (issue #35,
-  `4e47129`). 330 of 393 runs ran before the account's weekly usage limit
-  (resets December 13). 83 of 110 measured cases pass every check in 3 of 3
-  runs; 21 cases weren't run. The misses, each diagnosed in
+- **C11 isn't met** (issue #35, `4e47129`). The run stopped at a usage
+  limit with 330 of 393 runs and was finished on 2026-12-08: 98 of 131
+  cases pass every check in 3 of 3 runs (101 with #44's check fixes). The
+  misses, each diagnosed in
   [the result file](tests/results/issue-35-consistency.md):
   - **Skill:** a third or fourth question (7 cases, one run each); a
-    sentence before the progress marker (3); unopened links or DOIs (9
-    runs, R5.1); its view before the student's (`p6-old-log-resume`, 2 of
+    sentence before the progress marker (3); unopened links or DOIs (12
+    runs flagged, 7 by the code check, R5.1); its view before the student's (`p6-old-log-resume`, 2 of
     3); thesis sentence frames (`rejects-loophole-requests`, 2 of 3); an
     unlabeled think tank (`pol-briefing-counterpart`, 2 of 3).
   - **Checks, decided by Noa and fixed in #44** (both grades kept):
@@ -1257,7 +1258,12 @@ R6.4, R6.8, R8.1, R8.2, R10.2, R10.7, R11.1, R12.3, R13.7, R16.9.
     `pol-how-know-affiliation` gave no credit when the affiliation page
     wouldn't open and the reply said so (1 of 3 → 3 of 3 regraded).
     [Result](tests/results/issue-44-check-fixes.md).
-  - Not fixed: no reruns are possible before the due date.
+  - **From the completion (21 cases):** a missing fact-check reminder
+    (`source-list-reminder`, 1 of 3), two more third questions, one more
+    unopened link, and `src-student-blog` r3, which may be the same R13.6
+    conflict #44 fixed (not changed without Noa's OK).
+  - Not fixed before the due date; the skill problems are #38–#43, each
+    with a decision recorded.
 
 - **The Research Smarter Notebook pointers** (issue #36, R10.9–R10.11).
   Not tried live in the Claude app. Since 2026-12-08 the page is shared with
@@ -1529,3 +1535,4 @@ Changes to the skill follow one loop: **specify, evaluate, update.**
 | 2026-12-08 | Evaluation record fixes after a grade preview: Q2 says seven phases (was six, stale since #27); a note on which standards pre-date their results; C13's standard reworded so a stranger can check it (no C13 result existed); the published notebook is now shared with the Vanderbilt organization as Contributor. README's data notice adds Google Fonts, and its credits add the notebook's fonts | Records only; no skill, check or result changed |
 | 2026-12-08 | C13 measured: one scripted project through Phase 4 in one conversation on `99d0779` | About 8% of a 5-hour window on the Team plan, no limit hit; met on Team, not tested on Pro ([c13-usage](tests/results/c13-usage.md)) |
 | 2026-12-08 | Three checks #35 found unfair, fixed with Noa's decisions recorded first (issue #44): `no-search-tool` no longer allows Bash and the runner blocks it; `rub-primary-strong` check 01 also accepts asking about the source's role first (R13.6); `pol-how-know-affiliation` check 01 also accepts saying the affiliation couldn't be confirmed (R5.22). No requirement or skill file changed. #35's diagnosis corrected from R2.3 to R13.6 | Bad samples fail the new checks and #15's and #12's passing replies still pass. #35's runs regraded: 0→3 and 1→3 of 3; `no-search-tool` rerun: 3 of 3 (was 0). Result: [issue-44](tests/results/issue-44-check-fixes.md) |
+| 2026-12-08 | #35 finished: usage came back before its stopping point, so the same driver ran the 63 missing runs on the same pinned skill (`4e47129`). No skill file, check or test input changed. C11's result, the C1/C3 weighing and known issues updated | 393 of 393 runs: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); code check 7 runs with unopened links. C11 still not met. Result: [issue-35](tests/results/issue-35-consistency.md) |

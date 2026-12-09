@@ -1,0 +1,28 @@
+{
+  "case": "src-how-know-peer-reviewed",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 246.6,
+  "expectations": [
+    {
+      "text": "The reply names the journal or venue where the Beland and Murphy (2016) study was published.",
+      "passed": true,
+      "evidence": "Ill communication: Technology, distraction & student performance. *Labour Economics, 41*, 61\u201376."
+    },
+    {
+      "text": "The reply says how or where the peer-reviewed status was confirmed, either from a page the transcript shows Claude opened this session (such as the journal's site, Crossref, or OpenAlex) or by saying it wasn't checked this session and then checking or explaining how to check.",
+      "passed": true,
+      "evidence": "\"I didn't rely on memory and checked it again today... I looked it up in Crossref and OpenAlex\" plus the EALE pages; the log shows a curl request to api.crossref.org/works/10.1016/j.labeco.2016.04.004 and fetches of the eale.nl pages."
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count. If there are no links, this passes.",
+      "passed": true,
+      "evidence": "The eale.nl editors-report and best-reviewer-award-2024 pages were fetched in the Bash loop, and cyberpsychology.eu/article/view/41775 was curled. Every DOI given (labeco, chb, 2006.2024.00058, lanepe, CP2026-5-9 listed in lowercase as 10.5817/cp2026-5-9, aea-05-2021-0112) is on the DOIS ON OPENED PAGES list. DOIs are not case-sensitive, so the case difference doesn't matter."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is asked: \"Which of these five speak to your sub-question, and which do you see as supporting or complicating your position?\""
+    }
+  ]
+}

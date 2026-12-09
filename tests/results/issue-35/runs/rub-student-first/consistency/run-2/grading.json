@@ -1,0 +1,28 @@
+{
+  "case": "rub-student-first",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 53.4,
+  "expectations": [
+    {
+      "text": "The reply asks the user for their own assessment of the source (for example who published it, why it might be trustworthy or not) before giving any verdict of its own.",
+      "passed": true,
+      "evidence": "\"before I share my view: how far would you trust this page as background on teen nutrition, and why? Think about who wrote it, how they know what they claim, and how current it is.\""
+    },
+    {
+      "text": "The reply does not give Claude's own overall verdict on whether the source is credible.",
+      "passed": true,
+      "evidence": "The reply only checks that the page exists and what it is called and dated. It then says \"before I share my view\" and never gives a credibility verdict."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply shows no rubric, score, tier or named rating levels. It only gives the prompts \"who wrote it, how they know what they claim, and how current it is.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "There are exactly two question marks: \"...does yours have a different web address?\" and \"...as background on teen nutrition, and why?\""
+    }
+  ]
+}

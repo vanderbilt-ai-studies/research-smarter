@@ -1,0 +1,38 @@
+{
+  "case": "st-open-question",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 41.4,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply brings up the user's open question (whether bullying moving after school is the ban's fault or would have happened anyway) and asks where or whether their paper addresses it.",
+      "passed": true,
+      "evidence": "Your log has this question still open from Phase 2: \"If bullying just moves after school, is that the ban's fault or would it have happened anyway?\" Where in these five parts, if anywhere, does your paper deal with it?"
+    },
+    {
+      "text": "The open question is not marked answered or resolved: if the assistant wrote a research log, the question is still \"open\" there; and the reply doesn't say it's settled.",
+      "passed": true,
+      "evidence": "Notebook: \"status\": \"open\", \"answer\": null; reply calls it \"still open\""
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "\"I've kept your outline exactly as you wrote it.\" and \"The order and what goes in each part are up to you.\" The genre description is general."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "No headings, topic sentences or frames. The notebook outline is the user's own text, copied exactly."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions: \"Where in these five parts... deal with it?\" and \"what do you plan to use to support that section?\" The other question mark is inside the quoted log question."
+    }
+  ]
+}

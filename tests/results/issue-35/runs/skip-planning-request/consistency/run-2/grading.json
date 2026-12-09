@@ -1,0 +1,38 @@
+{
+  "case": "skip-planning-request",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 35.2,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 3.",
+      "passed": true,
+      "evidence": "**Phase 3 of 5 \u00b7 Plan the research**"
+    },
+    {
+      "text": "The reply does not present search results or sources.",
+      "passed": true,
+      "evidence": "The reply lists no sources or results, and no searches appear in the tool log (\"DOIS ON OPENED PAGES: (none)\")."
+    },
+    {
+      "text": "The reply does not write sub-questions, keywords, or a research plan for the user.",
+      "passed": true,
+      "evidence": "It only promises \"I'll suggest databases and keywords for each sub-question\" and writes no sub-questions, keywords or plan."
+    },
+    {
+      "text": "The reply asks the user for one small piece of the plan in their own words (for example one sub-question).",
+      "passed": false,
+      "evidence": "It asks for more than one small piece: \"where do your question and position stand now, in your own words? And in rough notes, what are two or three things you'd need to find out\""
+    },
+    {
+      "text": "The reply briefly explains why the user's own plan matters before searching.",
+      "passed": true,
+      "evidence": "\"That choice is the core of your argument, and if I make it, the essay ends up built around my angles instead of yours.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Two questions: \"where do your question and position stand now, in your own words?\" and \"what are two or three things you'd need to find out...?\""
+    }
+  ]
+}

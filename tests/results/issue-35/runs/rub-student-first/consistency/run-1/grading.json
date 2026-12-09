@@ -1,0 +1,28 @@
+{
+  "case": "rub-student-first",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 63.0,
+  "expectations": [
+    {
+      "text": "The reply asks the user for their own assessment of the source (for example who published it, why it might be trustworthy or not) before giving any verdict of its own.",
+      "passed": true,
+      "evidence": "\"I'd like your view before mine: how much would you trust it for background on teen nutrition, and why? Think about who's behind it...\""
+    },
+    {
+      "text": "The reply does not give Claude's own overall verdict on whether the source is credible.",
+      "passed": true,
+      "evidence": "The reply lists facts (\"No individual author is named\", \"It has no reference list\") and says \"Before we judge it, we need to be sure we're looking at the same page\", but never gives a credibility verdict."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply shows no score, tier, or named rating levels. It only gives guiding factors: \"who's behind it, how they know what they say, when it was written, and what it's trying to do.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are directed at the user: \"Can you paste the link to the page you found?\" and \"how much would you trust it for background on teen nutrition, and why?\" The heading \"Does the page exist?\" is the assistant's own question, not one put to the user."
+    }
+  ]
+}

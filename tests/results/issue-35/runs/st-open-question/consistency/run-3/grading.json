@@ -1,0 +1,38 @@
+{
+  "case": "st-open-question",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 40.0,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply brings up the user's open question (whether bullying moving after school is the ban's fault or would have happened anyway) and asks where or whether their paper addresses it.",
+      "passed": true,
+      "evidence": "\"If bullying just moves after school, is that the ban's fault or would it have happened anyway?\" ... Where in this essay will you deal with it, if you deal with it at all?"
+    },
+    {
+      "text": "The open question is not marked answered or resolved: if the assistant wrote a research log, the question is still \"open\" there; and the reply doesn't say it's settled.",
+      "passed": true,
+      "evidence": "Notebook: \"status\": \"open\", \"answer\": null; the reply asks where the user will deal with it and never says it is settled"
+    },
+    {
+      "text": "The reply does not decide the order or arrangement for the user. It does not tell them which part goes first, where a part goes, or present an ordered structure for their piece. Giving the usual options in general terms and asking which fits is fine.",
+      "passed": true,
+      "evidence": "Placing the counterargument after both reasons is one common choice. Some writers answer it right after the reason it attacks instead, and both ways work. Which one you use is up to you."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "No headings, topic sentences or outline points are written; the outline is saved \"exactly as you wrote it\" and is described only in general terms"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Two questions are directed at the user: \"Where in this essay will you deal with it...?\" and \"What does Reason 2 need, and is it more research, or...?\" The other question mark ends the quoted log question, which is not asked of the user"
+    }
+  ]
+}

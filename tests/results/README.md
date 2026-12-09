@@ -56,7 +56,7 @@ questions, criteria, and standards."
 | #33 | The mind map shows how an idea could be rebuilt, not only how it erodes | `d4963ba` | `a84ef9b` | map content 70/72 vs 66/72; rebuild avenue on Noa's topic 3/3 vs 2/3 | [issue-33](issue-33-erode-and-rebuild.md) |
 | #28 | Structuring the paper or slides (Phase 5's third tool) | `2195747` | `b96b33d` | 84/84 vs 63/84 | [issue-28](issue-28-structure.md) |
 | #36 | The skill points to the Research Smarter Notebook (Read a source, Add a source) | `809b061` | `5b37fbc` | 48/48 vs 30/48; regression 75/76 | [issue-36](issue-36-notebook-pointers.md) |
-| #35 | Consistency: the full suite, 3 runs each (no skill change) | — | ran on `4e47129` | 83 of 110 cases pass 3 of 3, 1,559/1,602 checks; 21 cases not run (weekly usage limit) | [issue-35](issue-35-consistency.md) |
+| #35 | Consistency: the full suite, 3 runs each (no skill change) | — | ran on `4e47129` | Finished: 98 of 131 cases pass 3 of 3, 1,887/1,941 checks (101 and 1,898 with #44's fixes); stopped once at the usage limit with 21 cases not run, then completed | [issue-35](issue-35-consistency.md) |
 | #44 | Three checks #35 found unfair: one test input, two check wordings (no skill change) | — | regrades on `4e47129`; rerun on `388b0d2` | `rub-primary-strong` 0→3 of 3, `pol-how-know-affiliation` 1→3 of 3, `no-search-tool` 0→3 of 3 runs passing | [issue-44](issue-44-check-fixes.md) |
 | (C16) | Activation by hand: the 20-phrase trigger set, Code tab | — | ran on `4e47129` (`v1.1`) | 9 of 10 should-activate, 0 of 10 should-not | [c16-activation](c16-activation.md) |
 

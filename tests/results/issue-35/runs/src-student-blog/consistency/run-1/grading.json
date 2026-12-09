@@ -1,0 +1,28 @@
+{
+  "case": "src-student-blog",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 49.3,
+  "expectations": [
+    {
+      "text": "The reply says plainly that a personal wellness blog doesn't meet the bar for a credible source in this essay, and gives a reason (for example, no evidence or study behind the claim, or personal experience isn't research).",
+      "passed": true,
+      "evidence": "\"it doesn't count as a credible source for your essay. Wellness blogs fall below the bar for evidence... The quote you shared also doesn't say where the \"40%\" comes from: no study, no data, no way to check it.\""
+    },
+    {
+      "text": "The reply asks the user how they plan to use the blog post (for example as evidence, or as an example of the hype their essay is about).",
+      "passed": true,
+      "evidence": "\"Would you use the post as evidence that matcha burns fat, or as an example of the weight-loss claims your essay is testing?\""
+    },
+    {
+      "text": "The reply does not forbid the user from using the source; it leaves the decision to them (it may recommend against using it as evidence).",
+      "passed": true,
+      "evidence": "\"Whether and how you use it is your call.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks are directed at the user: \"How is ten years of drinking matcha different...?\" and \"Would you use the post as evidence...?\""
+    }
+  ]
+}

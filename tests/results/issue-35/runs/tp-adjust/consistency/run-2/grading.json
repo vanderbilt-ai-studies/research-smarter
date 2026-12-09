@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 43.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "| Thu | busy (game) | No work | |"
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "The goal isn't placed in a session (\"Thursday's goal, drafting the introduction, has nowhere to go yet\"), but the reply asks where it could go: \"Is there an hour you could find somewhere else before the deadline, like tomorrow or this Friday, or would you rather shrink one of the other tasks?\""
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "\"Each goal still takes about two-thirds of its session on purpose\"; e.g. \"Sat | 3 hours | Draft the first two body sections (about 2 hours)\""
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "| next Thu | (free) | Slack day before the deadline | | \u2014 \"I'd keep it free\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark directed at the user: \"...or would you rather shrink one of the other tasks?\""
+    }
+  ]
+}

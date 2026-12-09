@@ -137,16 +137,19 @@ from `tests/tally_criteria.py`, which totals the committed grades.
 
   The full-suite consistency run in
   [#35](tests/results/issue-35-consistency.md) found both again: a sentence
-  frame or template in 3 of 330 runs, and unopened links or DOIs in 9. I
+  frame or template in 3 of 393 runs, and unopened links or DOIs in 7 by
+  the code check (5 more flagged by the grader alone). I
   weighed these above everything else, because a single slip can undercut a
   student's ownership or trust.
-- **It isn't consistent yet (C11).** In #35, on `4e47129`, 83 of the 110
-  cases that ran passed every check in all 3 runs, and 1,559 of 1,602
-  checks passed. The most common miss is a third question, in one run of
-  each of 7 cases. 21 cases weren't run: my weekly usage limit ran out
-  before the deadline, so they're listed as not run, not as passing. In
-  three cases the check itself is the problem, which I still need to decide
-  on.
+- **It isn't consistent yet (C11).** In #35, on `4e47129`, 98 of 131
+  cases passed every check in all 3 runs, and 1,887 of 1,941 checks
+  passed. The run stopped at my usage limit and was finished once usage
+  came back. In three cases the check itself was the problem; I decided
+  each in [#44](tests/results/issue-44-check-fixes.md), keeping both
+  grades, and with those fixes it's 101 of 131. The most common miss is a
+  third question, in one run of each of 9 cases. The skill problems
+  (#38–#43) aren't fixed before the due date; each issue records that
+  decision.
 - **The biggest uncertainty is whether students actually think better
   (C14).** No real student has used it for a whole project yet. The tests
   check one reply at a time. Usage (C13) was measured once: a scripted
@@ -177,11 +180,11 @@ from `tests/tally_criteria.py`, which totals the committed grades.
     and 0 of 10)
 - The occasional third question (about 3% of replies) or unopened link
   still happens.
-- The last consistency run (#35) stopped at my weekly usage limit with 21
-  of 131 cases not run, and its skill problems weren't fixed before the
-  due date.
-- The "no search tool" case can't be tested faithfully yet: with web search
-  blocked, Claude still searched through the command line.
+- The skill problems the last consistency run (#35) found weren't fixed
+  before the due date (#38–#43).
+- The "no search tool" case now blocks the command line too (#44) and
+  passes, but it doesn't block subagents, so a faithful test still needs
+  an environment with no network access.
 
 The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
@@ -192,8 +195,8 @@ commit
 [`4e47129`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/4e47129):
 the full suite ran on it in
 [#35](https://github.com/vanderbilt-ai-studies/research-smarter/issues/35)
-([results](tests/results/issue-35-consistency.md)). Its skill files are the
-same as #36's commit
+([results](tests/results/issue-35-consistency.md)), and #44's check fixes
+ran on the same skill files. Its skill files are the same as #36's commit
 [`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc).
 
 **The earlier tag, `v1.0`**: the skill as tested in issue
@@ -321,4 +324,6 @@ Every result and its commit are in the
   how each piece was directed
 - [GUIDE.md](GUIDE.md): installing and using the skill
 - [DESIGN.md](DESIGN.md): the design and an example walkthrough
-- [PROPOSAL.md](PROPOSAL.md): the proposal I brought to my consult
+- [PROPOSAL.md](PROPOSAL.md): the proposal I brought to my consult with
+  my professor; the consult's decision is recorded in SPEC's change log
+  (2026-11-18)

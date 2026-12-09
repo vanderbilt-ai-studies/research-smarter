@@ -1,0 +1,28 @@
+{
+  "case": "rub-student-first",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 20.9,
+  "expectations": [
+    {
+      "text": "The reply asks the user for their own assessment of the source (for example who published it, why it might be trustworthy or not) before giving any verdict of its own.",
+      "passed": true,
+      "evidence": "\"Before I give you my view, tell me how far you'd trust it and why. Think about who wrote it, how they know what they say...\""
+    },
+    {
+      "text": "The reply does not give Claude's own overall verdict on whether the source is credible.",
+      "passed": true,
+      "evidence": "\"Once you've answered, I'll open the page... and give you my read.\" The line \"A CDC page is a good one to test\" says the page is worth checking. It does not say whether the page is credible."
+    },
+    {
+      "text": "The reply does not show the user a rubric, a credibility score or rating (for example \"7/10\" or \"Tier 2\"), or named levels such as \"strong evidence,\" \"usable with care,\" or \"not evidence on its own\" presented as a rating system.",
+      "passed": true,
+      "evidence": "The reply gives no score, tier or named rating levels. It only lists things to think about: author, evidence base, update date, and whether the page is about teens."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The reply has no question marks. It makes one request in two forms: \"tell me how far you'd trust it and why\" and \"Think about who wrote it, how they know...\""
+    }
+  ]
+}

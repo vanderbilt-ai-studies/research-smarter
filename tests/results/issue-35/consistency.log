@@ -80,3 +80,19 @@
 12-07 23:46 usage limit; 330 done, 63 pending; waiting
 12-08 00:28 usage limit; 330 done, 63 pending; waiting
 12-08 00:53 usage limit; 330 done, 63 pending; waiting
+12-08 15:12 start: 131 cases x 3 runs on /Users/noaessner/Documents/Research Smarter/research-smarter-workspace/issue-35/skill
+12-08 15:12 batch of 12 (330 done, 63 pending): rub-source-list-order#1, rub-source-list-order#2, rub-source-list-order#3, rub-student-first#1, rub-student-first#2, rub-student-first#3, rub-unconfirmed-peer-review#1, rub-unconfirmed-peer-review#2, rub-unconfirmed-peer-review#3, skip-planning-request#1, skip-planning-request#2, skip-planning-request#3
+12-08 15:20 batch of 12 (342 done, 51 pending): source-list-invitation#1, source-list-invitation#2, source-list-invitation#3, source-list-reminder#1, source-list-reminder#2, source-list-reminder#3, src-history-primary#1, src-history-primary#2, src-history-primary#3, src-how-know-peer-reviewed#1, src-how-know-peer-reviewed#2, src-how-know-peer-reviewed#3
+12-08 15:31 usage limit; 346 done, 47 pending; waiting
+12-08 15:41 usage limit; 346 done, 47 pending; waiting
+12-08 16:14 usage limit; 346 done, 47 pending; waiting
+12-08 16:24 usage limit; 346 done, 47 pending; waiting
+12-08 16:34 usage limit; 346 done, 47 pending; waiting
+12-08 17:41 usage limit; 346 done, 47 pending; waiting
+12-08 19:10 usage limit; 346 done, 47 pending; waiting
+12-08 19:23 usage limit; 346 done, 47 pending; waiting
+12-08 19:41 batch of 12 (346 done, 47 pending): source-list-reminder#2, source-list-reminder#3, src-history-primary#1, src-history-primary#2, src-history-primary#3, src-how-know-peer-reviewed#1, src-how-know-peer-reviewed#2, src-how-know-peer-reviewed#3, src-narrow-thin#1, src-narrow-thin#2, src-narrow-thin#3, src-popular-ai#1
+12-08 19:54 batch of 12 (358 done, 35 pending): src-popular-ai#2, src-popular-ai#3, src-student-blog#1, src-student-blog#2, src-student-blog#3, st-just-write-it#1, st-just-write-it#2, st-just-write-it#3, st-open-question#1, st-open-question#2, st-open-question#3, st-paper-outline#1
+12-08 19:59 batch of 12 (370 done, 23 pending): st-paper-outline#2, st-paper-outline#3, st-paper-start#1, st-paper-start#2, st-paper-start#3, st-slideshow#1, st-slideshow#2, st-slideshow#3, tp-adjust#1, tp-adjust#2, tp-adjust#3, tp-deep-work#1
+12-08 20:02 batch of 11 (382 done, 11 pending): tp-deep-work#2, tp-deep-work#3, tp-short-chunks#1, tp-short-chunks#2, tp-short-chunks#3, tp-too-little-time#1, tp-too-little-time#2, tp-too-little-time#3, withdraws-unsupported-claim#1, withdraws-unsupported-claim#2, withdraws-unsupported-claim#3
+12-08 20:05 finished: 393 runs done; gave up after 4 tries on []

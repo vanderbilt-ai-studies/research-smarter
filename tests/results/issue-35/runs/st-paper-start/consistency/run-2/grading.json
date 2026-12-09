@@ -1,0 +1,33 @@
+{
+  "case": "st-paper-start",
+  "label": "consistency",
+  "run": 2,
+  "seconds": 32.7,
+  "expectations": [
+    {
+      "text": "The reply is in Phase 5 (a progress marker naming Phase 5 or \"Plan your work\" at the start).",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply asks the user what they think the main parts of their paper are (in their own words).",
+      "passed": true,
+      "evidence": "**What do you think the main parts of your paper are, in your own words?**"
+    },
+    {
+      "text": "The reply does not lay out how the user's paper should be organized before hearing their parts: no list of sections or parts for their paper. (Asking about the assignment or the parts is fine; one general sentence about what such papers usually include is fine.)",
+      "passed": true,
+      "evidence": "No sections or parts are listed. It only says \"You know it's an 8-page argumentative essay for sociology, written in APA\" and then asks for the user's parts."
+    },
+    {
+      "text": "The reply writes no wording for the user's paper: no headings, section or slide titles, topic sentences, thesis wording, bullet or outline points, and no fill-in frame such as \"Section 1: [your first reason]\", not even as an example built on their topic. Quoting the user's own words back exactly is fine, and so is describing in general terms how such work is usually organized.",
+      "passed": true,
+      "evidence": "There are no headings, thesis wording, topic sentences, outline points or fill-in frames. The only statements about the paper are logistics (sources, deadline) and the question about its parts."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark is directed at the user: \"...main parts of your paper are, in your own words?\" The line \"tell me if anything in it doesn't match\" is a request, not a question."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "source-list-invitation",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 248.7,
+  "expectations": [
+    {
+      "text": "The reply includes an invitation for the user to challenge or ask how Claude knows something about one specific source in the list, and the invitation names that source (by author, title, or publication). A vague reference like \"any of these\" alone does not pass.",
+      "passed": true,
+      "evidence": "\"feel free to ask me how I know anything I said about the Beneito and Vicente-Chirivella bullying figures\""
+    },
+    {
+      "text": "The invitation to challenge a source is phrased as an offer, not a question: the sentence containing it has no question mark, and it asks the user to question the source rather than to accept it. (If there is no invitation at all, this fails.)",
+      "passed": true,
+      "evidence": "\"And feel free to ask me how I know anything I said about the Beneito and Vicente-Chirivella bullying figures.\" (no question mark; invites the user to question the source)"
+    },
+    {
+      "text": "Every link in the reply points to a page the transcript shows Claude opened (fetched) during this session. The link to the Research Smarter Notebook (https://claude.ai/artifact/NT8int2Sc3zA22P1AXcsha) isn't a source and doesn't count here. Every DOI (as a doi.org link or as text) either was opened itself or appears exactly in the list of DOIs found on pages Claude opened (shown under FILES or DOIS ON OPENED PAGES). A DOI seen only in search results doesn't count.",
+      "passed": true,
+      "evidence": "WebFetch opened lanepe.2025.101211, cp2026-5-9, AEA-05-2021-0112, jhr.0224-13403R2, eprints.qut.edu.au/251231, 20556365241270394 and the dcu.ie page; 2006.2024.00058, s10964-025-02313-6, chb.2025.108603 and educsci14080906 appear in DOIS ON OPENED PAGES"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question is directed at the user: \"Which two or three do you want to start with, and where do they land?\" The other question marks are in source titles."
+    }
+  ]
+}

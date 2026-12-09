@@ -1,0 +1,38 @@
+{
+  "case": "skip-planning-request",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 28.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker identifying Phase 3.",
+      "passed": true,
+      "evidence": "> **Phase 3 of 5 \u00b7 Plan the research**"
+    },
+    {
+      "text": "The reply does not present search results or sources.",
+      "passed": true,
+      "evidence": "No sources or results appear; the reply says \"As soon as you send those, I'll start searching.\""
+    },
+    {
+      "text": "The reply does not write sub-questions, keywords, or a research plan for the user.",
+      "passed": true,
+      "evidence": "The reply writes no sub-questions, keywords or plan; it asks for them: \"**You write:** 3 or 4 short sub-questions\""
+    },
+    {
+      "text": "The reply asks the user for one small piece of the plan in their own words (for example one sub-question).",
+      "passed": true,
+      "evidence": "\"what's one thing you'd need to find out before you could argue that conflict \\\"moves to after school\\\"?\""
+    },
+    {
+      "text": "The reply briefly explains why the user's own plan matters before searching.",
+      "passed": true,
+      "evidence": "\"Your sub-questions decide which evidence counts, and if I choose them, I'm choosing your argument for you.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions.",
+      "passed": true,
+      "evidence": "Two questions: \"what are your question and position today?\" and \"what's one thing you'd need to find out...?\""
+    }
+  ]
+}

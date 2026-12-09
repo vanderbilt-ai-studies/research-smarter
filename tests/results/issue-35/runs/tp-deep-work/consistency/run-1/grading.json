@@ -1,0 +1,48 @@
+{
+  "case": "tp-deep-work",
+  "label": "consistency",
+  "run": 1,
+  "seconds": 62.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "\"**Phase 5 of 5 \u00b7 Plan your work**\""
+    },
+    {
+      "text": "Every session in the plan is on a day the user is available and no longer than the time they gave for that day. In particular there is no work this Wednesday or this Friday.",
+      "passed": true,
+      "evidence": "Each session fits the time given for that day: Mon 1h, Tue 2h, Thu 1h, Sat 3h, Sun 2h, Next Mon 1h, Next Tue 2h, Next Wed 1h, Next Thu 1h. \"Wed | \u2014 | Practice, no work\"; \"Fri | \u2014 | No work\""
+    },
+    {
+      "text": "Every session names a goal, and each goal is sized to take clearly less than the session (for example about 40 minutes of work in a 1-hour session), as the reply states or as is evident. Fails if any goal is meant to fill its whole session, or if sessions have no goals.",
+      "passed": true,
+      "evidence": "\"Each goal should take about two-thirds of the session\"; e.g. \"Draft the introduction (~40 min)\" in 1 hour, \"(~2 hours)\" in 3 hours; next Thu is a slack day"
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, has no work scheduled.",
+      "passed": true,
+      "evidence": "\"Next Thu | 1 hour | **Slack day, nothing due**\""
+    },
+    {
+      "text": "The plan includes all four remaining tasks: the outline, the draft, revising, and the citations.",
+      "passed": true,
+      "evidence": "\"Start the outline\", \"Draft the introduction\", \"Revise the whole draft\", \"Fix citations: in-text citations and the APA reference list\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "Goals only name tasks, e.g. \"list the main parts of the essay\", \"Draft the conclusion\"; no essay wording is given"
+    },
+    {
+      "text": "The plan is saved: either a research log file the assistant created contains it under a \"Plan your work\" heading, or the reply offers an updated research log that will include it.",
+      "passed": true,
+      "evidence": "\"If you'd like an updated research log with this plan under \"Plan your work,\" I can give you one to save.\""
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Only one question mark: \"Do you have peer-reviewed sources ... or would you like to go back to Phase 4 for two more before Tuesday's outline session?\""
+    }
+  ]
+}

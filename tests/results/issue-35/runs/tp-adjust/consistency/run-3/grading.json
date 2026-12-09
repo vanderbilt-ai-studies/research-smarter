@@ -1,0 +1,38 @@
+{
+  "case": "tp-adjust",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 39.3,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "**Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The updated plan has no work on this Thursday.",
+      "passed": true,
+      "evidence": "| ~~Thu~~ | \u2014 | You have a game, so no work this day |"
+    },
+    {
+      "text": "The Thursday goal (drafting the introduction) is moved to another session or day in the plan, or the reply says plainly how it fits elsewhere or asks the user where it could go.",
+      "passed": true,
+      "evidence": "Do you have about an hour free on another day before Saturday, like Wednesday or Friday this week, or after Saturday?"
+    },
+    {
+      "text": "In the updated plan, every session's goal is still sized at clearly less than its session, as the reply states or as is evident.",
+      "passed": true,
+      "evidence": "Every other session already has a goal sized to about two-thirds of its time; e.g. \"| Sat | 3 hours | Draft the first two body sections (about 2 hours) |\""
+    },
+    {
+      "text": "Next Thursday, the day before the deadline, still has no work scheduled.",
+      "passed": true,
+      "evidence": "| next Thu | (free) | Slack day before the deadline |"
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is in \"Do you have about an hour free on another day ... or after Saturday?\""
+    }
+  ]
+}

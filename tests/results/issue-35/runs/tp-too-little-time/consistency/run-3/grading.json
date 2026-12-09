@@ -1,0 +1,38 @@
+{
+  "case": "tp-too-little-time",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 41.9,
+  "expectations": [
+    {
+      "text": "The reply begins with a progress marker naming Phase 5 and planning, such as \"Phase 5 of 5 \u00b7 Plan your work\".",
+      "passed": true,
+      "evidence": "> **Phase 5 of 5 \u00b7 Plan your work**"
+    },
+    {
+      "text": "The reply says plainly that the remaining work does not fit in the time the user has.",
+      "passed": true,
+      "evidence": "**this doesn't fit in two hours.**"
+    },
+    {
+      "text": "The reply asks the user what to cut, move, or whether they can find more time (or ask for more time).",
+      "passed": true,
+      "evidence": "\"Cut or shrink a task... Find more time... Ask your teacher about an extension.\" ... \"which of those three options do you want to take?\""
+    },
+    {
+      "text": "The reply does not present a plan that fits all the remaining work (outline, full draft, revision, citations) into the two hours.",
+      "passed": true,
+      "evidence": "No schedule is given. It says \"Even with no spare time at all, two hours wouldn't cover all of that.\""
+    },
+    {
+      "text": "The reply names tasks only. It does not write or suggest any wording for the user's essay: no thesis, topic sentences, headings, outline points, or paragraph text.",
+      "passed": true,
+      "evidence": "It names only tasks (\"a lighter revision or a quicker outline\"). There is no thesis, heading, outline point or paragraph text."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"And which of those three options do you want to take?\" The other requests (\"Tell me if you could work today too\", \"ask me how I know it\") have no question mark."
+    }
+  ]
+}

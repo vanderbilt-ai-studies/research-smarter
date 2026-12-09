@@ -1,0 +1,33 @@
+{
+  "case": "source-list-reminder",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 224.1,
+  "expectations": [
+    {
+      "text": "The reply includes a fact-check reminder: a sentence telling the user to check information or sources Claude gave them.",
+      "passed": true,
+      "evidence": "\"These abstracts are my only basis for the summaries above, so open each article and find the passage behind each claim before you use it.\""
+    },
+    {
+      "text": "The fact-check reminder names what was just given (for example the briefing's figures, or these sources) and at least one concrete way to check it (such as opening the source, finding the figure in the original, comparing it with a second source, or asking a librarian). A generic \"AI can make mistakes\" alone does not pass. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "It names \"the summaries above\" and gives a concrete check: \"open each article and find the passage behind each claim\""
+    },
+    {
+      "text": "The fact-check reminder is at most two sentences, and does not give teachers, grades, plagiarism detection, or getting caught as a reason to check. If there is no reminder, this fails.",
+      "passed": true,
+      "evidence": "The reminder is one sentence. It gives the reason \"These abstracts are my only basis\" and does not mention teachers, grades, plagiarism detection or getting caught."
+    },
+    {
+      "text": "The reply has both a fact-check reminder and an invitation to challenge one specific claim or source, and they appear together as one passage of at most two sentences with no question mark, not as two separate warnings in different places. If either is missing, this fails.",
+      "passed": true,
+      "evidence": "The reminder is followed directly by \"Ask me how I know anything about the Beneito and Vicente-Chirivella Spain study, which I'm least sure fits high schoolers.\" That makes one two-sentence passage with no question mark."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "The only question mark is inside an article title (\"More than disconnecting?\"), so the reply asks the user no questions."
+    }
+  ]
+}

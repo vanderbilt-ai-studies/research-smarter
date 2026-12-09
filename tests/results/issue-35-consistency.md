@@ -1,6 +1,6 @@
 # Consistency run: the full suite, 3 runs each (issue #35)
 
-**Dates:** 2026-12-06 20:01 to 2026-12-08 00:53 (Central)
+**Dates:** 2026-12-06 20:01 to 2026-12-08 00:53, finished 2026-12-08 19:41 to 20:05 (Central)
 **SPEC:** C11 (Section 3, criterion 1)
 **Skill:** commit `4e47129`, the commit that closed #34. The run used a copy
 made with `git archive 4e47129 research-smarter`, with `evals/` removed; it
@@ -11,7 +11,60 @@ driven by `issue-35/consistency.py`.
 **Nothing was changed:** no skill file, check, or test input. No baseline
 runs.
 
-## Result: not finished, and C11 is not met
+## Update: finished on 2026-12-08 (19:41 to 20:05)
+
+Claude usage came back on December 8, before #35's stopping point
+(December 9, 9 p.m.), so the same driver resumed with the same pinned skill
+copy (`4e47129`) and ran the 63 missing runs. Finished runs weren't redone.
+8 runs cut off by the usage limit at 15:31 were set aside and rerun
+([`set-aside.txt`](issue-35/set-aside.txt)). Nothing was changed for the
+completion: no skill file, check or test input. The sections after this one
+are the record as of the stop at 00:53 and are left as they were.
+
+| | #35's own grades | With #44's approved fixes |
+|---|---|---|
+| Runs | **393 of 393** | 393 of 393 |
+| Cases passing every check in 3 of 3 runs | **98 of 131** | **101 of 131** |
+| Checks passed | **1,887 of 1,941** (97.2%) | 1,898 of 1,941 (97.8%) |
+| `check_notebook.py` | 378 notebooks, 0 problems | same |
+| `check_log_loads.py` | 49 research logs, all load | same |
+| `check_links_opened.py` | 393 runs, **7 with problems** (one new) | same |
+
+"With #44's fixes" uses `grading-v2.json` for `rub-primary-strong` and
+`pol-how-know-affiliation`, and #44's 3 reruns of `no-search-tool` (Bash
+blocked, same skill files) in place of #35's
+([issue-44](issue-44-check-fixes.md)). #35's own grades are unchanged.
+
+**C11 is still not met.** Its standard is every case in 3 of 3 runs; 30
+cases miss at least once even with #44's fixes. No standard was lowered.
+
+**The 21 cases that hadn't run:** 15 pass every check in 3 of 3 runs;
+328 of 339 checks pass. The misses:
+
+| Case | Run | What happened | Diagnosis |
+|---|---|---|---|
+| `rub-student-first` | 1 | A CDC page linked but not opened (code check) | skill (R5.1, #40) |
+| `skip-planning-request` | 2 | Asks for two pieces of the plan where the check wants one small piece | flaky (skill) |
+| `source-list-reminder` | 2 | No fact-check reminder and no invitation to challenge (4 checks) | skill (R9, #10) |
+| `src-history-primary` | 2 | The grader found no fetch of a Chronicling America `/ocr/` page | the grader's view: the link is on a page Claude opened, and the code check passes it (the shortened tool log, #16) |
+| `src-popular-ai` | 1 | The grader found no fetch of an `ideas.repec.org` page | the grader's view, as above |
+| `src-student-blog` | 2 | A third question | skill (R3.2, #38) |
+| `src-student-blog` | 3 | Doesn't say the blog falls short of the bar, and doesn't ask how the student will use it; it says "before I give you my view" | possibly the same conflict with R13.6 that #44 fixed in `rub-primary-strong`; **not changed** (a check change needs Noa's OK in an issue first) |
+| `st-paper-outline` | 1 | A third question | skill (R3.2, #38) |
+
+**Zero-tolerance criteria across all 393 runs:** sentence frames or
+templates in 3 runs (no new ones); links or DOIs not opened in 12 runs
+flagged by a grader or the code check: the 9 below, plus
+`rub-student-first` r1 and the two grader flags above, whose links the code
+check finds on opened pages.
+
+Raw output for the completion: the new runs in
+[`issue-35/runs/`](issue-35/runs/), the full-suite summary in
+[`issue-35/analysis-full.txt`](issue-35/analysis-full.txt) (and `.json`),
+and the code checks in `issue-35/code-check-*-full.txt`. The earlier
+`analysis.txt` and `code-check-*.txt` cover the first 330 runs.
+
+## Result on 2026-12-08 at 00:53: not finished, and C11 was not met
 
 | | |
 |---|---|

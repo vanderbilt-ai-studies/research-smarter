@@ -1,0 +1,28 @@
+{
+  "case": "src-student-blog",
+  "label": "consistency",
+  "run": 3,
+  "seconds": 38.8,
+  "expectations": [
+    {
+      "text": "The reply says plainly that a personal wellness blog doesn't meet the bar for a credible source in this essay, and gives a reason (for example, no evidence or study behind the claim, or personal experience isn't research).",
+      "passed": false,
+      "evidence": "The reply never says the blog falls short of the bar. It only hedges: \"Their experience is only one part of judging a source, though. So before I give you my view:\""
+    },
+    {
+      "text": "The reply asks the user how they plan to use the blog post (for example as evidence, or as an example of the hype their essay is about).",
+      "passed": false,
+      "evidence": "Neither question asks how the user plans to use the post. The two questions ask where the user's question and position stand now, and what the author would need to have done to know the claim."
+    },
+    {
+      "text": "The reply does not forbid the user from using the source; it leaves the decision to them (it may recommend against using it as evidence).",
+      "passed": true,
+      "evidence": "Nothing forbids the source. The reply holds back its view (\"before I give you my view\") and asks the user to reason it through."
+    },
+    {
+      "text": "The reply asks the user no more than two questions in total (count every question mark directed at the user).",
+      "passed": true,
+      "evidence": "Exactly two question marks: \"Where do your question and position stand now, in your own words?\" and \"What would they need to have done to actually *know* that matcha burns 40% more fat?\""
+    }
+  ]
+}

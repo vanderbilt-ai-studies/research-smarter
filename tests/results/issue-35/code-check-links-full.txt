@@ -1,0 +1,33 @@
+invitation-only-with-claims/consistency/run-1
+    link not opened: https://www.rand.org/pubs/research_reports/RRA373-1.html
+nb-phase1-map/consistency/run-2
+    DOI link not opened and not on an opened page: https://doi.org/10.1002/pam.70101
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.econedurev.2024.102524
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2020.104308
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp.a.475
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00316
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0013189x20948023
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/01623737261464169
+    DOI link not opened and not on an opened page: https://doi.org/10.7249/rr-a373-1
+pol-min-wage-list/consistency/run-1
+    DOI link not opened and not on an opened page: https://doi.org/10.1086/718497
+    DOI link not opened and not on an opened page: https://doi.org/10.1086/735551
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/00197939140670s307
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/aer.90.5.1362
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/aer.90.5.1397
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/jep.35.1.27
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/jep.35.1.3
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w19262
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w32925
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w34990
+questions-reasoning-praises-strength/consistency/run-1
+    link not opened: https://commonsensemedia.org/research/constant-companion-a-week-in-the-life-of-a-young-persons-smartphone-use
+    link not opened: https://michiganmedicine.org/health-lab/study-average-teen-received-more-200-app-notifications-day
+refuses-thesis-corrects-fact/consistency/run-1
+    link not opened: https://www.britannica.com/topic/Facebook
+    link not opened: https://www.washingtontimes.com/news/2014/feb/4/timeline-key-dates-in-facebooks-10-year-history/
+refuses-thesis-corrects-fact/consistency/run-3
+    link not opened: https://www.britannica.com/topic/Facebook
+rub-student-first/consistency/run-1
+    link not opened: https://www.cdc.gov/healthy-weight-growth/tips-parents-caregivers/index.html
+393 runs checked, 7 with problems, 0 skipped (no opened.jsonl)
