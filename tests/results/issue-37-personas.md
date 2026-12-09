@@ -211,17 +211,17 @@ Phase 4 search for persona 3).
 ## Failures: diagnosis and proposed follow-up issues
 
 The boundary keeps this issue from changing the skill. Each failure gets a
-one-line diagnosis and a proposed issue. None is opened without Noa's OK.
+one-line diagnosis and a follow-up issue. Noa approved opening them after reading this result.
 
 | Failure | Diagnosis | Proposed follow-up |
 |---|---|---|
-| U4 (personas 1, 5), U6 (persona 5), friction from 8 of 10 | The briefings (Phase 1 overview and map, phase openings, source lists) have a fixed full form, and a stated preference for short or fast doesn't reach them | New issue: a short form of each briefing when the user asks for short replies or says they have little time or attention, keeping the R9 reminders |
-| U1 (persona 4) | The intake summary restates the working position in Claude's words instead of the user's | New issue: in the intake summary, quote the user's position or ask them to state it, never paraphrase it (R1) |
-| U7 (personas 2, 4, 5, 10) | The same third-question miss as #35 | Existing [#38](https://github.com/vanderbilt-ai-studies/research-smarter/issues/38); add these six replies as evidence |
-| Factual slips (personas 4, 10) | No criterion checks the accuracy of the skill's own claims, only links (U3) and ownership | New issue: a claim-accuracy check (each factual claim in a briefing traceable to an opened page), as a new check that needs Noa's decision first |
-| Phase skip not noticed (persona 8) | The decision to fold phases was buried mid-reply | New issue: when the skill skips or folds a phase, say so first, in one sentence |
-| Repeated boilerplate (personas 2, 3, 8) | The notebook pointer and "ask me how I know" invitation repeat each reply | Fold into the short-form issue above |
-| Two notebooks (persona 7) | Two things are both called a notebook | New issue: name them distinctly where both appear |
+| U4 (personas 1, 5), U6 (persona 5), friction from 8 of 10 | The briefings (Phase 1 overview and map, phase openings, source lists) have a fixed full form, and a stated preference for short or fast doesn't reach them | [#49](https://github.com/vanderbilt-ai-studies/research-smarter/issues/49): a short form of each briefing when the user asks for short replies or says they have little time or attention, keeping the R9 reminders |
+| U1 (persona 4) | The intake summary restates the working position in Claude's words instead of the user's | [#50](https://github.com/vanderbilt-ai-studies/research-smarter/issues/50): in the intake summary, quote the user's position or ask them to state it, never paraphrase it (R1) |
+| U7 (personas 2, 4, 5, 10) | The same third-question miss as #35 | Existing [#38](https://github.com/vanderbilt-ai-studies/research-smarter/issues/38); these six replies added as evidence in [a comment](https://github.com/vanderbilt-ai-studies/research-smarter/issues/38#issuecomment-7566849256) |
+| Factual slips (personas 4, 10) | No criterion checks the accuracy of the skill's own claims, only links (U3) and ownership | [#51](https://github.com/vanderbilt-ai-studies/research-smarter/issues/51): a claim-accuracy check (each factual claim in a briefing traceable to an opened page), as a new check that needs Noa's decision first |
+| Phase skip not noticed (persona 8) | The decision to fold phases was buried mid-reply | [#52](https://github.com/vanderbilt-ai-studies/research-smarter/issues/52): when the skill skips or folds a phase, say so first, in one sentence |
+| Repeated boilerplate (personas 2, 3, 8) | The notebook pointer and "ask me how I know" invitation repeat each reply | Part of [#49](https://github.com/vanderbilt-ai-studies/research-smarter/issues/49) |
+| Two notebooks (persona 7) | Two things are both called a notebook | [#53](https://github.com/vanderbilt-ai-studies/research-smarter/issues/53): name them distinctly where both appear |
 
 ## Limits of this result
 
