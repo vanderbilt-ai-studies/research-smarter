@@ -271,6 +271,12 @@ the full suite ran on it in
 ([results](tests/results/issue-35-consistency.md)), and #44's check fixes
 ran on the same skill files, which match #36's commit
 [`5b37fbc`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/5b37fbc).
+The ten synthetic users in
+[#37](https://github.com/vanderbilt-ai-studies/research-smarter/issues/37)
+([results](tests/results/issue-37-personas.md)) ran on commit
+[`95e4084`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/95e4084),
+whose skill files are also the same as `v1.1`'s; only three eval files
+differ, from #44's check fixes.
 
 **The earlier tag, `v1.0`**, is the skill as tested in
 [#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
