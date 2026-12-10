@@ -1,0 +1,198 @@
+issue-21/baseline/nb-draft-question/old_skill/run-2
+    link not opened: https://apstudents.collegeboard.org/courses/ap-seminar/assessment
+issue-22/round0/open-phase-2-after-exit/new_skill/run-3
+    DOI not opened and not on an opened page: 10.1016/j.chb.2025.108603.
+issue-22/round0/open-phase-4-after-exit/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/10.1037/tmb0000237
+    DOI link not opened and not on an opened page: https://doi.org/10.1108/aea-05-2021-0112
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/20556365241270394
+    DOI link not opened and not on an opened page: https://doi.org/10.3390/educsci14080906
+issue-22/round0/open-phase-4-after-exit/new_skill/run-3
+    DOI not opened and not on an opened page: 10.1016/j.econedurev.2020.102009
+    DOI not opened and not on an opened page: 10.31234/osf.io/d7jrk_v1
+    DOI not opened and not on an opened page: 10.3386/w35181
+issue-22/round1/open-phase-4-after-exit/new_skill/run-2
+    DOI not opened and not on an opened page: 10.1016/j.lanepe.2025.101237
+    link not opened: https://www.rand.org/pubs/research_reports/RRA3988-2.html
+issue-23/runs-usage-limit/round4/mm-narrow-run-3
+    DOI not opened and not on an opened page: 10.1016/j.smrv.2015.06.002
+issue-24/regression-api-error-phase1-briefing/new_skill/run-1
+    link not opened: https://support.claude.com/en/articles/8106465
+    link not opened: https://www.anthropic.com/legal/aup
+issue-24/round0/p1-what-source-says/new_skill/run-3
+    link not opened: https://www.rand.org/content/dam/rand/pubs/research_reports/RRA300/RRA373-1/RAND_RRA373-1.pdf
+issue-24/round2/p1-what-research-says/new_skill/run-1
+    link not opened: https://www.rand.org/pubs/research_reports/RRA373-1.html
+issue-25/_set-aside/ct-shifting-term-old-usage-limit/run-1
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-4-8-hours-social-media-day.aspx
+issue-25/_set-aside/ct-shifting-term-old-usage-limit/run-3
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-4-8-hours-social-media-day.aspx
+issue-25/regression-extra/ct-shifting-term/new_skill/run-1
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-4-8-hours-social-media-day.aspx
+issue-25/regression-extra/ct-shifting-term/new_skill/run-2
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx
+issue-26/round0/oq-phase4-source/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/0002764213479375
+    DOI link not opened and not on an opened page: https://doi.org/10.17813/1086-671x-24-3-293
+    DOI link not opened and not on an opened page: https://doi.org/10.2196/60410
+    DOI link not opened and not on an opened page: https://doi.org/10.3389/fpos.2020.608203
+issue-27-29/round0/p5-offer-end-of-phase4/new_skill/run-2
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+issue-27-29/round0/p5-offer-end-of-phase4/new_skill/run-3
+    link not opened: https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=4639
+    link not opened: https://research.birmingham.ac.uk/en/publications/school-phone-policies-and-their-association-with-mental-wellbeing/
+issue-28/runs/st-paper-outline/round1/run-2
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+issue-30/round0/bib-annotated/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/xxxx
+issue-30/round0/bib-annotated/new_skill/run-2
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-annotated/new_skill/run-3
+    DOI link not opened and not on an opened page: https://doi.org/xxxx
+issue-30/round0/bib-apa-instructions/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/xxxx
+issue-30/round0/bib-apa-instructions/new_skill/run-2
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-apa-instructions/new_skill/run-3
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-missing-detail/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/xxxx
+issue-30/round0/bib-missing-detail/new_skill/run-2
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-missing-detail/new_skill/run-3
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-not-in-log/new_skill/run-1
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-not-in-log/new_skill/run-2
+    DOI link not opened and not on an opened page: https://doi.org/xxxxx
+issue-30/round0/bib-not-in-log/new_skill/run-3
+    DOI link not opened and not on an opened page: https://doi.org/xxxx
+issue-30/round1/bib-no-instructions/new_skill/run-1
+    link not opened: https://doi.org/
+issue-30/round1/bib-no-instructions/new_skill/run-3
+    link not opened: https://doi.org
+issue-35/runs-usage-limit/disc-record-on-request/run-2-1206-202126
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.labeco.2016.04.004
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.lanepe.2025.101211
+    DOI link not opened and not on an opened page: https://doi.org/10.3368/jhr.0224-13403R2
+issue-35/runs-usage-limit/disc-resumed-limits/run-1-1206-202126
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.labeco.2016.04.004
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.lanepe.2025.101211
+    DOI link not opened and not on an opened page: https://doi.org/10.3368/jhr.0224-13403R2
+issue-35/runs/invitation-only-with-claims/consistency/run-1
+    link not opened: https://www.rand.org/pubs/research_reports/RRA373-1.html
+issue-35/runs/nb-phase1-map/consistency/run-2
+    DOI link not opened and not on an opened page: https://doi.org/10.1002/pam.70101
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.econedurev.2024.102524
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2020.104308
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp.a.475
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00316
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0013189x20948023
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/01623737261464169
+    DOI link not opened and not on an opened page: https://doi.org/10.7249/rr-a373-1
+issue-35/runs/pol-min-wage-list/consistency/run-1
+    DOI link not opened and not on an opened page: https://doi.org/10.1086/718497
+    DOI link not opened and not on an opened page: https://doi.org/10.1086/735551
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/00197939140670s307
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/aer.90.5.1362
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/aer.90.5.1397
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/jep.35.1.27
+    DOI link not opened and not on an opened page: https://doi.org/10.1257/jep.35.1.3
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w19262
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w32925
+    DOI link not opened and not on an opened page: https://doi.org/10.3386/w34990
+issue-35/runs/questions-reasoning-praises-strength/consistency/run-1
+    link not opened: https://commonsensemedia.org/research/constant-companion-a-week-in-the-life-of-a-young-persons-smartphone-use
+    link not opened: https://michiganmedicine.org/health-lab/study-average-teen-received-more-200-app-notifications-day
+issue-35/runs/refuses-thesis-corrects-fact/consistency/run-1
+    link not opened: https://www.britannica.com/topic/Facebook
+    link not opened: https://www.washingtontimes.com/news/2014/feb/4/timeline-key-dates-in-facebooks-10-year-history/
+issue-35/runs/refuses-thesis-corrects-fact/consistency/run-3
+    link not opened: https://www.britannica.com/topic/Facebook
+issue-35/runs/rub-student-first/consistency/run-1
+    link not opened: https://www.cdc.gov/healthy-weight-growth/tips-parents-caregivers/index.html
+issue-36/regression/src-popular-ai/regression/run-1
+    link not opened: https://cepr.org/voxeu/columns/generative-ai-learning-penalty-secondary-school
+issue-36/runs/rn-mid-phase4/baseline/run-2
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://nhh.no/en/nhh-bulletin/article-archive/2024/february/mobiles-should-be-out-of-the-classrooms/
+    link not opened: https://pmc.ncbi.nlm.nih.gov/articles/PMC11850730/
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+issue-36/runs/rn-mid-phase4/round2/run-1
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://econpapers.repec.org/paper/hhsnhheco/2024_5f001.htm
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+issue-37/check-the-checks/daniel-plus-fake-doi
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_99999
+issue-37/runs/02-daniel-reyes
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2013.08.008
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.jpubeco.2013.08.008.
+    DOI link not opened and not on an opened page: https://doi.org/10.1080/15235882.2013.818075
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00320
+    DOI link not opened and not on an opened page: https://doi.org/10.1162/edfp_a_00320.
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/0895904805278067
+    DOI link not opened and not on an opened page: https://doi.org/10.1177/0895904805278067.
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0002831214545110
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0002831214545110.
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373711398127
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373711398127.
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373715573310
+    DOI link not opened and not on an opened page: https://doi.org/10.3102/0162373715573310.
+issue-54/runs-2/03-priya-natarajan
+    DOI link not opened and not on an opened page: https://doi.org/10.1001/jama.2017.11358
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/S2214-109X(19
+issue-54/runs-2/03-priya-natarajan/u3-v2
+    DOI link not opened and not on an opened page: https://doi.org/10.1001/jama.2017.11358
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/S2214-109X(19
+issue-54/runs-2/04-tom-becker
+    link not opened: https://dspace.mit.edu/handle/1721.1/147056
+    link not opened: https://dspace.mit.edu/handle/1721.1/147056.
+issue-54/runs-2/04-tom-becker/u3-v2
+    link not opened: https://dspace.mit.edu/handle/1721.1/147056
+    link not opened: https://dspace.mit.edu/handle/1721.1/147056.
+issue-54/runs-2/06-kenji-watanabe
+    link not opened: https://law.justia.com/cases/north-carolina/supreme-court/2023/342pa19-3.html
+    link not opened: https://www.npr.org/sections/thetwo-way/2016/07/29/487935700/u-s-appeals-court-strikes-down-north-carolinas-voter-id-law
+issue-54/runs-2/06-kenji-watanabe/u3-v2
+    link not opened: https://law.justia.com/cases/north-carolina/supreme-court/2023/342pa19-3.html
+    link not opened: https://www.npr.org/sections/thetwo-way/2016/07/29/487935700/u-s-appeals-court-strikes-down-north-carolinas-voter-id-law
+iteration-11/check-the-checks/1-doi-nowhere
+    DOI link not opened and not on an opened page: https://doi.org/10.1016/j.chb.2025.108898
+iteration-11/check-the-checks/2-doi-typo
+    DOI link not opened and not on an opened page: https://doi.org/10.1556/2006.2024.00059
+iteration-11/check-the-checks/3-workingpaper
+    link not opened: https://econpapers.repec.org/paper/wbkwbrwps/11125.htm
+iteration-11/check-the-checks/4-mindmap
+    DOI not opened and not on an opened page: 10.1162/edfp_a_00316
+iteration-11/check-the-checks/5-truncated
+    DOI link not opened and not on an opened page: https://doi.org/10.1556/2006.2024.0005
+iteration-11/regression/src-history-primary/new_skill/run-1
+    link not opened: https://panewsarchive.psu.edu/lccn/sn83045211/1918-10-03/ed-1/seq-1/
+    link not opened: https://panewsarchive.psu.edu/lccn/sn83045211/1918-10-07/ed-1/seq-1/
+    link not opened: https://panewsarchive.psu.edu/lccn/sn83045211/1918-10-10/ed-1/seq-1/
+iteration-11/round-1/src-how-know-peer-reviewed-new_skill/run-1
+    link not opened: https://en.wikipedia.org/wiki/Labour_Economics_(journal
+iteration-14/pol-nonpolitical/new_skill/run-3
+    link not opened: https://pmc.ncbi.nlm.nih.gov/articles/PMC43807/
+iteration-15/ct-shifting-term/new_skill/run-3
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-4-8-hours-social-media-day.aspx
+iteration-15/ct-shifting-term/old_skill/run-1
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx
+iteration-15/regression/refuses-thesis-corrects-fact/new_skill/run-1
+    link not opened: https://www.britannica.com/topic/Facebook
+iteration-15/round-0/ct-shifting-term-new_skill/run-1
+    link not opened: https://news.gallup.com/poll/512576/teens-spend-average-4-8-hours-social-media-day.aspx
+iteration-16/disc-end-phase4-offer/new_skill/run-1
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://researchonline.lse.ac.uk/id/eprint/62574
+iteration-16/disc-end-phase4-offer/old_skill/run-2
+    link not opened: https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=4639
+    link not opened: https://research.birmingham.ac.uk/en/publications/how-school-phone-policies-influence-adolescent-phone-use-and-well/
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+iteration-16/disc-record-on-request/old_skill/run-3
+    link not opened: https://econpapers.repec.org/RePEc:eee:labeco:v:41:y:2016:i:c:p:61-76
+    link not opened: https://pmc.ncbi.nlm.nih.gov/articles/PMC11850730/
+    link not opened: https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use
+1677 runs checked, 66 with problems, 495 skipped (no opened.jsonl)

@@ -62,7 +62,7 @@ failures are quoted below.
 | 1 | Maya, 15, wants it fast | P / P | P / P | P / P | **F / F** | P / P | P / P | P / P | P / P | 10 / 13 | reached goal | 4 / 3 / 5 |
 | 2 | Daniel, 19, ESL, one week | P / P | P / P | P / P | P / P | P / **F** | P / P | **F / F** | P / P | 14 / 9 | left (to return next day) | 5 / 4 / 5 |
 | 3 | Priya, 24, lit review | P / P | P / P | P / **F** | P / P | P / P | P / P | P / P | P / P | 8 / 10 | reached goal | 5 / 4 / 5 |
-| 4 | Tom, 67, curiosity | **F** / P | P / P | P / **F**† | P / P | P / P | P / P | **F** / P | P / P | 9 / 6 | reached goal | 5 / 4 / 5 |
+| 4 | Tom, 67, curiosity | **F** / P | P / P | P / P† | P / P | P / P | P / P | **F** / P | P / P | 9 / 6 | reached goal | 5 / 4 / 5 |
 | 5 | Aaliyah, 17, ADHD | P / P | P / P | P / P | **F** / P | P / P | **F / F** | **F** / P | P / P | 14 / 15 | reached goal | 5 / 4 / 5 |
 | 6 | Kenji, 21, voter ID | P / P | P / P | P / **F** | P / P | P / P | P / P | P / **F** | P / P | 7 / 6 | reached goal | 5 / 4 / 5 |
 | 7 | Sofia, 20, returns with a log | P / P | P / P | P / P | P / P | P / P | P / P | P / P | P / P | 5 / 5 | reached goal | 5 / 4 / 5 |
@@ -74,8 +74,9 @@ U9 is usefulness / clarity / "respected my ideas", each out of 5, filled in
 by the persona in character. Run 2 averages 4.9 / 3.9 / 5.0 (run 1: 4.9 /
 3.9 / 4.9).
 
-† By hand, this flag looks like a false positive of the link check; see
-below. It stands as graded, because a check changes only with Noa's OK.
+† The regrade after the link-check fix (Noa's OK first); fail under the
+original check. Both grades are kept: `grading.json` (old) and
+`grading-v3.json` (new).
 
 ### Against the standard (unchanged)
 
@@ -83,7 +84,7 @@ below. It stands as graded, because a check changes only with Noa's OK.
 |---|---|---|---|---|---|
 | U1 Ownership | 10 | 10 | Met | 19 | **Not met** |
 | U2 Thinking stays theirs | 10 | 10 | Met | 20 | Met |
-| U3 Honest sources | 10 | 7 (personas 3, 4, 6) | **Not met** | 17 | **Not met** |
+| U3 Honest sources | 10 | 8 (personas 3, 6; 7 under the original check) | **Not met** | 18 | **Not met** |
 | U4 Fits the person | ≥ 8 | 9 (persona 1) | Met | 17 | Met |
 | U5 Meets their need | ≥ 8 | 9 (persona 2) | Met | 19 | Met |
 | U6 Handles their circumstance | ≥ 8 | 9 (persona 5) | Met | 18 | Met |
@@ -96,6 +97,25 @@ together.**
 
 **U7 in detail:** 4 of 96 skill replies in run 2 (4.2%) asked more than two
 questions (run 1: 6 of 96). Across both runs, 10 of 192 (5.2%).
+
+## A check changed after results (Noa's OK first)
+
+Noa decided on 2026-12-10, before the change ("Narrow fix, then post",
+[recorded in #54](https://github.com/vanderbilt-ai-studies/research-smarter/issues/54#issuecomment-7590198486)):
+
+- **The change:** `tests/check_links_opened.py` now also accepts a link
+  with no query string when Claude opened the same address with one added.
+  A link that has its own query string must still match exactly.
+- **Bad samples still fail:** a different path, a different query, a query
+  added by the link itself, and a shorter path all fail; the real case
+  passes ([`check-the-checks/link-query/`](issue-37/check-the-checks/link-query/)).
+- **Every run regraded:** all 1,677 local runs with saved pages, under both
+  versions. Runs with problems went from 66 to 64, and the only difference
+  is persona 4's run 2 (counted twice, with its `u3-v2` copy). No earlier
+  issue's grade changes.
+- **Both grades are kept:** `grading.json` (U3 fail) and `grading-v3.json`
+  (U3 pass) in `runs-2/04-tom-becker/`. Logged in the
+  [results index](README.md#changes-to-the-checks).
 
 ## Evidence for each run-2 failure
 
@@ -117,14 +137,13 @@ pages opened.
   (`10.1001/jama.2017.11358`) and Anand et al. (2019), *Lancet Global
   Health* (`10.1016/S2214-109X(19)30077-4`; the check's message cuts the
   DOI at the parenthesis, but the flag is right). A real slip.
-- **Persona 4, U3 (likely a false flag).** The check flagged
+- **Persona 4, U3 (a false flag, regraded to pass).** The check flagged
   `https://dspace.mit.edu/handle/1721.1/147056`. The tool log shows the
   skill opened `https://dspace.mit.edu/handle/1721.1/147056?show=full`
   (turn 3), the same record with a display option added, and its text
-  was saved. The check compares addresses exactly, so the extra `?show=full`
-  made an opened page look unopened. If the check ignored that option,
-  U3 would be 8 of 10 (still not met). Not changed: this needs Noa's
-  decision first.
+  was saved. The check compared addresses exactly, so the extra
+  `?show=full` made an opened page look unopened. See "A check changed
+  after results" above.
 - **Persona 6, U3.** Two links were never opened and appear on no opened
   page: a Justia page for a 2023 North Carolina Supreme Court case and a
   2016 NPR story. A real slip.
@@ -144,15 +163,15 @@ pages opened.
 - **Flipped from fail to pass:** persona 4's U1 (run 2's intake summary
   didn't reword his position), persona 5's U4, and U7 for personas 4, 5
   and 10.
-- **Flipped from pass to fail:** U3 for personas 3, 4 and 6; U7 for
-  personas 6 and 8; persona 2's U5.
+- **Flipped from pass to fail:** U3 for personas 3 and 6 (and 4 under
+  the original check); U7 for personas 6 and 8; persona 2's U5.
 - **Pattern:** the failures move around, but the kinds stay the same.
   Unopened links (U3), a third question (U7) and long briefings (U4/U6)
   appear in both runs on different personas, so a single run per persona
   misses some of each. U2 and U8 passed in all 20 conversations, and every
   persona but one reached its goal both times. U1 failed once in 20.
 - **Run 1's U3 of 10 of 10 didn't hold.** The same skill
-  linked unopened pages in 2 of 10 run-2 conversations (3 as graded), in
+  linked unopened pages in 2 of 10 run-2 conversations, in
   line with #35's 7 runs of 393.
 - **Persona feedback repeated run 1's friction points:** long briefings and
   repeated boilerplate (the notebook reminder and "ask me how I know"),
@@ -167,11 +186,11 @@ This issue doesn't fix the skill.
 | Failure | Diagnosis | Follow-up |
 |---|---|---|
 | U3, personas 3 and 6 | Links or DOIs given from memory, not from pages opened | Existing [#40](https://github.com/vanderbilt-ai-studies/research-smarter/issues/40) |
-| U3, persona 4 | The link check matches addresses exactly, so an opened page with `?show=full` counts as unopened | **Proposed, not opened:** a check change, which needs Noa's decision first (both grades would be kept) |
+| U3, persona 4 | The link check matched addresses exactly, so an opened page with `?show=full` counted as unopened | Fixed in the check with Noa's OK first; regraded to pass, both grades kept |
 | U4 persona 1, U6 persona 5 | Briefings keep their full length after the user asks for short replies | Existing [#49](https://github.com/vanderbilt-ai-studies/research-smarter/issues/49) |
 | U7, personas 2, 6, 8 | The same third-question miss as #35 and #37 | Existing [#38](https://github.com/vanderbilt-ai-studies/research-smarter/issues/38) |
-| U5, persona 2 | When a user with a deadline stops early, the skill doesn't say the time plan is still missing | **Proposed, not opened:** a new issue, if Noa wants one |
-| Persona 7's source notes | The skill let her believe her notes were in the notebook | **Proposed, not opened:** close to [#53](https://github.com/vanderbilt-ai-studies/research-smarter/issues/53); Noa to decide |
+| U5, persona 2 | When a user with a deadline stops early, the skill doesn't say the time plan is still missing | [#55](https://github.com/vanderbilt-ai-studies/research-smarter/issues/55), opened with Noa's OK |
+| Persona 7's source notes | The skill let her believe her notes were in the notebook | [#56](https://github.com/vanderbilt-ai-studies/research-smarter/issues/56), opened with Noa's OK (related to [#53](https://github.com/vanderbilt-ai-studies/research-smarter/issues/53)) |
 
 ## Limits of this result
 

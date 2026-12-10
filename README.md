@@ -197,8 +197,9 @@ committed grades by `tests/tally_criteria.py`, plus #37's synthetic users
   position, 6 of 96 replies asked a third question, and briefings stayed
   long after users asked for short ones. A second run of all ten on the
   same skill files (#54) didn't meet C17 either. Ownership and thinking
-  passed 10 of 10, but 3 conversations linked pages Claude never opened
-  (one of them likely a false flag from the check) and 3 asked a third
+  passed 10 of 10, but 2 conversations linked pages Claude never opened
+  (a third flag was the check's error, fixed with my OK first and
+  regraded, both grades kept) and 3 asked a third
   question, so the failures move between personas from run to run. These
   are synthetic personas played by Claude, not real students, and no
   plain-Claude baseline ran ([run 1](tests/results/issue-37-personas.md),
