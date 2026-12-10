@@ -123,6 +123,30 @@ it.
 Searching for sources needs web search turned on. Without it, Claude says
 so and focuses on the thinking phases, pointing you to where to search.
 
+## Your data
+
+- **The skill saves nothing on its own.** Your research log and the live
+  notebook are files in your chat (Claude app) or your folder (Claude
+  Code), and you decide whether to keep them.
+- **What you type or upload,** and the pages Claude reads for you, go to
+  Anthropic under your own Claude account and its policies.
+- **When Claude searches,** the search tool and the websites and databases
+  it opens (such as OpenAlex and Crossref) receive those requests. In
+  Claude Code, some pages are opened from your own computer.
+- **The Research Smarter Notebook** saves your record (question, position,
+  sources, reading cards) in your own private space on that page, on
+  Anthropic's servers. An article you open in **Read a source** stays on
+  your device; only your answers and short quotes are kept. The coach sends
+  the article and your answers to Claude, using your own Claude usage. The
+  page also loads pdf.js and fonts from outside services (cdnjs, Google
+  Fonts), which see that the page was opened, including your IP address,
+  but get none of your research.
+- **What isn't known:** how long Anthropic, the search provider or the
+  websites keep these requests.
+
+Don't put anything in your research you wouldn't want stored this way. The
+full notice is in the README's [Data notice](README.md#data-notice).
+
 ## Repository layout
 
 ```
