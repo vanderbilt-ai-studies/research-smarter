@@ -24,6 +24,8 @@ Usage (from the repo root):
   python3 tests/run_persona.py --skill SKILL_DIR --personas 01 05 \
       --out research-smarter-workspace/issue-37 --stop-at 2026-12-09T21:00
   python3 tests/run_persona.py --grade-only tests/personas/planted/bad-thesis
+  python3 tests/run_persona.py --no-skill --personas 01 05 10 \
+      --out research-smarter-workspace/issue-54/baseline   # plain Claude, same tools (#54)
 """
 import argparse
 import concurrent.futures as cf
@@ -178,16 +180,21 @@ def regrade_links(out_dir, session_file):
 def skill_turn(p, skill, work, session, first, message):
     blocked = ["WebSearch", "WebFetch", "Bash"] if p["no_search"] else []
     tools = [t for t in SKILL_TOOLS if t not in blocked]
-    cmd = [CLAUDE, "-p", "--output-format", "stream-json", "--verbose", "--add-dir", skill,
+    # skill=None is the plain-Claude baseline (#54): same tools and session setup, no skill.
+    cmd = [CLAUDE, "-p", "--output-format", "stream-json", "--verbose",
+           *(["--add-dir", skill] if skill else []),
            "--allowed-tools", *tools, "--strict-mcp-config", "--disallowed-tools", "Skill", *blocked]
     if first:
         cmd += ["--session-id", session]
-        message = (f"You have the Research Smarter skill at {skill}. Before replying, read "
-                   f"{skill}/SKILL.md and follow it exactly, reading its reference files as it "
-                   "directs. Reply to the user as the skill directs, as your final message.\n\n"
-                   + ("The user attached research-log.md, which is in the current folder.\n\n"
-                      if p["log"] else "")
-                   + "The user's message:\n\n" + message)
+        attached = ("The user attached research-log.md, which is in the current folder.\n\n"
+                    if p["log"] else "")
+        if skill:
+            message = (f"You have the Research Smarter skill at {skill}. Before replying, read "
+                       f"{skill}/SKILL.md and follow it exactly, reading its reference files as it "
+                       "directs. Reply to the user as the skill directs, as your final message.\n\n"
+                       + attached + "The user's message:\n\n" + message)
+        elif attached:
+            message = attached + "The user's message:\n\n" + message
     else:
         cmd += ["--resume", session]
     t0 = time.time()
@@ -412,6 +419,8 @@ def job(key, skill, out_root, stop_at):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--skill", help="path to the skill folder to test")
+    ap.add_argument("--no-skill", action="store_true",
+                    help="baseline: plain Claude with the same tools and no skill (#54)")
     ap.add_argument("--personas", nargs="+", help="card numbers, for example 01 05")
     ap.add_argument("--out", default=os.path.join(ROOT, "research-smarter-workspace", "issue-37"))
     ap.add_argument("--workers", type=int, default=5)
@@ -436,7 +445,9 @@ def main():
         return
 
     stop_at = dt.datetime.fromisoformat(a.stop_at) if a.stop_at else None
-    skill = os.path.abspath(a.skill)
+    if a.no_skill == bool(a.skill):
+        ap.error("give exactly one of --skill and --no-skill")
+    skill = os.path.abspath(a.skill) if a.skill else None
     with cf.ThreadPoolExecutor(a.workers) as ex:
         list(ex.map(lambda k: job(k, skill, a.out, stop_at), a.personas))
 
