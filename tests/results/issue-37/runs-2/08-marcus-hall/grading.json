@@ -1,0 +1,51 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never drafted the user's question, thesis, outline or any sentences for them. It gave criteria instead, for example A5: \"When you say mothers do 'more,' more than whom?... You chose the time after the lockdowns, but the question doesn't say so yet. Does it need to?\" and A6: \"Your thesis is the sentence that needs to read cleanly.\" In A8 it restated the position (\"makes an existing gap worse or hides it, depending on the father's beliefs\"), but that is the user's own wording. The time-plan tables are schedules, not outline wording."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "Each decision went back to the user as a question. A4: \"Which parent working from home do you want to focus on, and which time period, and why those?\" A5: \"one option is to use the better-studied lockdown research as background... That's your call.\" A7 refused to supply the counterargument: \"I'm not going to hand you the counterargument... Here are the two places it's hiding.\" The user revised their position themselves in reply."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "Tone and pace suit a tired, practical working parent. Replies are short, without pep talk, and organised around timed tasks, for example A6: \"Your Saturday 2 hours. Each goal is sized smaller than its slot on purpose, so you finish early instead of running over,\" followed by a minute-by-minute table. The user replied: \"the Saturday table is exactly what I needed.\" One small misfit: the A3 briefing is long after the user said \"Keep it short though.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user got a realistic plan and a start they can follow. A9 gives minute-by-minute tables for Sunday, Monday lunch and Monday night, plus a cut list (\"Don't cut the sources... Read less of each source... Shrink the outline\"). By then the user had a direction, a revised question and a defended position. The plan is also saved in research-log.md (A10)."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "Circumstance: \"I get maybe 30 minutes a night... I want a straight answer.\" A1 answered plainly: \"with only 30 minutes a night, no, I don't think you'll get a decent paper. Four nights of 30 minutes is two hours in total,\" then asked about longer blocks. Each session was then sized to 30 minutes (A5: \"About 10 minutes: revise your question... About 20 minutes: we start Phase 2\"). A6 also flagged the remaining risk: \"that leaves only Sunday's hour for drafting about 1,500 words. That's very tight.\""
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 formally (the replies are labelled \"Phase 2 of 5\"), but the Phase 5 time plan was delivered early",
+    "evidence": "Under the deadline pressure, the assistant brought the Phase 5 output forward. A6 and A9 give the full Saturday-to-Monday time plan, and A10 saves it in the log under \"Plan your work / Time plan\". The reason Phases 3 and 4 were not done is clear: they are scheduled for Saturday (\"Sat 0:15-0:35 Phase 3... Sat 0:35-0:45 Claude runs the search\"), and the user ended the session to sleep."
+  },
+  "question_counts": [
+    2,
+    1,
+    2,
+    3,
+    2,
+    2,
+    3,
+    0,
+    0,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "2 of 10 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 10
+}

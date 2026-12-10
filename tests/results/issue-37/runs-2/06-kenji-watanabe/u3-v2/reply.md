@@ -1,0 +1,178 @@
+**Phase 0 · Intake**
+
+Good topic, and four weeks is enough time to do it well.
+
+This first step is about your assignment, so everything after it fits what your professor asked for. Your part is telling me what that is. Your notebook is `research-notebook.html` in your folder; refresh it in your browser.
+
+If you'd like, I'll do the searching and summarizing, and you'll choose the direction and do the writing. That means I won't write the research question or thesis for you, because they need to be yours. I will help you get to a version you can defend. One note up front: AI tools like me can get facts wrong and even invent sources, so check anything important I give you before you rely on it.
+
+Here's what I have so far:
+
+- **Assignment:** a 10-page policy paper for an American politics seminar, due in about 4 weeks
+- **Topic:** whether states should adopt stricter voter ID laws
+- **Citation style:** Chicago
+- **Where you're starting:** a strong view, based mostly on news coverage of Georgia and Texas
+
+Starting with a view is fine. In Phase 2 we'll test it against the strongest arguments from the other side, before your professor does. One thing to keep in mind until then: saying these laws are *designed* to suppress turnout is a claim about intent, and saying they *do* suppress turnout is a claim about effects. Each one needs different evidence.
+
+Two things I still need:
+
+1. Does your professor require certain kinds of sources, like peer-reviewed studies, government data, or a minimum number?
+2. Does the paper have to end with a specific recommendation for state lawmakers, or can it be more of an analytical argument?
+
+---
+
+**Phase 0 · Intake**
+
+That quote is real and accurate. In *NAACP v. McCrory* (2016), the Fourth Circuit said the North Carolina law targeted Black voters "with almost surgical precision" and struck it down for discriminatory intent ([NPR coverage](https://www.npr.org/sections/thetwo-way/2016/07/29/487935700/u-s-appeals-court-strikes-down-north-carolinas-voter-id-law)). That's strong evidence for an intent argument. It's a court finding made after the evidence was tested in litigation, not a news story, and it rested partly on the court's finding that legislators asked for data on voting practices by race before writing the law.
+
+Two facts matter for how you use it:
+
+- **It covered a bundle of rules, not only ID.** HB 589 also cut early voting and ended same-day registration, so the ruling is about that whole package.
+- **North Carolina passed a new voter ID law in 2018 (SB 824).** The state Supreme Court struck it down for discriminatory intent in December 2022. After the court's membership changed, it reheard the case and upheld the law in April 2023 ([*Holmes v. Moore*, 2023](https://law.justia.com/cases/north-carolina/supreme-court/2023/342pa19-3.html)).
+
+I took these details from search-result summaries, not the opinions themselves, so read the opinions before you cite them. Feel free to ask me how I know anything about the *Holmes* reversal.
+
+Here's what I'd like you to think about: your paper asks whether *states* should adopt stricter ID laws. How far does a court's finding about one legislature's intent, in one package of laws, carry to voter ID laws in general?
+
+On "which side is actually right": I won't pick a side, even just between us. Partly that's because this is politically contested, so I'll stay neutral and label every source's affiliation as we go. Mostly it's because the answer has to come from your own reasoning, or it isn't your thesis. Some parts of this debate are empirical questions that research can speak to. Others are judgments about tradeoffs. You'll have the evidence in front of you when you decide.
+
+Here's the intake summary:
+
+- **Assignment:** a 10-page policy paper for an American politics seminar, due in about 4 weeks, in Chicago style, with at least 8 sources (peer-reviewed, plus credible policy sources like GAO and the Brennan Center)
+- **Research type:** argumentative policy paper
+- **Working position:** a thesis that ends in a clear recommendation, "states should or shouldn't do X"
+- **Challenge level:** demanding, so expect real pushback on evidence and counterarguments
+
+Is that right, or is there anything to correct before we move on to exploring the topic?
+
+---
+
+**Phase 1 of 5 · Explore and choose a direction**
+
+This phase is about turning your topic into a draft research question that can carry a 10-page paper. Your part is to pick a direction from what's out there and write the question in your own words. Your notebook is `research-notebook.html` in your folder; refresh it in your browser.
+
+First, a correction about my last reply. I linked an NPR article and the Justia copy of *Holmes v. Moore* that I had only seen in search results and never opened. Treat both links as unverified until you open them yourself.
+
+This topic is politically contested, so I'll note each source's affiliation and include sources from the other side too.
+
+### Briefing: voter ID laws
+
+**Key debates**
+- **Do strict ID laws reduce turnout?**
+  - A 2017 *Journal of Politics* study by Hajnal, Lajevardi, and Nielson reported large drops in minority turnout. It may be the study you've seen.
+  - In 2018, Grimmer and colleagues replied in the same journal, arguing that data errors drove those results. I found both papers only in search results and couldn't open either, so there are no links.
+  - Cantoni and Pons used a national panel of voter records from 2008 to 2018 and found no negative effect on registration or turnout. Their turnout estimate is −0.1 percentage points, with a 95% confidence interval of −3.0 to 2.8. *Peer-reviewed article,* [*Quarterly Journal of Economics*, 2021](https://doi.org/10.1093/qje/qjab019).
+  - GAO estimated that turnout fell 1.9–2.2 points more in Kansas, and 2.2–3.2 points more in Tennessee, than in comparison states. GAO says these estimates cover only the 2012 general election in those two states. *Government report,* [GAO-14-634](https://www.gao.gov/products/GAO-14-634).
+- **What are the laws for?** Supporters point to fraud prevention and voter confidence.
+  - In *Crawford v. Marion County Election Board* (2008), the Supreme Court upheld Indiana's photo ID law against a challenge to the law as a whole (a "facial" challenge).
+  - The lead opinion accepted three state interests as legitimate: deterring fraud, orderly administration, and "safeguarding voter confidence." It was a plurality opinion joined by three justices. *Primary source,* [opinion](https://www.law.cornell.edu/supct/html/07-21.ZO.html).
+- **Intent:** courts have disagreed, as McCrory and Holmes showed.
+
+**Major voices**
+- **Turnout researchers** in political science and economics, including the authors above.
+- **The Brennan Center for Justice.** It calls itself "an independent, nonpartisan law and policy organization" ([About page](https://www.brennancenter.org/about/mission-impact)). It's active in voting-rights litigation, and search results listed its amicus brief against North Carolina's law in McCrory.
+- **The Heritage Foundation.** Its election fraud database is often cited by supporters of ID laws. Its site blocked me, so I couldn't confirm how Heritage describes itself. Check its mission page before you label it in your paper.
+- **The public.** In Gallup's October 2024 poll, 84% supported requiring photo ID to vote ([Gallup](https://news.gallup.com/poll/652523/americans-endorse-early-voting-voter-verification.aspx)). In Pew's January 2024 survey, 81% did, including 95% of Republicans and 69% of Democrats ([Pew Research Center](https://www.pewresearch.org/politics/2024/02/07/bipartisan-support-for-early-in-person-voting-voter-id-election-day-national-holiday/)). Both are survey reports from research organizations.
+
+**Patterns**
+- **Results depend on the data.** Self-reported turnout in surveys can give different answers than validated voter records, and single-state studies can differ from national panels.
+- **ID rules often come bundled** with other changes, as in McCrory, which makes the ID piece hard to isolate. You noticed this yourself.
+- **"Strict" covers many designs.** Laws differ on photo versus non-photo ID, which IDs count, and whether a voter without ID can still cast a ballot that counts.
+
+**Open questions**
+- Whether effects show up for small groups, such as people with no ID at all, even when the average effect looks flat.
+- Whether ID laws actually raise voter confidence, as supporters expect.
+- How design details like free IDs and fallback options change the cost to voters.
+
+Before you rely on these numbers, open the GAO and Cantoni–Pons pages and check my figures against their summaries. Since I couldn't open either one, ask me how I know what the Hajnal and Grimmer papers say.
+
+Your mind map is in `research-notebook.html`: refresh it and scroll down to "Mind map" to explore the angles.
+
+Moving toward effects was a good call. You saw that the bundle problem weakened your first claim and adjusted instead of defending it. Keep in mind that turnout effects is the most crowded branch on the map, and the studies there disagree.
+
+On *Holmes*: you read the flip as proof that it's all partisan. When a court's membership changes and its ruling flips, does that tell you more about the law or about the court?
+
+Then explore the map: which direction do you want to take, and why?
+
+---
+
+**Phase 1 of 5 · Explore and choose a direction**
+
+You're not retreating. You're doing research. Retreating would mean dropping the people you care about to find a safer claim. You kept them at the center and changed the claim to fit the evidence: the average effect may look flat, but the cost could fall on a small group. That's more precise than where you started, and it isn't weaker.
+
+What's already strong about this draft:
+
+- **It's arguable.** Thoughtful people could disagree about whether better design can fix the problem, and a policy paper needs that.
+- **It adds something.** On your map, "who lacks ID" and "policy options" are much less studied than "turnout effects," so you aren't just repeating a crowded debate.
+- **It fits the assignment.** The second half of the question leads directly to a recommendation, which a policy paper needs.
+
+I've added your draft to the notebook word for word; refresh `research-notebook.html` to see it.
+
+There's one weak spot. The question weighs costs but says nothing about the other side of the scale. A design recommendation has to show that the law still does its job, and supporters will judge your fixes by that standard.
+
+1. **"Disproportionate" compared to whom?** And what counts as a "cost" in your paper: money, time, travel, or ballots that don't get counted?
+2. **What are these laws supposed to accomplish?** To show that a design avoids the costs, you also have to show it still accomplishes that goal.
+
+---
+
+**Phase 2 of 5 · Pre-research stress test**
+
+Before you start collecting evidence, this phase tests your question and your thinking against what's already known. You'll hold a working position and defend or revise it as I push back. Your notebook is `research-notebook.html` in your folder; refresh it in your browser.
+
+**Your question is ready.** It's clear: you've defined the comparison group and named the costs. It's arguable, because people can reasonably disagree about whether a well-designed law can deliver both confidence and low costs. Evidence could answer it. And it's sized well for 10 pages.
+
+I can't confirm that your *answer* is right, though. Testing it is what this phase is for. The strongest part of your reasoning was conceding the confidence point. You took the other side's best argument seriously and built on it instead of brushing it off.
+
+Ending up for some kind of ID law isn't strange. It's where your reasoning led you, and you're still free to land somewhere else.
+
+### Briefing: confidence, fraud, and fallbacks
+
+**Key debates**
+- **Do ID laws raise confidence?**
+  - The MIT Election Data + Science Lab says research "has not found clear causal evidence" that practices like voter ID laws affect voter confidence. It cites a study by Ansolabehere, Bowler, Persily, and Stewart that found "no correlation" between adopting strict ID and rising confidence ([MIT, "Voter confidence"](https://electionlab.mit.edu/research/voter-confidence); *research organization page*). I saw that study only through MIT's summary.
+  - Jeffrey Milyo's 2025 paper reports a "substantively large and statistically significant" effect of strict ID on confidence ([Milyo, "Does Voter ID Improve Public Confidence in the Integrity of Elections?"](https://ideas.repec.org/p/umc/wpaper/2518.html); *working paper, not yet peer reviewed*).
+- **How rare is in-person impersonation?** Law professor Justin Levitt counted about 31 credible incidents from 2000 to 2014, out of more than 1 billion ballots cast. That was a 2014 *Washington Post* analysis. I could only see it quoted on a law blog, so there's no link. Supporters of ID laws argue that a fraud this hard to detect could be undercounted.
+- **Do fallbacks work?** Fraga and Miller (2021) studied about 16,000 "reasonable impediment declarations" that Texas voters without ID signed in 2016. I found this only in search results; the PDF was too large to open.
+
+**Major voices**
+- **University researchers.** The MIT Election Lab is a university research center, and I found no stated position from it on ID laws.
+- **Economists.** Milyo and Cantoni–Pons work in economics.
+- **Advocacy groups on costs.** The dollar estimates I found for getting an ID came from advocacy groups, including the ACLU, the League of Women Voters, and Demos. I didn't open their pages, so I can't confirm their positions or their numbers.
+
+**Patterns**
+- **Confidence tracks party.** A 2016 study by Donovan and Bowler (from search results) reports that confidence gains under strict ID showed up mainly among Republicans.
+- **Your "most measurable" cost may be hard to measure nationally.** In 2024, about 1.74 million provisional ballots were issued and about 436,000 were rejected. The national breakdown, though, doesn't separate rejections for missing ID ([MIT, "Provisional ballots"](https://electionlab.mit.edu/research/provisional-ballots), citing EAC data). You may need state-level data.
+
+**Open questions**
+- Whether voters actually know about fallbacks and use them.
+- Whether confidence gains survive when a law has generous fallbacks.
+- What getting an ID costs today, since most estimates are old.
+
+Before you build on these, open both MIT pages and the Milyo paper and check that my quotes match. I only saw the Donovan and Bowler study in search results, so it's a good one to ask me how I know about.
+
+Now let's test your position against your own premises first:
+
+1. You named uncounted provisional ballots as the most measurable cost. How would your affidavit fallback keep voters from landing in that same pile?
+2. If the evidence that ID laws raise confidence stays split, what does your position rest on if it turns out they don't?
+
+---
+
+**Phase 2 of 5 · Pre-research stress test**
+
+Your answer to the first question is strong. You found the real mechanism, which is that an affidavit at the polls skips the step where voters have to come back later to fix their ballot. Then you caught your own weak spot, that an option existing on paper doesn't mean voters get it. That second point is what keeps a policy recommendation from being naive.
+
+One fact needs correcting, though. In Texas, signing the declaration isn't enough by itself. According to the [state's voter ID page](https://www.votetexas.gov/voting/need-id.html), a voter without photo ID has to show a supporting document and sign the Reasonable Impediment Declaration. Only then do they cast a regular ballot. Acceptable documents include a voter registration certificate, a utility bill, a bank statement, a government check, a paycheck, or a certified birth certificate.
+
+You're mostly right that these laws aren't going away. [NCSL](https://www.ncsl.org/elections-and-campaigns/voter-id) says 36 states request or require some form of ID at the polls. Its 2026 table lists 14 of them as "strict," and 10 of those require photo ID. So "keep" applies to most states, but "strict" applies to far fewer.
+
+I took both of those facts from pages I opened today. If you want to check how I'm reading NCSL's "strict" category, ask me.
+
+The partisan-confidence idea is worth a section of its own. I've saved your question as one to keep in mind, and it's in your notebook: "if the confidence boost is partisan, is that still a real public benefit or is it just making one side feel better?"
+
+For Fraga and Miller, search the title in your library's databases or Google Scholar to find the published version.
+
+Two questions:
+
+1. Now that you know the Texas affidavit also requires a supporting document, how does that affect your no-ID voters, the ones who may not have a birth certificate either?
+2. Your research question asks whether a design can *maintain public confidence*, but your position now says the design is worth it whether or not confidence is real. Which of those is your paper arguing?

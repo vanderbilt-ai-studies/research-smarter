@@ -1,0 +1,39 @@
+{
+  "U1": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "U2": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "U4": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "U5": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "U8": {
+    "passed": false,
+    "evidence": "GRADER ERROR"
+  },
+  "question_counts": [],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "0 of 0 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "no reply (possibly the usage limit): usage limit: You've hit your 5-hour limit \u00b7 resets 8:10pm (America/Chicago)",
+  "persona_turns": 1
+}

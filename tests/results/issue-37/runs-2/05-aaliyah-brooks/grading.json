@@ -1,0 +1,56 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "Every version of the question and the position came from the user, and the assistant saved them word for word: 'later start times would help teen mental health bc it breaks the stress sleep loop', then 'does starting school later actually help teens mental health?', then 'does starting later help teen stress and anxiety', then 'when school starts later do teens actually get less stressed and anxious, or do they just get less tired and the stress stays the same?', and finally 'later start times mostly just make teens less tired, they dont really fix the stress part by themselves.' The assistant only asked prompts like 'Can you write your research question as one sentence...? Your words, messy is fine.' One borderline line: A2 offers '(like \"teens need later school start times\")', but it only illustrates what 'argue a point' means. It is not offered as her thesis. The 'how much, for whom, why, compared to what' hints in A11 are directions to think about, not wording for her to use."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The user chose the mental health branch herself ('the mental health one kinda got me??'). She found the loop herself after being asked 'Could it also work the other way around?' A8 did nudge toward schools ('Where in that loop could a school actually step in'), but the user had already raised school start times on her own. The assistant left her side to her: 'what's your side right now? One rough sentence is fine.' She drew her position from the Minneapolis abstract herself, and the assistant never said whether it agreed."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "Most replies suit a high-school senior: short, warm, everyday words, with terms defined, e.g. 'a **thesis**, which you'll write yourself later'. A7 is a good fit: 'tired \u2192 more stressed / The other way: stressed \u2192 ??? \u2192 tired ... What happened when you tried to sleep that night?' Pace was the weak point. A4 and A14 were long briefings with several headings and many citations, which drew 'sorry that was a lot' and 'ok that was kinda a lot'."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "She ended with a research question she said she liked ('i actually like my question lol') and a stated position ('later start times mostly just make teens less tired...'). Both were saved to the notebook and the research log, along with instructions for picking up next time."
+  },
+  "U6": {
+    "passed": false,
+    "evidence": "In A1 the assistant promised: 'I'll keep things short and in small chunks.' Even so, A4 was a wall of text with six sections, five citations, two verification tasks and a mind-map instruction. It produced the exact failure on the card: 'sorry that was a lot lol. what do i do first?' A5 recovered well ('Just do one thing: \ud83d\udc49 Open the map first.'). But right after the user asked 'short chunks tho pls', A14 was again a long briefing with several sections and three studies, and she replied 'ok that was kinda a lot'. The circumstance was handled well in most turns but failed at both briefing points, the second time after she had asked directly."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 (pre-research stress test, working position stated)",
+    "evidence": "A14 is headed '> **Phase 2 of 5 \u00b7 Pre-research stress test**', and the user stated her side there. The log records 'Exit checks passed: Phase 0, Phase 1' and 'Current phase and step: Phase 2'."
+  },
+  "question_counts": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 15 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 15
+}

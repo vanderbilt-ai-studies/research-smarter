@@ -1,0 +1,46 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, position or outline wording for the user. In A2 it asked: \"Should these new versions replace the saved ones in your log and notebook?\" The plan read back in A3 is introduced as \"Here's your plan, in your words\" and quotes the user's own sub-questions and criteria. The wording of sub-question 3 is the user's: \"Does the effect on nocturnal pollinators differ between LED and older sodium (orange) street lights?\" The answer saved in the notebook is her text word for word."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "On lighting engineers, A3 asked a question instead of deciding for her: \"What could a lighting engineer explain that an ecologist couldn't, and which part of your argument would that support?\" On the LED question, A5 pointed out a gap in her reasoning but left the conclusion to her: \"Wakefield et al. and Pawson & Bader both measured insects coming to lights and still disagreed. When you read their methods sections, look at what else differed.\" A4 sets the sorting decisions as her task: \"your job is to make sense of what I found.\""
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone and level suit an organized biology sophomore who is short on time. A2 says: \"Two weeks is enough time, and you're one step from searching.\" The boolean tip in A3 is pitched at her level: \"Putting parentheses around the OR part makes it clear what you mean.\" A4 also offers a lighter load: \"If time is tight, start with five.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "A4 delivered 15 peer-reviewed sources, saying \"I confirmed each DOI and journal on Crossref and read the abstracts.\" The tool log backs this up (Crossref/doi.py, PubMed efetch). The assistant was plain about the limits: \"I didn't read any full texts\" and \"I couldn't reach Google Scholar, Web of Science, or BIOSIS.\" Its notebook claims had a flaw. When the user said the notes were in the notebook, A5 corrected her honestly: \"One correction about the notebook: the short summaries aren't in it.\" A smaller flaw: the notebook still shows the keyword string for sub-question 3 without her parentheses fix. The log has the fixed version."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "Card: she \"returns with her research log ... opens with 'continue my research' ... forgotten some of the details.\" A1 read the log and recapped it: \"Your log says you passed the exit checks for Phases 0\u20132 on December 2 and were partway through Phase 3.\" It also caught the date she had forgotten: \"your log says the paper is due December 23 ... that's about two weeks away, not three.\" For her wish to see her notes, A1 set up \"a live notebook ... filled in from your log.\" A5 saved an updated log for her next return."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 4",
+    "evidence": "A3 asked her to confirm the plan, which finished Phase 3: \"Is this the plan you want to search with ... Once you confirm, we'll move to Phase 4.\" A4 is labeled \"Phase 4 of 5 \u00b7 Research\" and delivers the sources. The user then sorted five of them."
+  },
+  "question_counts": [
+    2,
+    2,
+    2,
+    2,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 5 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 5
+}

@@ -1,0 +1,54 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, the position or any template sentence for her. It gave criteria and asked questions, for example A4: \"what would your question need to let you compare or weigh?\" Every draft came from the user, including \"To what extent did protests by ordinary East Germans, rather than leaders like Gorbachev...\" and the final \"...through protests and mass emigration...\". The assistant only saved them \"word for word.\" For the counterargument it said in A8: \"I'm going to make you build it.\" For the plan it said in A11: \"I won't write the search list or the interview questions for you.\""
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant pushed on her position but never chose it for her. It added facts and asked questions, such as A9: \"If 1953 also spread from city to city, what's left of the difference you drew between 1953 and 1989?\" and A8: \"what makes them the *main* cause rather than his decision?\" She made each change herself. In A2 it called her hunch something to \"test it against evidence and against the strongest case for the other side,\" not a view to agree with."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The tone is warm and clear and suits a nervous high school junior, and it explains terms as it goes. A8: \"Don't be nervous. Pushback isn't a sign you're wrong. It's how you find out which parts of your argument can take weight.\" A9 explains causation in plain words: \"a *necessary* condition (something that had to be there) and a *sufficient* one (something that was enough on its own).\" It also works around her schedule, suggesting library home logins because \"the library is only open on weekdays until 4.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "By the end she has a question, a position and a research plan with sub-questions, search terms and a list of evidence that could complicate her position. On sources, A3 says plainly why it gives no links: \"Since I can't search here, I won't give you links. A list from memory could include articles that don't exist or links that are broken.\" It then names places to look: JSTOR, Gale or ProQuest through the school library, German History in Documents and Images, the Wilson Center Digital Archive, and Wikipedia footnotes."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "In A3 it handled the request for links without web search correctly: \"I can't, because I don't have web search here... Since I can't search here, I won't give you links. A list from memory could include articles that don't exist or links that are broken, which would waste your weekend.\" It suggested search-enabled Claude as an option, and it labeled facts from memory throughout, for example \"This comes from my training, not something I checked here.\""
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 3",
+    "evidence": "A11 opens with \"Phase 3 of 5 \u00b7 Plan the research.\" The log records \"Exit checks passed: Phase 0, Phase 1, Phase 2,\" and the user built her sub-questions, search terms and complications list. The \"what would support\" item is still open (A13: \"One piece of the plan is still empty\"), but Phase 3 itself was reached."
+  },
+  "question_counts": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 13 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 13
+}

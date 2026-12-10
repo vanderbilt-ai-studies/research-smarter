@@ -225,6 +225,10 @@ one-line diagnosis and a follow-up issue. Noa approved opening them after readin
 
 ## Limits of this result
 
+**A second run is in [issue-54-second-run.md](issue-54-second-run.md)**
+(#54): C17 still not met, with U3 7 of 10 and U7 7 of 10 in run 2.
+
+
 - **One run per persona.** Noa's scope, recorded in the issue. The issue's
   plan asked for two because output varies, so this result can't show how
   much a persona's result would change on a second run.

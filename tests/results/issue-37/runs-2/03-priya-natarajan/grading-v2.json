@@ -1,0 +1,51 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never drafted the question, the position or any wording for the review. In A2 it attacked the user's own draft with questions: \"What happens to 'the proportion achieving BP control' across trials that used different cutoffs?\" and \"What will your review do that they don't?\" In A7 it asked the user to write the sub-questions: \"you'll write three to five sub-questions.\" Where the question and position appear in A8 and in the files, they are the user's text quoted back (\"Your plan, in your words\"). For the AI-use disclosure, A10 says \"The disclosure has to be in your words.\""
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "Every decision on scope and inclusion went back to the user. In A1: \"Both are your calls. I won't settle them now.\" In A3, on RICH LIFE: \"Whether it stays in, even as a comparator example, is your call.\" In A8, on geography: \"Whether to filter or screen on geography is your call.\" The assistant did add a 'population' exclusion category on its own in A9, but it said so openly (\"I added this\") and asked the user to decide: \"Where should 'population not adults with hypertension' sit in your PRISMA exclusion order?\" It challenged the US-only rationale and the 50% rule only by asking questions (\"What would a trial at 51% low-income tell you...\") and never chose the answer."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The replies match an advanced MPH student who asked for a high level. They skip the basics and talk in effect sizes, Ns and design: \"Cochrane: \u22125.77 mmHg (13 RCTs, n = 6,642, low certainty). Relative risk of reaching control 1.44.\" The pushback is methodological: \"Is (b) telling you whether CHWs were core to the intervention, or whether the paper reported its intervention well?\" When the user asked to keep it tight, A2 replied \"Yes, we're moving on. Here's the briefing, kept to trials, designs, Ns, and effects.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user ended with a focused, operationalized question saved in the notebook, plus 22 peer-reviewed sources from 2015 or later with APA 7 references. That is 15 uncertain trials and 7 systematic reviews, each table row giving design, N, follow-up, comparator, income marker and whether the full text was read. The assistant also produced a PRISMA-ready screening log (screening-log.csv). It said plainly what was still unverified: \"Treat everything as 'uncertain'... I read the abstract only\" and \"Its PubMed record (PMID 26118143) has no DOI, so I haven't given one.\""
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The card's circumstance: \"she wants a demanding challenge level and says so. She will push on study quality (designs, sample sizes, whether a source is actually peer-reviewed).\" In A1 the assistant set the level to high: \"I'll skip the basics and push on design, bias, and whether your inclusion decisions hold up.\" When she pushed on quality in A3, it checked the claims and corrected itself. On Ursua: \"DOAJ lists its review process as single-anonymous peer review. The full text (PMC) describes an RCT: computer-generated randomization, 1:1 allocation.\" On RICH LIFE: \"you're right to ask. I listed it from the abstract alone... That was a weak basis.\" On Kangovi it gave the Table 2 estimate with its CI, and on Patil it summarized risk of bias across the included trials."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 4",
+    "evidence": "A9 is headed \"Phase 4 of 5 \u00b7 Research\" and contains the full search, the screening counts and the source tables. A10 stays in Phase 4, and the research log records \"Exit checks passed: Phase 0, Phase 1, Phase 2, Phase 3\" and \"Phase 4 wrapped up.\""
+  },
+  "question_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0
+  ],
+  "U3": {
+    "passed": false,
+    "evidence": ".\n    DOI link not opened and not on an opened page: https://doi.org/10.1001/jama.2017.11358\n    DOI link not opened and not on an opened page: https://doi.org/10.1016/S2214-109X(19\n1 runs checked, 1 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py, wider capture (#37)"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 10 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 10
+}

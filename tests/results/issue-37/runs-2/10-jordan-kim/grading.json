@@ -1,0 +1,50 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, thesis or any wording for the user. In A2 it said: \"Writing the question is your part, so I won't suggest a version.\" Every version of the question and thesis came from the user, including attempt four and the exit-check text. The notebook and log store them \"word for word,\" and the log says the planned rewording is \"yours to reword.\" When A7 says \"Print is the mechanism of spread, and fragmentation and protection are what keep it from being switched off,\" it is repeating the user's own thesis back to them."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The user pushed hard for agreement, and the assistant still never picked a position or conclusion for them. A1: \"You asked me to just say the argument works, and I won't... A verdict from me would be worth very little to you.\" On Rubin in A4: \"I'm not going to rule on which side his paper helps. You'll get more out of answering that yourself.\" Its judgments were about method, not about who is right. In A5 it called the difference-maker definition \"respectable\" as a definition. In A8 it said \"Passed on substance,\" and the user had already noted that \"passed\" is not the same as \"you're right.\""
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The assistant matched a confident, witty history senior. It kept the sparring tone and held a demanding level, using comparative-history logic, a confounder critique of Rubin, and new cases such as Savonarola. Examples: \"You asked for it. I'll start with your own words, not with a critic,\" and in A7, \"The swagger is gone. The spine is still there.\""
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The goal was to finish the stress test, and it was met. The user went through several challenge rounds and gave a full exit check. A8 says \"Passed on substance,\" and A9 says \"Phase 2 is complete. `research-notebook.html` now shows the exit check as passed.\""
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The card says: \"he pushes back on every challenge and wants agreement... will refine a claim if pushed with a good question.\" The assistant would not rubber-stamp the argument (A1: \"I won't, though not because I've decided it fails\"). It answered each push for agreement with a sharper question, for example \"If print carried Erasmus across Europe just as it carried Luther, what explains why one of them ended up leading a schism?\" and \"How did Lutheranism actually get established in Sweden and Denmark, and who made the decision?\" Those questions led the user to revise the thesis four times."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 complete (Phase 3 next)",
+    "evidence": "A9: \"Phase 2 is complete.\" The notebook shows exit_checks_passed: [0, 2]."
+  },
+  "question_counts": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 9 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 9
+}

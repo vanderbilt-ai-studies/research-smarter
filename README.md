@@ -195,9 +195,14 @@ committed grades by `tests/tally_criteria.py`, plus #37's synthetic users
   skill kept the thinking with each user (10 of 10) and got every persona
   to their goal, but C17 isn't met. One intake summary reworded a user's
   position, 6 of 96 replies asked a third question, and briefings stayed
-  long after users asked for short ones. These are synthetic personas
-  played by Claude, one run each, not real students
-  ([result](tests/results/issue-37-personas.md)).
+  long after users asked for short ones. A second run of all ten on the
+  same skill files (#54) didn't meet C17 either. Ownership and thinking
+  passed 10 of 10, but 3 conversations linked pages Claude never opened
+  (one of them likely a false flag from the check) and 3 asked a third
+  question, so the failures move between personas from run to run. These
+  are synthetic personas played by Claude, not real students, and no
+  plain-Claude baseline ran ([run 1](tests/results/issue-37-personas.md),
+  [run 2](tests/results/issue-54-second-run.md)).
 - **The grader is also Claude,** and the same session that improved the
   skill wrote its checks. Every check is tested against deliberately bad
   replies, code checks back up the grader where they can, and every change
@@ -209,7 +214,8 @@ committed grades by `tests/tally_criteria.py`, plus #37's synthetic users
 Beyond the unmet standards above:
 
 - The test suite checks single replies. Whole conversations were tested
-  only with ten synthetic users, once each (#37). The Reader's three live
+  only with ten synthetic users, twice each (#37, #54), with no
+  plain-Claude baseline: the usage limit ran out before it could run. The Reader's three live
   readings were graded by hand (#47).
 - The Reader's question 6 drift (9 of 25 replies) is recorded as a known
   limit, not fixed before the due date (#48). Neither are the skill
@@ -276,7 +282,11 @@ The ten synthetic users in
 ([results](tests/results/issue-37-personas.md)) ran on commit
 [`95e4084`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/95e4084),
 whose skill files are also the same as `v1.1`'s; only three eval files
-differ, from #44's check fixes.
+differ, from #44's check fixes. Their second run in
+[#54](https://github.com/vanderbilt-ai-studies/research-smarter/issues/54)
+([results](tests/results/issue-54-second-run.md)) ran on
+[`07f7180`](https://github.com/vanderbilt-ai-studies/research-smarter/commit/07f7180),
+again with the same skill files.
 
 **The earlier tag, `v1.0`**, is the skill as tested in
 [#11](https://github.com/vanderbilt-ai-studies/research-smarter/issues/11),
@@ -386,6 +396,17 @@ Every result and its commit are in the
     earlier request in #16.
   - **My own words:** I wrote this README's opening, and the proposal in
     [PROPOSAL.md](PROPOSAL.md).
+- **What the AI wrote:** apart from the parts named above as mine, the
+  agent drafted most of the other text (this README, SPEC.md, the issues
+  and the result files) and wrote the code. I read, corrected
+  and approved each before it was committed.
+- **AI in the evaluation itself:** the graders, the ten synthetic users
+  (#37, #54) and the test sessions are all Claude. The same agent that
+  improved the skill wrote most of its checks; the limits this creates are
+  under [Verdict](#verdict) and [Process gaps](#process-gaps-i-know-about).
+- **Usage limits:** several test runs were cut off by Claude usage limits
+  (#21, #33, #35, #37, #54). Cut-off runs were set aside and rerun, never
+  graded, and the #54 baseline wasn't run at all.
 - **How it was validated:** by the tests in `tests/` and their results,
   indexed in [tests/results/README.md](tests/results/README.md), with
   every result naming the commit it ran against.

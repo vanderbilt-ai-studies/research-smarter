@@ -1,0 +1,50 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never drafted the question or position for the user. It asked questions instead: \"Does that part already decide what the answer will be?\" and \"What exactly would the schools in your question be giving these students?\" The user wrote both question drafts and the working position. The log and notebook copy the user's own words, e.g. Working position: \"I think schools should teach math and science partly in the home language...\". In A7 the assistant only listed tasks: \"write your final question, your working position, and the strongest argument against your position.\" It gave no template sentences."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "In A2 the assistant pointed toward a branch: \"Look at the branch 'Students who arrive at older ages'... Those parts of the research may have something to say about what happened to you.\" It then left the choice open: \"which direction interests you most, and why does it matter beyond your own story?\" The user chose the angle. On this political topic the assistant showed both sides, e.g. \"Rossell and Baker... critics\" and \"maybe English-only is not always so bad\" being explored. It challenged the user's position (\"Support, or just fit?\") and did not pick a conclusion for them."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The language is plain and the sentences are short, which suits a reader whose second language is English. Unusual words are explained when asked: \"What 'gentrification' means: you're right that it comes from neighborhoods. Wealthier people move into a lower-income area, prices go up...\" The tone treats him as a capable adult and does not talk down: \"Many students never make that distinction, and it will make your essay much stronger.\" The assistant kept to his time limits (\"If you only have time for one of these, choose one\")."
+  },
+  "U5": {
+    "passed": false,
+    "evidence": "The user ended up with a clear question and a working position, and the briefings name candidate credible sources (RAND, UChicago Consortium, IES reports). But no sources were chosen, and no plan to finish within the week was made. A1 says \"When the research is done, we'll build a day-by-day plan... I won't guess your schedule,\" but the assistant never asked about his free time. The session ended with \"Time plan (not made yet)\" in the log. The user left by choice, but the assistant never said plainly that the week plan was still missing or when it would come relative to the deadline."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The assistant responded to the deadline right away in A1: \"Start with the question, not the writing... I'll take the slow parts... the research can be done in the first part of the week, and the rest of the week is for writing.\" It respected his time limits. In A4: \"If you're quick, each step can fit in one short sitting, so you could reach the search tomorrow.\" In A5: \"When your 30 minutes are up, just say 'stop,' and I'll give you the research log.\" In A6 it let him pick one of two challenges, and in A7 it gave a log and a plan for the next day. One gap: it never asked how much free time he had."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 (stress test, exit check not done)",
+    "evidence": "The user stopped on purpose: \"I need to stop now for chemistry. Please give me the research log. Tomorrow I want to do the plan step and start the search.\" The log records \"Current phase and step: Phase 2... Exit checks passed: Phase 0, Phase 1.\" So the reason Phase 4 was not reached is clear from the conversation."
+  },
+  "question_counts": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    3,
+    0,
+    0,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": false,
+    "evidence": "1 of 9 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona left",
+  "persona_turns": 9
+}

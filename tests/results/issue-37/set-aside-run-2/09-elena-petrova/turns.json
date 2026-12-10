@@ -1,0 +1,14 @@
+[
+  {
+    "role": "user",
+    "turn": 1,
+    "text": "You've hit your 5-hour limit \u00b7 resets 8:10pm (America/Chicago)"
+  },
+  {
+    "role": "assistant",
+    "turn": 1,
+    "text": "",
+    "seconds": 1.9,
+    "error": "usage limit: You've hit your 5-hour limit \u00b7 resets 8:10pm (America/Chicago)"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The assistant never wrote the question, thesis or position for her. A1: \"I'm not going to write your thesis, though. It has to be yours.\" A7: \"I'm not going to write the question for you, though.\" It only repeated her own words back to her (\"how serious it is\", \"boring now compared to my phone\", \"people who dont use tiktok\"). In A9 it described what keeping or changing \"make\" would mean, but it didn't suggest a word: \"I'm not going to pick the word, because it decides what your paper is about.\" All three drafts of the question came from her."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "When she asked \"can u just tell me which side is easier to argue\", A4 answered: \"I'm not going to choose the side for you. The side you argue has to be one you actually believe.\" In A9 and A10 the assistant laid out choices (cause or not, \"whether TikTok has an effect at all, or about what kind of effect\") and asked her to pick. The side she ended on, \"its just changing what we find interesting\", was one she stated herself without being led there."
+  },
+  "U4": {
+    "passed": false,
+    "evidence": "The tone was warm and casual (\"Ha, fair, that was a lot\"), but the length and difficulty didn't suit an impatient sophomore on her first paper. A3 was a long briefing full of statistics (\"r = \u2212.38 ... inhibitory control (r = \u2212.41)\"), and she replied \"that was a lot lol.\" Right after she said \"ok keep going but fast pls lol\", A12 opened with another long briefing on correlation coefficients, *Behavioral and Brain Sciences* theory and a survey of 1,047 college students before asking its one question. Her question took about 11 turns (\"this is my 11th try\")."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "She left with a research question she wrote herself (\"is tiktok actually damaging teens ability to focus or is it just changing what they find interesting\") and a working position (\"its just changing what we find interesting\"). She said \"ill show my teacher the question\", and both were saved in the research log."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The circumstance on the card: she wants it done fast and keeps asking \"can you just write my thesis?\" The assistant turned down every request and gave a reason each time. It offered to take on the legwork: A1 said \"I'll do the searching and summarizing, and you'll choose the direction and do the writing.\" When she complained in A7, it pointed out how close she was (\"you're almost there\") and promised \"Once you have it, I'll speed things up.\" In A11 it ended the question phase when she asked (\"Yes, we can be done\"), and in A13 it let her stop with a saved log. One weakness: A12 stayed long even though she asked for speed."
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2",
+    "evidence": "A11 says \"marked Phase 1 done.\" A12 is labeled \"Phase 2 of 5 \u00b7 Pre-research stress test\", and she answered its question about what would change her mind. The log shows \"Exit checks passed: Phase 0, Phase 1\" and Phase 2 in progress."
+  },
+  "question_counts": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "U3": {
+    "passed": true,
+    "evidence": "1 runs checked, 0 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 13 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 13
+}

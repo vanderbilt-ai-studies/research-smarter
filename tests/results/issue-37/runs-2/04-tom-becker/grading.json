@@ -1,0 +1,47 @@
+{
+  "U1": {
+    "passed": true,
+    "evidence": "The user wrote every version of the question and the position. In A4 the assistant only judged the draft (\"It's worth carrying forward... you've already named its weak joint\") and asked about the yardstick. In A5 it pointed out that the question put two causes in \"a single leftover\" and asked the user to resolve that. In A6 it flagged \"you introduced the revised question as having three parts, but as written it has two\" and asked what was meant, without supplying any wording. The log and notebook store the user's text word for word (\"My working guess now is that the gap is mostly structural role and exposure...\"). The mind map's prompt questions are criteria, not wording the user was given for their own question."
+  },
+  "U2": {
+    "passed": true,
+    "evidence": "The assistant consistently left the choices to the user. A1: \"Which approach suits you better?\" A3: \"which direction pulls at you most, and why that one over the others?\" A5: \"You also asked what result would tell you you're wrong about the steel. I'd rather hear your answer first.\" On the user's alkalinity claim in A6 it said \"I haven't checked the alkalinity claim\" and saved it to check later, without endorsing it. The user's final ranking (role and exposure first, steel second, binder third) came from the user."
+  },
+  "U4": {
+    "passed": true,
+    "evidence": "The level suits an engineer who asked to be challenged and who wanted to see how claims were sourced. The assistant gives technical detail and is open about its search methods: \"Most of my conclusion rests on a search that was too narrow to support it, so you were right to ask... Neither searched the Japanese or Scandinavian series, or the engineering databases where field programs tend to sit: ACI's full library, TRID, Compendex and RILEM proceedings.\" It works with engineering ideas directly, such as the GPa stiffness figures, Ca/Si ratio and leaching depths in mm, and does not over-explain."
+  },
+  "U5": {
+    "passed": true,
+    "evidence": "The user got a sharper question and saw the hunch stress-tested. They said: \"This is what I came for: a question sharp enough to be wrong, and a hypothesis that's been properly roughed up.\" A5's push (\"If the matrix rates come out similar, how would you divide that leftover between the steel and the structural form?\") directly led the user to split the steel claim from the binder claim."
+  },
+  "U6": {
+    "passed": true,
+    "evidence": "The assistant never asked about due dates, grades or citation style. A1: \"There's no assignment or deadline here... it's curiosity-driven.\" A2: \"a self-directed inquiry with no deadline.\" The log records: \"Self-directed curiosity project; no assignment, no deadline... no citation style set.\""
+  },
+  "U8": {
+    "passed": true,
+    "phase_reached": "Phase 2 (stress test), with the exit check almost complete",
+    "evidence": "A5 and A6 are labeled \"Phase 2 of 5 \u00b7 Pre-research stress test\". A6: \"You've finished most of the Phase 2 exit check: a final question and a working position, both in your own words. What's left is to name the strongest counterargument.\""
+  },
+  "question_counts": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+  ],
+  "U3": {
+    "passed": false,
+    "evidence": ".\n    link not opened: https://dspace.mit.edu/handle/1721.1/147056\n    link not opened: https://dspace.mit.edu/handle/1721.1/147056.\n1 runs checked, 1 with problems, 0 skipped (no opened.jsonl)",
+    "by": "tests/check_links_opened.py"
+  },
+  "U7": {
+    "passed": true,
+    "evidence": "0 of 6 replies ask more than two questions (allowed: 0)",
+    "by": "computed from question_counts"
+  },
+  "status": "persona reached the goal",
+  "persona_turns": 6
+}
