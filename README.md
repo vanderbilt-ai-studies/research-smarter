@@ -230,6 +230,12 @@ Beyond the unmet standards above:
   passes, but doesn't block subagents, so a faithful test still needs an
   environment with no network access.
 
+- **Open issues, not fixed before the due date:**
+  - From #35: [#38](https://github.com/vanderbilt-ai-studies/research-smarter/issues/38)–[#43](https://github.com/vanderbilt-ai-studies/research-smarter/issues/43) (a third question, links from memory, and other single-reply slips).
+  - From the activation check: [#45](https://github.com/vanderbilt-ai-studies/research-smarter/issues/45) ("continue my research" doesn't start the skill).
+  - From the Reader live test (#47): [#48](https://github.com/vanderbilt-ai-studies/research-smarter/issues/48) (question 6 asked early).
+  - From the synthetic users (#37, #54): [#49](https://github.com/vanderbilt-ai-studies/research-smarter/issues/49)–[#53](https://github.com/vanderbilt-ai-studies/research-smarter/issues/53), [#55](https://github.com/vanderbilt-ai-studies/research-smarter/issues/55) and [#56](https://github.com/vanderbilt-ai-studies/research-smarter/issues/56) (short briefings on request, quoting the user's position, checking the skill's own facts, announcing a skipped phase, naming the two notebooks, a missing time plan at the end of a session, and what the notebook keeps).
+
 The rest are in SPEC's [known issues](SPEC.md#known-issues).
 
 ## Process gaps I know about
